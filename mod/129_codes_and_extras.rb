@@ -1,0 +1,614 @@
+#==============================================================================
+# Secret code remake
+#==============================================================================
+
+# What is remembered across every save slot and new game.
+module SecretStore
+  class << self
+    attr_writer :path
+
+    def path
+      @path || 'SecretCodes.rvdata2'
+    end
+
+    def reload
+      @data = nil
+    end
+
+    def [](key)
+      data[key]
+    end
+
+    def []=(key, value)
+      data[key] = value
+      save
+    end
+
+    def save
+      File.open(path, 'wb') {|f| Marshal.dump(data, f) }
+    end
+
+    def data
+      @data ||= read
+    end
+
+    def read
+      return {} unless File.exist?(path)
+      File.open(path, 'rb') {|f| Marshal.load(f) }
+    rescue ArgumentError, TypeError, EOFError
+      {}
+    end
+  end
+end
+
+class Game_Interpreter
+  unless method_defined?(:secret_base_101)
+    alias secret_base_101 command_101
+  end
+
+  def command_101
+    text = secret_text_at(@index)
+    return if secret_skip_warning(text)
+    return secret_base_101 unless text.include?('Do you know any')
+    SecretStore[:warned] = true
+    return secret_base_101 unless @list.equal?($data_common_events[21].list)
+    secret_menu
+  end
+
+  # The text of the message starting at the given command.
+  def secret_text_at(index)
+    lines = []
+    lines << @list[index].parameters[0] while @list[index += 1] && @list[index].code == 401
+    lines.join(' ')
+  end
+
+  # Jumps over the mature theme warning once it has been accepted.
+  def secret_skip_warning(text)
+    return false unless SecretStore[:warned] && text.include?('This is a mature themed game')
+    last = (@index...@list.size).find do |i|
+      @list[i].code == 101 && secret_text_at(i).include?('have a nice playthrough')
+    end
+    return false unless last
+    last += 1 while @list[last + 1] && @list[last + 1].code == 401
+    @index = last
+    true
+  end
+end
+
+# The codes that can appear in the list. credit, douGGG and the joke codes are
+# left out on purpose: they only work when typed.
+module SecretCodes
+  LIST = [
+    ['BLOOD',  'Original, harder story'],
+    ['UPgrad', "Upgrades G0R5's skills"],
+    ['eeZZZ',  'Easy mode: +50 HP for all'],
+    ['gH0STT', 'Walk through walls'],
+    ['fl0ppy', 'Save-chan joins'],
+    ['suFFer', 'Scroll of darkness'],
+    ['cATCH',  '10 sticks'],
+    ['PENgin', '1 bullet'],
+    ['sOCKs',  '10 used socks'],
+    ['Willow', 'Willow joins'],
+    ['gothBF', 'Terry joins'],
+    ['Alexie', 'Ingrid joins'],
+    ['HVmtl',  'Young George joins'],
+    ['4NG3L',  'Scroll of light'],
+    ['n3oS0L', 'Neo Soul Spear'],
+    ['ABAIOG', 'Goiaba joins'],
+    ['imRich', "5000 bucks, cheater's licence"],
+    ['fknLSE', '3 defeat points'],
+    ['hHihHa', 'The STOOPID DEBUG ITEM'],
+    ['Bictry', '1 victory point'],
+    ['CRO55',  'The Cross'],
+    ['GOLDDD', 'Golden stick'],
+    ['h0kaGe', 'Abomination counter +20'],
+    ['ENGAGE', 'Clarice joins']
+  ]
+  CODES = LIST.map {|row| row[0] }
+
+  class << self
+    def discovered
+      CODES & (SecretStore[:discovered] || [])
+    end
+
+    def discover(code)
+      return unless CODES.include?(code)
+      known = SecretStore[:discovered] || []
+      SecretStore[:discovered] = known + [code] unless known.include?(code)
+    end
+
+    # Messages give a code away by putting it in quotes.
+    def discover_in(text)
+      text.scan(/"(\w+)"/) {|match| discover(match[0]) }
+    end
+  end
+end
+
+class Game_Message
+  unless method_defined?(:secret_base_add)
+    alias secret_base_add add
+  end
+
+  def add(text)
+    SecretCodes.discover_in(text)
+    secret_base_add(text)
+  end
+end
+
+class Game_Interpreter
+  unless method_defined?(:secret_base_303)
+    alias secret_base_303 command_303
+    alias secret_base_129 command_129
+  end
+
+  # Name input on actor 10 is how a code is typed. ENGAGE starts a puzzle, so
+  # typing it is not enough.
+  def command_303
+    # A second prompt in the same run is the next word of the ENGAGE puzzle,
+    # so the word before it was right.
+    first = @list.index {|c| c.code == 303 }
+    $game_actors[10].name = '' if @params[0] == 10 && first != @index
+    secret_base_303
+    return unless @params[0] == 10
+    name = $game_actors[10].name
+    SecretCodes.discover(name) unless name == 'ENGAGE'
+  end
+
+  # Clarice joining while the last puzzle word is the typed one means the
+  # puzzle was solved.
+  def command_129
+    secret_base_129
+    return unless @params[0] == 27 && @params[1] == 0
+    SecretCodes.discover('ENGAGE') if $game_actors[10].name == 'FUCKER'
+  end
+end
+
+# Applying a code runs that code's part of the game's own event, minus the
+# "are you sure?" questions, so it does exactly what typing it does.
+module SecretCodes
+  EVENT = 21
+
+  class << self
+    def active?(code)
+      $game_system.active_codes[code] ? true : false
+    end
+
+    def apply(code, interpreter)
+      $game_actors[10].name = code
+      interpreter.secret_run(commands(code))
+      $game_actors[10].name = ''
+    end
+
+    def commands(code)
+      list = $data_common_events[EVENT].list
+      start = list.index {|c| c.code == 111 && c.parameters == [4, 10, 1, code] }
+      block = list[(start + 1)...closing(list, start, 412)]
+      code == 'ENGAGE' ? engage_reward(block) : without_questions(block)
+    end
+
+    def closing(list, start, end_code)
+      (start...list.size).find do |i|
+        list[i].code == end_code && list[i].indent == list[start].indent
+      end
+    end
+
+    # Keeps only what follows the last answer, which is the one that agrees.
+    def without_questions(block)
+      block = block.reject {|c| c.code == 117 && c.parameters == [64] }
+      ask = block.index {|c| c.code == 102 }
+      return block unless ask
+      last = closing(block, ask, 404)
+      yes = (ask...last).to_a.reverse.find do |i|
+        block[i].code == 402 && block[i].indent == block[ask].indent
+      end
+      message = ask - 1
+      message -= 1 while block[message].code == 401
+      block[0...message] + block[(yes + 1)...last] + block[(last + 1)..-1]
+    end
+
+    def engage_reward(block)
+      first = block.index {|c| c.code == 129 && c.parameters[0] == 27 }
+      rest = block[first..-1]
+      rest[0...rest.index {|c| c.code == 402 }]
+    end
+  end
+end
+
+class Game_System
+  def active_codes
+    @active_codes ||= {}
+  end
+end
+
+class Game_Interpreter
+  unless method_defined?(:secret_base_122)
+    alias secret_base_122 command_122
+  end
+
+  # The cheat counter (variable 14) only goes up when a code takes effect.
+  def command_122
+    secret_base_122
+    return unless @params[0] == 14
+    name = $game_actors[10].name
+    name = 'ENGAGE' if name == 'FUCKER'
+    $game_system.active_codes[name] = true if SecretCodes::CODES.include?(name)
+  end
+
+  # Runs commands inside this event, the way a called common event runs.
+  def secret_run(list)
+    child = Game_Interpreter.new(@depth + 1)
+    child.setup(list + [RPG::EventCommand.new], @event_id)
+    child.run
+  end
+end
+
+# Ticks, and why a code can't be applied right now.
+module SecretCodes
+  START_ONLY = ['BLOOD', 'gH0STT', 'fl0ppy']
+  CLASHING = ['gH0STT', 'fl0ppy', 'ENGAGE']
+
+  class << self
+    def ticked?(code)
+      (SecretStore[:ticked] || []).include?(code)
+    end
+
+    # Returns false when the code is locked and so can't be ticked.
+    def toggle(code)
+      ticked = SecretStore[:ticked] || []
+      if ticked.include?(code)
+        SecretStore[:ticked] = ticked - [code]
+      else
+        return false if locked_reason(code)
+        SecretStore[:ticked] = ticked + [code]
+      end
+      true
+    end
+
+    def to_apply
+      discovered.select {|code| ticked?(code) && !locked_reason(code) }
+    end
+
+    def locked_reason(code)
+      return 'active' if active?(code) || in_effect?(code)
+      return 'new game only' if START_ONLY.include?(code) && $game_switches[1]
+      CLASHING.include?(code) ? clash_reason(code) : nil
+    end
+
+    # Codes whose effect the game records itself, even in older saves.
+    def in_effect?(code)
+      case code
+      when 'BLOOD' then $game_switches[67]
+      when 'gH0STT' then $game_switches[62]
+      when 'eeZZZ' then $game_variables[63] == 1
+      else false
+      end
+    end
+
+    # The same refusals as the game's own event (actor 27 is Clarice, 24 is
+    # Save-chan, switch 62 is walking through walls).
+    def clash_reason(code)
+      party = $game_party.members.map {|actor| actor.id }
+      return 'Clarice is in the party' if code != 'ENGAGE' && party.include?(27)
+      return 'Save-chan is in the party' if code != 'fl0ppy' && party.include?(24)
+      return 'you can walk through walls' if code != 'gH0STT' && $game_switches[62]
+      other = CLASHING.find {|c| c != code && ticked?(c) && !active?(c) }
+      other && "clashes with #{other}"
+    end
+  end
+end
+
+# The Nah / Sure / Write down menu, which takes the place of the event's own.
+module SecretCodes
+  class << self
+    # Codes picked in the list, waiting to be applied by the event.
+    attr_writer :pending
+    # Set when a code moves the player elsewhere, which ends the menu.
+    attr_accessor :left
+
+    def take_pending
+      picked = @pending || []
+      @pending = nil
+      picked
+    end
+
+    # The event's own code entry, without its "another code?" question.
+    def write_down_commands
+      list = $data_common_events[EVENT].list
+      first = list.index {|c| c.code == 112 }
+      stop = list.index {|c| c.code == 111 && c.parameters == [0, 92, 0] }
+      list[(first + 1)...stop]
+    end
+  end
+end
+
+class Game_Interpreter
+  unless method_defined?(:secret_base_201)
+    alias secret_base_201 command_201
+    alias secret_base_354 command_354
+  end
+
+  # Both endings jump to the credits (map 91) facing up (8). The credit code
+  # jumps there without a direction, so it doesn't count.
+  def command_201
+    if @params[1] == 91 && @params[4] == 8
+      SecretStore[:ending_done] = true
+      SecretStore[:blood_done] = true if $game_switches[67]
+    end
+    SecretCodes.left = true
+    secret_base_201
+  end
+
+  def command_354
+    SecretCodes.left = true
+    secret_base_354
+  end
+
+  def secret_menu
+    ask = (@index...@list.size).find {|i| @list[i].code == 102 }
+    finish = SecretCodes.closing(@list, ask, 404)
+    SecretCodes.left = false
+    # A new visit starts empty; a wrong code only stays to be fixed during it.
+    $game_actors[10].name = ''
+    until SecretCodes.left
+      choices = ['Nah']
+      choices << 'Sure' unless SecretCodes.discovered.empty?
+      choices << 'Write down'
+      question = "\\C[27]Do you know any... \\C[3]secret code\\C[27]?"
+      case choices[secret_ask(question, choices)]
+      when 'Sure' then secret_use_list
+      when 'Write down' then secret_write_down
+      else
+        secret_say("\\C[27]Nevermind.")
+        break
+      end
+    end
+    @index = finish
+  end
+
+  def secret_say(text)
+    wait_for_message
+    $game_message.background = 0
+    $game_message.position = 2
+    $game_message.add(text)
+    wait_for_message
+  end
+
+  def secret_ask(text, choices)
+    wait_for_message
+    $game_message.face_name = ''
+    $game_message.background = 0
+    $game_message.position = 2
+    $game_message.add(text)
+    setup_choices([choices, 0])
+    wait_for_message
+    @branch[@indent]
+  end
+
+  # Empties the name box once a code has worked (the cheat count went up), and
+  # leaves a wrong one there to be corrected.
+  def secret_write_down
+    count = $game_variables[14]
+    secret_run(SecretCodes.write_down_commands)
+    $game_actors[10].name = '' if $game_variables[14] > count
+  end
+
+  def secret_use_list
+    SceneManager.call(Scene_SecretCodes)
+    Fiber.yield
+    SecretCodes.take_pending.each {|code| SecretCodes.apply(code, self) }
+  end
+end
+
+class Window_SecretCodes < Window_Selectable
+  def initialize(y)
+    super(0, y, Graphics.width, Graphics.height - y)
+    refresh
+    select(0)
+    activate
+  end
+
+  def item_max
+    SecretCodes.rows.size + 1
+  end
+
+  def code_at(index)
+    SecretCodes.rows[index]
+  end
+
+  def apply_row?(index)
+    index == SecretCodes.rows.size
+  end
+
+  def current_item_enabled?
+    return true if apply_row?(index)
+    code = code_at(index)
+    code && !SecretCodes.locked_reason(code) ? true : false
+  end
+
+  def draw_item(index)
+    rect = item_rect_for_text(index)
+    code = code_at(index)
+    change_color(normal_color)
+    return draw_text(rect, 'Apply', 1) if apply_row?(index)
+    return draw_text(rect.x + 34, rect.y, 90, line_height, '??????') unless code
+    reason = SecretCodes.locked_reason(code)
+    change_color(normal_color, !reason)
+    box = reason == 'active' || SecretCodes.ticked?(code) ? '[x]' : '[ ]'
+    tag = reason if reason == 'active' || reason == 'new game only'
+    draw_text(rect.x, rect.y, 32, line_height, box)
+    draw_text(rect.x + 34, rect.y, 90, line_height, code)
+    width = rect.width - 126 - (tag ? 130 : 0)
+    draw_text(rect.x + 126, rect.y, width, line_height, SecretCodes.description(code))
+    draw_text(rect, tag, 2) if tag
+  end
+
+  def update_help
+    code = code_at(index)
+    return @help_window.set_text('Use the ticked codes.') if apply_row?(index)
+    return @help_window.set_text('Not discovered yet.') unless code
+    lines = [SecretCodes.description(code)]
+    reason = SecretCodes.locked_reason(code)
+    lines << "Locked: #{reason}" if reason
+    @help_window.set_text(lines.join("\n"))
+  end
+end
+
+class Scene_SecretCodes < Scene_MenuBase
+  attr_reader :list, :help
+
+  def start
+    super
+    @help = Window_Help.new(2)
+    @list = Window_SecretCodes.new(@help.height)
+    @list.help_window = @help
+    @list.set_handler(:ok, method(:on_ok))
+    @list.set_handler(:cancel, method(:return_scene))
+    @list.update_help
+  end
+
+  def on_ok
+    if @list.apply_row?(@list.index)
+      SecretCodes.pending = SecretCodes.to_apply
+      return return_scene
+    end
+    code = @list.code_at(@list.index)
+    SecretCodes.toggle(code) if code
+    @list.refresh
+    @list.update_help
+    @list.activate
+  end
+end
+
+module SecretCodes
+  # The rows of the list: discovered codes, then one nil for each code still
+  # unknown once an ending has been reached in BLOOD mode.
+  def self.rows
+    known = discovered
+    SecretStore[:blood_done] ? known + [nil] * (CODES.size - known.size) : known
+  end
+
+  def self.description(code)
+    LIST.assoc(code)[1]
+  end
+end
+
+# Typing codes on the real keyboard.
+class SecretKeyboard
+  ASYNC  = Win32API.new('user32', 'GetAsyncKeyState', 'i', 'i')
+  TOGGLE = Win32API.new('user32', 'GetKeyState', 'i', 'i')
+  WINDOW = Win32API.new('user32', 'GetActiveWindow', '', 'l')
+  BACK = 8
+  ENTER = 13
+  SHIFT = 16
+  CAPS_LOCK = 20
+
+  # Under Proton, GetKeyState can miss a Caps Lock set before the game started
+  # until a key is pressed. Linux's keyboard lights are always right. Windows
+  # has no such files, and there GetKeyState is used.
+  LIGHTS = 'Z:/sys/class/leds/*capslock/brightness'
+
+  class << self
+    attr_writer :lights
+
+    def caps_lock?
+      files = Dir.glob(@lights || LIGHTS)
+      return TOGGLE.call(CAPS_LOCK) & 1 == 1 if files.empty?
+      files.any? {|file| File.read(file).to_i > 0 }
+    rescue SystemCallError
+      TOGGLE.call(CAPS_LOCK) & 1 == 1
+    end
+  end
+
+  ARROWS = [37, 38, 39, 40]
+  CHARS = {}
+  (65..90).each {|code| CHARS[code] = code.chr.downcase }
+  (0..9).each {|n| CHARS[48 + n] = CHARS[96 + n] = n.to_s }
+  KEYS = CHARS.keys + ARROWS + [BACK, ENTER, SHIFT]
+
+  attr_reader :pressed, :held
+
+  def initialize
+    @down = scan
+    @pressed = @held = []
+  end
+
+  # pressed: keys that went down this frame. held: down now or last frame.
+  def update
+    before = @down
+    @down = scan
+    @pressed = @down - before
+    @held = @down | before
+  end
+
+  def char(code)
+    letter = CHARS[code]
+    return nil unless letter
+    capital = SecretKeyboard.caps_lock? ^ @down.include?(SHIFT)
+    capital ? letter.upcase : letter
+  end
+
+  def scan
+    return [] if WINDOW.call == 0
+    KEYS.select {|code| ASYNC.call(code) & 0x8000 != 0 }
+  end
+end
+
+class Window_NameEdit
+  # Actor 10 is the stand-in whose "name" is the code being entered.
+  def secret_code?
+    @actor.id == 10
+  end
+end
+
+class Window_NameInput
+  unless method_defined?(:secret_base_initialize)
+    alias secret_base_initialize initialize
+    alias secret_base_update update
+    alias secret_base_cursor_move process_cursor_move
+    alias secret_base_handling process_handling
+  end
+
+  def initialize(edit_window)
+    @keyboard = SecretKeyboard.new if edit_window.secret_code?
+    secret_base_initialize(edit_window)
+  end
+
+  def update
+    secret_type if @keyboard && active && open?
+    secret_base_update
+  end
+
+  def process_cursor_move
+    secret_base_cursor_move unless @secret_busy
+  end
+
+  def process_handling
+    secret_base_handling unless @secret_busy
+  end
+
+  # Z, X, Shift and the like are also game buttons, so the grid ignores the
+  # buttons while they are down. Enter confirms a typed word; after the arrows
+  # have been used it picks the highlighted letter as before.
+  def secret_type
+    @keyboard.update
+    held = @keyboard.held
+    @secret_typed = false unless (held & SecretKeyboard::ARROWS).empty?
+    @keyboard.pressed.each do |code|
+      letter = @keyboard.char(code)
+      if letter
+        @edit_window.add(letter)
+        @secret_typed = true
+      elsif code == SecretKeyboard::BACK
+        @edit_window.back
+        @secret_typed = true
+      end
+    end
+    typing = SecretKeyboard::CHARS.keys +
+             [SecretKeyboard::BACK, SecretKeyboard::SHIFT]
+    typing << SecretKeyboard::ENTER if @secret_typed
+    @secret_busy = !(held & typing).empty?
+    enter = @keyboard.pressed.include?(SecretKeyboard::ENTER)
+    on_name_ok if enter && @secret_typed
+  end
+end
+
