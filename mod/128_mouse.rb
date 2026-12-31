@@ -287,3 +287,19 @@ class Scene_Battle < Scene_Base
     mouse_base_terminate
   end
 end
+
+#==============================================================================
+# Stack up to 999 of each item, weapon and armor
+#==============================================================================
+class Game_Party
+  def max_item_number(item)
+    999
+  end
+end
+
+class Window_ShopNumber
+  # Digits in the buy/sell quantity box.
+  def figures
+    3
+  end
+end

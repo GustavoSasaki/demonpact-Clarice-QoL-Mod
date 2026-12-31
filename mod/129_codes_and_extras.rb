@@ -643,6 +643,41 @@ class Window_NameInput
   end
 end
 
+# T and P together on the map use Yui's teleport without opening the menu.
+class Scene_Map
+  TELEPORT_ACTOR = 18
+  TELEPORT_SKILL = 148
+  TELEPORT_EVENT = 55 # asks where to go and applies the game's own rules
+
+  unless method_defined?(:teleport_base_update)
+    alias teleport_base_update update
+  end
+
+  def update
+    teleport_base_update
+    update_teleport_keys
+  end
+
+  def update_teleport_keys
+    down = [?T, ?P].all? do |key|
+      SecretKeyboard::ASYNC.call(key.ord) & 0x8000 != 0
+    end
+    pressed = down && !@teleport_down
+    @teleport_down = down
+    use_teleport if pressed && SecretKeyboard::WINDOW.call != 0
+  end
+
+  def use_teleport
+    return if $game_map.interpreter.running? || $game_message.busy?
+    return unless $game_party.members.any? {|a| a.id == TELEPORT_ACTOR }
+    yui = $game_actors[TELEPORT_ACTOR]
+    skill = $data_skills[TELEPORT_SKILL]
+    return unless yui.skill_learn?(skill) && yui.usable?(skill)
+    yui.pay_skill_cost(skill)
+    $game_temp.reserve_common_event(TELEPORT_EVENT)
+  end
+end
+
 # The endings reached, and the title screen list of them.
 module Endings
   # The game's own numbers and names; #9's name comes from the wiki.
@@ -753,5 +788,14 @@ class Scene_Endings < Scene_MenuBase
     @list = Window_Endings.new
     @list.set_handler(:ok, method(:return_scene))
     @list.set_handler(:cancel, method(:return_scene))
+  end
+end
+
+#==============================================================================
+# 33 save slots
+#==============================================================================
+module DataManager
+  def self.savefile_max
+    33
   end
 end
