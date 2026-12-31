@@ -1,6 +1,7 @@
 # Runs real event data through the game's real interpreter, with the rest faked.
 require_relative 'test_helper'
 require 'tmpdir'
+require 'zlib'
 
 # The unpacked game (tools/unpack.py). Its files are never part of this repo.
 GAME = ENV.fetch('DEMONPACT_GAME')
@@ -374,6 +375,8 @@ class EventTestCase < Minitest::Test
   def setup
     @dir = Dir.mktmpdir
     SecretStore.path = File.join(@dir, 'codes')
+    SeenMessages.path = File.join(@dir, 'seen')
+    SeenMessages.reload
     SecretStore.reload
     new_game
   end

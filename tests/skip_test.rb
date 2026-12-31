@@ -60,4 +60,44 @@ class SkipTest < EventTestCase
     Input.update
     assert_nil frames_to_advance
   end
+
+  def show(text)
+    $game_message = Game_Message.new
+    $game_message.add(text)
+    @window.process_all_text
+  end
+
+  def test_skipping_stops_at_a_message_never_seen_before
+    Fake.held = [:B]
+    show 'Something new'
+    @window.update_show_fast
+    refute @window.show_fast
+    assert_nil frames_to_advance
+  end
+
+  def test_a_message_seen_before_is_skipped
+    show 'Old news'
+    show 'Old news'
+    Fake.held = [:B]
+    assert_equal 1, frames_to_advance
+  end
+
+  def test_seen_messages_are_remembered_after_the_game_is_closed
+    show 'Old news'
+    SeenMessages.reload
+    show 'Old news'
+    Fake.held = [:B]
+    assert_equal 1, frames_to_advance
+  end
+
+  def test_a_new_message_can_still_be_passed_by_pressing
+    show 'Something new'
+    Fake.triggers = [:C]
+    assert_equal 10, frames_to_advance
+  end
+
+  def test_each_message_is_written_down_once
+    3.times { show 'Old news' }
+    assert_equal 4, File.size(SeenMessages.path)
+  end
 end

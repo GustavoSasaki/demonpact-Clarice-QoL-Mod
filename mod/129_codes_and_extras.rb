@@ -492,17 +492,60 @@ module SecretCodes
   end
 end
 
+# Which messages have ever been on screen, in any save. Each is kept as four
+# bytes of its text's checksum, added to the file the first time it shows.
+module SeenMessages
+  class << self
+    attr_writer :path
+
+    def path
+      @path || 'SeenMessages.dat'
+    end
+
+    def reload
+      @seen = nil
+    end
+
+    # Notes the message, and says whether it had been shown before.
+    def see(text)
+      key = Zlib.crc32(text)
+      return true if seen[key]
+      seen[key] = true
+      File.open(path, 'ab') {|f| f.write([key].pack('N')) }
+      false
+    end
+
+    def seen
+      @seen ||= read
+    end
+
+    def read
+      keys = {}
+      return keys unless File.exist?(path)
+      File.open(path, 'rb') {|f| f.read }.unpack('N*').each {|key| keys[key] = true }
+      keys
+    end
+  end
+end
+
 # After any ending, holding Esc runs through conversations as if Z were being
-# mashed. Choices and number or name entry still wait, since they don't use
-# these two methods.
+# mashed, but stops at a message never seen before. Choices and number or name
+# entry still wait, since they don't use these two methods.
 class Window_Message
   unless method_defined?(:secret_base_show_fast)
     alias secret_base_show_fast update_show_fast
+    alias secret_base_text process_all_text
+  end
+
+  def process_all_text
+    @secret_new = !SeenMessages.see($game_message.all_text)
+    secret_base_text
   end
 
   # press? reads the keyboard only, so holding right click does nothing.
   def secret_skipping?
-    SecretStore[:ending_done] && !$game_party.in_battle && Input.press?(:B)
+    SecretStore[:ending_done] && !@secret_new && !$game_party.in_battle &&
+      Input.press?(:B)
   end
 
   def update_show_fast

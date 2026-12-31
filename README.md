@@ -28,7 +28,8 @@ In battle, hover over an enemy to see its states, buffs and debuffs.
 
 ### Text skipping
 
-After ending the game one time, hold **Esc** to skip through conversations without skipping choices.
+After ending the game one time, hold **Esc** to skip through conversations without skipping choices. It
+stops at messages you have never seen.
 
 ### More save slots
 
@@ -106,6 +107,7 @@ Run the installer and choose **Uninstall**.
 
 - Saves in slots 17 to 33 don't show without the mod.
 - A stack above 99 drops to 99 the next time you gain or lose that item.
+- `SeenMessages.dat` in the game folder remembers the messages you have seen.
 - `SecretCodes.rvdata2` in the game folder holds your discovered codes and
   endings. It stays after uninstalling; delete it to forget them.
 
