@@ -492,6 +492,37 @@ module SecretCodes
   end
 end
 
+# After any ending, holding Esc runs through conversations as if Z were being
+# mashed. Choices and number or name entry still wait, since they don't use
+# these two methods.
+class Window_Message
+  unless method_defined?(:secret_base_show_fast)
+    alias secret_base_show_fast update_show_fast
+  end
+
+  # press? reads the keyboard only, so holding right click does nothing.
+  def secret_skipping?
+    SecretStore[:ending_done] && !$game_party.in_battle && Input.press?(:B)
+  end
+
+  def update_show_fast
+    @show_fast = true if secret_skipping?
+    secret_base_show_fast
+  end
+
+  def input_pause
+    self.pause = true
+    frames = 0
+    begin
+      Fiber.yield
+      frames += 1
+    end until secret_skipping? ||
+              (frames >= 10 && (Input.trigger?(:B) || Input.trigger?(:C)))
+    Input.update
+    self.pause = false
+  end
+end
+
 # Typing codes on the real keyboard.
 class SecretKeyboard
   ASYNC  = Win32API.new('user32', 'GetAsyncKeyState', 'i', 'i')
@@ -612,3 +643,115 @@ class Window_NameInput
   end
 end
 
+# The endings reached, and the title screen list of them.
+module Endings
+  # The game's own numbers and names; #9's name comes from the wiki.
+  NAMES = {
+    1 => "DON'T IGNORE ME",
+    2 => 'Julia',
+    3 => 'Demonpact: Zack',
+    4 => 'Sack boy',
+    5 => 'Corrupted',
+    6 => "It didn't matter in the end",
+    7 => 'Marionette',
+    8 => 'See you again',
+    9 => 'One step left',
+    10 => "That's about it"
+  }
+
+  # Ending #9 is meeting Clarice, which needs Graphics/Battlers/Clarice.png.
+  # It shows no title, so her first words mark it.
+  MEETING = 'I wonder what image you put here'
+
+  class << self
+    def finished
+      NAMES.keys & (SecretStore[:endings] || [])
+    end
+
+    # An ending announces itself with a line that starts "Ending #4:".
+    def record_in(text)
+      number = text.include?(MEETING) ? 9 : text[/\AEnding #(\d+):/, 1].to_i
+      return unless NAMES[number]
+      SecretStore[:endings] = finished | [number]
+      SecretStore[:ending_done] = true
+      SecretStore[:blood_done] = true if $game_switches[67]
+    end
+
+    def rows
+      NAMES.keys.map do |n|
+        done = finished.include?(n)
+        next unless done || SecretStore[:blood_done]
+        "##{n}  #{done ? NAMES[n] : '??????'}"
+      end.compact
+    end
+  end
+end
+
+class Game_Message
+  unless method_defined?(:endings_base_add)
+    alias endings_base_add add
+  end
+
+  def add(text)
+    Endings.record_in(text)
+    endings_base_add(text)
+  end
+end
+
+class Window_TitleCommand
+  unless method_defined?(:endings_base_command_list)
+    alias endings_base_command_list make_command_list
+  end
+
+  def make_command_list
+    endings_base_command_list
+    return if Endings.finished.empty?
+    add_command('Endings', :endings)
+    @list.insert(-2, @list.pop) # keep Shutdown last
+  end
+end
+
+class Scene_Title
+  unless method_defined?(:endings_base_command_window)
+    alias endings_base_command_window create_command_window
+  end
+
+  def create_command_window
+    endings_base_command_window
+    return if Endings.finished.empty?
+    @command_window.set_handler(:endings, method(:command_endings))
+  end
+
+  def command_endings
+    close_command_window
+    SceneManager.call(Scene_Endings)
+  end
+end
+
+class Window_Endings < Window_Selectable
+  def initialize
+    super(0, 0, Graphics.width, Graphics.height)
+    refresh
+    select(0)
+    activate
+  end
+
+  def item_max
+    Endings.rows.size
+  end
+
+  def draw_item(index)
+    draw_text(item_rect_for_text(index), Endings.rows[index])
+  end
+end
+
+class Scene_Endings < Scene_MenuBase
+  attr_reader :list
+
+  def start
+    super
+    @list = Window_Endings.new
+    @list.set_handler(:ok, method(:return_scene))
+    @list.set_handler(:cancel, method(:return_scene))
+  end
+end

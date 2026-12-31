@@ -1,0 +1,63 @@
+require_relative 'event_helper'
+
+class SkipTest < EventTestCase
+  def setup
+    super
+    Fake.reset
+    Fake.window = 0
+    Input.update
+    SecretStore[:ending_done] = true
+    @window = Window_Message.new
+  end
+
+  # Frames spent waiting at the end of a page, or nil if it never moves on.
+  def frames_to_advance
+    fiber = Fiber.new { @window.input_pause; :done }
+    60.times { |frame| return frame if fiber.resume == :done }
+    nil
+  end
+
+  def test_holding_esc_moves_to_the_next_page_at_once
+    Fake.held = [:B]
+    assert_equal 1, frames_to_advance
+  end
+
+  def test_holding_esc_writes_the_text_at_once
+    Fake.held = [:B]
+    @window.update_show_fast
+    assert @window.show_fast
+  end
+
+  def test_pressing_partway_through_the_wait_starts_skipping
+    fiber = Fiber.new { @window.input_pause; :done }
+    3.times { fiber.resume }
+    Fake.held = [:B]
+    assert_equal :done, fiber.resume
+  end
+
+  def test_without_esc_the_page_waits_for_a_press
+    assert_nil frames_to_advance
+    Fake.triggers = [:C]
+    assert_equal 10, frames_to_advance
+  end
+
+  def test_needs_an_ending_first
+    SecretStore[:ending_done] = false
+    Fake.held = [:B]
+    assert_nil frames_to_advance
+  end
+
+  def test_does_not_skip_in_battle
+    $game_party = Struct.new(:in_battle).new(true)
+    Fake.held = [:B]
+    assert_nil frames_to_advance
+  end
+
+  def test_holding_the_right_mouse_button_does_not_skip
+    Fake.window = 1
+    Fake.keys = { 2 => true }
+    Input.update
+    Input.update
+    assert_nil frames_to_advance
+  end
+end
