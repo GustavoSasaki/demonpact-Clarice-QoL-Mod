@@ -799,3 +799,170 @@ module DataManager
     33
   end
 end
+
+#==============================================================================
+# Conversation log: L or middle click shows what has been said
+#==============================================================================
+module ChatLog
+  KEYS = [76, 4]   # L, middle mouse button
+  MAX_LINES = 300  # the window draws them all onto one tall bitmap
+
+  class << self
+    def add(lines)
+      lines = lines.reject {|line| line.empty? } # '' separates messages
+      return if lines.empty?
+      log = $game_system.chat_log
+      log << '' unless log.empty?
+      log.concat(lines)
+      log.shift(log.size - MAX_LINES) if log.size > MAX_LINES
+    end
+
+    # Takes converted message text and keeps only the colour codes, repeating
+    # the colour in use at the start of each new line.
+    def clean(text)
+      colour = nil
+      text.split("\n").map do |line|
+        kept = line.gsub(/\e([A-Za-z]+(\[[^\]]*\])?|[^A-Za-z])/) do |code|
+          code =~ /\A\eC\[/i ? code : ''
+        end
+        start = colour
+        kept.scan(/\eC\[(\d+)\]/i) {|n| colour = n[0] == '0' ? nil : n[0] }
+        kept = "\eC[#{start}]#{kept}" if start && !kept.start_with?("\eC")
+        kept.tr("\e", '\\')
+      end
+    end
+
+    # True on the frame the log key goes down.
+    def key_pressed?
+      down = SecretKeyboard::WINDOW.call != 0 && KEYS.any? do |key|
+        SecretKeyboard::ASYNC.call(key) & 0x8000 != 0
+      end
+      pressed = down && !@down
+      @down = down
+      pressed
+    end
+
+    # Holds the game still until the log is closed.
+    def show
+      window = Window_ChatLog.new
+      loop do
+        Graphics.update
+        Input.update
+        window.update
+        break if key_pressed? || Input.trigger?(:B)
+      end
+      window.dispose
+      Input.update # so the closing press does nothing else
+    end
+  end
+end
+
+class Game_System
+  def chat_log
+    @chat_log ||= []
+  end
+end
+
+class Window_Message
+  unless method_defined?(:log_base_text)
+    alias log_base_text process_all_text
+  end
+
+  def process_all_text
+    ChatLog.add(ChatLog.clean(convert_escape_characters($game_message.all_text)))
+    log_base_text
+  end
+end
+
+class Window_ChoiceList
+  unless method_defined?(:log_base_ok)
+    alias log_base_ok call_ok_handler
+    alias log_base_cancel call_cancel_handler
+  end
+
+  def call_ok_handler
+    log_choice(index)
+    log_base_ok
+  end
+
+  def call_cancel_handler
+    log_choice($game_message.choice_cancel_type - 1)
+    log_base_cancel
+  end
+
+  def log_choice(number)
+    choice = $game_message.choices[number]
+    ChatLog.add(["> #{choice}"]) if choice
+  end
+end
+
+class Window_ChatLog < Window_Selectable
+  class << self
+    attr_accessor :last
+  end
+
+  def initialize
+    @lines = $game_system.chat_log
+    @lines = ['Nothing has been said yet.'] if @lines.empty?
+    super(0, 0, Graphics.width, Graphics.height)
+    self.z = 1000
+    create_contents # tall enough for every line
+    refresh
+    select(@lines.size - 1) # start at the latest line
+    activate
+    Window_ChatLog.last = self
+  end
+
+  def item_max
+    @lines ? @lines.size : 0
+  end
+
+  # The rows of the message that a row belongs to.
+  def message_at(row)
+    row -= 1 while row > 0 && @lines[row] == ''
+    first = last = row
+    first -= 1 while first > 0 && @lines[first - 1] != ''
+    last += 1 while last < item_max - 1 && @lines[last + 1] != ''
+    first..last
+  end
+
+  # Up and down move a whole message at a time.
+  def cursor_up(wrap = false)
+    first = message_at(index).first
+    select(message_at(first - 1).first) if first > 0
+  end
+
+  def cursor_down(wrap = false)
+    last = message_at(index).last
+    select(last + 2) if last + 2 < item_max
+  end
+
+  def update_cursor
+    return cursor_rect.empty if index.nil? || index < 0
+    rows = message_at(index)
+    # Bottom first, so a message taller than the screen shows its start.
+    self.bottom_row = rows.last if rows.last > bottom_row
+    self.top_row = rows.first if rows.first < top_row
+    rect = item_rect(rows.first)
+    rect.height *= rows.last - rows.first + 1
+    cursor_rect.set(rect)
+  end
+
+  def draw_item(index)
+    rect = item_rect_for_text(index)
+    draw_text_ex(rect.x, rect.y, @lines[index])
+  end
+end
+
+class Scene_Base
+  unless method_defined?(:log_base_update_basic)
+    alias log_base_update_basic update_basic
+  end
+
+  # Only the map: not battles, and typing an L in a name box stays a letter.
+  def update_basic
+    log_base_update_basic
+    return unless is_a?(Scene_Map)
+    ChatLog.show if ChatLog.key_pressed?
+  end
+end
