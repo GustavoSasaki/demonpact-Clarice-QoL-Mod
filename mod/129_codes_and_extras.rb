@@ -349,6 +349,7 @@ class Game_Interpreter
     SecretCodes.left = false
     # A new visit starts empty; a wrong code only stays to be fixed during it.
     $game_actors[10].name = ''
+    secret_skip_hint
     until SecretCodes.left
       choices = ['Nah']
       choices << 'Sure' unless SecretCodes.discovered.empty?
@@ -363,6 +364,13 @@ class Game_Interpreter
       end
     end
     @index = finish
+  end
+
+  # Skipping opens up with the first ending, so a new game after it says how.
+  # Switch 1 is on once the story has started.
+  def secret_skip_hint
+    return unless SecretStore[:ending_done] && !$game_switches[1]
+    secret_say("\\C[3]Now you can skip text already seen\nby pressing Esc.")
   end
 
   def secret_say(text)
