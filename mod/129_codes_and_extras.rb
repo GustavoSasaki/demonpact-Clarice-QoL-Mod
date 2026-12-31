@@ -966,3 +966,65 @@ class Scene_Base
     ChatLog.show if ChatLog.key_pressed?
   end
 end
+
+#==============================================================================
+# Hints about the mod, added to the game's own scenes
+#==============================================================================
+module Hints
+  # anchor: the start of a line in the scene. The hint is a new message box
+  # before or after the box holding that line.
+  LIST = [
+    { :anchor => 'Thats it, go to book 6.', :place => :before,
+      :lines => ['\C[3]Book:\C[0]',
+                 'You can also click to walk, and turn on',
+                 '\C[3]Caps Lock\C[0] to always dash. On the map, press',
+                 '\C[3]L\C[0] or middle click to read what was said.'] },
+    { :anchor => "That's it. Go to book 8.", :place => :before,
+      :lines => ['\C[3]Book:\C[0]',
+                 "To see an enemy's status effects in a fight,",
+                 'point your mouse at it. The number shows the',
+                 'turns left.'] },
+    { :anchor => 'Yui has learned "TELEPORT"', :place => :after,
+      :lines => ['Press \C[3]T\C[0] and \C[3]P\C[0] together on the map',
+                 'to teleport without opening the menu.'] },
+  ]
+
+  class << self
+    # Returns a copy with the hints in; the game's own list stays as it was.
+    def add(list)
+      LIST.inject(list) {|result, hint| insert(result, hint) }
+    end
+
+    def insert(list, hint)
+      found = list.index do |c|
+        c.code == 401 && c.parameters[0].start_with?(hint[:anchor])
+      end
+      return list unless found
+      start = found
+      start -= 1 while list[start].code == 401
+      at = start
+      if hint[:place] == :after
+        at = found
+        at += 1 while list[at] && list[at].code == 401
+      end
+      box = list[start] # the hint looks like the box it sits next to
+      added = [command(101, box.indent, box.parameters.dup)]
+      added += hint[:lines].map {|line| command(401, box.indent, [line]) }
+      list[0...at] + added + list[at..-1]
+    end
+
+    def command(code, indent, parameters)
+      RPG::EventCommand.new(code, indent, parameters)
+    end
+  end
+end
+
+class Game_Interpreter
+  unless method_defined?(:hints_base_setup)
+    alias hints_base_setup setup
+  end
+
+  def setup(list, event_id = 0)
+    hints_base_setup(Hints.add(list), event_id)
+  end
+end
