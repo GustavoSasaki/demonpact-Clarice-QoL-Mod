@@ -95,7 +95,8 @@ person or object to use it.
 
 Type `naCAMA` on a new game to recruit most characters (all but Save-chan,
 Clarice, Nell and Julia). Sophie joins
-already recovered, with her side quest done.
+already recovered, with her side quest done. You also walk faster, as
+if you had bought Yui's spell.
 
 ## Install
 

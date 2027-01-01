@@ -41,8 +41,19 @@ class EveryoneTest < EventTestCase
     assert_equal 2, $game_variables[72], 'quest over'
   end
 
+  # The speed Yui's spell gives, which can't be bought once she has joined.
+  def walk_speed
+    $game_player.instance_variable_get(:@move_speed)
+  end
+
+  def test_you_walk_faster_as_yui_is_already_in_the_team
+    type_it 'Yes'
+    assert_equal 5, walk_speed
+  end
+
   def test_no_changes_nothing
     type_it 'No'
+    assert_nil walk_speed
     assert_equal [1], $game_party.ids
     assert_equal 0, $game_variables[14]
     refute said?(JOKE)

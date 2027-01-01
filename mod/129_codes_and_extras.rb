@@ -173,6 +173,7 @@ class Game_Interpreter
     # The 2 makes Esc mean No.
     return unless secret_ask(warning, ['Yes', 'No'], 2) == 0
     secret_run(SecretCodes.everyone_commands)
+    $game_player.secret_walk_faster
     true
   end
 
@@ -274,6 +275,13 @@ module SecretCodes
       rest = block[first..-1]
       rest[0...rest.index {|c| c.code == 402 }]
     end
+  end
+end
+
+class Game_Player
+  # Yui's spell, which she only sells before she joins. 5 is its speed.
+  def secret_walk_faster
+    @move_speed = 5
   end
 end
 
