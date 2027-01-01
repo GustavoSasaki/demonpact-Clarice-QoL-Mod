@@ -1,0 +1,99 @@
+# Event: EV001
+# Event: Keila
+7a61f061	\C[1]Keila:\C[0]<br>Woah. I think this is the robot's room.<br>She is treated like a princess!!	
+2dc29d4d	Later	
+5b56ae16	Let's chat	
+72cb187e	\C[1]Keila:\C[0]<br>You know, I think theres a lot in this<br>world that I don't understand yet.	
+e413489b	\C[1]Keila:\C[0]<br>Like what happened to the other angels<br>while I was trapped in that silly scroll...	
+6a04118b	\C[1]Keila:\C[0]<br>Or why everyone looks so sad,<br>even though they are still alive<br>with a bright future right in front of them...	
+fb19ad51	\C[1]Keila:\C[0]<br>...	
+ca8d5c9b	\C[1]Keila:\C[0]<br>...Or why such a nice person like you is a \C[3]Demon\C[0].<br>When did that happen??	
+b6ff4486	\C[2]Lenny:\C[0]<br>...	
+c566ab01	\C[1]Keila:\C[0]<br>...You even have demon friends too. Tell me.<br>What's up?	
+88b7390b	It's okay	
+dd08b681	It was a mistake	
+80fedc73	I'm evil	
+4ccff253	\C[1]Keila:\C[0]<br>It's NOT. I am giving you a chance.<br>Don't mess up with me!!	
+8a0ea883	\C[1]Keila:\C[0]<br>You have no soul.<br>Just a hollow shell of what you once were.	
+cf5309c9	\C[1]Keila:\C[0]<br>Do you know what that even means?	
+c1da4c8a	\C[1]Keila:\C[0]<br>What's that even supposed to mean? "It's okay"??<br>Everything is fine because your wish became true?	
+5a674dc4	\C[1]Keila:\C[0]<br>Can you tell me what you wished for?	
+bc14de07	\C[1]Keila:\C[0]<br>Damn right it was.	
+cfc2ab61	\C[1]Keila:\C[0]<br>Do you regret doing it?	
+f22e0cbd	No	
+4daa7349	Yes	
+a544e1e0	\C[2]Lenny:\C[0]<br>I don't. My wish IS that good.	
+222a172c	\C[2]Lenny:\C[0]<br>... I...	
+87ecb210	\C[2]Lenny:\C[0]<br>I don't regret it.	
+4a98290d	\C[2]Lenny:\C[0]<br>My wish IS that good.	
+d792a4b2	\C[1]Keila:\C[0]<br>Nope. You are not.<br>You can't be. Not after everything you've done.	
+a7eaeeaf	\C[1]Keila:\C[0]<br>You are not evil, nor are you cool.<br>You are just an idiot.	
+38ba6b48	\C[1]Keila:\C[0]<br>What's "I'm evil" even supposed to mean?<br>So you think you are the edge master<br>just because you are a demon, now?	
+707b45c6	\C[1]Keila:\C[0]<br>...I see.	
+c2c64ca3	\C[1]Keila:\C[0]<br>...Are we enemies?<br>Will you still fight in our cause?	
+867fa192	\C[2]Lenny:\C[0]<br>Yes, there is no question about it.<br>We will destroy \C[3]The Violatifier\C[0].	
+e0adf6fa	\C[1]Keila:\C[0]<br>Even if it means betraying the other demons?	
+8f8be20e	\C[2]Lenny:\C[0]<br>Yes.	
+66acb02c	\C[1]Keila:\C[0]<br>What about \C[3]Nell\C[0], then?	
+02aeed49	\C[2]Lenny:\C[0]<br>She only cares about Zack.<br>Zack is with us, and so is she.	
+f8344c4e	\C[2]Lenny:\C[0]<br>Nell only cares about Zack.<br>She wants him back.	
+413022e1	\C[1]Keila:\C[0]<br>...And what about that little girl<br>that appears out of nowhere sometimes?	
+86bc09c3	\C[1]Keila:\C[0]<br>...Or why you have a \C[3]demon\C[0] of all things<br>as a friend. What's wrong with you???	
+9fb65692	\C[1]Lenny:\C[0]<br>Nell?<br>I wouldn't exactly call her a friend.	
+49eb338b	\C[1]Keila:\C[0]<br>Regardless, you shouldn't be anywhere near her.<br>Why trust a demon with anything?	
+2bc21fb4	\C[1]Lenny:\C[0]<br>She only cares about Zack.<br>Zack is with us, and so is she.	
+eedd50c5	\C[1]Keila:\C[0]<br>I know that, but what do you think would happen<br>if Zack rejected her?	
+5c81b664	\C[1]Keila:\C[0]<br>Demons cannot be reasoned with. They are doomed<br>to pursue the same things over and over.	
+9878dd1e	\C[1]Keila:\C[0]<br>There's no telling what she would do to be with <br>him.	
+58712999	\C[1]Lenny:\C[0]<br>We would need to deal with this whether<br>she was with us or not.<br>May as well accept her help while we can.	
+f8f43eb2	\C[1]Keila:\C[0]<br>...Lenny.	
+d49ed471	\C[1]Keila:\C[0]<br>Please be careful.	
+7e639b0f	\C[1]Lenny:\C[0]<br>Nell only cares about Zack.<br>She wants him back.	
+fb8953ab	\C[1]Keila:\C[0]<br>There's no telling what she would do to bring<br>him back.	
+f447309d	\C[1]Keila:\C[0]<br>What she wants to do is... unnatural.<br>Even if she succeeds, I don't think you'll like the <br>result.	
+dc36d26e	\C[1]Lenny:\C[0]<br>...What are you talking about.	
+2923b670	\C[1]Keila:\C[0]<br>Nell.<br>She is a demon.	
+5ccdd190	\C[1]Lenny:\C[0]<br>...What!?!?<br>That can't be true.	
+ddeaca35	\C[1]Keila:\C[0]<br>Demons have bright pink eyes.	
+c8cf3f6b	\C[1]Lenny:\C[0]<br>...No way. I didn't know.	
+bb186aab	\C[1]Keila:\C[0]<br>...So everyone is hiding something, huh.	
+9e0dd01a	\C[1]Keila:\C[0]<br>...Or what you're hiding.	
+73bc31cb	\C[1]Lenny:\C[0]<br>...What.	
+83174781	\C[1]Keila:\C[0]<br>You act like a good person, but deep down, I know.	
+55e2ab0e	\C[1]Lenny:\C[0]<br>WHAT.	
+aeff7960	\C[1]Keila:\C[0]<br>You are afraid of doing something bad.<br>Really bad.	
+ea24f26b	\C[1]Keila:\C[0]<br>You are nice to everyone to mask that.<br>You think you might lose control any time.	
+708c71cb	\C[1]Keila:\C[0]<br>What is it, Lenny?	
+ed61872f	\C[1]Keila:\C[0]<br>(I know it has something to<br>do with that little girl.)	
+21b5c872	\C[1]Keila:\C[0]<br>(But I can't help you unless you tell me!)	
+bb19b396	Keila learns "DEATH".	
+# Event: Maria
+0a66ce0b	\C[1]Maria:\C[0]<br>Misery, misery, MISERY!!	
+350811f0	\C[1]Maria:\C[0]<br>Compared to my home, this room is awesome.	
+b8b240e3	\C[1]Maria:\C[0]<br>Damn robots.<br>They are treated better than people these days.	
+424eeda5	\C[1]Maria:\C[0]<br>Don't blame them, though.<br>Robots are perfect!!	
+82dee7c1	\C[1]Maria:\C[0]<br>Give me a robot with a big<br>ass and I am set for life.	
+0b2298d1	\C[1]Maria:\C[0]<br>...	
+b7d11648	\C[1]Maria:\C[0]<br>But seriously.	
+25854287	\C[1]Maria:\C[0]<br>We both know you are on the path to desperation<br>with no way back.	
+7828dbf3	\C[1]Maria:\C[0]<br>Don't get me wrong, I like you, doggy boy.<br>But I like your \C[3]meaningless will\C[0] even more.	
+4fb530cf	\C[1]Maria:\C[0]<br>There is nothin' to gain or fix, here.	
+f229e710	\C[1]Maria:\C[0]<br>I also noticed \C[3]your pink eyes\C[0].<br>You can't hide it from me, demon boy.	
+a473ae6e	\C[1]Maria:\C[0]<br>Whatever your plan was, let me tell you.<br>It ain't gonna work!!	
+5df1f586	\C[1]Maria:\C[0]<br>Listen. \C[3]That girl is your master\C[0], now.<br>I might as well be talkin' to an empty shell<br>at this point.	
+a20f57b9	\C[1]Maria:\C[0]<br>This journey might as well be locked on<br>a shitty ass ending from the start!! Magnificent!	
+01c02f91	\C[1]Maria:\C[0]<br>But I'll still be a loyal companion.<br>Until the end!! You have my back.	
+51148522	\C[1]Maria:\C[0]<br>Because when your path finally ends in misery...<br>I wanna be there to contemplate it.	
+9f0c5930	Maria learned "GAMMA GANCHÕ RESORT 69".	
+# Event: EV004
+# Event: paper
+47fd59cc	There is something written on this piece of paper.<br>It's written \C[3]"UPgrad"\C[0]. Whatever that means.	
+# Event: EV006
+6e998797	"How People Work, a Book From Robots to Robots"	
+# Event: EV007
+5add5cfc	"69 Universal Rules Every Maid Must Follow".	
+# Event: EV008
+# Event: EV009
+# Event: EV010
+# Event: EV011
+d4717c3a	Several robot parts are littered over the desk.<br>You wonder how the pieces fit together, but it's<br>way too complex for you.	

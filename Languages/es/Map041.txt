@@ -1,0 +1,8 @@
+# Event: willow
+17ebaedc	\C[13]Willow, the Candy Queen:\C[0]<br>Hihi haha!<br>Welcome to the plant trials!	
+d683ff5a	\C[13]Willow, the Candy Queen:\C[0]<br>Pick up all the plants before the time stops!	
+dc2ea5d6	\C[1]Lenny:\C[0]<br>...What happens if we don't?	
+db5b3cfa	\C[13]Willow, the Candy Queen:\C[0]<br>THEN I SHALL DESCEND THE APOCALYPSE INTO THE EARTH<br>AND CORRUPT ALL CREATURES ACROSS THE LAND !!!	
+1a2255f0	\C[1]Zack:\C[0]<br>...Oh no.	
+2051265c	\C[13]Willow, the Candy Queen:\C[0]<br>AND EVERYONE WILL BE TURNED INTO DICKPLANTS!!!	
+c97e9a46	\C[1]Nell:\C[0]<br>...Oh yes.	

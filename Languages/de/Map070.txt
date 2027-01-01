@@ -1,0 +1,46 @@
+# Event: EV001
+# Event: EV002
+a144608b	\V[73]	
+1f1b251e	item	
+db9cd23e	destroyed	
+06695ee7	recovering	
+f54d0099	feeling better	
+c23b5cad	sweet girl	
+# Event: EV003
+da2763dd	okay começou	
+# Event: EV004
+# Event: EV005
+# Event: EV006
+# Event: EV007
+# Event: EV008
+# Event: EV009
+# Event: EV010
+# Event: EV011
+# Event: EV012
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: EV016
+# Event: EV017
+# Event: EV018
+# Event: EV019
+# Event: EV020
+# Event: EV021
+# Event: EV022
+# Event: EV023
+# Event: EV024
+# Event: EV025
+# Event: EV026
+# Event: EV027
+# Event: EV028
+# Event: EV029
+# Event: EV030
+# Event: EV031
+# Event: EV032
+# Event: EV033
+# Event: EV034
+# Event: EV035
+# Event: EV036
+# Event: EV037
+# Event: EV038
+# Event: EV039

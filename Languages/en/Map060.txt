@@ -1,0 +1,43 @@
+# Event: EV001
+# Event: EV002
+# Event: Ivan
+7758a677	\C[1]Ivan:\C[0]<br>You probably noticed already.<br>I'm not the talkative type.	
+a2dacad4	\C[1]Ivan:\C[0]<br>Don't worry about me.<br>I'm good.	
+# Event: Anitta
+8104a6a9	\C[1]Anitta:\C[0]<br>Hey, Lenny. I'm sorry if I pushed you.<br>But sometimes we have to do things <br>we don't agree with.	
+2dc29d4d	Later	
+5b56ae16	Let's chat	
+9fed4ada	\C[2]Lenny:\C[0]<br>(I can't let this chance slip.)	
+10023461	\C[2]Lenny:\C[0]<br>So, Anitta.<br>I want to ask you about...	
+f156ee2b	Suicidal thoughts	
+af3ecf93	Love for trash	
+6bd130ee	Your brother	
+644dd06a	\C[2]Lenny:\C[0]<br>...Anitta...<br>Why do you risk your own life so much?	
+45db396b	\C[1]Anitta:\C[0]<br>Oh, yeah. There is that.	
+60bdc327	\C[1]Anitta:\C[0]<br>I mean, being dead or alive doesn't change much.<br>I am not important.	
+960cc477	\C[1]Anitta:\C[0]<br>This doesn't mean I WANT to die, I just...	
+e5df255b	\C[1]Anitta:\C[0]<br>Might as well die while doing...<br>Something nice, I guess??<br>That's it, not much thought into it, really.	
+ad26e47a	Anitta learned "DOOM".	
+609cd5d7	\C[2]Lenny:\C[0]<br>...Anitta...<br>Why do you love trash so much?	
+c92f1873	\C[1]Anitta:\C[0]<br>Oh. Yeah, sure.	
+a549420c	\C[1]Anitta:\C[0]<br>I identify myself whenever I see trash.<br>So if there is any use for trash...	
+2e206730	\C[1]Anitta:\C[0]<br>Maybe there is some use for me, you know.	
+4aad8337	Anitta's HP increased by 20 points.	
+f24560d7	\C[2]Lenny:\C[0]<br>...Anitta...<br>What's the problem with your brother?	
+3a3296b6	\C[1]Anitta:\C[0]<br>Oh...<br>Yeah, that...	
+9b3fb4ee	\C[1]Anitta:\C[0]<br>He cares way too much about me.<br>Maybe because I am the only family member left?<br>Everyone else died.	
+fb35fd33	\C[1]Anitta:\C[0]<br>He may seem aggressive, but...<br>It's just because he is an edgelord.<br>That's the only way for him to express himself.	
+dad60ac7	\C[1]Anitta:\C[0]<br>Sorry about that.	
+f8ac92cc	\C[1]Lenny:\C[0]<br>(Anitta is such a misterious person.<br>I can't let this chance slip.)	
+aa573076	\C[1]Lenny:\C[0]<br>So, Anitta.<br>I want to ask you about...	
+3e022101	\C[1]Lenny:\C[0]<br>...Anitta...<br>Why do you risk your own life so much?	
+4963a37b	\C[1]Lenny:\C[0]<br>...Anitta...<br>Why do you love trash so much?	
+b86b1029	\C[1]Lenny:\C[0]<br>...Anitta...<br>What's the problem with your brother?	
+d42d83b0	\C[1]Anitta:\C[0]<br>Anyway, uuhhh.<br>My dream of being rich and living here is broken.	
+96cd36e1	\C[1]Anitta:\C[0]<br>So yeah, we are together on this adventure thing,<br>I guess.	
+# Event: Leorio
+88066757	\C[1]Leorio:\C[0]<br>...You know what's weird?<br>I still have no idea of what the demons want.	
+# Event: EV006
+# Event: EV007
+bbf6037f	No.	
+# Event: EV008

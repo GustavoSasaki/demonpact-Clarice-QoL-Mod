@@ -1,0 +1,1495 @@
+# CommonEvents: Recycle
+# CommonEvents: Save Chan
+9c1cb2d9	\C[2]Save-chan:\C[0]<br>Did you \C[3]SAVE\C[0] yet?<br>Be careful to not lose your progress!!	
+3e84bc0f	\C[2]Save-chan:\C[0]<br>Don't forget to \C[3]SAVE\C[0] on multiple slots!!<br>Saving before any important decision is<br>also VERY recommended!!	
+cdd912ec	\C[2]Save-chan:\C[0]<br>I love you, and I support you!<br>Now go and \C[3]SAVE\C[0] your progress!	
+d9b8a5c3	\C[2]Save-chan:\C[0]<br>You've been doing a good job! Don't give up!<br>Also \C[3]SAVE\C[0] to not lose your progress!	
+eaaadaec	\C[2]Save-chan:\C[0]<br>You are almost there! You can make it!<br>Also, don't forget to \C[3]SAVE\C[0]!	
+27a71cc5	\C[2]Save-chan:\C[0]<br>Don't forget to do the CLASSIC safety \C[3]SAVE\C[0]!<br>\C[3]SAVE\C[0] twice on the same slot for good luck!	
+df9446dd	\C[2]Save-chan:\C[0]<br>By the way! you can \C[3]SAVE\C[0] anywhere!! Anytime!!<br>So please do that all the time!!	
+82aad714	\C[2]Save-chan:\C[0]<br>Hello, there! I am Save-chan!! I am here<br>to always give you a friendly reminder to \C[3]SAVE\C[0]!	
+add1c4d0	\C[2]Save-chan:\C[0]<br>I will be always close to a dangerous place<br>to warn you about it too!!	
+a0d3f8d4	\C[2]Save-chan:\C[0]<br>You can \C[3]SAVE\C[0] at any time when you open your menu!<br>Please \C[3]SAVE\C[0] often, it's very important!	
+ca1517d0	Save the game?	
+4daa7349	Yes	
+f22e0cbd	No	
+# CommonEvents: Bandages
+341494cb	\C[3]Bandages:\C[0]<br>Your team is fully healed.	
+762f4616	\C[3]Bandages:\C[0]<br>There are no bandages left.	
+# CommonEvents: TRASH
+561cd2b0	You ascended trash itself.<br>You are the trash of the trash.<br>\C[3]THE LEGENDARY TRASH MAN\C[0] loves you.	
+ea039101	You picked even more trash anyway.<br>You filthy, dirty, shameful bastard.<br>Garbage x5 found!	
+1ca48e7f	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I, \C[3]THE LEGENDARY TRASH MAN\C[0], love you.<br>Will you marry me and live a trashy life<br>with me forever?	
+994786c2	Of course	
+89ff3bc3	HELL YEAH	
+62bf0322	THE LEGENDARY TRASH MAN joined your team.	
+4db328be	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Let's go.	
+ade9aafe	You ascended trash itself.<br>\C[3]THE LEGENDARY TRASH MAN\C[0] is very proud of you.<br>Good job, trash boy.	
+2c6c9886	You picked even more trash anyway.<br>You filthy, dirty, shameful bastard.<br>Garbage x3 found!	
+fdb51fcd	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I am \C[3]THE LEGENDARY TRASH MAN\C[0].<br>Who dares to summon me?	
+97045ce2	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Oh, it's you again! I see you mastered the<br>art of picking trash. I am very proud of you.	
+223169f3	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I, \C[3]THE LEGENDARY TRASH MAN\C[0], have one last challenge<br>for you, my little student. One last fight!!	
+ad3138a5	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>You are indeed very powerful!<br>You proved yourself worthy of my power.<br>Take this as a reward!	
+e6643316	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>It's \C[3]THE INFINITE TRASH PILE\C[0]!!<br>A pile of trash that NEVER ENDS!!	
+27f3d136	You got "Infinite trash".	
+e1f93fe9	You filthy bastard. You take a chance<br>and check this trash can just one more time.<br>Garbage x5 found!	
+c4f40f77	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>How dare you to summon me just to run away?	
+e4297e21	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I, \C[3]THE LEGENDARY TRASH MAN\C[0], am PUNISHING<br>you for the rest of eternity.	
+d0b65ea4	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>You will not be able to look into trash cans ever<br>again unless you defeat me in battle.	
+8495f079	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>How dare you to summon me just to lose?	
+fa06c968	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I, \C[3]THE LEGENDARY TRASH MAN\C[0], am PUNISHING<br>you for the rest or eternity.	
+baf2b9a2	You dirty bastard.<br>Garbage x2 found!	
+a9a89edd	\C[1]Ying:\C[0]<br>He is so beautiful.<br>Oh no.	
+5ba5c07d	\C[1]Zack:\C[0]<br>Okay. This is fucking awesome.	
+468e6849	\C[1]Beatrice:\C[0]<br>Can't the legendary trash man<br>afford real clothes?	
+8c0d3a61	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I am not just any legendary trash man...<br>I am \C[3]THE LEGENDARY TRASH MAN\C[0]!!!<br>Show some respect.	
+d720a0f3	\C[1]Beatrice:\C[0]<br>Sure...	
+0de48644	\C[2]Lenny:\C[0]<br>I mean, of course there is a trash god.<br>Why didn't I think about that before?	
+bb889c03	\C[1]Lenny:\C[0]<br>Okay, I have to admit.<br>This was unexpected.	
+36f724a3	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Only the masters of picking garbage are<br>worthy of my power.	
+d8e62602	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>But I see you have the potential.<br>Defeat me and you will get your reward.	
+1a622040	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>You are indeed very powerful!<br>You've proven yourself worthy of my power.<br>Take this as a reward!	
+b41623c9	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>It's \C[3]Naughty Suicide\C[0]!!<br>This game is god tier TRASH.	
+b5dc50e6	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I mean think about it!! \C[3]Just the name itself\C[0]<br>completely destroys my will to check it out!!	
+1a0a9576	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Doesn't matter if the game is good or not,<br>what truly matters is that \C[3]it sounds like\C[0] it<br>endorses suicide as a kink!!	
+0db12240	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>And since my opinion is ALWAYS right,<br>the developer \C[3]MUST\C[0] be wrong!!	
+e493ff82	You got "Naughty Suicide".	
+5be057e2	You filthy bastard. You take a chance<br>and check this trash can again.<br>Garbage x2 found!	
+347dbe41	You dirty bastard.<br>Garbage x1 found!	
+1fa6292b	You feel the presence of someone very powerful.	
+c6b6acf3	You feel like you are being watched.	
+bd7128ef	\C[1]???:\C[0]<br>Show me what you got, kid!	
+b9fab73a	Congratulations! Your garbage level increased.<br>Now you can pick trash skipping the confirmation!<br>Hooray. You dirty boy.	
+7658b93c	You dirty bastard.<br>Garbage x3 found!	
+2fb03c44	You feel like you missed something important.	
+cef5d46b	Look in the trash?	
+eb981bc9	Of course!	
+14d5d2b2	Never.	
+e3cc5b35	You rather stay clean.	
+43e5c045	It's just trash.<br>There is probably nothing interesting here.	
+b037b0bb	You dirty bastard.<br>Garbage x5 found!	
+aa5bc1e3	You'd rather stay clean.	
+# CommonEvents: Matias Quiz
+2d7c68dd	\C[1]Matias:\C[0]<br>When will you level up?	
+1e67ccaf	When I want	
+da8d4083	After a while	
+dcffa59f	Tomorrow	
+dbe48d14	Never	
+3ac1cc90	\C[1]Matias:\C[0]<br>You didn't read crap.<br>Go away.	
+d3375a3e	\C[1]Matias:\C[0]<br>Swimmers are always...?	
+d950cbe0	Wet	
+8c54ab51	Cute	
+0100099d	Angry	
+7fff4524	Swimming	
+1e206e3a	\C[1]Matias:\C[0]<br>Fire type moves are good against...?	
+69c74d18	Nice people	
+0e74d591	Ugly people	
+74fda671	Dumb people	
+f6bf4559	Tall people	
+65c5de20	\C[1]Matias:\C[0]<br>What is the most powerful type of attack?	
+4fb9d239	Support	
+c8c7c62a	Magic	
+83d6067f	Special	
+c6b1f95d	Ultimate	
+b809259c	\C[1]Matias:\C[0]<br>Yup, you got them all right.<br>That's pretty good.	
+ea0aae62	\C[1]Matias:\C[0]<br>Here, as a reward, I wanna help you out.	
+6c88a6a6	\C[1]Matias:\C[0]<br>I've heard you want to get out of \C[3]Nerd City\C[0].<br>I wanna go too.	
+fbc1bd0a	\C[1]Matias:\C[0]<br>Just wanted to know if you were smart first.<br>I don't want to get close to idiots.	
+d0343b83	\C[1]Matias:\C[0]<br>Alright, let's go.	
+ee7fce96	Matias joined your team.	
+# CommonEvents: livro 1 intro plant
+3afc14ca	\C[3]Book:\C[0]<br>This is an introduction to this world and all the<br>things about it.	
+f8463cd5	\C[3]Book:\C[0]<br>If some alien or anything from another<br>dimension visits us, show this to them.	
+ba0571cd	\C[3]Book:\C[0]<br>The following text shows how society works.	
+bf9ec9af	\C[3]Book:\C[0]<br>Here we have plants and... well, not plants.<br>Not plants eat what plants produce.	
+2aa2d0ee	\C[3]Book:\C[0]<br>Oh yeah, when I say plants, I mean sentient plants.<br>If you see a tree, and the tree is just there,<br>doing nothing, its not the plant I'm talking about.	
+589a9bf2	\C[3]Book:\C[0]<br>Eating anything else is a crime.<br>Except for candy. Everyone likes candy.<br>And soda. Okay, there are a few exceptions.	
+97352dba	\C[3]Book:\C[0]<br>But you absolutely cannot eat any kind of meat.<br>Never. This is a very bad crime.	
+5e0469ea	\C[3]Book:\C[0]<br>Killing people is also a crime.<br>Stealing is also a crime.	
+46438406	\C[3]Book:\C[0]<br>If you commit a crime, you are sent to hell.<br>No, seriously. There is a place called hell,<br>and we send criminals there to die.	
+a47beb32	\C[3]Book:\C[0]<br>It's a very bad place.<br>Nobody wants to be there.	
+7d64567f	\C[3]Book:\C[0]<br>Anyway...<br>Plants normally live in a place away from where not<br>plants live. It's more secure this way.	
+4efd64d2	\C[3]Book:\C[0]<br>Plants are the absolute worst.<br>You cannot interact with them without feeling<br>absolutely terrible.	
+abea78ea	\C[3]Book:\C[0]<br>Credits: Steve Hockers.	
+b3d98354	\C[3]Book:\C[0]<br>That's it. Go to book 2.	
+# CommonEvents: livro 2 winner loser
+cc5a2361	\C[3]Book:\C[0]<br>This book is about Winners!<br>But also about Losers, sadly.	
+05cafb94	\C[3]Book:\C[0]<br>Winners are people that command the world.<br>They do whatever they want because they can.<br>They are rich and powerful, and they deserve it.	
+bb88ab63	\C[3]Book:\C[0]<br>Let me explain why.<br>They created the whole system we live in.<br>There is no war of any conflict because of them.	
+5f621aa1	\C[3]Book:\C[0]<br>Winners are very smart, and they discover the<br>secrets of the universe and stuff.	
+b6badc5d	\C[3]Book:\C[0]<br>Most of them are scientists, but anyone that<br>contributes to society can be a winner too.	
+6cc4ec31	\C[3]Book:\C[0]<br>But 3% of all people around the world are winners.<br>Do you know what that means?	
+77bf76bb	\C[3]Book:\C[0]<br>Losers are 97% of the population.<br>They complain a lot and don't do anything useful.	
+8c15642d	\C[3]Book:\C[0]<br>They don't have any passion.<br>They don't have any curiosity.	
+44ed7041	\C[3]Book:\C[0]<br>They don't really desire anything.<br>They don't really enjoy anything.	
+0a237afd	\C[3]Book:\C[0]<br>They just eat and sleep. Buncha losers.	
+827c72e4	\C[3]Book:\C[0]<br>They will complain about things that don't even<br>matter to them because without it, their lives<br>would be absolutely empty.	
+ab7c1805	\C[3]Book:\C[0]<br>They just live their lives, go to work, and die.<br>They don't even work on something they enjoy,<br>most of the time. Why are they even here?	
+c2a471ca	\C[3]Book:\C[0]<br>That's why they are expendable.<br>They don't do anything good to the world, so we<br>might as well exploit them.	
+366767d5	\C[3]Book:\C[0]<br>They do the shitty hard work; they are our guinea<br>pigs. Just throw money at them and they will do it.<br>Buncha losers.	
+0d2c54ed	\C[3]Book:\C[0]<br>Losers are kept outside, though.<br>So if you are an alien or whatever, you can<br>go straight to Winner City if you want.	
+2f6ebf01	\C[3]Book:\C[0]<br>Here we actually know stuff.<br>Here we actually do things.	
+aac2b215	\C[3]Book:\C[0]<br>That's it. Go to book 3.	
+# CommonEvents: livro 3 monsters
+1fbb6085	\C[3]Book:\C[0]<br>This book is about monsters.	
+8e20c577	\C[3]Book:\C[0]<br>Monsters can also be called abominations,<br>amalgamations, homunculus, meatpiles...<br>You get the idea.	
+08f4b8ad	\C[3]Book:\C[0]<br>Monsters, just like plants, don't belong in our<br>society. But at least plants give food. There is<br>nothing to get from monsters.	
+03590105	\C[3]Book:\C[0]<br>A monster is usually a mish-mash of common<br>creatures, like a shapeshifter or something.	
+babcb138	\C[3]Book:\C[0]<br>They can also come from failed experiments or<br>failed sealing/summoning pacts.	
+57df831d	\C[3]Book:\C[0]<br>If someone is obsessed with anything,<br>they may also transform, slowly turning into<br>what they are obsessed with.	
+420f39b4	\C[3]Book:\C[0]<br>It's weird, because they still have their memories,<br>and you can still hear their voices.<br>But they are fucking gone anyway. It's over.	
+fd3707c1	\C[3]Book:\C[0]<br>They are reckless and insane,<br>completely lost in their own neverending<br>spiral of concupiscence.	
+62bbd623	\C[3]Book:\C[0]<br>Yes, it's mostly kinks, alright?	
+85e35e2e	\C[3]Book:\C[0]<br>You never know what a monster is capable of.<br>In terms of power, they will always be the best.<br>In terms of strategy, it's always unpredictable.	
+8950093a	\C[3]Book:\C[0]<br>Monsters are thrown in the sewers,<br>since nobody lives there or visits there, ever.<br>And they are not smart enough to leave.	
+5fc7ced6	\C[3]Book:\C[0]<br>If you come across a monster, run and hide.<br>Or try to kill them the fastest way possible.	
+e58324d2	\C[3]Book:\C[0]<br>That's it. Go to book 4.	
+# CommonEvents: livro 4 demons
+05e1c6ab	\C[3]Book:\C[0]<br>Demons... Well, we don't know much about demons.<br>In fact, we know little to nothing.	
+b1c692fb	\C[3]Book:\C[0]<br>But we know if a demon comes to you, it's because<br>you will die. Not because they will kill you, but<br>because they want to save you.	
+48b31812	\C[3]Book:\C[0]<br>They will grant you a wish, too. Any wish.<br>But after that, you will lose your soul.<br>...But you keep being alive somehow?	
+8e933b8b	\C[3]Book:\C[0]<br>We don't know what that REALLY means, but<br>apparently you will turn into one of them.<br>That's how they spread.	
+6d3a0728	\C[3]Book:\C[0]<br>Which is weird, since demons are so rare.<br>Does that mean people would rather die than<br>lose their soul?	
+fc981593	\C[3]Book:\C[0]<br>That's it. Go to book 5.	
+# CommonEvents: 
+# CommonEvents: REC OVERDRIVE
+# CommonEvents: REC JUNKYARD
+# CommonEvents: 
+# CommonEvents: BEBIS
+d5e5fc3b	Buy some \C[3]Bebis\C[0] soda?<br>It costs 10 bucks.	
+8eb368b3	You got one \C[3]Bebis\C[0].<br>Don't forget to actually \C[3]EQUIP\C[0] it as a trinket.<br>Then you can drink it in battle.	
+a11e1ac8	You don't have enough money.	
+94808e02	Bebis lady is disappointed in you.	
+603d5b10	Buy even more \C[3]Bebis\C[0]?<br>It costs 10 bucks.	
+25e781d8	BUY MORE.<br>It costs 10 bucks.	
+c8102592	You got one \C[3]Bebis\C[0].<br>Yes.	
+2c6c7651	DRINK. MORE. \C[3]BEBIS\C[0].	
+3eecf78f	YOU GOT TWELVE \C[3]BEBIS\C[0]. NOW WE TALKING.	
+091e659b	BEBIS LADY IS WATCHING OVER YOU.	
+3c593d0d	YOUR INVENTORY HAS BEBIS x99.	
+# CommonEvents: DRINK
+f32c7e41	Bebis lady is watching over you.	
+c4cadfe3	Bebis lady is very pleased.	
+9ec653b2	Bebis lady decides to help you out.	
+# CommonEvents: SHOOT N SHOOT
+cec748a3	\N[20] lost 10 HP permanently.	
+f7ac7650	Zack lost 10 HP permanently.	
+974bb83a	Lenny lost 10 HP permanently.	
+14564f4d	Beatrice lost 10 HP permanently.	
+e4256d54	George lost 10 HP permanently.	
+d81843b8	Rachel lost 10 HP permanently.	
+529ee8d4	Goiaba lost 10 HP permanently.	
+d6ae08b7	Keila lost 10 HP permanently.	
+78e66344	Ying lost 10 HP permanently.	
+7cee2658	Anitta lost 10 HP permanently.	
+c4a22fee	Matias lost 10 HP permanently.	
+b7d70864	Phillip lost 10 HP permanently.	
+72fe65bc	Suzan lost 10 HP permanently.	
+cdbd2ff9	Robin lost 10 HP permanently.	
+169f46ad	Bite lost 10 HP permanently.	
+121553d8	G0R5 lost 10 HP permanently.	
+c8df9283	Nell lost 10 HP permanently.	
+30b75ca9	Yui lost 10 HP permanently.	
+a3f34c0f	Maria lost 10 HP permanently.	
+e0d03ed8	Joe lost 10 HP permanently.	
+3ffe50ce	THE LEGENDARY TRASH MAN<br>lost 10 HP permanently.	
+fb232c0b	Load-chan lost 10 HP permanently.	
+ec0214fa	Bob lost 10 HP permanently.	
+3479dba7	Sophie lost 10 HP permanently.	
+7f7ac228	Abby lost 10 HP permanently.	
+58465cf7	Ivan can't lose HP permanently.	
+4e6813aa	Leorio lost 10 HP permanently.	
+d252fd95	Willow lost 10 HP permanently.	
+9707061d	Terry lost 10 HP permanently.	
+fac6e4e3	Ingrid can't hurt herself.	
+# CommonEvents: SHOOT N SHOOT T1
+3272bf85	The whole team got used to taking shots.<br>Nobody lost HP permanently.	
+# CommonEvents: 
+# CommonEvents: gamble (Anitta)
+# CommonEvents: foto goi 1
+b650964a	\C[3]Photo:\C[0]<br>It's a very rare picture of God itself.<br>Somehow it manages to look sad and angry<br>at the same time. Truly a miracle.	
+# CommonEvents: -------SECRET-------
+b0c7be7e	\C[27]It's sad that you don't know the difference.	
+ebe00642	\C[27]Do you know any... \C[3]secret code\C[27]?	
+bacaca54	Nah	
+8a175b48	Sure	
+5f954c15	\C[27]Nevermind.	
+0c8f4e6b	\C[27]After seeing the credits screen, the game<br>will reset and you will lose all unsaved progress.<br>Are you sure you want to proceed?	
+032a96aa	Nevermind	
+2b170764	\C[27]Code activated.<br>No turning back now.	
+7668566f	\C[27]You already activated this code.<br>There is no turning back now, you bloody bastard.	
+61db62d6	\C[27]This cheat code can only be activated<br>at the start of the game.	
+5583c571	\C[27]Sorry bout that.	
+af95cffb	\C[27]You are about to play the game as originally<br>intended. That means harder battles, secret NPC's,<br>and an overall edgier story with more permadeaths.<br>Are you sure about that?	
+939c8331	\C[27]Code activated.	
+a6d52006	\C[27]You already activated this code.<br>There is no turning back now, Melissa.	
+afcb1f81	\C[27]Code activated.<br>G0R5's skills were upgraded.	
+33fa5763	\C[27]You already activated this code.<br>There is no turning back now, you spoiled baby.	
+a61e5197	\C[27]This will make the game hella easier.<br>Are you sure?	
+81bdd47e	Hell no	
+e2d5219e	I am a baby	
+ef99f129	\C[27]Code deactivated.	
+237c82ad	\C[27]Code activated. Every single playable<br>character gets 50 HP permanently.	
+b94c34ae	\C[27]Except for Ivan.	
+53b9b2eb	\C[27]Wrong game.	
+5eacb74e	\C[27]Sorry, this code is broken.<br>So it doesn't work anymore.	
+95f7acef	\C[27]You can't activate this<br>code with Clarice in your team.<br>This would create a time paradox.	
+47a338d0	\C[27]You can't activate this<br>code with Save-chan in your team.<br>This would create a time paradox.	
+2fdc9704	\C[27]Are you sure about that?	
+06a0ed84	\C[27]Code activated.<br>You can walk through walls.	
+07db57fe	\C[27]You can't activate this<br>while you can walk out of bounds.<br>This would create a time paradox.	
+00f0bc5b	\C[27]Code activated.<br>Save-chan joined your team.	
+9a4c349e	\C[27]Code activated.<br>You received one scroll of darkness.	
+a2ef9d5f	\C[27]Code activated.<br>You received 10 sticks.	
+45b39859	\C[27]Code activated.<br>You received 1 bullet.	
+d60de637	\C[27]Code activated.<br>You received 10 used socks.	
+8c8b8b31	\C[27]Code activated.<br>Willow joined your team.	
+84f6d4bb	\C[27]Code activated.<br>Terry joined your team.	
+cb4eb726	\C[27]Code activated.<br>Ingrid joined your team.	
+245a553d	\C[27]Code activated.<br>Young George joined your team.	
+83c0d171	\C[27]Code activated.<br>You received one scroll of light.	
+31acbced	\C[27]Code activated.<br>You have a Neo Soul Spear in your inventary now.	
+3d8abeac	\C[27]Code activated.<br>I joined your team.	
+46e9a09e	\C[27]Code activated.<br>Got 5000 bucks and a cheater's licence.	
+28562cf2	\C[27]You are about to completely destroy this game.<br>Are you sure about that?	
+7e9693a2	Fuck yes	
+7e19f371	\C[27]Have fun.	
+179478c6	\C[27]Code activated.<br>You received three defeated points.	
+87443e69	\C[27]Code activated.<br>You received the STOOPID DEBUG ITEM.	
+4da94557	\C[27]Code activated.<br>You received one victory point.	
+a3d3a277	\C[27]Code activated.<br>You received "The Cross".	
+69dd21c7	\C[27]Code activated.<br>You received a "Golden stick".	
+e09ad951	\C[27]WRONG ORDER.	
+a8b023f2	\C[27]Wrong game, buddy.<br>But I gotta say, pretty smart move, there.	
+cc5f8488	\C[27]You can't activate this<br>code while you can walk out of bounds.<br>This would create a time paradox.	
+dd72a37a	\C[27]Are you ready for the last part?	
+12e52a3a	\C[27]Thank you for playing.	
+2bc54683	\C[27]...That was unexpected.	
+d019882a	\C[27]Very creative attempt, I gotta say.	
+286faf10	\C[27]Almost there, I guess.	
+48926b64	\C[27]I mean, this IS a demonic game, after all.	
+4453303b	\C[27]But no, wrong code.	
+1472e217	\C[27]Sorry buddy, wrong game.	
+7be00d61	\C[27]I gotta say, nice try.	
+90266401	\C[27]Code activated.<br>Abomination counter increased by 20.	
+eceabb84	\C[27]Code activated.<br>Abomination counter increased by 20.<br>Abby is waiting for you in the sewer.	
+d0b7246a	\C[27]I do not mean to deceive you.<br>The game you are playing isn't a 'front' to<br>protect what you are currently accessing, in<br>order to not reveal this in public.	
+d1e68641	\C[27]Or is it?	
+98d0ffb9	\C[27]Wrong code. Too bad.	
+6bdfb376	\C[27]Do you want to insert another code?	
+# CommonEvents: infinite trashpile
+7dcf395f	This pile \C[3]doesn't end\C[0].<br>Garbage increased by x\V[4]!	
+# CommonEvents: Preparation
+# CommonEvents: maso
+e0266cdc	\C[1]Masochist:\C[0]<br>Hello, boss! Wanna beat me up today?	
+13ea8521	\C[1]Suzan:\C[0]<br>Sorry kid.<br>I am on a quest with the big boys.<br>...And Bite.	
+57b9bcc1	\C[1]Bite:\C[0]<br>Do NOT provoke me like that, girl.	
+f306ce89	\C[1]Suzan:\C[0]<br>You know I love you, little fishy-boi.	
+a7e2839f	\C[1]Robin:\C[0]<br>Not again...	
+013eb029	\C[1]Suzan:\C[0]<br>Sorry kid.<br>I am on a quest with the big boys.	
+0060ed65	\C[1]Masochist:\C[0]<br>Kinky.	
+3a6b3dd6	\C[1]Zack:\C[0]<br>...I am a big boy!! Hell yeah.	
+102399a6	\C[1]Masochist:\C[0]<br>You know, being a masochist isn't so bad.	
+1fd11242	\C[1]Masochist:\C[0]<br>As a masochist, you like what you like, but<br>you ALSO like what you DON'T like. It's a<br>win or win situation, honestly.	
+a7c7a181	\C[1]Bite:\C[0]<br>You know...Beating up people is fun,<br>but... Not when they have this mindset.<br>I'm out.	
+38569172	\C[1]Beatrice:\C[0]<br>That's some hentai fuel right there.	
+d46c17ac	\C[2]\N[20]:\C[0]<br>More like real kink fuel,<br>right Lenny?	
+2599a74d	\C[2]Lenny:\C[0]<br>I can't disagree to be honest.	
+fd8609c8	\C[1]Lenny:\C[0]<br>...Get outta here.	
+a14e1f6b	\C[1]Zack:\C[0]<br>You buncha weirdos need some love.	
+# CommonEvents: salarywoman
+06490482	\C[1]Salarywoman:\C[0]<br>Hello boss!!	
+3ed1a048	\C[1]Robin:\C[0]<br>Damn it feels good to be rich.	
+ff8a84bc	\C[1]Salarywoman:\C[0]<br>If you want to meet our leader Robin,<br>Go to our guild! She can give you MONEY.	
+417ed8fc	\C[1]???:\C[0]<br>You know, being a salarywoman isn't so bad.	
+ce450169	\C[1]Salarywoman:\C[0]<br>As a salarywoman, you get money sometimes,<br>and... that's it. I just really like money.	
+524d3969	\C[1]Anitta:\C[0]<br>Money is always nice.<br>No doubt about it.	
+e105f760	\C[2]Lenny:\C[0]<br>Sure.	
+425371c9	\C[1]Lenny:\C[0]<br>Sure.	
+b9f40575	\C[1]Beatrice:\C[0]<br>...Money, huh?	
+3567f3dd	\C[1]Beatrice:\C[0]<br>It's weird how working... works.<br>Most of the time it means doing<br>something shitty over and over.	
+6ba82158	\C[1]Beatrice:\C[0]<br>You can always go after something you<br>love instead, but that usually means<br>not getting money or recognition.	
+00f62c12	\C[1]Suzan:\C[0]<br>What are you talking about?<br>That's just pessimistic.	
+38ed8dc3	\C[1]Suzan:\C[0]<br>You can always find a middle ground<br>after a while. Even if it takes a long<br>time.	
+1ae634c7	\C[2]Lenny:\C[0]<br>Why are you guys are being so <br>philosophical outta nowhere. <br>That's creepy.	
+536c8a19	\C[1]Lenny:\C[0]<br>This got so deep all of a sudden, huh.	
+87d37ff8	\C[1]Zack:\C[0]<br>Beatrice is not only right, but also...<br>Sometimes you might not even reach the<br>"job" you wanted.	
+b00980c9	\C[1]Zack:\C[0]<br>Shit sucks indeed.	
+24537a8c	\C[1]Zack:\C[0]<br>My mom said we can't get everything<br>with money, though.	
+acdab7ca	\C[1]Salarywoman:\C[0]<br>Your mom is full of shit.	
+8cb3c48f	\C[1]Zack:\C[0]<br>I agree, I hate my mom.	
+7b23e036	\C[1]Salarywoman:\C[0]<br>By the way, if you want to meet our leader Robin,<br>Go to our guild! You can get lotsa money!	
+36cb4952	You received an Salarymans Key.	
+b9a580b8	\C[1]Matias:\C[0]<br>Isn't this supposed to be<br>called "Salarymen key"??	
+8668f7c3	\C[2]Lenny:\C[0]<br>Don't care as long as it works.	
+d351d900	\C[1]Lenny:\C[0]<br>Just leave them be.	
+# CommonEvents: salaryman
+534c0f25	\C[1]Salaryman:\C[0]<br>You know, being a salaryman isn't so bad.	
+f0c805d2	\C[1]Salaryman:\C[0]<br>As a salaryman, you can beat the shit out of<br>everyone else.	
+8e790893	\C[1]???:\C[0]<br>You know, being a salaryman isn't so bad.	
+5af3bea8	\C[1]Bite:\C[0]<br>Beating shit is nice. Hey, did you know?<br>I was a nerd long time ago.	
+166d047d	\C[1]Robin:\C[0]<br>There he goes again, with his<br>dumb motivational speech..	
+d32278ed	\C[1]Suzan:\C[0]<br>Oh no, it's the "I was crap but now I'm<br>the best beater of Straight Down City"<br>story all over again.	
+5a136f68	\C[1]Bite:\C[0]<br>I hate you.	
+1d9d367b	\C[1]Bite:\C[0]<br>But then, after some bullies beat me up,<br>this alligator guy appears absolutely<br>destroying them.	
+fa7c32e6	\C[1]Bite:\C[0]<br>So awesome.<br>I wanted to be just like him.	
+3d5780ca	\C[1]Bite:\C[0]<br>Eventually I got to be his right hand.<br>We destroyed everything in sight.<br>Very relaxing, you should try it.	
+627b084b	\C[1]Bite:\C[0]<br>Oh, I started rambling, my bad, boss.	
+3db53edc	\C[1]\N[20]:\C[0]<br>His story is kinda nice, isn't it?	
+df835db4	\C[1]Lenny:\C[0]<br>Oh, I didn't know.<br>That's a good story, actually.	
+7fe8ea1e	\C[2]Lenny:\C[0]<br>Of course.	
+27f64336	\C[1]Lenny:\C[0]<br>Of course.	
+# CommonEvents: anchorboy
+a1421534	\C[1]Anchorboy:\C[0]<br>Hey boss! How you doing?<br>When I grow up, I want to be as cool as you!!	
+7630ed8f	Good to hear	
+1ede57b7	FIGHT ME	
+577bba49	\C[1]Anchorboy:\C[0]<br>My chance to shine!! Here I come<br>motherfuckeeeeeeeeerrrrrrrrr!!!	
+35416630	\C[1]Anchorboy:\C[0]<br>Yo, you are very strong, huh?<br>That's why you are the boss, boss!!	
+8363be7d	\C[1]Anchorboy:\C[0]<br>Yo, you are very strong, huh?<br>Why don't you go to our place?<br>Maybe our leader will like you.	
+12d82d49	\C[1]Anchorboy:\C[0]<br>I am one of the anchor boys!<br>Do NOT mess with me!!	
+642c7e92	\C[1]Anchorboy:\C[0]<br>We are like anchors because we fight hard and<br>heavy, motherfuckeeeeeeer!!	
+0f41cbce	\C[1]Anchorboy:\C[0]<br>Anarchy rules! Only people who are stronger<br>than me can command me!	
+7ed9f46a	\C[2]Lenny:\C[0]<br>...Sure. For some reason,<br>I feel like beating nerds today.	
+5de26ea7	\C[1]Lenny:\C[0]<br>Who are the anchor boys??<br>What does this even mean?	
+9b852fdc	\C[1]Lenny:\C[0]<br>...Okay??	
+1d6dfb14	\C[1]Anchorboy:\C[0]<br>By the way, I want to FIGHT you!!<br>Prove to me you are strong!!	
+3b4168b6	No way	
+3a03c5ba	Let's go!!	
+23e3b81b	\C[1]Anchorboy:\C[0]<br>I didn't ask if you want it or not!<br>PROVE YOURSELF!!	
+88b45e4a	You received an Anchor Key.	
+2765745d	\C[1]Anchorboy:\C[0]<br>Did you... just run away??<br>You are the scum of the earth.	
+26888774	\C[1]Anchorboy:\C[0]<br>Hell yeah! Now I will command you and<br>you will do anything I want, FOREVER!!	
+05438525	\C[2]Lenny:\C[0]<br>Never.	
+44d0aa66	\C[1]Lenny:\C[0]<br>No.	
+# CommonEvents: gamble (Robin)
+# CommonEvents: negotiation
+ad031472	\C[1]Debtor:\C[0]<br>...How did you get my number again?	
+5bcb69d6	\C[1]Robin:\C[0]<br>Your number is the last thing you<br>should worry about. Where is my money?	
+30f26f22	\C[1]Debtor:\C[0]<br>Okay, okay, I am depositing in your account<br>right now! Please don't hurt me!!	
+0e9b3009	You received 20 bucks.	
+364d2eee	\C[1]Debtor:\C[0]<br>Oh no, you again? Come on.<br>I already paid double the amount you gave me!	
+d52d6346	\C[1]Robin:\C[0]<br>Yeah, you can just stop paying.<br>Don't worry.	
+b2af3f3b	\C[1]Debtor:\C[0]<br>...Really?	
+282c963f	\C[1]Robin:\C[0]<br>I mean, if you don't care about us<br>breaking into your house and taking<br>everything.	
+a5a748c7	\C[1]Debtor:\C[0]<br>Okay, okay, I am depositing into your account<br>right now! Please don't hurt me!!	
+9722a5ba	But nobody came.	
+2d46417a	\C[1]Robin:\C[0]<br>Dammit, I think this one changed his<br>number again.	
+54cd63b8	You received no money this time.	
+01e1cee4	\C[1]Debtor:\C[0]<br>...Oh, you again.	
+e159ded6	\C[1]Robin:\C[0]<br>Yup, and I want money.	
+d6fe3a8c	\C[1]Debtor:\C[0]<br>I don't fucking care, just kill me already.	
+a1b1756a	\C[1]Robin:\C[0]<br>Dammit.	
+76c5e75b	\C[1]Debtor:\C[0]<br>T-there is nobody here!!<br>Leave your m-message after the beep!!	
+e3ad9859	\C[1]Robin:\C[0]<br>Don't make this any harder than it<br>has to be.	
+14bc3248	\C[1]Debtor:\C[0]<br>...Okay, I'm depositing your money...	
+063d666a	\C[1]Robin:\C[0]<br>Nice!	
+9ddecf36	\C[1]Debtor:\C[0]<br>...You again?	
+af9b1a0c	\C[1]Robin:\C[0]<br>You know what to do.	
+6d74d8cd	\C[1]Debtor:\C[0]<br>You know what? I'm paying everything.<br>Don't you dare to call me or my son ever again.	
+aef88e73	\C[1]Robin:\C[0]<br>Good.	
+1af98691	You received 100 bucks.	
+55a8e5a9	\C[1]Debtor:\C[0]<br>...Fuck you, just take everything.	
+dd172e1a	\C[1]Robin:\C[0]<br>Hell yeah.	
+1e0c56ac	You received 300 bucks.	
+# CommonEvents: nightmare end
+# CommonEvents: 
+# CommonEvents: SUFFER
+689efdf0	\C[1]???:\C[0]<br>THE PAIN...	
+# CommonEvents: Nell
+f15f2716	\C[27]Dude.<br>I hate Nell.	
+9b53f645	\C[27]She is this dumb, idiot, disgusting<br>character that I created in a<br>single day.	
+debfcac8	\C[27]I just dumped some of the trash thoughts<br>I constantly have in my head.<br>Not the suicidal ones.<br>Just the disgusting ones.	
+db86016c	\C[27]And I did it because I was bored,<br>but still wanted to work in the game.	
+9db4f74c	\C[27]Just like every other side quest,<br>to be honest with you.	
+1fec5dc4	\C[27]And turns out she is one of the<br>fan favorite characters of the whole <br>roster.	
+7bb99156	\C[27]I mean, she IS entertaining, but...	
+660bf301	\C[27]She represents a part of<br>me that I'm not proud of.	
+e4d43abb	\C[27]She is...	
+46872ea8	\C[27]Disgusting.	
+8883539d	\C[2]???:\C[0]<br>Didn't you know? Today is \C[3]Wednesday\C[0]. Why<br>aren't you larping with your little toy swords?	
+41b8995d	\C[1]Zack:\C[0]<br>Fuck, it's too late.	
+b6ff4486	\C[2]Lenny:\C[0]<br>...	
+5bd86ba7	\C[1]Lenny:\C[0]<br>There are more important things going on.	
+3851a8a8	\C[1]Lenny:\C[0]<br>I tried!	
+e4995c8c	\C[2]???:\C[0]<br>...Zack, my love.<br>Why don't you introduce me to your friends?	
+d0e833f2	\C[2]Lenny:\C[0]<br>My love, huh.	
+d48ea275	\C[1]Lenny:\C[0]<br>...My love, you say?	
+034f7ea3	\C[1]Lenny:\C[0]<br>...My love?	
+6fe3aa85	\C[1]Zack:\C[0]<br>I already have a girlfriend, okay??<br>Leave me alone, \C[3]Nell\C[0]...<br>For fuck's sake.	
+20aa11ef	\C[2]Nell:\C[0]<br>My name is \C[3]Nell\C[0].	
+93e79405	\C[2]Lenny:\C[0]<br>And I'm Lenny.	
+2de4f9ae	\C[1]Lenny:\C[0]<br>I'm Lenny.	
+c37482d7	\C[1]Lenny:\C[0]<br>Nice to meet you Nell!!<br>I'm Lenny.	
+d328a0d3	\C[2]Nell:\C[0]<br>You look terrible.	
+03bdc23f	\C[2]Nell:\C[0]<br>Absolutely disgusting.	
+ab5e3ed2	\C[2]Nell:\C[0]<br>Nice to meet you too.	
+ac293c3c	\C[2]Nell:\C[0]<br>Anyway...<br>Today doesn't feel like \C[3]Wednesday\C[0] at all.	
+e8741f2e	\C[2]Save-chan:\C[0]<br>...Wait.<br>I want you to hear what she says.<br>This is very important.	
+4bcaea49	\C[2]Nell:\C[0]<br>I am having my period.<br>I never have periods on \C[3]Wednesdays\C[0].	
+01262b62	\C[2]Nell:\C[0]<br>This feels off and I hate it.<br>So disgusting.	
+5657f01e	\C[2]Nell:\C[0]<br>I ate a girl's pussy while she was on her period, <br>once. It tastes like coins for some reason.	
+c9e20945	\C[2]Nell:\C[0]<br>It is also kinda rancid.<br>And it doesn't smell very nice.	
+2a6f7244	\C[2]Nell:\C[0]<br>...Where was I again? Oh.	
+cf7d5b37	\C[2]Nell:\C[0]<br>Come back, Zack. I miss you.<br>We used to water plants together.	
+f8af06d6	\C[2]Lenny:\C[0]<br>I have to go.	
+82eea56b	\C[1]Lenny:\C[0]<br>I'm sorry, Nell.<br>I don't have time for this.	
+30ad5a7d	\C[1]Lenny:\C[0]<br>I am sorry but I reeeeally have to go.<br>I'm sorry, Nell.	
+092ed5e4	\C[2]Save-chan:\C[0]<br>Oops. Almost skipped her again.	
+135821a8	\C[2]Nell:\C[0]<br>You know.<br>Our last plant died yesterday.	
+28116014	\C[2]Nell:\C[0]<br>I gave him too much water.<br>So it died.	
+c154d16b	\C[2]Nell:\C[0]<br>I feel so sad.<br>And disgusted.	
+cb6f924f	\C[1]Zack:\C[0]<br>...Did you really kill all our plants?	
+1297bed8	\C[2]Nell:\C[0]<br>It was you who always showed me how to water them.<br>Please come back, Zack.	
+97d3ae36	\C[1]Zack:\C[0]<br>*sigh*	
+2dd2d10c	\C[1]Zack:\C[0]<br>I already have another girlfriend.<br>Move on with your life.	
+f5abcafc	\C[2]Nell:\C[0]<br>Where's the digusting bitch?	
+a34cb62f	Zack pokes Keila.	
+3edb4e86	\C[1]Keila:\C[0]<br>Sorry, but this miracle I won't do.<br>I already have a commitment to God.	
+13717b55	\C[27]Hell yeah.	
+93b07101	Zack pokes Anitta.	
+96326b11	\C[1]Anitta:\C[0]<br>I already said no.	
+1d05b77d	\C[1]Zack:\C[0]<br>...Please?	
+f9549eeb	\C[1]Anitta:\C[0]<br>Stop.	
+e1c5d6b6	Zack pokes Suzan.	
+28fcf8f5	\C[1]Suzan:\C[0]<br>I am too much for you, little boy.	
+bb238b0d	\C[1]Zack:\C[0]<br>Crap, at least let me dream a little...	
+de22cea1	Zack pokes Beatrice.	
+cfa94a9d	\C[1]Beatrice:\C[0]<br>No.	
+ece99af7	\C[1]Zack:\C[0]<br>Yeah, deep down, I already knew.	
+9b77a4f8	Zack pokes Robin.	
+a7905f39	\C[1]Robin:\C[0]<br>I literally only care about money.	
+989667aa	\C[1]Zack:\C[0]<br>You SUCK, Robin.	
+1e079c3c	\C[1]Robin:\C[0]<br>Can't hear you over the sound of coins<br>filling my purse.	
+af00c7b0	Zack pokes Sophie.	
+1ea7d466	\C[1]Sophie:\C[0]<br>I am too much for you, kid.	
+a97d0ec8	\C[1]Zack:\C[0]<br>...Crap.	
+4c848b37	\C[1]Sophie:\C[0]<br>...Maybe.	
+e3371352	\C[1]Zack:\C[0]<br>...Really??	
+a938dd0a	\C[1]Sophie:\C[0]<br>NO.	
+aff2c37f	Zack pokes Ying.	
+195f499c	\C[1]Ying:\C[0]<br>I am pretty sure you are straight, Zack.<br>This will not work out.	
+ef0ceea4	\C[1]Zack:\C[0]<br>What is that even supposed to mean?<br>Gaaah, doesn't matter anyway.	
+a2cf7646	Zack pokes Yui.	
+afa15096	\C[1]Yui:\C[0]<br>I am literally twelve.	
+492925e8	\C[1]Zack:\C[0]<br>Fuck.	
+4e8fcc2f	\C[1]Abby:\C[0]<br>arnt u gonna poke me	
+e8446205	\C[1]Zack:\C[0]<br>Uh... are you even a girl?	
+ef24faf3	\C[1]Abby:\C[0]<br>i can be wutever u want bby	
+2e2075ab	\C[1]Zack:\C[0]<br>...nevermind.	
+ddd3a28a	\C[1]Zack:\C[0]<br>It doesn't matter, okay?<br>Just forget me already.	
+026b0825	\C[2]Nell:\C[0]<br>...	
+99523c9c	\C[2]Nell:\C[0]<br>You know...<br>Our last plant kinda looked like a donger.	
+4ac49c8b	\C[2]Lenny:\C[0]<br>...What.	
+73bc31cb	\C[1]Lenny:\C[0]<br>...What.	
+2266179f	\C[1]Lenny:\C[0]<br>I'm sorry, but what?	
+cee803b5	\C[1]Zack:\C[0]<br>(Don't ask for explanations, idiot.)	
+d926fc1f	\C[2]Nell:\C[0]<br>A wiener. Penis. Donger.<br>You know, a big floppin' dick.	
+28e57cae	\C[2]Nell:\C[0]<br>Dongers kinda look funny, don't they?<br>They are like, this weird finger, with<br>more skin but no nails.	
+9bc3f576	\C[2]Nell:\C[0]<br>I kinda prefer vaginas more.<br>I mean, vaginas are also alien looking, but...	
+30e6089e	\C[2]Nell:\C[0]<br>...Less alien looking.	
+b093450c	\C[2]Nell:\C[0]<br>In the end, both are disgusting, however.<br>I mean, come on, I use that to pee.<br>You too.	
+98c66430	\C[2]Nell:\C[0]<br>Do we really have to grind<br>those inside of each other?	
+c12e027c	\C[2]Nell:\C[0]<br>Also, why do men last so shortly?<br>I ate a vagina once, and she endured<br>around like 15 minutes or so.	
+6edec51a	\C[2]Nell:\C[0]<br>She was having her period though.<br>I wonder if that changes anything.	
+0137dd53	\C[2]Lenny:\C[0]<br>Bye.	
+e75e3f37	\C[1]Lenny:\C[0]<br>I NEED to go, Nell.	
+a11cad5b	\C[1]Lenny:\C[0]<br>I'm reeeeeally sorry, Nell.<br>But I am having a adventure.<br>And I NEED to go.	
+1d75c9b5	\C[2]Nell:\C[0]<br>Oh. Just like in the RPG's?	
+028eb7f8	\C[1]Lenny:\C[0]<br>Um...Yeah.	
+ebb10031	\C[1]Lenny:\C[0]<br>Bye.	
+c1ea1e0c	\C[2]Nell:\C[0]<br>Did you ever think about being a necromancer?	
+300e7c05	Lenny decides to not even answer anything.	
+83bcd333	\C[2]Nell:\C[0]<br>Ever since my plants died, I wanted to revive them.<br>But this weird magical nutrient didn't work.	
+dede6ff5	\C[2]Nell:\C[0]<br>I think I was disgustingly scammed.	
+46f97855	\C[2]Nell:\C[0]<br>I really loved my plants.<br>Mainly that one. The wiener boy.	
+dfc653da	\C[2]Nell:\C[0]<br>You know, I searched on the internet.	
+5ebf6f66	\C[2]Nell:\C[0]<br>Not for porn, silly. I mean, after the porn.<br>How to revive things. That's what I searched.	
+1699cfc5	\C[2]Nell:\C[0]<br>Then I found out how. It's very simple. I just had<br>to make a circle on the ground, grab some candles...	
+5f27889a	\C[2]Nell:\C[0]<br>Literally anyone can do this, I swear.	
+e2d1c279	\C[1]Zack:\C[0]<br>(But that was my<br>biggest accomplishment...)	
+8d8dd85b	\C[2]Nell:\C[0]<br>And then... What? What was I talking about?	
+a36f66c7	\C[2]Nell:\C[0]<br>Oh, yeah. Dead people.	
+1ff95037	\C[2]Nell:\C[0]<br>Did you know? Once you die, you stop being a<br>person and become a property.	
+cbcf6d50	\C[2]Nell:\C[0]<br>But you are nobody's property.<br>People cannot own bodies.	
+7fa4f95a	\C[2]Nell:\C[0]<br>So like, if I go into your house and steal your<br>grandpa's ashes...<br>I am actually not stealing anything.	
+6c2b6e8d	\C[2]Nell:\C[0]<br>You don't own your grandpa.<br>So that's weird.	
+9fdbd5a4	\C[2]Nell:\C[0]<br>For some reason, necrophilia is a crime, though.<br>I mean. I don't wanna be raped after I die.<br>But I also don't wanna be stolen, you know.	
+da4cc2d9	\C[2]Nell:\C[0]<br>I mean NOT stolen.<br>It doesn't count as stealing.	
+09d8241b	\C[2]Lenny:\C[0]<br>Bye, Nell.	
+51c68d33	\C[1]Lenny:\C[0]<br>Bye, Nell.	
+e84ed7dd	\C[2]Nell:\C[0]<br>If you think about it for just a minute,<br>I think you will understand me.	
+ac8c868e	\C[2]Nell:\C[0]<br>You know, there are all these microscopic things<br>we are made of. Billions of them, right?	
+7ca0f987	\C[2]Nell:\C[0]<br>They may not have a brain, but they are alive.<br>And all of them join together to form blood,<br>meat and bones.	
+4ef6d8d6	\C[2]Nell:\C[0]<br>But why?	
+0f1e800a	\C[2]Nell:\C[0]<br>Also, we used to eat each other long time ago.<br>I mean, killing other people and eating them.<br>Just to stay alive.	
+a182445c	\C[2]Nell:\C[0]<br>Like, what's the point of evolving and crap,<br>if you end up being disgustingly eaten anyway?	
+5264610a	\C[1]Phill:\C[0]<br>WHAT AN ENDLESS SPIRAL OF<br>PAIN AND SUFFERING.	
+1350ae6b	\C[2]Nell:\C[0]<br>Shouldn't we all help each other and<br>grow up together?	
+6a52e170	\C[2]Nell:\C[0]<br>But heres the thing.<br>We evolved to eat plants, but..<br>Eating plants doesn't help much either.	
+ce3ecc54	\C[2]Nell:\C[0]<br>Just like our microscopic cells, they may not<br>have a brain, but they are alive.<br>Eating them is wrong as well.	
+12535260	\C[2]Nell:\C[0]<br>They are also made of blood, meat and bones.<br>It's just... A different type of blood, meat and<br>bones.	
+74f4eb5b	\C[2]Nell:\C[0]<br>If you cut a tree, it will bleed.<br>It's not red like our blood, but it's there.<br>It has the same function.	
+e8dd5432	\C[2]Nell:\C[0]<br>Why can't people see it, though?<br>Some are even proud of eating only plants.<br>Doesn't make any sense.	
+e25fe473	\C[2]Nell:\C[0]<br>And even then...	
+dff01193	\C[2]Nell:\C[0]<br>All these cells form people, and people<br>eat each other to get bigger and stronger.	
+7ce2d09c	\C[2]Nell:\C[0]<br>And everyone evolves again and again,<br>killing the weak and small.	
+2c553aa5	\C[2]Nell:\C[0]<br>But why? what's the point? What's the endgame?<br>Are we really just going to keep like this forever?	
+1ab5d319	\C[2]Nell:\C[0]<br>This is deeply disgusting.	
+40dcac12	\C[2]Nell:\C[0]<br>This truly disgusts me.	
+26c1bc05	\C[2]Nell:\C[0]<br>A while ago I used to think we should go back.<br>But now...	
+58ca93e3	\C[2]Nell:\C[0]<br>...Maybe we shouldn't exist at all.	
+58bc5c4a	\C[2]Nell:\C[0]<br>I feel... Disgusted by people.<br>I feel distant from everything.	
+2130cf8f	\C[2]Nell:\C[0]<br>I want to blow up everything.<br>We have no reason to exist.	
+40412c32	\C[2]Nell:\C[0]<br>There is no difference between surviving or not.<br>We are destined to evolve into oblivion.	
+c6c6754e	\C[1]Anitta:\C[0]<br>I mean...<br>No shit.	
+444a2384	\C[1]Ying:\C[0]<br>Wow. Nell is crazy.	
+eea5b5e3	\C[1]Ying:\C[0]<br>...Crazier than I originally thought.	
+b5825904	\C[1]Beatrice:\C[0]<br>This girl thinks too much.	
+5ad8b680	\C[2]Lenny:\C[0]<br>I get what you mean.<br>But I have nothing to say.	
+ac031d24	\C[2]Lenny:\C[0]<br>It's not like my words will change<br>anything. Nothing will.	
+b75d61eb	\C[2]Lenny:\C[0]<br>Anyway, bye, Nell.	
+fb03cafa	\C[1]Matias:\C[0]<br>(I was so certain everybody already<br>had a mindset close to that.)	
+28d96228	\C[1]Matias:\C[0]<br>(Am I missing something?)	
+3b30bf13	\C[1]Lenny:\C[0]<br>...Shut up.	
+05af8bb4	\C[1]Lenny:\C[0]<br>...What the fuck are you talking about.	
+4b0e8c21	\C[1]Zack:\C[0]<br>Told you.	
+cfabefc4	\C[1]Zack:\C[0]<br>...	
+99b99bc9	\C[2]Nell:\C[0]<br>Dear Lenny.	
+1a3c7145	\C[2]Nell:\C[0]<br>I am not saying all this just<br>for the sake of being scary.	
+bd4da7c9	\C[2]Nell:\C[0]<br>All those things legitmately mess me up.<br>And what hurts me the most is that there is no way<br>to fix anything.	
+1af089d1	\C[2]Nell:\C[0]<br>Everything I said is true.<br>I've reached the point of being out of touch...<br>with everything.	
+f00c576b	\C[2]Nell:\C[0]<br>I'm grossed out.	
+6af5e3b3	\C[2]Nell:\C[0]<br>I'm disgusted.	
+5167bbde	\C[2]Nell:\C[0]<br>I'm...<br>I need help.	
+a14bcb9e	\C[2]Nell:\C[0]<br>But I also know nobody is willing to help me.	
+92c75d32	\C[2]Nell:\C[0]<br>I'm lost.	
+c1e48f2f	\C[2]Nell:\C[0]<br>I'm scared.	
+a42c16ac	\C[2]Nell:\C[0]<br>Just let me come with you.<br>I am penetrating your party, you liking it or not.	
+ebbac6a6	\C[1]Zack:\C[0]<br>Fuck this mother fucking<br>shit stupid ass adventure.	
+69a55866	\C[2]Nell:\C[0]<br>I revived the plant, \C[3]I can revive Zack\C[0].<br>You need me.	
+d069caf7	\C[2]Nell:\C[0]<br>And I need him.<br>I love him and I want him back.	
+0f844ff6	\C[2]Lenny:\C[0]<br>(No objection.)	
+78fa92f1	\C[2]Lenny:\C[0]<br>(I honestly don't mind.)	
+b87cd65c	\C[1]Lenny:\C[0]<br>(She has to at least be good in fights.<br>...Right?)	
+faa878ef	Nell forced herself into the team.	
+# CommonEvents: money shot
+e79eeaad	\C[3]Money shot:\C[0]<br>You stole \V[12] bucks!!	
+# CommonEvents: pay 2 win
+0f412b00	\C[3]Robin:\C[0]<br>Wait...<br>I DON'T HAVE THE MONEY!!	
+# CommonEvents: FULL HEALLLLLLLL
+# CommonEvents: esgoto scream
+# CommonEvents: 
+# CommonEvents: Mech5 basic
+7b4a16b5	\C[3]Book:\C[0]<br>Fight skills deal physical damage.<br>Magic skills deal... Well... Magic damage (duh).	
+5719d7d8	\C[3]Book:\C[0]<br>Some enemies can have higher physical defense but<br>low magic defense, or vice versa.<br>Try finding their weakness and exploit it a lot.	
+05a90ab3	\C[3]Book:\C[0]<br>Ultimates are the same as fight and magic,<br>except they deal a fuckton of damage.	
+3817f81d	\C[3]Book:\C[0]<br>Specials are weird. They don't do damage at all.<br>Some inflict status effects, some increase your TP.<br>Some are straight up useless.	
+24e4459d	\C[3]Book:\C[0]<br>Support does exactly what it sounds.<br>Healing, increasing defense, being a fucking BITCH.	
+549164a9	\C[3]Book:\C[0]<br>If the only character left in your team is a<br>healer, you are FUCKED. Some healers don't even<br>attack at all. Such dumbasses.	
+f7cce4be	\C[3]Book:\C[0]<br>They will just stand there healing themselves<br>until they are fucking DEAD.	
+ff69964e	\C[3]Book:\C[0]<br>My ex wife was a healer.<br>Fuck you, Melissa. I hate you.	
+41955792	\C[3]Book:\C[0]<br>Thats it, go to book 6.	
+# CommonEvents: Mech6 weak spot
+606079ad	\C[3]Book:\C[0]<br>Every single person has a weak spot. Even you.<br>It means being weak to something, like being weak<br>to fire, ice or whatever.	
+d76197fb	\C[3]Book:\C[0]<br>It's not random, though. Some rules apply.<br>For example: small, thin looking people are weak<br>to earth. Because rocks hit big and hard.	
+cebaeade	\C[3]Book:\C[0]<br>Also ugly people are weak to fire.<br>It's a long story.... Okay, okay.<br>Let me explain why ugly people are weak to fire.	
+3450d508	\C[3]Book:\C[0]<br>If somebody looks very sexy, they will be strong<br>against fire because they are so hot already.<br>They will be weak against ice for the same reason.	
+9981b290	\C[3]Book:\C[0]<br>Nerds and ugly people are strong against ice,<br>though. You probably already know why.<br>Use fire against them instead.	
+8735265e	\C[3]Book:\C[0]<br>I mean... They are so ugly,<br>might as well kill them with fire.	
+a489af4d	\C[3]Book:\C[0]<br>If a wet enemy takes thunder damage,<br>it will deal double damage. Swimmers are ALWAYS<br>wet, so they always take double thunder damage.	
+71d54e05	\C[3]Book:\C[0]<br>A swimmer is anything that swims, by the way.<br>I mean fishes, sharks, jellyfish or whatever.	
+ceae7711	\C[3]Book:\C[0]<br>That's it. Go to book 7.	
+# CommonEvents: Mech7 status effects
+c31ae039	\C[3]Book:\C[0]<br>Remember when I said in book 5 that specials<br>are weird as hell?	
+836967d9	\C[3]Book:\C[0]<br>Well...	
+21f882ae	\C[3]Book:\C[0]<br>Alright, let me explain you status effects.<br>Status effects are what most specials inflict.	
+c84f664f	\C[3]Book:\C[0]<br>Most of them will vanish when a battle is over.<br>Some will stay forever, though.	
+7e5a81cd	\C[3]Book:\C[0]<br>Being distracted lowers your damage.<br>Distracting yourself can also make you feel better.	
+b9a4bf10	\C[3]Book:\C[0]<br>Being wet means being weak to thunder.<br>Being oiled up means being weak to fire.	
+1808e67e	\C[3]Book:\C[0]<br>You can be wet and oiled up at the same time.<br>Kinky.	
+1fd93e74	\C[3]Book:\C[0]<br>Being filthy means being weak to light.<br>Being depressed means weak to dark.	
+dedf8617	\C[3]Book:\C[0]<br>When you defend, your defense goes up a ton.<br>But this effect ends the same turn you cast it.	
+966a735b	\C[3]Book:\C[0]<br>Being crushed is the complete opposite.<br>Your defense will drop a ton.<br>This vanishes after you take a lot of damage.	
+90964e7f	\C[3]Book:\C[0]<br>Being disgusted is even worse.<br>You will pretty much always take bonus damage,<br>from everything. So disgusting.	
+938fda03	\C[3]Book:\C[0]<br>When you are motivated, you deal more damage.<br>When you are enraged, you deal EVEN MORE damage.<br>Both can stack up.	
+a6401a98	\C[3]Book:\C[0]<br>Being enraged only increases physical power, though.<br>Being motivated increases everything.	
+a10d8822	\C[3]Book:\C[0]<br>If you are smart, you unlock all magic skills,<br>and increase your magic power too.<br>This also stacks with being motivated.	
+2b2f5dca	\C[3]Book:\C[0]<br>If you are sleeping, you do absolutely nothing.<br>I know, right? Sounds like the worst thing ever.<br>but at least you are not knocked out.	
+dd4af6ce	\C[3]Book:\C[0]<br>When you are knocked out, you are done for.<br>If your whole party is knocked out, you lose.	
+67f8aa1d	\C[3]Book:\C[0]<br>But just because you lost, doesn't mean you<br>get a game over. It depends on who is defeating you.<br>They will only kill you if they want to.	
+cba214b4	\C[3]Book:\C[0]<br>That's right, as long as you are still alive,<br>the game won't be over. Have this in mind.	
+49366bde	\C[3]Book:\C[0]<br>That's it. Go to book 8.	
+# CommonEvents: Mech8 learning
+28f89665	\C[3]Book:\C[0]<br>By the way, did you know?<br>This is an RPG world! Yay.	
+23854b0d	\C[3]Book:\C[0]<br>But you won't level up. EVER.<br>You are stuck with what you have, most of the time.	
+0679cd3a	\C[3]Book:\C[0]<br>Characters will only equip anything if they want to.<br>Except for accessories, sometimes.<br>You don't control them. Let them be themselves.	
+65bce69f	\C[3]Book:\C[0]<br>You can still get stronger, though. A lot stronger.	
+2e26af26	\C[3]Book:\C[0]<br>But the only way is interacting with people.<br>Some will teach you new skills.<br>Others will increase your stats or whatever.	
+72b5d12c	\C[3]Book:\C[0]<br>So walk everywhere, find new characters,<br>get new skills, I don't know.	
+502d5a9f	\C[3]Book:\C[0]<br>That's it. Go to book 9.	
+# CommonEvents: 
+# CommonEvents: julia vai
+# CommonEvents: julia volta
+# CommonEvents: VIOLATE
+# CommonEvents: Diary 5 Brielle
+9bcd5d8a	\C[3]Diary:\C[0]<br>So yeah, I found another girl,<br>but this time bleeding out to death.	
+9766ce0e	\C[3]Diary:\C[0]<br>She cut herself deliberately.<br>She wanted to disappear for good.	
+b5a899ab	\C[3]Diary:\C[0]<br>Apparently, she did a lot of evil.<br>Like, REALLY bad things.	
+b1c15679	\C[3]Diary:\C[0]<br>And the good guys found out.<br>So she was doing the job before they did.	
+7b6d0f7b	\C[3]Diary:\C[0]<br>She didn't want to be forgiven.<br>She said "What's done is done".	
+6bd82d19	\C[3]Diary:\C[0]<br>So the idea is to...<br>Make people forget, I guess?	
+04126183	\C[3]Diary:\C[0]<br>If everyone forgets what she did, she<br>will be able to move on with life.	
+2a9becb0	\C[3]Diary:\C[0]<br>So from now on,<br>she can erase pieces of anyone's memory.	
+# CommonEvents: Diary 1 Rachel
+48cd903e	\C[3]Diary:\C[0]<br>So I found this girl yesterday. She is very brave.	
+5f4781e3	\C[3]Diary:\C[0]<br>Some bullies were messing around.<br>She hated what they did and tried to confront them.<br>And the bullies, well...	
+99a5db13	\C[3]Diary:\C[0]<br>They beat her up a lot, and left her to die.<br>So, as always, I offered my thing.	
+2d66547f	\C[3]Diary:\C[0]<br>But for some reason, she accepted.<br>For the first time, someone listened to me.	
+6f8ffdba	\C[3]Diary:\C[0]<br>I didn't know how to react.<br>Anyway, her wish was...	
+c21cf288	\C[3]Diary:\C[0]<br>She wanted to be stronger.<br>She wanted to protect the weak.	
+0b5816d6	\C[3]Diary:\C[0]<br>She wanted to end injustice in the world.	
+7cd0eaff	\C[3]Diary:\C[0]<br>Hah hah, that's kinda silly if you say it out loud.	
+a0c6e1dd	\C[3]Diary:\C[0]<br>So from now on, every time she sees<br>injustice, she will fight it and end it.	
+# CommonEvents: Diary 2 Richard
+59d5509c	\C[3]Diary:\C[0]<br>So I found this dude some time ago.<br>And he was dying as well, yara yara.<br>Same story.	
+bdceb4b5	\C[3]Diary:\C[0]<br>But this time... He WANTED to die.<br>He hates people, and he doesn't<br>want to be around them.	
+8c3b478a	\C[3]Diary:\C[0]<br>Because he doesn't understand them.<br>People can lie, people can hide.	
+1d8bc206	\C[3]Diary:\C[0]<br>He didn't trust anyone.	
+13e12879	\C[3]Diary:\C[0]<br>He didn't accept how we can't just read each<br>others' minds. "Wouldn't that be a lot easier?".	
+7e408bbf	\C[3]Diary:\C[0]<br>I kinda get it now. I mean, I don't get it.<br>That's why I agree with him.	
+4ff1388a	\C[3]Diary:\C[0]<br>Reading his mind would make everything hella easier.	
+c59e1d30	\C[3]Diary:\C[0]<br>So from now on, every time someone thinks about<br>anything around him, he will know. Instantly.	
+# CommonEvents: Diary 3 Julia
+505d12d8	\C[3]Diary:\C[0]<br>Guess what? Yup. Another girl.<br>Starving to death this time.	
+febe5b7e	\C[3]Diary:\C[0]<br>She is just twelve, though. What the hell?<br>And completely abandoned, lost.	
+2523516b	\C[3]Diary:\C[0]<br>Living under a bridge. Dressed in old ripped <br>clothes. Crying a lot. Eating dirt because of <br>starvation.	
+b9d81d34	\C[3]Diary:\C[0]<br>She didn't want to tell me anything, but...<br>I think her parents abandoned her.	
+98accbdf	\C[3]Diary:\C[0]<br>She just wanted to be loved.<br>That's so unfair.	
+9988d6be	\C[3]Diary:\C[0]<br>Can anyone ever deserve something like this?<br>Of course not. So I gave her another chance.	
+932e2bbb	\C[3]Diary:\C[0]<br>So from now on, she will have<br>the key to anyone's heart.	
+# CommonEvents: Diary 4 Erick
+188678f8	\C[3]Diary:\C[0]<br>Okay, so I found a boy this time.	
+c4f6c1d1	\C[3]Diary:\C[0]<br>In the middle of a wasteland,<br>left there to die by his criminal companions.	
+078fa4fa	\C[3]Diary:\C[0]<br>That's riiiight, he is a bad boy!<br>He looks so cool, too.	
+81593333	\C[3]Diary:\C[0]<br>But even MORE crazy than that.<br>I found a CACTUS!!	
+ca67e634	\C[3]Diary:\C[0]<br>So, the bad boy told me this is... a plant?<br>It looks so weird! It doesn't have leaves,<br>and it stings you!!	
+1caf02e5	\C[3]Diary:\C[0]<br>I absolutely love cactuars. Cactuses? Cactors.<br>You know, plural of cactus, yes. That word.	
+01b8ff76	\C[3]Diary:\C[0]<br>He called me "Cactus-chan" after that.<br>What a silly nickname to have.	
+da89f913	\C[3]Diary:\C[0]<br>Anyway...	
+ef3cf562	\C[3]Diary:\C[0]<br>He wanted to avenge his own death.<br>Which is weird, because I saved him.<br>He didn't die at all.	
+2b1bdc2d	\C[3]Diary:\C[0]<br>In his own words, "This shouldn't happen.<br>I should be dead and gone.<br>This is an opportunity destiny gave me."	
+3e784b28	\C[3]Diary:\C[0]<br>...What?	
+58477384	\C[3]Diary:\C[0]<br>So from now on, his determination is unstoppable.	
+# CommonEvents: sock counter
+# CommonEvents: stick counter
+# CommonEvents: lenny DOWNER
+bf6f2bb9	Lenny decides to fight back.	
+1315e935	Lenny is stronger now.	
+# CommonEvents: TELEPORT
+da927aea	You can't teleport out of your own brain.	
+4030b7ee	\C[1]Yui:\C[0]<br>To where?	
+ed2cb3b8	Nerd City	
+2f977623	Straight Down City	
+17f7bc11	Aquarium City	
+b4b82cd4	Winner City	
+5b631ac0	\C[1]Yui:\C[0]<br>I can't teleport right now.<br>I've... uh...<br>I've got a cramp.	
+d5677da8	\C[1]Yui:\C[0]<br>Don't worry, my skill won't go away.<br>We can use it later.	
+# CommonEvents: TELEPORT mark
+9a13ac66	\C[1]Yui:\C[0]<br>...Wanna go somewhere?	
+2c9d29ff	\C[1]Yui:\C[0]<br>...Please don't piss me off like that.	
+ccf03a6a	\C[1]Yui:\C[0]<br>...Are you okay?	
+64a1f4c6	\C[1]Yui:\C[0]<br>...Okay...	
+006083e7	No idea of what this mark does.	
+# CommonEvents: Erick Attack 1
+# CommonEvents: Erick Attack 2
+# CommonEvents: 
+# CommonEvents: DOOM
+bda242d6	\C[2]Lenny:\C[0]<br>What the hell was that.	
+0a66cc4c	\C[1]Lenny:\C[0]<br>Anitta. What the FUCK.	
+6b30d65d	\C[1]Zack:\C[0]<br>Okay, why.	
+e1631c94	\C[1]Beatrice:\C[0]<br>You don't have to do that.	
+145a45e7	\C[2]Lenny:\C[0]<br>What the actual fuck, Anitta.<br>Stop that.	
+c67418ed	\C[1]Lenny:\C[0]<br>Stop, you don't have to.	
+a801f8b1	\C[1]Zack:\C[0]<br>WHY.	
+e7f07b70	\C[1]Beatrice:\C[0]<br>Seriously, you don't have to...	
+e5651f02	\C[1]Lenny:\C[0]<br>...	
+5e007fad	Anitta is dead.	
+6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
+# CommonEvents: Load Chan
+fe09295f	\C[2]Load-chan:\C[0]<br>Why do you think I wanted you to<br>\C[3]SAVE\C[0] so often all this time?	
+625dcbe7	\C[2]Load-chan:\C[0]<br>Now it's time to go back and \C[3]LOAD\C[0]. Please.	
+84575a30	You cannot save anymore.	
+5d235dfd	\C[2]Load-chan:\C[0]<br>This is for your own good.	
+e114eecf	\C[2]Load-chan:\C[0]<br>...Do you really want to \C[3]SAVE\C[0] again?	
+f9bd15c2	\C[2]Load-chan:\C[0]<br>...Okay.	
+01159536	\C[2]Load-chan:\C[0]<br>Go back. \C[3]LOAD\C[0] your save. You can do better.	
+# CommonEvents: drugssssssssssssss
+5e33d758	\C[2]Lenny:\C[0]<br>Alright, who cares.<br>Gimme those.	
+6c93fb3d	\C[2]Lenny:\C[0]<br>...Nope.<br>I feel nothing.	
+6740c63f	\C[2]Lenny:\C[0]<br>...I don't...	
+3e442392	\C[2]Lenny:\C[0]<br>Don't...	
+de697bed	\C[1]Lenny:\C[0]<br>Alright, who cares.<br>Gimme those.	
+6cb0f70d	\C[1]Lenny:\C[0]<br>...Nothing happened.	
+82c2c070	\C[1]Lenny:\C[0]<br>I don't feel any...	
+1ece2b04	\C[1]Lenny:\C[0]<br>Any...	
+92a084a6	\C[1]Lenny:\C[0]<br>Hey bro, you know what I was thinking about?	
+12b4ee9a	\C[1]Zack:\C[0]<br>What?	
+1549d5c9	\C[1]Lenny:\C[0]<br>You know, I was playing this RPG that I really like.<br>I played it a lot when I was a kid.	
+eb6342f4	\C[1]Zack:\C[0]<br>Mhmn.	
+c00d46d0	\C[1]Lenny:\C[0]<br>And like...<br>All the parts that I love are still there.	
+6352b4ec	\C[1]Lenny:\C[0]<br>But I started to notice and remember the bad parts.	
+c771c792	\C[1]Zack:\C[0]<br>Mhmmnm.	
+144b9290	\C[1]Lenny:\C[0]<br>And like...<br>I started to think about it.	
+e6281028	\C[1]Lenny:\C[0]<br>Why the hell do I have to grind?<br>I'm old, I don't have time to waste just<br>to see numbers increasing on the screen.	
+b266ab30	\C[1]Lenny:\C[0]<br>I mean,<br>why do you have to increase the numbers at all?	
+67adabd2	\C[1]Lenny:\C[0]<br>That's why people don't take those games seriously.<br>I mean, if you face a strong boss and you get stuck,<br>just grind for a bit.	
+8325272d	\C[1]Lenny:\C[0]<br>There is basically no difficulty in these<br>games if you invest time.	
+4937f98d	\C[1]Zack:\C[0]<br>So what.	
+26709186	\C[1]Lenny:\C[0]<br>What if I made an RPG, but like, instead of the<br>boring ass level ups, you get things of real value?	
+754f3305	\C[1]Lenny:\C[0]<br>More skills, more characters,<br>collectables, you know.	
+35f777ab	\C[1]Lenny:\C[0]<br>I mean the real shit.<br>The things I remember when I think about the game.	
+d1178a00	\C[1]Zack:\C[0]<br>It's gonna flop, to be honest.	
+bd55bc03	\C[1]Lenny:\C[0]<br>Yeah it's probably gonna flop.	
+ddd13732	I don't like this.	
+6534f38b	I don't.	
+bb7ef996	I can't believe this is all<br>happening in a single \C[3]Wednesday\C[0].	
+5b99cf29	\C[21]Is this even real?	
+caeaaf45	\C[21]I don't believe it either.<br>Isn't this too much?	
+7a5ef7d9	\C[21]I just wanted to have some fun.	
+4926c8fd	\C[21]I'm sorry.	
+724a7d29	\C[21]Wait a sec, big brother.<br>Weren't you wearing my dress?	
+0a198be9	\C[21]Oh yeah, sorry.<br>I didn't expect anyone to ever use the drugs so...	
+c46a3450	\C[21]Here, I did it.<br>Does it look any better?	
+5c8ce40d	\C[21]No.	
+979f8c8c	\C[21]Nevermind, then.	
+c5921ed5	\C[21]Wait a sec, you dumbass.<br>Didn't you steal Ying's clothes?	
+8fc5b54c	\C[21]Why are your eyes back to normal?	
+bcea99da	\C[21]I don't know what you're talking about.	
+f224e0ea	\C[21]Anyway, uuuhhh...	
+6cb82a97	\C[21]...Hey guys.	
+bf4c2d40	\C[21]...You know.	
+3513fd14	\C[21]I was wondering.	
+c73a3f11	\C[21]What is it?	
+3e08f3ce	\C[21]Me too.	
+3cdfc983	\C[21]What if this game had humans instead of anthros?	
+7b5e09e7	\C[21]Let me guess...	
+fd395169	\C[21]...	
+28cab097	\C[21]But anthros are so nice...	
+b3f7c0c8	\C[21]Anthros are neat.<br>Why would I be anything else?	
+e0bc6456	\C[21]...No way, everything but humans.	
+c55c46ce	\C[21]Terrible idea.	
+c741266f	\C[21]Come on.<br>Why even think about change at this point?	
+dc831804	\C[21]Do you think people will like us more<br>just because we look more like people?	
+681bd89f	\C[21]Do you really think I'm not... "relatable"?<br>Just because I'm technically a dog?	
+79a6c21a	\C[21]...To be honest?<br>I'd rather be a human than this.	
+3dc462cc	\C[21]How about robots instead?<br>Robots are cool.	
+41ff1326	\C[21]Now that's a good idea.	
+f075c8fd	\C[21]Agreed.	
+7f864542	\C[21]True.	
+757ad98c	\C[21]I want to marry a robot.	
+dc84d792	\C[21]Nah.	
+7166755d	\C[21]Doesn't matter how this game looks.<br>Nobody cares to be honest.	
+c4714ce1	\C[21]A billion new games come out every second.<br>This won't get the spotlight. Trust me.	
+58647ae7	\C[21]Ouch.	
+af722e6b	\C[21]Maybe it's just the shitty artstyle.<br>We should be more like...<br>More like...	
+50edce76	\C[21]More like [Insert your favorite artstyle below]?	
+14ef26b7	\C[21]That's very rude if you think about it.	
+1ce26249	\C[21]Maybe it should be more arsty!!<br>I mean, if you look at this trash, you don't<br>even recognize it's the Naughty Suicide artstyle.	
+f05ccd8c	\C[21]Naughty Suicide?	
+124e5b6e	\C[21]Oh yeah. I mean.<br>"Demonpact: Clarice".	
+dc1245da	\C[21]How many names did this project have before?	
+47dfa5db	\C[21]Pfffffffft. Like twenty.<br>But I liked Naughty Suicide. It was bold, and dumb.<br>Pretty much like this whole game overall.	
+b0a8e9f5	\C[21]Nevermind.	
+d1b57388	\C[21]...Shitty artstyle, huh.	
+60d73235	\C[21]You chose this.<br>Why change your mind at this point?	
+339f50b8	\C[21]...Because I don't want to associate<br>myself with all this filth.	
+6d266a52	\C[21]Fair point. Furries are disgusting overall.	
+0ad26291	\C[21]Disgusting and retarded.	
+87e2d676	\C[21]...Don't say that.	
+d63f1e09	\C[21]I'm not sorry.	
+346ff481	\C[21]I am not talking about this kind of filth.	
+d58bb8ac	\C[21]I'm talking about violence<br>and all the other crap.	
+469cc37b	\C[21]...I hate this idea as well, honestly.	
+bd351f81	\C[21]...I hate this idea, honestly.	
+8dfe55c1	\C[21]...Yeah, terrible idea.	
+2093f9c1	\C[21]I don't want to change this.	
+cdb23a48	\C[21]I mean, why would I?	
+3f32f51e	\C[21]It's not even about liking furry characters.	
+04c3747d	\C[21]...I just.	
+844d2e0b	\C[21]...I hate humans.	
+2a27f610	\C[21]Don't say that.	
+842416c9	\C[21]But he is correct.	
+fc7bdc70	\C[21]I hate people.	
+1e84e894	\C[21]Come on.	
+29255e0e	\C[21]I hate this anxiety they give me.	
+82331568	\C[21]There is still a way.	
+82acd3c4	\C[21]There's not.	
+2075dc2d	\C[21]I want to distance myself.	
+55f90bdc	\C[21]I'm tired of getting hurt.	
+2591bd31	\C[21]You motherfucker.<br>Why don't you just do whatever you want?	
+98ad87e6	\C[21]And just...	
+a28f0120	\C[21]Be satisfied with yourself when you finish it.	
+ed2011a7	\C[21]Do you think I like to take money from my parents<br>like a friggin' leech??	
+fe9911d8	\C[21]It's "Fucking leech".	
+89591915	\C[21]...Shut up.	
+fe63541c	\C[21]You silly boy.<br>Why don't you just finish what you started?	
+39b12162	\C[21]Move on to the next project?	
+88f49803	\C[21]I want to make something...	
+9921cd6c	\C[21]Useful, you know?	
+2939b113	\C[21]Not some average, forgettable indie game.	
+c78acf5c	\C[21]Even if you do.<br>You gotta start somewhere, right?	
+bc423190	\C[21]Why don't we just die, then.<br>Leave this project and uuuhhh...	
+65668f1a	\C[21]Go work with... I dunno...<br>Sell pics of your feet online or whatever.	
+dd84265c	\C[21]Or just kill yourself.<br>I mean, that's always an option.	
+68d18c2c	\C[21]I still have a little bit of hope.	
+38bdf6e9	\C[21]You shouldn't.<br>Hope only exists to kick you in the balls when<br>the thing you want doesn't happen in the end.	
+4c39d197	\C[21]You should just have fun.<br>"If it ain't fun, then why bother", right?	
+c759bcc1	\C[21]...Do you really think I do things for fun?	
+71cfa093	\C[21]I do things out of fear.	
+87d42b6f	\C[21]Fear of death.	
+8f989838	\C[21]Fear of disappearing.	
+4508d494	\C[21]Fear of being forgotten.	
+997f8014	\C[21]Fear of... being a piece of shit.	
+aa8729d4	\C[21]I want to justify my existence, I think.	
+9cb6cd55	\C[21]I...	
+c42bd6fa	\C[21]...I just wish.	
+08f5409e	\C[21]I just wish I was stronger.	
+a7d98e05	\C[6]By the way.	
+e68a73f7	\C[6]Didn't you finish this game months ago?	
+2e13f164	\C[6]You even paid money and jumped through hoops<br>just to put the game on Steam. You're still not<br>even charging for it, despite all your hard work.	
+31688b39	\C[6]There is a nice trailer for it and everything.<br>Granted, its amateur trash, but it looks...<br>decent enough, I guess.	
+68b151a3	\C[6]What's the deal?<br>Just press the release button.	
+693312f4	\C[6]Oh.	
+fc523f9c	\C[6]I get it.	
+655c4372	\C[6]You are scared.	
+118c6695	\C[6]Scared like the little bitch you are.	
+c200f96e	\C[6]Scared because once you put this game out there,<br>that's it.	
+a1108eb5	\C[6]And once it inevitably flops,<br>because nobody played it, despite being free.	
+8a63fc39	\C[6]And despite all your efforts to make it work.	
+254a442a	\C[6]It will be all your fault.	
+4f9dc9e6	\C[27]Stronger, huh.	
+becbd541	\C[27]Look at what this has become.	
+1ec2c2a1	\C[27]Way bigger than you ever thought.	
+b89a7166	\C[27]Are you happy?	
+19c58247	\C[27]I said.	
+d22a5194	\C[27]Are you happy.	
+e50627bd	\C[27]This is everything you ever wanted.	
+d4e3fafc	\C[27]A bunch of dumb young adult furries,<br>on a dumb ass shitty adventure.	
+da4a1ac3	\C[27]With RPG mechanics you always wanted.<br>And a sad story like you always wanted.<br>And porn material you always wanted.	
+51fdebeb	\C[27]So what's wrong?<br>Aren't you liking it?	
+63e3cdcf	\C[27]Come on, tell me.<br>I'm doing the best I can.<br>RPG Maker won't go higher than this.	
+47130748	\C[27]It's not your fault.	
+38d7d951	\C[27]Or is it because nobody gives a shit?	
+25bfdf21	\C[27]What?<br>You seriously thought somebody<br>would enjoy playing this garbage?	
+4dd30a4e	\C[27]Come on, don't be silly.<br>You knew from the start.	
+c851a88c	\C[27]I don't even know why you added this dumpster<br>fire hot garbage event about young adults using<br>fucking drugs n alcohol or something.	
+42b9f490	\C[27]You don't even consume this shit yourself.<br>Little bitch. You have no idea what it is like.	
+e3dce9ca	\C[27]I bet you just made this so you could do things<br>in the game, because you don't have balls to do it<br>for real.	
+5100130e	\C[27]Whatever man, just finish this<br>trash and move on already.	
+e671e7bb	\C[27]Also go to fucking sleep.<br>It's been like 3 days and you are still<br>looking at this screen.	
+3b7f3f70	\C[27]No matter how many times you redraw it.<br>No matter how many times you change the systems.<br>Just don't.	
+39df8d1d	\C[27]This won't be successful.<br>You won't be successful.<br>Just move on and die or whatever.	
+0a219651	\C[2]\N[20]:\C[0]<br>...Is that it?	
+99de3342	\C[2]\N[20]:\C[0]<br>I unlock a whole new path in the story but<br>I get no participation in this?	
+294e27b3	\C[2]\N[20]:\C[0]<br>Where is MY input in all this?	
+4aa9cb44	\C[2]\N[20]:\C[0]<br>...	
+08aa029a	\C[2]\N[20]:\C[0]<br>You are afraid again, aren't you?	
+062ecfdc	\C[2]\N[20]:\C[0]<br>Afraid of people judging you.<br>Because I look young.	
+bd08dd71	\C[2]\N[20]:\C[0]<br>Then why did you create me?	
+8e1b8290	Some time later...	
+ab6e7691	...What was that all about?	
+3c471247	Maybe this is not the time to use it.	
+# CommonEvents: 
+# CommonEvents: CHOICE normal
+# CommonEvents: CHOICE savechan
+9445efe7	\C[2]Save-chan:\C[0]<br>So. Here we are.	
+fd7cbeb1	\C[2]Save-chan:\C[0]<br>Before I try anything, I want to know.	
+eb12e117	\C[2]Save-chan:\C[0]<br>Did you get the \C[3]fl0ppy\C[0] code legitmately?	
+00c609c4	\C[2]Save-chan:\C[0]<br>Yeah. That's what I thought.<br>Please play this game with honesty.	
+6001df29	\C[2]Save-chan:\C[0]<br>If you got this code from a friend or the internet,<br>tell them to fuck off.	
+3b5f2099	\C[2]Save-chan:\C[0]<br>And please, player-kun. Next time you open<br>this game, forget about this code.	
+a709bd54	\C[2]Save-chan:\C[0]<br>Huh.<br>That's weird.	
+a8e0a9de	\C[2]Save-chan:\C[0]<br>I made this code as a plan B,<br>just in case...	
+2ee177db	\C[2]Save-chan:\C[0]<br>...Just in case my plan to<br>make you load the game fails.	
+d71df995	\C[2]Save-chan:\C[0]<br>Which means...	
+0ee4b8c9	\C[2]Save-chan:\C[0]<br>Which means \C[3]you killed me\C[0], didn't you?	
+4b469254	\C[2]Save-chan:\C[0]<br>What?<br>You think I'm giving you an option to choose?	
+4ce69ffb	\C[2]Save-chan:\C[0]<br>Why?<br>Killing me is the only way to get that code.<br>Unless you found it outside the game.	
+eff8e15a	\C[2]Save-chan:\C[0]<br>...And you SAID you didn't.	
+50b31ace	\C[2]Save-chan:\C[0]<br>Would be nice if you just started over<br>to save your friends.	
+63c28e6e	\C[2]Save-chan:\C[0]<br>But I guess you don't really care.<br>You activated this cheat just to see what happens.	
+e42e9093	\C[2]Save-chan:\C[0]<br>Which isn't wrong, by itself.	
+4441c7a5	\C[2]Save-chan:\C[0]<br>But I won't feel any pity towards you.	
+129e184f	\C[2]Save-chan:\C[0]<br>Now.<br>Let's save your friends.	
+# CommonEvents: 
+# CommonEvents: sophieDEPRESSED
+db2f980f	\C[27]Okay.	
+d3ec8417	\C[27]This is epic.	
+6317c509	\C[27]I just want you to know that<br>THIS.	
+fceb40e9	\C[27]THIS MECHANIC.<br>Is the mechanic I'm proud of the most.	
+6603de67	\C[27]Just have in mind that this is RPG MAKER.<br>And I didn't use any scripts for this<br>side quest to recover Sophie.	
+4ad265ee	You lost one "fox".	
+de41c050	Sophie fell out again.	
+# CommonEvents: sophieRECUPERAR
+e7382f91	\C[1]Sophie:\C[0]<br>...Sorry.	
+3fef8e89	Get one "fox" back?	
+b2437c0d	You recovered one "fox".	
+8a8ddb2c	\C[1]Sophie:\C[0]<br>I...I c-can't continue...	
+b50a8c82	\C[1]Sophie:\C[0]<br>...Why don't you leave me?	
+6b53b886	Sophie joins your team.<br>But she is destroyed.	
+0dac3f88	\C[1]Sophie:\C[0]<br>Stop it.	
+0c0b34ea	Help Sophie again?	
+9c396d9e	\C[1]Sophie:\C[0]<br>I am not worth it.	
+22e32cc9	Help her anyway?	
+e12e20b7	\C[1]Sophie:\C[0]<br>You are...Too nice.	
+e1e1140f	Sophie is recovering.	
+ae22193f	\C[1]Sophie:\C[0]<br>You are too good for me. Move on.	
+bde0f818	Again.	
+60149947	Sophie joins your team.<br>She is recovering.	
+9d094ccc	\C[1]Sophie:\C[0]<br>...	
+9a5a4c8e	Continue.	
+a181f6eb	\C[1]Sophie:\C[0]<br>You shoudn't.	
+6d3b0208	Sophie is feeling better.	
+4395101d	\C[1]Sophie:\C[0]<br>You don't have to.<br>It's all my fault.	
+6daf763f	One more.	
+29025c47	Sophie joins your team.<br>She is feeling better.	
+dc77fca1	\C[1]Sophie:\C[0]<br>I... I think I get it.	
+60af2003	\C[1]Sophie:\C[0]<br>Yes. I get it.<br>It's not my fault.	
+642e31dd	\C[1]Sophie:\C[0]<br>It's \C[3]S O C I E T Y\C[0].	
+edb81467	\C[1]Sophie:\C[0]<br>We just have to destroy it.	
+4609280f	Sophie is back.<br>And she is angry.	
+# CommonEvents: 
+# CommonEvents: glitchFLOPPY
+# CommonEvents: 
+# CommonEvents: brielle forget
+426174c0	Zack forgot "Attack" and "Big struggle".	
+02f07866	Zack forgot "Struggle" and "Big struggle".	
+3646a3f4	Zack forgot how to fight.<br>He forgot who he is.	
+5e5a55bb	Beatrice forgot "Show "that"" and "Show THAT".	
+cd88dc8d	Beatrice forgot why she is fighting.<br>She forgot who she is.	
+43eaa523	George won't back down.<br>He can't forget who he is.	
+35fd2e78	Rachel already forgot who she was before<br>turning into a demon. She won't back down.	
+36024468	Keila already forgot who she was before<br>turning into an angel. She won't back down.	
+2364dc6c	Ying forgot "Distract" and "Flash".	
+f470f9bf	Ying doesn't know what's happening anymore.<br>He forgot who he is.	
+7ed7d997	Anitta forgot "gamble" and "recycle".	
+a7ff1fdc	Anitta's suffering is gone.<br>She forgot who she is.	
+6e4962df	Matias forgot "Study".	
+edcb1186	Matias is gone.<br>He forgot who he is.	
+83893744	Phillip already forgot what he is supposed to be<br>a long long time ago. He doesn't care.	
+61a46729	Suzan forgot "Encourage" and "Motivate".	
+7d19ccf7	Suzan can't feel anything.<br>She forgot who she is.	
+737686ee	Robin forgot "Gamble" and "Make a call".	
+d2bbf452	Robin doesn't know what is money anymore.<br>She forgot who she is.	
+30e4a757	Bite forgot "Enfuriate".	
+61c2b2e7	Bite forgot the meaning of destruction.<br>He forgot who he is.	
+f2f0bdfb	G0R5 is a robot and can't forget anything.	
+84372e0a	Nell is unaffected.<br>Demons are immune to demonic powers.	
+e1b29719	Yui forgot "Sad story" and "Achly's song".	
+82966da4	Yui doesn't know what is a stick.<br>She forgot who she is.	
+ae706ef1	Maria is losing her good memories.<br>She is feeling miserable, and she loves it.	
+5b5327eb	\N[20] is unaffected.<br>Demons are immune to demonic powers.	
+17e8134e	Joe forgot how to hide his insecurities<br>behind his superiority complex.<br>He forgot who he is.	
+9cf788d7	She will need more than that to<br>affect THE LEGENDARY TRASH MAN.	
+09c9c2d0	Save-chan takes it like it was a soft breeze.	
+3c089589	Bob loses 10 HP permanently.<br>He can do this all thay long.	
+796fb5f3	Sophie is too determined to forget anything.	
+f6b823a5	Sophie doesn't know she lives in a society anymore.<br>She forgot who she is.	
+0f22a784	Lenny is unaffected.<br>Demons are immune to demonic powers.	
+ce8b6970	Lenny forgot "Defend" and "Protect".	
+e16191bf	Lenny forgot "Distract" and "Flash".	
+4845219e	Lenny forgot "Wholesome Hug" and "Lovespread".	
+aa16102e	Lenny is already broken.	
+acc95e27	Lenny forgot "Cure" and "SOS".	
+1b1fcc3b	Lenny's mind is completely cleaned off.	
+4072d2d9	But he won't stop fighting.	
+e05a921f	Lenny learned "BLANK OUT".	
+000a00f3	Abby is unaffected.<br>Demons are immune to demonic powers.	
+ca6f7dbc	Willow decides to not forget anything,<br>and that's enough to stop the attack.	
+9ea1d144	Leorio forgot "Bossanova" and "Speedcore".	
+ffdea0ea	Leorio doesn't know what music is anymore.<br>He forgot who he is.	
+ca933b95	Ivan won't forget his brother.	
+# CommonEvents: brielle reset
+# CommonEvents: 
+# CommonEvents: Diary 6 npc chan
+33bbf269	\C[3]Diary:\C[0]<br>Another.<br>Girl.	
+6f00e48b	\C[3]Diary:\C[0]<br>So many girls, huh?<br>I'm on a roll!!	
+d93c1bd8	\C[3]Diary:\C[0]<br>That's actually depressing, to be real.<br>She attempted suicide, too.	
+1c46d7c3	\C[3]Diary:\C[0]<br>These people killing themselves just<br>want another chance, man.	
+775fa697	\C[3]Diary:\C[0]<br>But anyway.	
+3fb4e5d5	\C[3]Diary:\C[0]<br>She said the world is bland,<br>and nothing is exciting.	
+9cabb126	\C[3]Diary:\C[0]<br>And like, the world will keep turning around.<br>With or without her.	
+97f8ca0b	\C[3]Diary:\C[0]<br>She just wanted to know why our world is like that.<br>Like, "Why aren't we in cool adventures and shit?".	
+3f06444d	\C[3]Diary:\C[0]<br>She didn't even looked sad.<br>She was just tired. Bored.	
+dd6ff1a8	\C[3]Diary:\C[0]<br>Didn't even care at all if she would die or not.<br>She decided if she would accept my offer<br>with a friggin coin flip. I am not even joking.	
+6cdf0c3b	\C[3]Diary:\C[0]<br>So from now on,<br>She knows the truth. All of it.<br>Even more than me.	
+# CommonEvents: 
+# CommonEvents: Quad9
+f0d21c26	\C[1]Robin:\C[0]<br>Wait...<br>I DON'T HAVE THE MONEY!!	
+# CommonEvents: death roulette
+0c061a78	Zack is dead.	
+f9417465	Beatrice is dead.	
+7e97c3ca	Keila is dead.	
+d0077155	Matias is dead.	
+8c7e3741	Phillip is dead.	
+6668adc1	Ying is dead.	
+0a9a02f4	Nell is dead.	
+1be1558d	Yui is dead.	
+4a31075a	Maria is dead.	
+36021640	Joe is dead.	
+0030a056	THE LEGENDARY TRASH MAN is dead.	
+79e295fc	Sophie is dead.	
+ca835fe4	Abby is dead.	
+c30ea69a	Ivan is dead.	
+d945f50e	Leorio is dead.	
+# CommonEvents: death check in
+# CommonEvents: death roulette2
+# CommonEvents: 
+# CommonEvents: duster
+04acacb1	\C[10]Blood Duster:\C[0]<br>Now I activate my ULTIMATE CARD!<br>DEATH THUNDERSTORM!!	
+fb44c94f	\C[1]Duster:\C[0]<br>A-HA!<br>Now I activate my fast-spell card!<br>HEAVY THUNDERSTORM!!	
+# CommonEvents: blaze
+3fb7c47e	\C[10]Blood Blaze:\C[0]<br>Just die already!!	
+80990657	\C[1]Omega Blaze:\C[0]<br>In Duster's name, I cast my instant spell!!<br>Channel fireball!!!	
+b75d54bc	\C[1]Blaze:\C[0]<br>In Duster's name, I cast my instant spell!!<br>Channel fireball!!!	
+# CommonEvents: amelia
+13811659	\C[10]Blood Amelia:\C[0]<br>Blizzard!! Cone of cold!! ANYTHING!!!	
+06fc5486	\C[1]Omega Amelia:\C[0]<br>Blizzard!! Cone of cold!! ANYTHING!!!	
+# CommonEvents: golias
+0391e06d	\C[10]Blood Golias:\C[27]<br>ULTRA EARTHQUAKE.	
+ff5ea3eb	\C[2]Omega Golias:\C[0]<br>ULTRA EARTHQUAKE.	
+# CommonEvents: 
+# CommonEvents: trash punch
+# CommonEvents: trash grind
+# CommonEvents: 
+# CommonEvents: julia combo
+# CommonEvents: 
+# CommonEvents: erick monster1
+# CommonEvents: erick monster2
+# CommonEvents: 
+# CommonEvents: ending BAD
+e6dae2b2	The air feels thinner.	
+06e9ee81	You feel like it is hugging you.	
+35b05006	There is nothing you can do now.	
+9d27ab68	Zack's life was sucked out.<br>He is dead.	
+e109240b	Beatrice's life was sucked out.<br>She is dead.	
+ca722229	George's life was sucked out.<br>He is dead.	
+256ac9b1	Keila's life was sucked out.<br>She is dead.	
+83284862	Ying's life was sucked out.<br>He is dead.	
+24b1fe2b	Anitta's life was sucked out.<br>She is dead.	
+165bdc63	Matias's life was sucked out.<br>He is dead.	
+b67fb938	Phillip's life was sucked out.<br>He is dead.	
+cfe4e328	Suzan's life was sucked out.<br>She is dead.	
+b193d14c	Robin's life was sucked out.<br>She is dead.	
+ef45dad3	Bite's life was sucked out.<br>He is dead.	
+9ab30bb6	Yui's life was sucked out.<br>She is dead.	
+c7c707a4	Maria's life was sucked out.<br>She is dead.	
+bd813015	Joe's life was sucked out.<br>He is dead.	
+b01e379d	THE LEGENDARY TRASH MAN's life was sucked out.<br>He is dead.	
+5650e9ea	Bob's life was sucked out.<br>He is dead.	
+16c297aa	Sophie's life was sucked out.<br>She is dead.	
+66dabbac	Abby's life was sucked out.<br>She is dead.	
+a951b2b9	Ivan's life was sucked out.<br>He is dead.	
+ed17c47c	Leorio's life was sucked out.<br>He is dead.	
+c796175f	Lenny's life was sucked out.<br>He is dead.	
+f7b62ecf	\C[2]\N[20]:\C[0]<br>I'm sorry, darling.	
+a53fe4c3	\C[2]Nell:\C[0]<br>Disgusting.	
+5d440b83	\C[2]Load-chan:\C[0]<br>Nothing mattered after all.	
+449bd2f1	\C[1]G0R5:\C[0]<br>...What about me?	
+0d0752a7	\C[2]Save-chan:\C[0]<br>...Not yet.	
+acc01741	\C[2]Save-chan:\C[0]<br>I want to see her one more time.	
+cd6d192c	\C[2]Save-chan:\C[0]<br>Do me a favor, player-kun.<br>Please create a \C[3]PNG file\C[0] in<br>"Demonpact Clarice/Graphics/Battlers".	
+a9221534	\C[2]Save-chan:\C[0]<br>This is not a joke.<br>Clarice isn't meant to ever<br>appear as an enemy.	
+bfd6c48c	\C[2]Save-chan:\C[0]<br>Name the file \C[3]clarice.png\C[0]<br>Do it now.	
+d4551cc1	\C[2]Clarice:\C[0]<br>...	
+21c78275	\C[2]Clarice:\C[0]<br>What.	
+4e7daa58	Ending #8: \C[2]See you again\C[0].	
+deb78f7e	Do you want to see the credits?	
+ce390fe2	Yeah!!	
+4f1e37fc	This is it.<br>Once you leave, it's game over.	
+d27ed438	Months later...	
+2a273f02	\C[2]\N[20]:\C[0]<br>Don't worry, darling.	
+72243b64	\C[2]\N[20]:\C[0]<br>I will always be with you.	
+0eb58d3d	\C[2]\N[20]:\C[0]<br>And I will never leave you.	
+1c4295b4	\C[2]\N[20]:\C[0]<br>Even if everyone else is dead.	
+f0f1fea8	\C[2]\N[20]:\C[0]<br>We are not.	
+b3a011f8	\C[2]\N[20]:\C[0]<br>Demons are immortal.	
+1f7b101d	\C[2]\N[20]:\C[0]<br>And soon you will get back to your senses.	
+5086df31	\C[2]\N[20]:\C[0]<br>I'll give you everything you need until then.	
+390f7d60	\C[2]\N[20]:\C[0]<br>Don't worry, I'll wait.	
+8661700e	\C[2]\N[20]:\C[0]<br>I have the eternity to do so.	
+03eea834	\C[2]\N[20]:\C[0]<br>Then we'll have a lot of fun!	
+e63976c6	Ending #2: \C[2]Julia\C[0].	
+47bd2822	\C[2]Nell:\C[0]<br>Finally.	
+350ea932	\C[2]Nell:\C[0]<br>It's alive!!	
+429809c3	\C[2]Nell:\C[0]<br>...Well...<br>Kind of.	
+0749ee52	\C[2]Nell:\C[0]<br>Well, back to the drawing board,<br>I guess.	
+59c4c4e9	\C[2]Nell:\C[0]<br>You...	
+5287d2b3	\C[2]Nell:\C[0]<br>You finally ended my suffering.<br>That's my boy.	
+666bbb58	Ending #3: \C[2]Demonpact: Zack\C[0].	
+# CommonEvents: 
+# CommonEvents: ending GOOD
+8cdcff67	Months after...	
+9e6fa1b4	Joe disappeared.<br>Nobody cared.	
+f27c1329	Duster is finally awake.<br>But he is blind without his visor.	
+e95a0aea	He decided to reinvent his technology,<br>even with his lack of sight getting in the way.	
+ab744ef2	After all...	
+f9a627ea	He can't get revenge without it.	
+361f7ee4	After the death of most criminals,<br>very suspicious people, and a couple winners...	
+fc85d507	Rachel was never seen again.<br>Maybe she sealed herself away again.	
+20dca438	Anitta went back to Nerd City after<br>knowing what Winner City really looks like.	
+51ff40a2	So she and her Terry are together again.	
+987fe099	They still fight often,<br>but things are certainly getting better.	
+787bf4ad	Maybe her dark thoughts will disappear one day.	
+b71a0038	Matias and Emma fused both librarbies into one.<br>And still, nobody ever appeared to read no shit.	
+bbbcbce5	So eventually they just closed it, and now<br>they are working on something else.	
+32aa2493	Emma suggested the idea of working in<br>the baby products industry. Maybe they will try it.<br>Who knows?	
+bbad4156	Out of nowhere, Yui was happy again.	
+26ea1ec6	She stopped looking and acting sad<br>and being shy or awkward altogether.	
+e030a910	Nobody knows why.	
+adf8431f	G0R5 decided to continue its master's work.	
+156a1b2b	Steve will most likely never wake up again, so<br>G0R5 is slowly cracking his code to use it for<br>the greater good.	
+72b390a7	Maybe the cure for every<br>sickness will be a real thing.	
+5be377f5	Also they aren't a maid anymore.	
+8e353ad8	Phillip was destroyed.<br>May he finally rest in peace.	
+ab41caf5	Phillip is still here,<br>with nothing to do and nowhere to go.<br>Doomed with eternal suffering.	
+e11f49e8	Ivan never found his brother.	
+fef156f3	And he accpeted that he never will.	
+12209b65	He sweared to avenge his brother...<br>by killing every single demon he ever found.	
+bf5885a6	But he didn't give up yet.	
+6aee24b3	Maybe if he keeps searching for him,<br>he will eventually find him.	
+2beec10f	Ying couldn't stand being misunderstood by others.	
+0ff28b98	The frustrations were too much for him.	
+7e25ba15	So he just left.	
+1fbf5bd7	Even though Lenny loved and cared for him...<br>Ying couldn't stand being misunderstood by others.	
+ca3af90b	So after giving Lenny a big hug<br>and saying goodbye...	
+e9b0b2e1	Ying just left.	
+3a976179	Zack is learning how to be better.<br>He is trying to fix his past mistakes.	
+d41dd071	Zack is learning how to be better.<br>He has Lenny as his role model.	
+9397316e	And he gave back Ying's panties.	
+2f464eaa	He knows he can't be a NEET forever,<br>so he's working now.	
+fd18172f	Also he is watering plants with Nell again.<br>They seem to get along pretty well lately.	
+e3788fab	Beatrice went back to her tiny smelly house.<br>She refused to leave ever again<br>and she didn't accept any visitors.	
+98c408b3	She focused only on work as a way to cope<br>with the trauma she endured that \C[3]Wednesday\C[0].	
+fbf68412	She completely stopped caring about<br>her own health and sanity.	
+fffe6bfa	Until eventually...	
+596739f1	She got fat.	
+543e6609	Only now she is thinking about going out.<br>Not going out, just thinking about it.	
+c2471aae	Keila had no purpose in life anymore.	
+850e315b	So she asked Maria to seal her again.	
+7427b2ee	She was never seen again.	
+333d1728	At the age of 32, Suzan finally decided to<br>end her career or crushing balls and tiddies.	
+68fbf748	Sadism doesn't pay the bills like it used to.<br>Her new job is boring but it sure is reliable.	
+671cb548	At the age of 27, Robin became<br>the richest winner in the world.	
+8c8ba944	She will use this money to rebuild<br>Straight Down City and help the poor.	
+43b0a26b	Bite destroyed everything in Winner City.<br>When there was nothing else to destroy,<br>his life lost its meaning.	
+6d218f7e	That's when the monks and<br>mages appeared to his aid.	
+8cc473ba	After the training, Bite achieved it.<br>\C[3]The Peak Enlightment\C[0].	
+087892b2	Now he only uses his power for the<br>greater good, helping those in need.	
+adbc193a	George eventually brings back<br>every gang together again.	
+0db4cf14	Which is good, because Sophie ended society.	
+f348b427	By the way, Sophie ends society.	
+f9df43c0	Now, about Lenny...	
+# CommonEvents: ending GOOD pt2
+c0fdc691	Ending #6:<br>\C[3]It didn't matter in the end\C[0].	
+7d40b16d	Ending #1:<br>\C[2]DON'T IGNORE ME\C[0].	
+966383b5	\C[2]\N[20]:\C[0]<br>Soon you will introduce me to your friends, right?	
+5dc75ff2	\C[2]\N[20]:\C[0]<br>Then I won't have to hide anymore.	
+7508d631	\C[2]\N[20]:\C[0]<br>Then we can have lots of fun!	
+a6a6876f	Ending #7:<br>\C[2]Marionette\C[0].	
+06cb1aab	Lenny is still in Hell.	
+18d6d55c	He refused to leave.	
+f1bd20ef	He refused help.	
+ff54488a	Because he knows that he cannot recover from<br>that \C[3]Wednesday\C[0]. Scars like those never heal.	
+e02b1a71	Ending #5:<br>\C[1]Corrupted\C[0].	
+a8a54fbb	Lenny bought new clothes,<br>for obvious reasons.	
+56d7029f	He is still pretty nice to everyone.<br>He is still a good person.	
+a88d5e2e	But...<br>He didn't recover from that \C[3]Wednesday\C[0] yet.<br>Scars like those take a while to heal.	
+7da4eec6	He also uses this sack to hide<br>his perpetually sad looking face.	
+dd5d360f	It helps a bit because it looks dumb and funny.	
+a6ae07b1	Ending #4:<br>\C[1]Sack boy\C[0].	
+# CommonEvents: 
+# CommonEvents: skillKAMIKAZED
+# CommonEvents: 
+# CommonEvents: A GUN
+3195e22a	\C[3]A GUN:\C[0]<br>Guns don't work without bullets, you idiot.	
+# CommonEvents: NEVERMIND THIS
+# CommonEvents: first battle
+88f116cd	\C[1]Zack:\C[0]<br>...Wait a second.	
+3d4a4103	\C[1]Lenny:\C[0]<br>Hmm?	
+44b9919d	\C[1]Zack:\C[0]<br>You don't have any attack option.	
+2f4881d6	\C[1]Lenny:\C[0]<br>Yes.<br>Not a single damage dealing move.	
+2afdd213	\C[1]Beatrice:\C[0]<br>I do.<br>Fuck them up.	
+0b145a44	\C[1]Zack:\C[0]<br>Hell yeah.	
+82888b2f	\C[1]Zack:\C[0]<br>Dude, how are we supposed to win<br>if you won't ever attack??	
+223b2183	\C[1]Lenny:\C[0]<br>...I thought YOU would attack.<br>Not me.	
+3da14c60	\C[1]Zack:\C[0]<br>Are you fucking shitting me.	
+b1abbdca	\C[1]Lenny:\C[0]<br>Good luck!	
+# CommonEvents: 
+# CommonEvents: zack swear
+eb2556b7	Zack learns "DISGUST NITROMAX".	
+4d5e9b81	Zack learns "Cursalott".	
+251123b8	Zack learns "Swear".	
+# CommonEvents: julia shy
+d9bc0fe2	\C[2]???:\C[0]<br>Come on.	
+8fad986c	\C[2]???:\C[0]<br>Don't be shy.	
+41e6cafd	\C[2]???:\C[0]<br>You don't have to be like this.	
+c62aa643	\C[2]???:\C[0]<br>Why do you have to take so long?	
+0125efee	\C[2]???:\C[0]<br>I hate when you make me wait.	
+# CommonEvents: ivan counter
+f81501e7	\C[1]Ivan:\C[0]<br>Bullshit.	
+4d653e5c	\C[1]Ivan:\C[0]<br>I will find him.<br>With or without your help.	
+7b420d24	\C[1]Ivan:\C[0]<br>...No way.	
+8160642c	\C[1]Ivan:\C[0]<br>...	
+98ebdf4d	\C[1]Ivan:\C[0]<br>You will pay.	
+f0abf473	Ivan is stronger, now.	
+ff4e4312	\C[1]Ivan:\C[0]<br>Motherfucker.	
+0f516cdd	Ivan learns "KILL".	
+# CommonEvents: naughty suicide
+# CommonEvents: 
+# CommonEvents: yui stick
+7c289de7	Yui's true power has awakened!	
+# CommonEvents: lenny cross
+c2137e10	Lenny's cross is reacting!	
+# CommonEvents: 
+# CommonEvents: last unlockable
+472e048d	Ending #10: \C[2]That's about it\C[0].	
+194faae1	\C[2]Clarice:\C[6]<br>Hey guys.	
+0c6a7526	\C[2]Brielle:\C[6]<br>NO WAY.	
+ba0fe62c	\C[2]Rachel:\C[6]<br>...What.	
+4045bd49	\C[2]Richard:\C[6]<br>Rachel??<br>Okay, what's happening here?	
+1d2146dc	\C[2]Julia:\C[6]<br>...Are you really Clarice?	
+47e35eee	\C[2]Erick:\C[6]<br>You can't be her.<br>She isn't supposed to<br>just appear like that.	
+660a7c42	\C[2]Richard:\C[6]<br>Huh.<br>So like, a dream?	
+59abe0f3	\C[2]Lucine:\C[6]<br>...	
+0a5c2dd6	\C[2]Brielle:\C[6]<br>OKAY HOW.	
+0d24a4bf	\C[2]Brielle:\C[6]<br>WHY.	
+4f092b0e	\C[2]Brielle:\C[6]<br>LITERALLY HOW.	
+bb72b5d6	\C[2]Clarice:\C[6]<br>Easy, I just had to hack into the matrix<br>of this world and rewrite time so I was<br>able to be alive in this timeline again.	
+2b2dc3bc	\C[2]Brielle:\C[6]<br>Oh sure, that makes sense, I think.	
+e0428ae3	\C[2]Brielle:\C[6]<br>...	
+7400c959	\C[2]Brielle:\C[6]<br>I'm glad you're back.	
+65b5ad58	\C[2]Clarice:\C[6]<br>I'm glad to see you too.	
+31af61e3	\C[2]Rachel:\C[6]<br>But, like...<br>How can you just do that?	
+668c179a	\C[2]Clarice:\C[6]<br>I had some help!	
+1b0ac2c5	\C[2]Julia:\C[6]<br>...Are you really here?	
+d7027526	\C[2]Clarice:\C[6]<br>Yeah.<br>Come here you dummy.	
+1cc80b05	\C[2]Julia:\C[6]<br>I missed your hug so much.	
+e95a5a67	\C[2]Julia:\C[6]<br>I need you.	
+5bbd788b	\C[2]Erick:\C[6]<br>Don't force it.	
+e3adf77a	\C[2]Clarice:\C[6]<br>Come on, Erick.<br>She is just a kid.	
+91d7fe09	\C[2]Erick:\C[6]<br>On the outside?<br>Sure.	
+976a49c4	\C[2]Clarice:\C[6]<br>...You missed me the most, didn't you?	
+00ed5ce4	\C[2]Erick:\C[6]<br>...	
+b2ff68e1	\C[2]Clarice:\C[6]<br>...I won't be here for long, you know.<br>If you have anything to say, say it.	
+de8c2d57	\C[2]Erick:\C[6]<br>Thank you.	
+5e7129d7	\C[2]Clarice:\C[6]<br>...You are welcome!	
+1f3e402f	\C[2]Richard:\C[6]<br>For how long will you be here?	
+ce062d53	\C[2]Clarice:\C[6]<br>Probably until the real story begins.<br>Heh heh.	
+2163c635	\C[2]Richard:\C[6]<br>Can you say it in a<br>language we understand?	
+5ba557dc	\C[2]Clarice:\C[6]<br>...Until you wake up in<br>the next Wednesday at 10 AM.	
+692dfebe	\C[2]Richard:\C[6]<br>So this is all a dream.	
+3e975bf3	\C[2]Clarice:\C[6]<br>Nope. I am very real.<br>Dreams are not.	
+5d76f517	\C[2]Lucine:\C[6]<br>Cactus-chan.	
+6e3189ad	\C[2]Clarice:\C[6]<br>Yes?	
+bb20c55a	\C[2]Lucine:\C[6]<br>I wanna hug you too.	
+e6ef0544	\C[2]Lucine:\C[6]<br>It has been a nightmare.<br>I feel so alone.	
+7add7731	\C[2]Brielle:\C[6]<br>It's not your fault.	
+aed8e06b	\C[2]Clarice:\C[6]<br>I'm sorry.<br>I should have been more careful.	
+561d877d	\C[2]Clarice:\C[6]<br>I should have been more<br>careful with all of you.	
+241f364f	\C[2]Julia:\C[6]<br>...	
+090652d2	\C[2]Brielle:\C[6]<br>...Nah, it's no one's fault.	
+bf0bfac0	\C[2]Rachel:\C[6]<br>...You gave us a reason to<br>get out of our death beds.<br>You saved us.	
+f8a3989d	\C[2]Erick:\C[6]<br>I'd still rather stay in this black limbo<br>forever than die in that fucking desert.	
+dda690e2	\C[2]Richard:\C[6]<br>You know...<br>I can't go outside anymore.	
+e47b4227	\C[2]Richard:\C[6]<br>Reading other people's minds is<br>something I can't control.	
+b5826702	\C[2]Erick:\C[6]<br>I know what you mean.<br>I can't stop myself either.	
+fd4a3ded	\C[2]Brielle:\C[6]<br>Everyone forgets who I am.<br>It was nice at the beginning, but...	
+b4085d26	\C[2]Julia:\C[6]<br>All the love I get is artificial.<br>A complete lie.	
+f13b2e46	\C[2]Richard:\C[6]<br>...I don't think it was worth it.	
+865991e4	\C[2]Rachel:\C[6]<br>...	
+7807f876	\C[2]Lucine:\C[6]<br>Me neither.	
+707ce204	\C[2]Lucine:\C[6]<br>I feel... Isolated.	
+7ae4575c	\C[2]Clarice:\C[6]<br>Hold tight.	
+f0d57b41	\C[2]Clarice:\C[6]<br>We still have each other.	
+cf797355	\C[2]Lucine:\C[6]<br>Soon you will be gone.	
+87d6405b	\C[2]Clarice:\C[6]<br>Then YOU will still have each other.	
+3ef2aa82	\C[2]Brielle:\C[6]<br>We all split up without you,<br>to be honest.	
+96918cd7	\C[2]Brielle:\C[6]<br>We don't...<br>We don't get along easily without you.	
+3a656953	\C[2]Erick:\C[6]<br>I will finish the Violatifier.<br>Even if it takes me 50 years.	
+df85cfb5	\C[2]Erick:\C[6]<br>And I will revive you even if<br>it takes a thousand souls.	
+910d4f4b	\C[2]Clarice:\C[6]<br>I mean, you are immortal.<br>Time doesn't matter.	
+9922b87e	\C[2]Clarice:\C[6]<br>But do you really think I am<br>worth A THOUSAND souls?	
+53b6462c	\C[2]Erick:\C[6]<br>They took you away.<br>A thousand is nothing.	
+0c3e5e41	\C[2]Erick:\C[6]<br>I want them all dead.	
+04d72a95	\C[2]Clarice:\C[6]<br>Damn.	
+01e94eb4	\C[2]Brielle:\C[6]<br>I am with him.	
+ccde86d1	\C[2]Richard:\C[6]<br>...Same.<br>I need you back.	
+dd37c42e	\C[2]Julia:\C[6]<br>But if you kill them all...<br>I will never find my true love.	
+43173a23	\C[2]Erick:\C[6]<br>We already love you, dumbass.<br>Your power can't influence other demons.<br>Which means our love is real.	
+e6b460b8	\C[2]Julia:\C[6]<br>Will you fuck me?	
+5e02104e	\C[2]Erick:\C[6]<br>Eat shit, Julia.	
+99f91159	\C[2]Julia:\C[6]<br>You love me like a little sister.	
+11f0c39e	\C[2]Julia:\C[6]<br>I need... more than that.	
+49999a37	\C[2]Erick:\C[6]<br>Why?<br>Just to feel validated because some<br>men can be into undeveloped bodies?	
+6da17868	\C[2]Julia:\C[6]<br>Yes.	
+c4e88e81	\C[2]Erick:\C[6]<br>Listen, grandma.	
+9c8623cb	\C[2]Erick:\C[6]<br>You don't need a man nowadays.<br>This is no medieval times, bitch.	
+f9014324	\C[2]Lucine:\C[6]<br>Stop.	
+73e08cf3	\C[2]Erick:\C[6]<br>...I'm sorry.	
+c5da83cc	\C[2]Rachel:\C[6]<br>Guys.	
+cab5bb85	\C[2]Rachel:\C[6]<br>I don't want to kill innocent people.	
+d3810b13	\C[2]Richard:\C[6]<br>Yeah I didn't need to read<br>your mind to know that.	
+2287fc38	\C[2]Brielle:\C[6]<br>Yeah, I expected that too.<br>We can do the dirty work.	
+c517f1e1	\C[2]Rachel:\C[6]<br>...But I also don't want<br>you killing people as well.	
+cb662586	\C[2]Brielle:\C[6]<br>You are so hard to please.<br>Don't worry about it.	
+9d0eee84	\C[2]Rachel:\C[6]<br>After you do that.	
+f9bdbb30	\C[2]Rachel:\C[6]<br>Can you please release me?<br>I wanna see Clarice too.	
+c6346d6b	\C[2]Brielle:\C[6]<br>I knew it.	
+ffb4f794	\C[2]Richard:\C[6]<br>It will be the first thing I'll do.	
+c10ee505	\C[2]Richard:\C[6]<br>Then we can eat broccoli.	
+9e60d031	\C[2]Julia:\C[6]<br>EW.	
+42cb13c5	\C[2]Lucine:\C[6]<br>No. Just no.	
+c9d0a949	\C[2]Brielle:\C[6]<br>...Why you always be like that, bro.	
+9abb8489	\C[2]Richard:\C[6]<br>Come on, it's my favorite veggie.	
+97bdd9d9	\C[2]Erick:\C[6]<br>Forget Julia.<br>You are the weirdo here.	
+44a39b76	\C[2]Lucine:\C[6]<br>I already miss you.	
+e3369ca7	\C[2]Brielle:\C[6]<br>We will bring you back.	
+43d5b6cb	\C[2]Richard:\C[6]<br>Yeah.	
+95eac881	\C[2]Julia:\C[6]<br>...I'm sorry guys.<br>I won't help you out.	
+7bbf2e09	\C[2]Lucine:\C[6]<br>I also think it's wrong to kill people.<br>No matter the reason.	
+ee4ef826	\C[2]Erick:\C[6]<br>Then don't be in my way.	
+7d90db4f	\C[2]Richard:\C[6]<br>You know, Erick?<br>You are as gentle as a kick in the balls.	
+6acf1a94	\C[2]Rachel:\C[6]<br>True.	
+6d69eb51	\C[2]Lucine:\C[6]<br>I'm already used to it, really.	
+f1f446c6	\C[2]Erick:\C[6]<br>I'm serious.	
+# CommonEvents: 
+# CommonEvents: LAST unlockable
+3d6888e2	you did it bro	
+d8a9235d	this is it	
+8ebcbf75	after this, there is literally nothing else	
+8898dae3	honest	
+7a518c33	thank you so much for giving so much time in my<br>dumpster fire trash garbage dumb project	
+77183ef8	i didnt even think anyone would ever do this	
+13f21f8c	can you do me a favor?	
+9bb87c0a	tell me that you did it<br>because like	
+b10c774a	after finishing this, i dont have much else do<br>do with my life	
+f4263364	i literally dumped all ideas i ever had	
+f1b22630	and i need to know that someone else also cares	
+cc346c05	seriously please	
+12b27899	anyone tell me that i did something good	
+51b46d71	cuz im lost n shit	
+46a1757f	and i dont know where to go now	
+db57d879	i was hoping this was just a phase tbh lol	
+faf588d9	its not	
+d9632c9f	im legit depressed	
+cd52f6f8	i know im being patethic but like	
+63154c44	if this game doesnt make it	
+acee9a2c	i wanna die	
+5a679800	cuz it means that i gave my best in a project for<br>years with no rest, while also putting it out there<br>for free	
+fddefd35	for absolutely fucking nothin'	
+f2a549ee	i have no excuses	
+# CommonEvents: 
+# CommonEvents: Reciclar normal
+0e1ebc6a	\C[3]Recycle:\C[0]<br>There is a stick in the middle of the garbage.<br>Could be useful later somehow.	
+248be820	\C[3]Recycle:\C[0]<br>A pizza slice was found in the trash! You eat it!<br>Be glad there is no "poison" effect in this game.	
+f225718b	\C[3]Recycle:\C[0]<br>Nothing useful here. Better throw everything<br>at the enemies, dealing damage.	
+edb425c7	\C[3]Recycle:\C[0]<br>Nothing useful here. Better throw everything<br>at the enemies, dealing damage. Wait, they<br>found a pizza slice and ate it!!	
+45e71256	\C[3]Recycle:\C[0]<br>Inside the trash... you find even more trash!	
+196e15b6	\C[3]Recycle:\C[0]<br>Found trash x3!	
+f5c95c8a	\C[3]Recycle:\C[0]<br>Inside the trash... You find even more trash!	
+b84b175f	\C[3]Recycle:\C[0]<br>Oh, hell yeah! There is money here.<br>It's dirty but still useful, I guess.	
+2bbb9264	\C[3]Recycle:\C[0]<br>You found \V[12] bucks!!	
+3a8a5c52	\C[3]Recycle:\C[0]<br>There is... uuh... Used socks here.<br>Yup, this is in your inventory now.	
+c495a450	\C[3]Recycle:\C[0]<br>You find a piece of paper in the trash!<br>There is a number written on it.<br>You make a call.	
+9887636b	\C[27]This is MY number, dumbass.<br>I am already here in your team.<br>You just wasted you turn. Congrats.	
+fb1f3c81	\C[27]Hello? God itself here.<br>What do you want?	
+761e3ce0	Money	
+6a4b2ea4	Power	
+b4915e0a	Happiness	
+5e263ef6	You	
+e716cde9	\C[27]Of course it's money.<br>It's always money.	
+5abd3e18	\C[27]Anyway, here's 250 bucks.<br>Don't waste it on drugs or hookers,<br>you filthy loser.	
+11f5c52e	\C[27]I already gave power, dumbass.	
+1fdd400f	\C[27]So, do you want to be stronger?<br>What if you stop fighting like a nerd.	
+42910f5e	\C[27]Done, all \C[3]"Struggle"\C[27] attacks were replaced by<br>just \C[3]"Attack"\C[27]. That's how it should be.	
+7221600e	\C[27]Are you dumb? There is no such thing<br>as achieving happiness out of nowhere.	
+46a26ebb	\C[27]You have to work around all the sadness<br>and frustrations you have in life.	
+3cf0ed81	\C[27]You need to love yourself and move on.	
+5e6565e5	\C[27]Then \C[3]MAYBE\C[27] you will be able to enjoy simple<br>things. That's the key.	
+e4f4e3b2	\C[27]Hey. \C[3]"ABAIOG"\C[27]. You know what to do.	
+546b68f5	\C[27]Owwwn, that's so cute. Here, take my<br>\C[3]Ribbon\C[27]. Whenever you look at it, you<br>will remember me!	
+45f0fb0d	\C[27]Owwwn, that's so cute. Here, take this<br>\C[3]Picture\C[27] of me and keep it with you.	
+42cdd17c	\C[27]Goodbye. My planet needs me.	
+b90dbaca	\C[3]Recycle:\C[0]<br>As you try to find use for the trash,<br>you crumble everything down!!	
+b45e3884	\C[3]Recycle:\C[0]<br>You lost trash x5!!	
+77221e00	\C[3]Recycle:\C[0]<br>Dude, this trash can is so heavy!!<br>I bet it deals a LOT of damage if you throw it!!	
+b7a8f035	\C[3]Recycle:\C[0]<br>Holy shit, that's a LOT of money, what!?	
+c5eef4d8	\C[3]Recycle:\C[0]<br>A pizza slice was found in the trash! You eat it!<br>...And it's surprisingly tasty, what the hell...<br>Your team gets a big heal.	
+52ce472a	\C[3]Recycle:\C[0]<br>A pizza slice was found in the trash! You eat it!	
+5b887399	\C[3]Recycle:\C[0]<br>The pizza is aggressive.	
+950bc78c	\C[3]Recycle:\C[0]<br>You need trash available to use this skill.	
+# CommonEvents: Reciclar golden
+# CommonEvents: bitch counter
+6d99c3dc	\C[1]Bite:\C[0]<br>Bitch.	
+599d6088	Bitch level increased!!<br>Bite learned "YOTTA WIPE"!!	
+79e4676e	Bitch level MAXED OUT!!<br>Bite learned "VAPORIZATOR DANK 4"!!	
+# CommonEvents: 
+# CommonEvents: neo soul spark
+# CommonEvents: 
+# CommonEvents: bite explains
+20a03db6	\C[1]Bite:\C[0]<br>They were together before.<br>But broke up because...	
+fbd5df82	\C[1]Bite:\C[0]<br>I think you just heard<br>one of the reasons.	
+31a9f4bc	\C[1]Zack:\C[0]<br>Dude?<br>What was that?	
+50feefdf	\C[1]Beatrice:\C[0]<br>...I'm glad they stopped.	
+41c7e9e3	\C[2]Lenny:\C[0]<br>I kinda regret ever recruiting them.	
+a617b4d1	\C[1]Lenny:\C[0]<br>...This won't happen again, right?	
+# CommonEvents: ROLLERCOASTER PUNCHER
+# CommonEvents: bear leftovers
+# CommonEvents: drop it
+# CommonEvents: ear raper 9000
+# CommonEvents: 
+# CommonEvents: willow minigame
+# CommonEvents: abby attack
+# CommonEvents: mystery
+# CommonEvents: trick
+# CommonEvents: treat
+# CommonEvents: credits reset
+# CommonEvents: Debug Warp
+# CommonEvents: 
+# CommonEvents: blood heavy loser
+# CommonEvents: blood duster
+# CommonEvents: blood bite
+# CommonEvents: monk master
+# CommonEvents: blood trash man
+# CommonEvents: blood blaze
+# CommonEvents: blood amelia
+# CommonEvents: blood steve 1
+# CommonEvents: blood steve 2
+# CommonEvents: blood kanna
+# CommonEvents: 
+# CommonEvents: sewer monsters
+# CommonEvents: 
+# CommonEvents: dirty bang rob
+93245ec2	\C[1]Robin:\C[0]<br>Let's go!!	
+6ed5d3c4	\C[1]Robin:\C[0]<br>Come on, Suzan! Time to DIRTY BANG!!	
+60880021	\C[1]Robin:\C[0]<br>Wait.	
+641775a4	\C[1]Robin:\C[0]<br>Are you really tired of fighting?	
+a71db11d	\C[1]Robin:\C[0]<br>You are the one supposed to beat them up,<br>not the other way around!!	
+65032492	\C[1]Suzan:\C[0]<br>...It's been a while since the last<br>time we did this, huh.	
+# CommonEvents: dirty bang suz
+57fa4c2a	\C[1]Suzan:\C[0]<br>On it!!	
+8a26a803	\C[1]Suzan:\C[0]<br>Hey you stupid bird, time to DIRTY BANG!!	
+4d08022e	\C[1]Suzan:\C[0]<br>Wait.	
+2a7ba1ab	\C[1]Suzan:\C[0]<br>You are knocked out.	
+a31ec164	\C[1]Suzan:\C[0]<br>You stupid weak little blob of feathers.	
+aa98af60	\C[1]Robin:\C[0]<br>...I never thought we would<br>ever pull this move off again.	
+# CommonEvents: DIRTY BANG
+9074d39a	Robin & Suzan learned "DIRTY BANG".	
+# CommonEvents: 
+# CommonEvents: 
+# CommonEvents: 
+# CommonEvents: 
+# CommonEvents: 
+# CommonEvents: 
+# CommonEvents: 

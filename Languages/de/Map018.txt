@@ -1,0 +1,139 @@
+# Event: wave 1
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: wave 1
+# Event: lixeira
+# Event: lixeira
+# Event: auto
+1b317352	\C[1]Anchor boys:\C[0]<br>New challengers!!<br>No need to introduce ourselves. LET'S GO.	
+6f3415d8	\C[1]Ying:\C[0]<br>...How did we get here again?<br>...Also why?	
+81067733	\C[1]Beatrice:\C[0]<br>Okay, who was the genius that thought<br>"Hey, let's fight a thousand people!"	
+476ef34e	\C[1]Sophie:\C[0]<br>Finally a challenge.	
+264ae620	\C[1]Sophie:\C[0]<br>If you want me dead, just ask.<br>There's no need for this, seriously.	
+69c559c4	\C[1]Zack:\C[0]<br>...Lenny?	
+b79ce20e	\C[2]Lenny:\C[0]<br>I dunno.<br>I'm bored.	
+a31f7bfd	\C[1]Lenny:\C[0]<br>W-Well, you see...	
+01f75a51	\C[1]Matias:\C[0]<br>...Adventure?	
+5d92c350	\C[1]Lenny:\C[0]<br>Yes!!	
+1c90d5ac	\C[1]Matias:\C[0]<br>Your brain is tinier than I thought.	
+f6f38809	\C[1]Yui:\C[0]<br>...If I die, I swear to god.<br>I will haunt you, Lenny.	
+69a1111f	\C[1]Anitta:\C[0]<br>Let's go.	
+712fe22b	\C[1]Keila:\C[0]<br>Can we play video games instead?	
+fb9a7e02	\C[1]Zack:\C[0]<br>NO.	
+26eb6c0f	\C[1]Suzan:\C[0]<br>NO.	
+b5735e82	\C[1]Anitta:\C[0]<br>NO.	
+7da8724b	\C[1]Joe:\C[0]<br>NO.	
+fa2be95a	\C[1]Leorio:\C[0]<br>NO.	
+a842936e	\C[1]Abby:\C[0]<br>daddy lets fucking go already	
+faaac58c	\C[1]Abby:\C[0]<br>lets fucking go already	
+67f20b3e	\C[1]Matias:\C[0]<br>*Grunt*	
+1ad0e73c	\C[1]Phillip:\C[0]<br>I HOPE WE DIE.	
+b2712d38	\C[1]Anchor boys:\C[0]<br>That was awesome!	
+dd3c38f4	\C[1]Anchor boys:\C[0]<br>Everything is going black!<br>That's so cool!!	
+d6de71bc	You win the first wave.	
+3539d9f5	\C[1]Monk:\C[0]<br>You still have a lot to learn, kid.	
+b43869ce	\C[1]Monk:\C[0]<br>With great power comes great responsibility, kid.	
+b3db5229	You win the second wave.	
+fefbc151	\C[1]Anchorboy:\C[0]<br>Yeah, you can take a monk.<br>But how about TWO???	
+155f5c5a	\C[1]Anchorboy:\C[0]<br>Alright, I got nothin'.<br>See you on the other side.	
+4a672774	You win the third wave.	
+6292db3a	\C[1]Ivan:\C[0]<br>They took me again. Heeeeeeelp.<br>They didn't even give me honey this time...	
+2fadcf77	\C[2]Save-chan:\C[0]<br>I'm not letting you mess this one up.	
+ca18d3f0	\C[1]Ivan:\C[0]<br>...Oh, you actually did it again.<br>Thanks a lot.	
+d4e07797	You win the secret wave.	
+a2a31d40	\C[1]Salaryman:\C[0]<br>I was paid to beat you down.<br>Nothing personal.	
+6869bd9c	\C[1]???:\C[0]<br>We are the Salarymans.<br>We were paid to beat you down.<br>Nothing personal.	
+c6c2a478	\C[1]Robin:\C[0]<br>So if they give you enough money,<br>you will even betray me??	
+b1eb5997	\C[1]Robin:\C[0]<br>Damn, I taught them too well.	
+0c65256d	\C[1]Salaryman:\C[0]<br>Don't worry, we've got money for hospital bills.	
+982b835f	You win the fourth wave.	
+7a1d14c0	\C[1]Bite:\C[0]<br>I am \C[3]Bite\C[0], leader of the Anchorboys.<br>I have to say, what you did is quite impressive.	
+842df1e4	\C[1]Bite:\C[0]<br>Except everything Suzan did.	
+2d97faf8	\C[1]Suzan:\C[0]<br>I love you too, fishy-boi.	
+69ff98f6	\C[1]Bite:\C[0]<br>Well, at least Suzan can fight.<br>But Robin...	
+51c8e006	\C[1]Robin:\C[0]<br>I will rent an assassin to murder you.	
+a5b71bfc	\C[1]Joe:\C[0]<br>Just like family.	
+ceb036cc	\C[1]Bite:\C[0]<br>Except everything Robin did.	
+747977ba	\C[1]Bite:\C[0]<br>I heard you came from \C[3]Nerd City\C[0]. You've got<br>some guts, breaking the rules like that.	
+7faf6428	\C[1]Bite:\C[0]<br>But this is the end of the line.<br>If you challenge me and lose, you are dead.	
+42369f29	\C[1]Suzan:\C[0]<br>He's being real, by the way.<br>If we lose, it's game over.	
+17ce8afe	\C[1]Robin:\C[0]<br>By the way, that's not a joke.<br>He doesn't joke around.	
+ee79c975	\C[1]Bite:\C[0]<br>If you win, though, let's see...<br>I will give you a nice reward for it.	
+dc5c189e	\C[1]Bite:\C[0]<br>So what do you say? Are you in?	
+e7c79c53	\C[1]Zack:\C[0]<br>...Do you really think we went<br>all this way for nothing?	
+3f0ecd67	\C[1]Beatrice:\C[0]<br>We are already here anyway.	
+b3fce657	\C[1]Anitta:\C[0]<br>I am NOT going back.	
+2f1a93d9	\C[2]Lenny:\C[0]<br>Whatever, let's go.	
+8696925a	\C[1]Lenny:\C[0]<br>Maybe this will be... fun?	
+664ba942	\C[1]Bite:\C[0]<br>Good.	
+d8263f3c	\C[1]Bite:\C[0]<br>That's what I am talking about.<br>Only the strongest will rule!!!<br>You are the boss now.	
+b6682b1d	Bite joins your team.	
+d40c9e28	\C[1]Bite:\C[0]<br>Hey, boss! Can I go with you in your adventure?<br>My mighty fists might help you out.	
+fd765253	\C[1]Ying:\C[0]<br>Is this even a question?	
+c1096d6a	\C[1]Anitta:\C[0]<br>If you say no, it means we came<br>here for absolutely nothing.	
+b1b7f71f	\C[1]Zack:\C[0]<br>I did NOT come here for nothing.	
+6885c9cc	\C[1]Matias:\C[0]<br>How could anyone refuse a<br>burning shark asking to join us?	
+bfdb6a06	\C[1]Matias:\C[0]<br>Are you crazy??	
+5722721d	\C[1]Beatrice:\C[0]<br>I didn't even want to do this, but<br>if you say no, I swear to god.	
+c4699166	\C[1]Sophie:\C[0]<br>It would be badass.<br>Beat everyone up just because.	
+1153b991	\C[1]Sophie:\C[0]<br>...How did I survive.	
+6d9888b4	\C[1]Bite:\C[0]<br>Awesome! Let's break some rules and<br>destroy things!!	
+7372be78	Bite joined your team.	
+fd20e232	\C[27]You may ask yourself,<br>"But why a muscle shark man on fire?"<br>And to that I say...	
+55060bc4	\C[27]Because it's cool.	
+# Event: wave 2
+# Event: wave 2
+# Event: wave 2
+# Event: wave 3
+# Event: wave 3
+# Event: wave 3
+# Event: wave 4
+# Event: wave 4
+# Event: Bite
+# Event: wave 1
+# Event: wave 1
+# Event: wave 2
+# Event: wave 2
+# Event: wave 3
+# Event: wave 3
+# Event: wave 4
+# Event: wave 4
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: wave 3
+# Event: EV032
+9cfd9755	\C[27]Goiaba:\C[0]<br>I am watching you.	
+# Event: wave 1
+# Event: wave 3
+# Event: wave 3
+# Event: porco
+1745ce4a	\C[1]???:\C[0]<br>Listen to what \C[2]Save-chan\C[0] has to say.	
+1569dc49	\C[1]???:\C[0]<br>She is doing this for a reason.	
+# Event: maso
+# Event: maso
+# Event: maso
+# Event: maso
+# Event: watermelons2
+421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
+# Event: watermelons2
+# Event: watermelons2
+# Event: watermelons2
+# Event: watermelons2
+# Event: wave 3
+# Event: maso
+# Event: maso
+# Event: maso
+# Event: wave 3X
+# Event: EV051
+72cb617b	Stick found.	
+# Event: EV052
+# Event: EV053
+# Event: EV054
+# Event: EV055
+# Event: EV056
+# Event: EV057
+# Event: EV058
+# Event: porco

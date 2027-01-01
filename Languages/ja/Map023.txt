@@ -1,0 +1,72 @@
+# Event: lixeira
+# Event: cone
+# Event: cone
+# Event: noite
+# Event: lixeira
+# Event: lixeira
+# Event: cone
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: edmang
+98681d36	\C[1]???:\C[0]<br>Hey you.	
+5f11cc52	\C[1]???:\C[0]<br>Aren't you the \C[3]Demon Warrior\C[0] or something?	
+e39dc5a4	\C[1]Lenny:\C[0]<br>Who's asking?	
+fecfc74b	\C[2]Save-chan:\C[0]<br>Nobody.	
+76e59064	\C[2]Save-chan:\C[0]<br>I won't even lie.<br>I'm getting tired of this.	
+b9f0955a	\C[2]Save-chan:\C[0]<br>Why is this game so long?<br>Holy shit.	
+d678bb7b	\C[2]Save-chan:\C[0]<br>But at least we are reaching there.	
+845ddd06	\C[2]Save-chan:\C[0]<br>Don't worry, you fucking scum.<br>I will save \C[3]EVERYBODY\C[0].	
+79061c6c	\C[1]???:\C[0]<br>Ha ha, don't worry, friend.<br>You know, we are on the same side.	
+eb20371d	\C[1]Nipha:\C[0]<br>I'm Nipha. A detective trying to solve the<br>\C[3]watermelon incident\C[0]. If you find any clues,<br>please get in contact with me.	
+12c4e417	\C[1]Beatrice:\C[0]<br>Someone nice.<br>That's rare.	
+7bbabd08	\C[1]Zack:\C[0]<br>Sweet. That was easy.	
+f1375a6c	\C[1]Nipha:\C[0]<br>There is a bounty on your head, though.<br>I wouldn't be messing around everywhere if I <br>were you.	
+b7360ee1	\C[1]Nipha:\C[0]<br>Also, I can't find my partner \C[3]Ruan\C[0] anywhere.<br>He's this half meter long angry squirrel.	
+cd7518f1	\C[1]Abby:\C[0]<br>daddy lie to her srsly	
+4942891e	\C[1]Abby:\C[0]<br>lie to her srsly	
+4b85871f	\C[1]Nipha:\C[0]<br>Did you ever see him?	
+ee830bcb	I didn't see him	
+595e119f	I saw him	
+e8cd7e2d	\C[1]Lenny:\C[0]<br>Sorry, I don't know who that is.	
+4c28991b	\C[1]Zack:\C[0]<br>(You sure about that?)	
+30007849	\C[1]Lenny:\C[0]<br>(Sorry guys.<br>I don't trust the police at all.)	
+53a5184b	\C[1]Ying:\C[0]<br>(After seeing this \C[3]Ruan\C[0] guy?<br>I agree with you, big brother.)	
+3741cf0b	\C[1]Beatrice:\C[0]<br>(...Not every cop is a bad person.<br>I don't think that's possible.)	
+aa74ae48	\C[1]Lenny:\C[0]<br>I know this guy, yes.<br>He was in Straight Down City.	
+06d32ce9	\C[1]Zack:\C[0]<br>Oh yeah, fuck that guy.	
+fce240eb	\C[1]Beatrice:\C[0]<br>Oh yeah.<br>He is beating up innocent people.	
+56784978	\C[1]Ying:\C[0]<br>Beating up is an understatement.<br>He tried to kill us!	
+9f73749b	\C[1]Nipha:\C[0]<br>You see, apparently...	
+34fd3b0c	\C[1]Nipha:\C[0]<br>His family disappeared in the \C[3]watermelon incident\C[0].	
+d694942e	\C[1]Nipha:\C[0]<br>So like, he was furious.<br>And like, I can't find him.	
+e5651f02	\C[1]Lenny:\C[0]<br>...	
+cfabefc4	\C[1]Zack:\C[0]<br>...	
+6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
+7d7c8a5b	\C[1]Ying:\C[0]<br>...	
+ab3c58b8	\C[1]Nipha:\C[0]<br>If you say he was in Straight Down City, then<br>that narrows it down quite a bit.	
+b3995653	\C[1]Nipha:\C[0]<br>I'll look for more clues there.	
+72c2aeb5	\C[1]Nipha:\C[0]<br>I haven't given up just yet, but I'm running out of<br>options. I've got to find him soon.	
+afac7e7d	\C[1]Nipha:\C[0]<br>Thank you for your patience, \C[3]Demon Warrior\C[0]-kun.	
+b65364e0	\C[27]This character is here because I<br>wanted to at least explain why Ruan is<br>aggressive like that.	
+c7629bce	\C[27]The motives don't really justify him,<br>but at least now you know why.<br>It's better than nothing.	
+# Event: EV014
+# Event: EV015
+# Event: EV016
+# Event: EV017
+# Event: EV018
+# Event: sign
+67533e9b	Welcome to \C[3]Aquarium City\C[0]!!<br>West: \C[3]Crossroads\C[0].	
+# Event: EV020
+# Event: edmang
+6bb56b37	\C[1]Nipha:\C[0]<br>I'm \C[3]Nipha\C[0], a detective trying to solve the<br>\C[3]watermelon incident\C[0]. If you find any clues,<br>please get in contact with me.	
+# Event: edmang
+# Event: EV023
+# Event: EV024
+# Event: EV025
+# Event: edmang
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH

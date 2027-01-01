@@ -1,0 +1,20 @@
+# Event: little girl
+c7a7f564	\C[2]???:\C[0]<br>Hey. Did you miss me?	
+37a056ae	\C[2]???:\C[0]<br>...Just kidding.	
+8f67de97	\C[2]???:\C[0]<br>You know.	
+dd678e2c	\C[2]???:\C[0]<br>I am not this girl, that's impossible.	
+cb9ea528	\C[2]???:\C[0]<br>...It's been 10 years or so.<br>She is an adult now.	
+595599cf	\C[2]???:\C[0]<br>...	
+69a6b0d1	\C[2]???:\C[0]<br>But I know you still want her.	
+17ed9250	\C[2]???:\C[0]<br>Don't you?	
+ee5fb5be	\C[1]Bite:\C[0]<br>Boss?... BOSS???	
+1bb710c3	\C[1]Zack:\C[0]<br>...This is the second time you've done <br>this.	
+f115c6ed	\C[1]Beatrice:\C[0]<br>Isn't this the second time you've done this?<br>Stare at nothing for 5 minutes?	
+7cd3bd27	\C[1]Ying:\C[0]<br>This is kinda worrying.<br>Why don't you relax for a bit?	
+026b0825	\C[2]Nell:\C[0]<br>...	
+85cb2651	\C[1]Matias:\C[0]<br>Maybe we should relax for<br>a while before continuing.	
+d911e8a7	\C[1]Lenny:\C[0]<br>...I already told you. I'm fine.	
+4a5b6197	\C[1]Lenny:\C[0]<br>...I'm fine, I swear.	
+# Event: lennyev
+15870d64	Lenny feels like shit.	
+# Event: EV003

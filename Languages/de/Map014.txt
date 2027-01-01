@@ -1,0 +1,174 @@
+# Event: Matias
+d0399810	\C[2]Lenny:\C[0]<br>Hey, \C[3]Matias\C[0].	
+b4d9e3ee	\C[1]Lenny:\C[0]<br>Hey, \C[3]Matias\C[0].	
+97bdc346	\C[1]Matias:\C[0]<br>Hey. This is a library.	
+780bfbf1	\C[2]Lenny:\C[0]<br>No shit.	
+9a868306	\C[1]Lenny:\C[0]<br>Yes, I know.	
+78f9f3e9	\C[1]Matias:\C[0]<br>Aaaaand you wanna come in?<br>To read???	
+3a262a12	\C[2]Lenny:\C[0]<br>No fucking shit.	
+32414185	\C[1]Lenny:\C[0]<br>That's the point, right?	
+c034b731	\C[1]Matias:\C[0]<br>Oh... Alright. Take a look at any book you want.<br>You can also take them with you, since nobody<br>gives a crap about them anymore.	
+63072537	\C[1]Matias:\C[0]<br>Do you have any questions?	
+1ad82760	\C[2]Lenny:\C[0]<br>Why does the----\^	
+54941315	\C[1]Lenny:\C[0]<br>Yeah, can I----\^	
+310e792b	\C[1]Matias:\C[0]<br>SO YOU DON'T HAVE ANY QUESTIONS, RIGHT?	
+579c3e94	\C[2]Lenny:\C[0]<br>Dickhead.	
+6e1b1601	\C[1]Lenny:\C[0]<br>Douchebag.	
+8d883d0e	\C[1]Matias:\C[0]<br>...Hey.<br>Did you really pick up all the books?	
+ee7fce96	Matias joined your team.	
+8f8be20e	\C[2]Lenny:\C[0]<br>Yes.	
+c3f19cf6	\C[1]Lenny:\C[0]<br>Yeah, sure.	
+6d386e31	\C[1]Matias:\C[0]<br>But did you read them all?	
+c858fcfc	Not yet	
+994786c2	Of course	
+6dbf057b	\C[1]Matias:\C[0]<br>Nevermind, then.<br>Of course you didn't read.	
+269e2322	\C[1]Matias:\C[0]<br>Let's make a little quiz, then!<br>If you get it right, I will give you a reward.	
+# Event: EV002
+# Event: EV003
+# Event: EV004
+# Event: livro
+4325d0cd	You found a book called "Book 5".	
+6252036d	\C[1]Zack:\C[0]<br>"Book 5". Really??<br>This name is bland as fuck.	
+a9530f71	\C[2]Lenny:\C[0]<br>Shhh. Once you get all of them, it<br>will be easier to organize them.	
+1f114ae4	\C[1]Lenny:\C[0]<br>Shhh. Once you get all of them, it<br>will be easier to organize them.	
+a8820385	\C[2]Lenny:\C[0]<br>Thaaat's a lame name.<br>But I guess it's easier to organize.	
+591b0fe1	\C[1]Lenny:\C[0]<br>Thaaat's a lame name.	
+243d8514	\C[1]Lenny:\C[0]<br>Once you get all of them, though...<br>I guess it will be easier to organize them.	
+bf81b59b	Books 5 to 8 will teach you \C[3]how to play\C[0] this game.	
+56913ab7	If you ever get stuck in a fight and keep losing,<br>please consider reading them to get good, scrub.	
+# Event: livro
+41636e94	You found a book called "Book 6".	
+48eeb3e5	\C[1]Zack:\C[0]<br>"Book 6". Really??<br>This name is bland as fuck.	
+08268e53	\C[2]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>will be easier to organize them.	
+d5b2b27d	\C[1]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>will be easier to organize them.	
+# Event: livro
+40a104a3	You found a book called "Book 7".	
+e7aa21a2	\C[1]Zack:\C[0]<br>"Book 7". Really??<br>This name is bland as fuck.	
+# Event: livro
+4bfd439e	You found a book called "Book 8".	
+67e4530a	\C[1]Zack:\C[0]<br>"Book 8". Really??<br>This name is bland as fuck.	
+# Event: EV009
+f7ce8cc2	You found used socks.	
+# Event: livro random
+b0695ee0	"How to Be a Good Game Master"	
+# Event: scroll of darkness
+d5aa2550	You found a scroll of darkness.	
+# Event: livro random
+e8e9d186	"How To Install More Internet - Totally Not A Scam"	
+# Event: livro random
+c1d54bbf	"Habbit"	
+# Event: EV014
+72cb617b	Stick found.	
+# Event: EV015
+efe20616	20 bucks found.	
+28947412	No money left.	
+# Event: noite
+# Event: monk
+2b6fbf12	\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.	
+ba7ea448	\C[2]\N[20]:\C[0]<br>(This place is not secret at all, ha ha.)	
+ef4bd01d	\C[1]Lenny:\C[0]<br>(...This place is not secret at all.)	
+0376c33c	\C[1]Matias:\C[0]<br>...Did he just call my place "secret"??<br>How.	
+df10ea4b	\C[1]Anitta:\C[0]<br>This place is in the middle of the city.<br>And it's pretty big...	
+963fb2a4	\C[1]Monk:\C[0]<br>As a reward, I want to show you the path<br>to the... "low blow" skill.	
+679feee9	\C[1]Monk:\C[0]<br>...It deals extra damage against men.	
+b73b5704	\C[1]Monk:\C[0]<br>You know what? I will also give you a justice blow.<br>It is a fair and square move, so don't worry about<br>hitting anyone's ballsack.	
+249c7bfb	\C[1]Yui:\C[0]<br>...What if I don't fight?	
+903ea066	\C[1]Monk:\C[0]<br>...Then you get nothing.	
+50b720d6	\C[1]Yui:\C[0]<br>...Bullshit.	
+d62be844	\C[2]Rachel:\C[0]<br>Wait. Does this move hit right in<br>the chest of the target?	
+01947cd5	\C[1]Monk:\C[0]<br>Yes! Pretty fair, isn't it?	
+705eaf72	\C[2]Rachel:\C[0]<br>No. This hits right in the tits.<br>This move will destroy girls.	
+47ab3da2	\C[1]Monk:\C[0]<br>Oh.	
+64a11c01	\C[1]Anitta:\C[0]<br>Wait. Does this move hit right in<br>the chest of the target?	
+8a5a7e10	\C[1]Anitta:\C[0]<br>No. This hits right in the tits.<br>This move will destroy girls.	
+65f1732e	\C[2]Lenny:\C[0]<br>Don't you dare to give me a move<br>called "justice blow", you bastard.	
+98f359cd	\C[1]Lenny:\C[0]<br>I mean, "low blow" sounds cool and all,<br>but... How can I say...	
+f782afa7	\C[1]Zack:\C[0]<br>Why would I get such useless skill like a<br>"justice blow"?? This one is SHIT.	
+c1e0a994	\C[1]Lenny:\C[0]<br>ZACK!! Please be more polite.	
+1678ce80	\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.	
+e2201c94	\C[1]Zack:\C[0]<br>And I have to fight against you anyway??<br>ARE YOU KIDDING ME?	
+23381ac4	\C[1]Lenny:\C[0]<br>"Justice blow" is clearly trash.	
+9e2a1b61	\C[1]Monk:\C[0]<br>Anyway, do you want it or not?	
+eb981bc9	Of course!	
+464134ca	This sucks	
+8494b032	You got the "Low/Justice Blow" skill, and also<br>one item as a proof.	
+832cc42f	Zack can use this skill now!	
+0c66d13b	Ying can use this skill now!	
+0bfa7057	Abby can use this skill now!	
+5d706e91	Ivan can use this skill now!	
+ac98f1c7	Rachel can use this skill now!	
+94508ca7	Joe can use this skill now!	
+eaa23982	Save-chan can use this skill now!	
+e2ec9288	But nobody in your team<br>can use this skill right now.	
+961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
+7165b112	\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.	
+7ce0fe94	\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.	
+f29cac11	\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.	
+6a339dbd	\C[1] Monk:\C[0]<br>You have a lot to learn before you beat me.	
+9ed15808	\C[1]Monk:\C[0]<br>Don't forget you can also get hit by a low blow!	
+719a6e36	\C[1]Monk:\C[0]<br>You have a lot to learn, son.	
+ebf8d015	\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?	
+37257f8c	Nop	
+18187d21	\C[1]Monk:\C[0]<br>I will always be here.	
+1a55857e	\C[1]Monk:\C[0]<br>You have a lot to learn, kid.	
+# Event: EV018
+# Event: lixeira
+# Event: lixeira
+# Event: livro random
+5ea0e2e3	"Lord of the Kinks"	
+# Event: livro random
+4bc916a2	"Hentai Drawing 101"	
+# Event: SOPH
+# Event: SOPH
+# Event: porco
+f5fe7d70	\C[1]???:\C[0]<br>I wonder how much time I have left.	
+# Event: SOPH
+# Event: SOPH
+# Event: virginia
+536bf72f	\C[1]???:\C[0]<br>Did you give \C[3]Emma\C[0] the thing?<br>If so, thanks a lot.	
+d4cecfd6	\C[1]???:\C[0]<br>What?<br>Actual hentai porn??	
+1f503ad4	\C[1]???:\C[0]<br>Anabel is the best. Period.	
+b931a939	You gave her the rare hentai porn.	
+8fb76cdb	\C[1]???:\C[0]<br>And this looks intact!<br>You are such a good delivery man!	
+6a6c3ef4	\C[1]???:\C[0]<br>Okay.<br>Since today is \C[3]Roleplaying Day\C[0], and I won't leave<br>the city, I need you to deliver this to \C[3]Emma\C[0].	
+d5450ec0	You got a pacifier.	
+c031e288	\C[1]???:\C[0]<br>Also, this is exactly what you are thinking.<br>We sadly used all the diapers.<br>We are trusting you, \C[3]Demon warrior\C[0].	
+995d1c75	\C[1]???:\C[0]<br>You are really saving us horny girls.	
+a75a2cc9	\C[1]???:\C[0]<br>Why can I find only books 5 to 8?<br>Is this a joke?	
+45c6cbc3	\C[1]???:\C[0]<br>I can't start reading from the first this way!!<br>That's SO unbelievable.	
+# Event: livro random
+9e8b9ba5	"Gamer Practices to PWN More Nerds Online"	
+# Event: livro random
+709929bf	"Dealing With My Massive Gaping Nihilistic Hole<br>Placed in the Part of my Body That Should Have A<br>Heart But Doesn't Because I Threw My Heart in<br>the Garbage and I Won't Ever Look Back"	
+# Event: livro random
+# Event: livro random
+# Event: livro random
+# Event: livro random
+dd2fe43e	"How to Play E-Sports and Still Have Fun<br>(Spoilers: you won't)"	
+# Event: livro random
+339aa705	The name of this novel is too dark for this game.	
+# Event: livro random
+2be2ee0d	"AM I ACTUALLY REAL??<br>A Conspiracy Theorist Book"	
+# Event: livro random
+# Event: livro random
+b173d0a2	"How to Make a Furry Game for Sad Young Adults"	
+# Event: livro random
+42407312	"How to Pick Up Girls 101"	
+# Event: livro random
+8af23470	"Why Pick Up Girls if YOU CAN BE THE GIRL 101"	
+# Event: livro random
+# Event: livro random
+3cea8309	"How to Cook if in Our Furry Society We Cannot<br>Eat Meat and We Can Only Eat Green Shit 101"	
+# Event: EV043
+99e05ad9	\C[1]Ivan:\C[0]<br>You saved me. Twice.<br>I wanna say thank you, buddy.	
+79156687	\C[1]Ivan:\C[0]<br>You look terrible, though.	
+17a927bb	\C[1]Ivan:\C[0]<br>You really saved me. Twice.<br>I wanna say thank you, buddy.	
+0b2336ef	\C[1]Ivan:\C[0]<br>I know it isn't much, but...<br>I want you to have this.	
+d9a8a93b	You got 500 bucks.	
+1eb925c4	\C[1]Ivan:\C[0]<br>But also... I need your help with something.<br>Something only the \C[3]Demon Warrior\C[0] can do.	
+4908f156	\C[1]Ivan:\C[0]<br>Since the \C[3]watermelon incident\C[0]...<br>My younger brother disappeared.	
+353f777a	\C[1]Ivan:\C[0]<br>I need to find him.<br>Can you help me out?	
+4daa7349	Yes	
+f22e0cbd	No	
+f74a5704	\C[1]Ivan:\C[0]<br>Thank you.<br>I'll try my best to help you out.	
+1b146434	\C[1]Ivan:\C[0]<br>I still hope you achieve whatever<br>you are going for. Good luck, friend.	

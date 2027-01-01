@@ -1,0 +1,70 @@
+# Event: EV001
+# Event: lixeira
+# Event: lixeira
+# Event: EV004
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: EV008
+# Event: lixeira
+# Event: EV010
+# Event: EV011
+# Event: EV012
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: Pumpkin
+# Event: porco
+fa67d1ad	\C[1]???:\C[0]<br>Hey there...	
+a4307c87	\C[1]Lenny:\C[0]<br>I'm sorry, but who are you?	
+04bd06cc	\C[1]???:\C[0]<br>Call me Terry.	
+570c4ccf	\C[1]Beatrice:\C[0]<br>Wait.<br>Why is your costume so cool.	
+87ecc3c7	\C[1]Terry:\C[0]<br>It's not a costume.	
+fd632108	\C[1]Zack:\C[0]<br>Are you telling me you<br>are immune to the curse?	
+a05b16ca	\C[1]Terry:\C[0]<br>What curse?<br>I just threw my zombie costume in the trash<br>and dressed myself back to my normal clothes.	
+07855e9a	\C[1]Terry:\C[0]<br>You guys KNOW you can do that, right?<br>Just eat the pumpkins and those will be gone too.	
+93758c6a	\C[1]Lenny:\C[0]<br>REALLY??	
+3ee507e3	\C[1]Zack:\C[0]<br>Holy shit, I'm so stupid, AAAAAH!!	
+e548a59f	\C[1]Beatrice:\C[0]<br>I have a plan, guys.<br>If we pretend that we never<br>heard this guy...	
+375f5335	\C[1]Beatrice:\C[0]<br>We can still defeat Willow and<br>restore peace like the initial plan.	
+af926b92	\C[1]Lenny:\C[0]<br>Okay.	
+8a2c9e9e	\C[1]Zack:\C[0]<br>I'm in.	
+41cdfffe	\C[1]Terry:\C[0]<br>Wait, do you know who did this?<br>And you will meet them?	
+92e10e2a	\C[1]Terry:\C[0]<br>Can I come with you?<br>The costume my sister got<br>made her really happy.	
+099f9914	\C[1]Terry:\C[0]<br>I wanna say thanks to this \C[3]Willow\C[0] dude.	
+e340182c	Terry joins your team.	
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: EV021
+72cb617b	Stick found.	
+# Event: EV022
+# Event: EV023
+# Event: EV024
+# Event: noite
+# Event: Pumpkin
+# Event: lixeira
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: Pumpkin
+# Event: EV035
+# Event: EV040
+# Event: EV041
+# Event: EV042
+# Event: EV043
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: Pumpkin
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: Pumpkin

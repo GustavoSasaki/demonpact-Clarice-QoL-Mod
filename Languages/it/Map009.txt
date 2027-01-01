@@ -1,0 +1,22 @@
+# Event: EV001
+56c64221	\C[27]Before anything...<br>As a spin off from \C[3]Demonpact: Clarice\C[27], this game<br>just assumes you already played and finished it.<br>Thank you for your support!	
+4cefe0b4	\C[27]This is a mature themed game.<br>Some terrible crap happens in the story.<br>It's my responsibility to warn you.	
+c68244a8	\C[27]If you are easily disturbed, or<br>have any type of mental health problems,<br>then \C[10]PLEASE CONSIDER NOT PLAYING IT\C[27] for now.	
+a1ef7ba3	Okay sure	
+c8dddc4d	More info	
+8e09e27c	\C[27]Has flashing lights.<br>Not recommended for anyone with any type of PTSD.	
+6bbad956	\C[27]Does NOT contain explicit sexy imagery.<br>Does NOT contain gore or stupid jumpscares.	
+cd7fd560	\C[27]Made to deliberately make you feel uncomfortable.<br>Has immature edgy writing, and dirty, dark humor.	
+6c213163	\C[27]Spoilers ahead. Are you sure?	
+6181a3b3	I'm good	
+9b55ddb2	Spoil me	
+b217243b	\C[27]The comedy will stop after a while,<br>and the story slowly turns into a tragedy.	
+7e1f42a3	\C[27]This game contains:<br>Alcohol, smoking and drugs. Violence and death.<br>Mental health stuff, depression, self-harm and<br>suicidal behavior.	
+6721730f	\C[27]Cursing / swearing. Genitalia being described in<br>cringy uncomfortable detail. Blood everywhere.<br>Slight body horror. Torture and mind breaking.	
+15bcd092	\C[27]Terrible sexual implications like BDSM, sexual<br>harassment and slurs. Implications of pedophilia.<br>Mentions of rape and necrophilia.	
+71f70204	\C[27]And again.<br>Nothing is ever shown, just mentioned or implied.<br>But still. Please take care.	
+ae1f9089	\C[27]Don't forget this is a work of fiction.<br>Please take care, and have a nice playthrough!	
+0e4aae0c	See the last unlockable?	
+bacaca54	Nah	
+8a175b48	Sure	
+d80173ae	See the last last \C[3]LAST\C[0] unlockable?	

@@ -1,0 +1,38 @@
+# Event: little girl
+595599cf	\C[2]???:\C[0]<br>...	
+c7e67ded	\C[2]???:\C[0]<br>...Please.	
+1ba6350d	\C[2]???:\C[0]<br>...Don't ignore me.	
+a34f2bf7	\C[2]???:\C[0]<br>I want to help you.	
+843ce468	\C[1]Lenny:\C[0]<br>Get out of my fucking head.	
+f55ffa72	\C[1]Lenny:\C[0]<br>I do NOT want to be here.	
+7c8ca625	\C[1]Lenny:\C[0]<br>Please get out of my head.	
+6b19b360	\C[1]Lenny:\C[0]<br>I don't want to be here.	
+d6912cbb	\C[2]???:\C[0]<br>You are wrong, darling.	
+8c78f329	\C[2]???:\C[0]<br>This is where you want to be the most.	
+7453a19f	\C[2]???:\C[0]<br>Take me already.	
+ac4a1a75	\C[2]???:\C[0]<br>...Fine. You got me.	
+e71c1f1c	\C[2]???:\C[0]<br>Goodbye.	
+fb1f2fb5	She left.	
+d76ba0a6	\C[2]???:\C[0]<br>Heh heh. I finally got someone.	
+11258963	\C[2]???:\C[0]<br>Now, you already defined my appearance.<br>Might as well give me a name.	
+5bcbcc94	...\C[3]A\C[0]? Huh.<br>I guess you don't care.	
+83a67396	...\C[3]AAAAAA\C[0]? Huh.<br>I guess you don't care.	
+091b857a	...\C[3]AAAAAAAA\C[0]? Huh.<br>I guess you don't care.	
+91b642cc	...She's a deer, not a bitch.<br>Come on.	
+1859db7b	...\C[3]Loli\C[0]? Huh.<br>What a peculiar name.	
+2a30b492	...\C[3]Cute\C[0]?<br>Glad you think so.	
+8d358091	...\C[3]Cutie\C[0]?<br>Glad you think so.	
+c3912823	...\C[3]Deer\C[0]?<br>Not the most creative name, but it works.	
+22aa117e	...\C[3]Lenny\C[0]?<br>A bit of an odd choice, but I won't judge.	
+13eb726c	...but I suppose it makes SOME kind of sense.	
+3a6c4662	The original name, huh.	
+e5bc079f	Julia learned "MAD SPREAD".	
+10123c20	Come on, can't you be a little more creative?<br>Her name is \C[3]Julia\C[0] now.	
+c19345d7	...\C[3]Clarice\C[0]?<br>You feel like you missed something important.	
+ff7eda43	Her name is \C[3]Julia\C[0] now.	
+aec431bc	Lenny feels a lot better.	
+# Event: lennyev
+997fae06	Lenny feels grossed out.	
+# Event: paper
+ad14a483	There is something written on this piece of paper.<br>It's written \C[3]"CRO55"\C[0]. Whatever that means.	
+# Event: EV004

@@ -1,0 +1,30 @@
+# Event: EV001
+# Event: EV002
+# Event: EV003
+# Event: EV004
+# Event: EV005
+# Event: EV006
+05019785	\C[2]???:\C[0]<br>HAVE AT YOU.	
+2a936cf4	There is something written on this piece of paper.<br>It's written \C[3]"hHihHa"\C[0]. Whatever that means.	
+# Event: lixeira
+# Event: lixeira
+# Event: EV009
+72cb617b	Stick found.	
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: EV016
+# Event: EV017
+# Event: EV018
+# Event: EV019
+# Event: EV020
+# Event: EV021
+# Event: EV022
+21b2f1c6	You feel a very ominous presence.	
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	

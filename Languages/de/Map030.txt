@@ -1,0 +1,29 @@
+# Event: EV001
+# Event: Nell
+026b0825	\C[2]Nell:\C[0]<br>...	
+595599cf	\C[2]???:\C[0]<br>...	
+# Event: Nell
+650f17c5	\C[1]Zack:\C[0]<br>OH GOD, FIST ME HARDER, MOMMY.<br>LET'S GET THE FUCK OUT.	
+fb4fe0db	\C[2]Lenny:\C[0]<br>What.	
+164aad2a	\C[1]Zack:\C[0]<br>Do not, and I repeat,<br>do NOT talk with her.	
+c968c105	\C[1]Zack:\C[0]<br>Just to clarify.<br>\C[3]DO NOT TALK WITH HER.\C[0]<br>I swear, Lenny.	
+cac9c012	\C[2]Lenny:\C[0]<br>Whatever.	
+b479fedd	\C[1]Zack:\C[0]<br>Let's just go away and<br>pretend this never happened.	
+32a94680	\C[1]Lenny:\C[0]<br>What?	
+1d551374	\C[1]Lenny:\C[0]<br>Why?	
+f7d3ce16	\C[2]Lenny:\C[0]<br>Why?	
+0f6e7b97	\C[1]Lenny:\C[0]<br>What? What happened?	
+d64615f5	\C[1]Lenny:\C[0]<br>What's her problem??	
+2fb03c44	You feel like you missed something important.	
+# Event: scroll of darkness
+d5aa2550	You found a scroll of darkness.	
+# Event: noite
+# Event: livro random
+4b07c9a5	"How To Love Yourself More?<br>A Book About Dealing With Depression"	
+# Event: livro random
+624711f9	"Dickplant Gardening 101"	
+# Event: watermelons2
+7cdae6e6	\C[2]Lenny:\C[0]<br>This is just blood.	
+2447e1f7	\C[1]Lenny:\C[0]<br>...Watermelons.	
+63a47f9c	\C[2]Lenny:\C[0]<br>Watermelons, huh.	
+421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	

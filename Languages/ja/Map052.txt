@@ -1,0 +1,18 @@
+# Event: EV001
+# Event: grunt
+# Event: EV003
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: grunt
+# Event: EV015
+8d9411bf	You found one Omega chip.	
+# Event: EV016
+9bc180c4	You found one bullet.	

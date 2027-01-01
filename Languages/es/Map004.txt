@@ -1,0 +1,8 @@
+# Event: EV001
+# Event: autorun
+602991b9	\C[1]Rachel:\C[0]<br>You house looks smaller outside.	
+76c867cc	\C[1]Pedro:\C[0]<br>Just like every other RPG Maker game, dude.	
+4b25df96	\C[1]Breno:\C[0]<br>By the way, why do you live so far from the city?	
+62f212cb	\C[1]Pedro:\C[0]<br>I don't wanna be disturbed by...ugh...normies.	
+1223b08c	\C[1]Breno:\C[0]<br>Seems reasonable.	
+# Event: EV003

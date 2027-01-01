@@ -1,0 +1,13 @@
+# Event: Steve
+1cd5e01d	\C[1]Steve:\C[0]<br>I guess being nice didn't do it.	
+d865830f	\C[1]G0R5:\C[0]<br>Master, please listen!!<br>Your plan will fail!	
+28b76b87	\C[1]G0R5:\C[0]<br>I mean, it will succeed!!<br>But that's why you shouldn't do it!!	
+c0fd24b0	\C[1]Steve:\C[0]<br>I see.	
+97f42143	\C[1]Steve:\C[0]<br>Even my creations are turning<br>their backs on me.	
+44fa32ad	\C[1]Steve:\C[0]<br>You insolent fools!!<br>Let's see if you can catch up with me!!	
+# Event: EV002
+2c484bb2	\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.	
+# Event: EV003
+d5ec4dce	There is no reason to.	
+# Event: EV004
+# Event: EV005

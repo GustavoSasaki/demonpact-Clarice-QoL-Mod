@@ -1,0 +1,64 @@
+# Event: credits
+02dfe943	[REDACTED]<br>Wrote a few dialogs for the random NPCs<br>that have no influence in the story.	
+aeaa1f6a	[REDACTED]<br>Also owns the design of Anabel.<br>They didn't want to be credited for helping me out.	
+# Event: credits
+0c446ab1	[Spriter Gors]<br>Remade every single battle sprite<br>except the monsters and true forms of demons.	
+198a66f5	[Spriter Gors]<br>Also spellchecked the whole game on version 0.6.	
+# Event: EV003
+# Event: credits
+2ba1b310	[Leorio Starvinski]<br>Made literally every song in the whole game.<br>Except 3.	
+# Event: credits
+fe1d71eb	[Copper Popsicle]<br>Our jack-of-all-trades!!	
+5e6f2ff0	[Copper Popsicle]<br>He did a song, gave his character design (Ying), and<br>made most icons for items, equipment, and skills.	
+# Event: credits
+b869a6e3	[Starlit]<br>She made the song for the last boss of the game.	
+# Event: credits
+0ce8b14c	[Digital Flinch]	
+# Event: credits
+47456a1c	[REDACTED]	
+# Event: credits
+b2596242	[Cashumeru]	
+# Event: credits
+6f7f494f	[Hamarejun]	
+# Event: credits
+3890fc9e	[PedroXTurbo]	
+# Event: credits
+# Event: credits
+206e7b53	[CaptainKirb]	
+# Event: credits
+258d4e19	[Kaminakat]	
+# Event: credits
+02239a18	[Mogy64]	
+6c0dd4da	[Alice Miru]	
+# Event: credits
+# Event: credits
+38cf8508	[Midorinko]	
+# Event: credits
+ce61f31b	[Creep]	
+# Event: credits
+e57e8da1	[Nonochton]	
+# Event: credits
+772f32f2	[Edmang]	
+# Event: credits
+68be26e2	[Nuke / Drawfrag]	
+# Event: credits
+80694694	[Shipe]	
+# Event: credits
+47e9cde1	[Sosochan_2000]	
+# Event: credits
+63a34593	[Posho]	
+# Event: credits
+39a6964d	[Ancodia 10]	
+# Event: credits
+# Event: EV027
+# Event: credits
+3fcfa1e9	[Goiaba]<br>Yours truly.<br>Nice to meet you, player.	
+# Event: EV029
+aea9e08e	Thank you for playing<br>Demonpact: Clarice.	
+# Event: EV030
+# Event: credits
+e570b476	[Cryveil]<br>Did all the video editing for trailers.	
+# Event: credits
+749c4617	[Abbock]<br>Spellchecked the whole game on version 0.9.9.<br>Also playtested every path and every hidden system.	
+# Event: credits
+87e5bf63	[Demonpact: Willow]<br>If you want to support this game, please<br>consider donating, subscribing to my Patreon<br>page, or buying Demonpact: Willow.	

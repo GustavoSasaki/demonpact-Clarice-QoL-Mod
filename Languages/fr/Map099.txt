@@ -1,0 +1,80 @@
+# Event: florianna
+34c69864	This flower smells very good.	
+001c5df9	Very, very good.	
+a4477256	Sniff it?	
+0be3902e	Nope	
+4daa7349	Yes	
+2fb03c44	You feel like you missed something important.	
+9a87be03	\C[1]Anitta:\C[0]<br>(This is gonna be great.)	
+a791cc2f	Sniff sniff.	
+73d7b330	\C[1]Joe:\C[0]<br>But I am the best!!<br>I have THE RIGHT to smell this first!!	
+49e625f7	\C[1]Zack:\C[0]<br>Bro.<br>I wanna sniff this flower too.	
+0ec033fa	\C[1]Beatrice:\C[0]<br>Maybe you shouldn't do that.	
+b7058668	Sniff more?	
+400bd532	\C[1]Beatrice:\C[0]<br>Are you listening?<br>I'm telling you. Don't.	
+68894a5c	\C[1]Ying:\C[0]<br>Why not?<br>It's just a flower.	
+33b67692	Sniff inhale sniff.	
+f54d9ad1	The flower is not happy.	
+8ec164a3	\C[1]Suzan:\C[0]<br>I knew you were horny bastards.<br>But not THIS much.	
+584d0ef5	\C[1]Matias:\C[0]<br>Do you \C[3]actually\C[0] know what you're doing?	
+e5db12a4	Keep sniffing.	
+9e69ffe3	Sniff yes yes sniff.	
+41cb6e81	\C[1]Beatrice:\C[0]<br>You guys really are the worst.	
+de414793	SNIFF SNIFF.	
+e97c79c9	\C[1]Suzan:\C[0]<br>Kinky.	
+48c89ee2	\C[1]Keila:\C[0]<br>If anyone asks,<br>I'll say I don't know you guys.<br>Seriously.	
+1abba97b	SNIFF *inhale* SNIFF.	
+d929ecb9	The flower is angry.	
+ae3322aa	\C[1]Matias:\C[0]<br>You see, plant flowers exist as means<br>for plants to \C[3]reproduce themselves\C[0].	
+ddb5a69a	Sniff more.	
+7a2ad873	You are trapped now	
+77b6c1b6	\C[1]Matias:\C[0]<br>Which means.	
+2a3214d9	You sniff violently.	
+a03a014b	\C[1]Matias:\C[0]<br>...Which means...	
+a53fe4c3	\C[2]Nell:\C[0]<br>Disgusting.	
+809cf119	\C[1]Maria:\C[0]<br>I think you are actually gone.<br>You are just a plant sniffer, now.	
+660a3afd	\C[1]Suzan:\C[0]<br>Okay.<br>Maybe you are going too far.	
+63188bca	SNIFF SNIFF INHALE SNIFF SMELL INHALE AAAAAAAAAAA	
+fccef683	\C[1]Matias:\C[0]<br>...Which means you are technically<br>uncontrollably smelling \C[3]plant genitalia\C[0].	
+97742145	\C[1]Phillip:\C[0]<br>CAN YOU STOP.	
+52065642	The flower is moving.	
+db360fe9	\C[13]???:\C[0]<br>Stupid creatures.	
+db79a559	\C[13]???:\C[0]<br>Do you have any idea of what you are doing?	
+f12965db	\C[1]Beatrice:\C[0]<br>Unbelievable.	
+c5368b02	\C[13]???:\C[0]<br>Filthy scum.<br>You disgusting animals are always so nasty.	
+81ce765c	\C[1]Anitta:\C[0]<br>Haha.<br>Funny.	
+e3a31dae	\C[1]Zack:\C[0]<br>...Did we smell a dick this whole time?	
+6047b6eb	\C[2]Lenny:\C[0]<br>...Oh really?	
+7e5e8533	\C[2]Lenny:\C[0]<br>Nice.	
+0af79619	\C[2]Lenny:\C[0]<br>...Oh really.	
+90c390ac	\C[1]Lenny:\C[0]<br>...Damn.	
+36efa207	\C[1]Lenny:\C[0]<br>...Oh no.	
+f9da20f7	\C[1]Leorio:\C[0]<br>Oh yeah.	
+574fde96	\C[1]Ivan:\C[0]<br>Weirdos.	
+8346b6bd	\C[13]???:\C[0]<br>Behold. I am \C[3]Florianna\C[0].<br>\C[3]Florianna, the Love Queen\C[0].	
+a2ba2b78	\C[13]Florianna the Love Queen:\C[0]<br>Fear me.	
+fb74884b	\C[13]Florianna the Love Queen:\C[0]<br>Haha.	
+05f09b7f	\C[1]Beatrice:\C[0]<br>She is a \C[3]queen\C[0], too.<br>We are royally fucked.	
+0d31f346	\C[1]Zack:\C[0]<br>(Hey, Lenny.<br>Do you think she has a boyfriend?)	
+ea8e172c	\C[2]Lenny:\C[0]<br>(Go suck a dick. Really.)	
+ed19dd7a	\C[2]Lenny:\C[0]<br>(Shut the fuck up, seriously.)	
+886f5778	\C[1]Lenny:\C[0]<br>(Fuck you.)	
+99f610e8	\C[1]Lenny:\C[0]<br>(Shut up, dammit.)	
+0f2b6b13	\C[13]Florianna the Love Queen:\C[0]<br>...	
+acfedd34	\C[13]Florianna the Love Queen:\C[0]<br>You know what?<br>Today is your lucky day.	
+c575c959	\C[13]Florianna the Love Queen:\C[0]<br>...I am actually overflowing with love.<br>Can you \C[3]help me out\C[0] by taking some?	
+313880f1	\C[13]Florianna the Love Queen:\C[0]<br>It's pretty simple.<br>Bring me \C[3]empty bottles\C[0] so I can<br>fill them with my nutritious love nectar.	
+ccd4d0ca	\C[13]Florianna the Love Queen:\C[0]<br>Please do.<br>If no one drinks my sweet sweet nectar...<br>My royal plant pride will be hurt.	
+72ddf535	\C[13]Florianna the Love Queen:\C[0]<br>I'll be waiting.	
+12f0657d	\C[1]Ying:\C[0]<br>...Close call.	
+c2eb6f0d	\C[1]Yui:\C[0]<br>...Thank god we are still alive.	
+4ba0b893	Sniff the plant?	
+31f3a12c	\C[13]Florianna the Love Queen:\C[0]<br>So?<br>Did you bring an empty bottle?	
+4643a122	\C[13]Florianna, the Love Queen:\C[0]<br>...	
+f2b76d4a	\C[13]Florianna the Love Queen:\C[0]<br>Okay.<br>Now turn around and close your eyes while I do it.	
+dca72eb6	You lost empty bottle x1.<br>You gained love nectar x1.	
+cc87905b	\C[13]Florianna the Love Queen:\C[0]<br>Good boy.<br>I feel way better.	
+4521c6f3	\C[13]Florianna the Love Queen:\C[0]<br>Now leave.<br>Unless you have more empty bottles.	
+ee86c28e	\C[13]Florianna the Love Queen:\C[0]<br>You didn't.<br>You stupid nasty animal.<br>Don't waste my precious time like this.	
+# Event: EV003
+# Event: EV004

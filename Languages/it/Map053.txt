@@ -1,0 +1,217 @@
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: EV006
+# Event: EV007
+# Event: Emma
+73e8227c	\C[27]Are you ready to meet one of<br>the nicest characters in the game?	
+84710e8d	\C[1]???:\C[0]<br>Hey. This is a library.	
+88ed31b6	\C[27]Boom.	
+21518e7a	\C[1]Load-chan:\C[0]<br>Let's go.	
+4ba55ebd	\C[1]Save-chan:\C[0]<br>Oh really?	
+0e170976	\C[27]You sonovah....	
+b6ff4486	\C[2]Lenny:\C[0]<br>...	
+e5651f02	\C[1]Lenny:\C[0]<br>...	
+f91948d6	\C[1]???:\C[0]<br>God, you look terrible.	
+b0956455	\C[1]???:\C[0]<br>Anyway... Are you here intentionally??<br>To read something??	
+68d16efe	\C[2]Lenny:\C[0]<br>Yes, I know.	
+9a868306	\C[1]Lenny:\C[0]<br>Yes, I know.	
+2fa04c49	\C[1]???:\C[0]<br>And you are here intentionally??<br>To read??	
+b4f15fad	\C[1]Zack:\C[0]<br>I am having a weird feeling of deja vu.	
+ec69012a	\C[1]Matias:\C[0]<br>I wonder why.	
+b75a7d32	\C[1]Anitta:\C[0]<br>I am having a weird feeling of deja vu.	
+c95bcddf	\C[2]Lenny:\C[0]<br>Do you have any books about Demons?	
+798d61ad	\C[1]Beatrice:\C[0]<br>That's a good idea.<br>We can use that against them.	
+83c2baab	\C[1]Lenny:\C[0]<br>Do you have any books about Demons?	
+535fe829	\C[1]Lenny:\C[0]<br>I was wondering...<br>Can you help me out?	
+e75a41e1	\C[1]Lenny:\C[0]<br>Are there any books about demons?	
+60799af3	\C[1]???:\C[0]<br>I don't work here, nobody does. It's abandoned.	
+111ead82	\C[2]Nell:\C[0]<br>Yes, this place looks more<br>abandoned than my pussy.	
+cfabefc4	\C[1]Zack:\C[0]<br>...	
+8474323c	\C[1]???:\C[0]<br>I usually just come here to be alone and depressed,<br>but I can try and help you if you want.	
+0def1d59	\C[1]Emma:\C[0]<br>By the way, I'm \C[3]Emma\C[0], nice to meet you.	
+6c918049	You introduce yourself.	
+3cdf5cd0	\C[1]Matias:\C[0]<br>This is even more depressing<br>than the one back in Loser City, huh.	
+4d293a13	\C[1]Matias:\C[0]<br>At least we had a few people coming by.	
+8fcdb79e	\C[1]Emma:\C[0]<br>Not really. I like being alone a bunch.<br>And since nobody is here picking books,<br>I have everything just for myself.	
+cfd3d0af	\C[1]Emma:\C[0]<br>But hey, tell me.	
+dcdc30da	\C[1]Emma:\C[0]<br>You are the \C[3]Demon Warrior\C[0], right?	
+09bd3660	\C[1]Zack:\C[0]<br>She's talking 'bout me, right?<br>She's talking 'bout me, right!!!!	
+7be652f4	\C[1]Emma:\C[0]<br>Shut up, you dumb fuck.<br>I mean the yellow boy.	
+f10a50b0	\C[2]Lenny:\C[0]<br>I guess.	
+c4328cd9	\C[1]Emma:\C[0]<br>You are cool.	
+9888c68c	\C[1]Lenny:\C[0]<br>What is that even supposed to mean?	
+2f4d1495	\C[1]Emma:\C[0]<br>It means you are cool.	
+f72d34bc	\C[1]Zack:\C[0]<br>So he is cool and I'm not???<br>I'm really losing my touch, huh.	
+45ca4b2e	\C[1]Emma:\C[0]<br>I wish you good luck, \C[3]Demon Warrior\C[0].<br>I heard they kill whoever breaks the rules.	
+35857026	\C[2]Lenny:\C[0]<br>Apparently I have been breaking<br>rules ever since I left home today.	
+c6cb1710	\C[1]Lenny:\C[0]<br>Yeah, apparently I have been<br>breaking rules ever since I left<br>my home early today.	
+f81b75c3	\C[1]Robin:\C[0]<br>Maybe you should take this opportunity,<br>Suzan.	
+6446a00a	\C[1]Suzan:\C[0]<br>...For what.	
+a8da063c	\C[1]Robin:\C[0]<br>What if you find a book called<br>"Getting Your Life Together 101"<br>or something similar?	
+16693d02	\C[1]Suzan:\C[0]<br>Oh, yeah?<br>Why don't you find a "Get Rich Quick 101"<br>pyramid scheme scammer book, too?	
+0abe5c70	\C[1]Robin:\C[0]<br>Then how about you find<br>"How To Actually Cum When You<br>Have Sex 101"?	
+1b91062b	\C[1]Suzan:\C[0]<br>I'm just very hard to please.<br>Fuck you.	
+1a8cb846	\C[1]Robin:\C[0]<br>So it \C[3]wasn't\C[0] my fault.<br>Your vagina is garbage, PERIOD.	
+9e9a36f6	\C[1]Robin:\C[0]<br>...Pun intended.	
+e5138657	\C[1]Suzan:\C[0]<br>You know what else is garbage, though?<br>Your beak and feet.<br>How can anyone like this bird shit.	
+a0a1cdb2	\C[1]Robin:\C[0]<br>I was born this way, you fucking hussy.<br>How about a book called "How To Stop<br>Being An Asshole 101", asshole?	
+97b585ea	\C[1]Suzan:\C[0]<br>Wake up, tiny brain.<br>Being an asshole is my JOB.	
+288cbc52	\C[1]Robin:\C[0]<br>And my job is being better and<br>richer than you, so shut the fuck up.	
+73578079	\C[1]Suzan:\C[0]<br>After I chain you up, your job will<br>be only to please me, bitch.	
+a5dce1b0	\C[1]Robin:\C[0]<br>Not after I buy everything you own<br>and then chain YOU up instead.	
+68d7896c	\C[1]Robin:\C[0]<br>And then...<br>I'll do \C[3]the funny thingy\C[0].	
+2b7fccbc	\C[1]Robin:\C[0]<br>There's no fucking way I'm<br>letting YOU do \C[3]the funny thingy\C[0].<br>...Not again.	
+c7d011a4	\C[1]Emma:\C[0]<br>You look awful.<br>Please take care of yourself.	
+7b5fab34	\C[1]Emma:\C[0]<br>The pacifier thing is totally not a kink.<br>Also don't you dare to tell anyone.	
+9b47c8b8	\C[1]Emma:\C[0]<br>What?<br>My paci--WHAT???	
+66b31266	You gave her the pacifier.	
+6ea9553f	\C[1]Emma:\C[0]<br>...	
+3cbcf965	\C[1]Emma:\C[0]<br>(...No diapers, though? Damn.<br>Did she use everything? Horny ass.)	
+3ce58786	\C[1]Emma:\C[0]<br>Okay, it looks...<br>It looks intact. Thank you... I kinda need this...	
+c49e42cd	\C[1]Emma:\C[0]<br>DON'T YOU DARE TO ASK WHY.	
+10b3693f	\C[1]Emma:\C[0]<br>Also, heres an item that's way tamer.<br>My \C[3]reptilian\C[0] friend in Straight Down City<br>needs the same skin moisturizer I use.	
+80df970c	\C[1]Emma:\C[0]<br>Can you send it to her?	
+d5f9930b	You got a reptilian skin moisturizer.	
+672eab71	\C[1]Emma:\C[0]<br>Thank you so much for helping the girls out.	
+a05bb5c6	\C[1]Emma:\C[0]<br>I hope you find what you want.	
+# Event: livro
+442c7811	You found a book called "Book 1".	
+5dadc7bc	\C[1]Zack:\C[0]<br>"Book 1". Really??	
+587772d7	\C[2]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>it will be easier to organize them.	
+ee353742	\C[1]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>it will be easier to organize them.	
+a8820385	\C[2]Lenny:\C[0]<br>Thaaat's a lame name.<br>But I guess it's easier to organize.	
+591b0fe1	\C[1]Lenny:\C[0]<br>Thaaat's a lame name.	
+243d8514	\C[1]Lenny:\C[0]<br>Once you get all of them, though...<br>I guess it will be easier to organize them.	
+# Event: livro
+42e7bafa	You found a book called "Book 4".	
+c50eb0ac	\C[1]Zack:\C[0]<br>"Book 4". Really??	
+ff5588ea	You can hear a frustration-induced<br>grunt from the floor below.	
+5b2ca2c1	\C[1]Emma:\C[0]<br>Seriously??<br>Fuck my life!	
+991ac535	\C[1]Emma:\C[0]<br>OF COURSE it was on a place I can't go,<br>because of FREAKIN' STAIRS !!	
+5c5b5088	\C[2]Lenny:\C[0]<br>Heh, that's funny.	
+ba650e52	\C[1]Lenny:\C[0]<br>Sorry!!	
+# Event: livro
+47a8ac7f	You found a book called "Book 3".	
+b1965923	\C[1]Zack:\C[0]<br>"Book 3". Really??	
+# Event: EV012
+72cb617b	Stick found.	
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: EV016
+# Event: livro random
+ecba9e4c	"Demonpact: Rosemary"	
+# Event: livro random
+7b205dbc	"Why Nietzsche Is Fucking Wrong"	
+# Event: EV019
+efe20616	20 bucks found.	
+28947412	No money left.	
+# Event: EV020
+# Event: EV021
+# Event: EV022
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: scroll of darkness
+d5aa2550	You found a scroll of darkness.	
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: bebis lady
+303bd7f0	A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.	
+3a9f1300	Very cool.	
+# Event: BUG
+232547f2	\C[1]Bartender:\C[0]<br>Do you want a drink?	
+508bc3c5	\C[1]Bartender:\C[0]<br>Too bad all of them are too old.<br>These have gone bad years ago.	
+881d962d	\C[1]Bartender:\C[0]<br>Also I don't exist and you<br>shouldn't be able to read this.	
+# Event: lixeira
+# Event: SOPH
+# Event: SOPH
+# Event: livro random
+7f56ef93	"Nihilism Isn't True"	
+# Event: livro random
+# Event: livro random
+# Event: livro random
+2328ca39	"this is not a book"	
+5d5ee014	"this is a call for help"	
+d5c4495e	"no no no seriously"	
+3bbd6062	"help me"	
+66d273d8	"HELP ME"	
+40485e11	HELP ME.	
+e7bdb558	<br>\C[3]Objective:\C[0]<br>H E L P    M E ! ! !	
+2fb03c44	You feel like you missed something important.	
+77cde2d8	Nothing interesting here.	
+# Event: livro random
+cdf121bb	"How to Add Meaningless Easter Eggs and Hidden Stuff<br>That 99% of the Players Won't Give a Shit About"	
+# Event: livro random
+63878657	"Naughty Suicide"	
+# Event: livro random
+5d52169d	"Furry Demon Contract"	
+# Event: livro random
+c41791eb	"Demonerd Slam"	
+# Event: livro random
+61283ee8	"Ultra Demon Pact 5: Hyper Slammin' Furry Force"	
+# Event: livro random
+befd963c	"Demonpact: Clarice"	
+# Event: livro random
+d9dd4419	"How to Make Enemies Wet so Thunder<br>Attacks Become 2 Times Stronger"	
+# Event: livro random
+f217a3a6	"How to Make Enemies Oiled Up so Fire<br>Attacks Become 2 Times Stronger"	
+# Event: livro random
+dbbca00e	"How to Use Pills to Remove Sadness From Your Life"	
+# Event: livro random
+41492d7e	"How to Buy and Drink Bebis a Lot<br>Until Bebis Lady Herself Shows up"	
+# Event: livro random
+5e8b6f95	"How to Open a Bunch of Trash Until<br>THE LEGENDARY TRASHMAN Suddenly Shows up"	
+# Event: livro random
+562e1962	"How to Recycle Until Literally<br>God Answers Your Phone Call"	
+# Event: livro random
+07c8d7e3	"Why Some Birds Have Arms While Others Have Wings"	
+# Event: livro random
+868e2ed1	"Why Some Swimmers Have Fins While Others Don't"	
+# Event: livro random
+9bbf1369	"How to Summon a Demon"	
+# Event: livro random
+f4459031	"What the Fuck Happened to all the Angels?<br>Did God Abandon us?"	
+# Event: livro random
+f99af6fb	"How to Prevent Becoming an Abomination?<br>A Holding Back Teaching"	
+# Event: livro random
+# Event: livro random
+7d54518b	"How to Make Enemies Oiled up so Fire<br>Attacks Become 2 Times Stronger"	
+# Event: livro random
+ad51c0e6	"How to Make Enemies Sad so Dark<br>Attacks Become 2 Times Stronger"	
+# Event: livro random
+cd6bb035	"How to Make Enemies Filthy so Light<br>Attacks Become 2 Times Stronger"	
+# Event: livro random
+b4d4bab0	"A Basic Guide of the Universe"<br>- By Steve Hockers"	
+# Event: EV064
+# Event: livro random
+# Event: livro random
+# Event: livro random
+61c9c219	"Why Robot People are Inherently Sexier?"<br>- By Steve Hockers"	
+# Event: livro random
+# Event: livro random
+# Event: livro random
+46bafff2	"How to Use Scrolls Until the Owner is Maximized"	
+# Event: livro random
+e6ddc899	"Why Emblems Have no Use at All"	
+# Event: livro random
+# Event: livro random
+ddfc9ca5	"The Watermelon Incident<br>- A Study"	
+# Event: livro random
+e8b4159d	"The Exiled Sewer Creatures<br>- A Study"	
+# Event: EV075
+# Event: livro random
+794b0f3e	"How to Spellcheck an RPG Maker Game"	
+94793236	\C[1]Abby:\C[0]<br>this one mite b cool<br>could come in handyyyyyyy	
+22b46817	\C[1]Abby:\C[0]<br>daddy can i have this one<br>could come in handyyyyyyy	
+# Event: livro random
+e3637fa1	"How to Make Choices Actually Matter In Your Life"	

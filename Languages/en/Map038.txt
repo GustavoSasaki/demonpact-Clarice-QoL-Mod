@@ -1,0 +1,297 @@
+# Event: EV001
+# Event: EV002
+# Event: EV003
+# Event: kamina
+f5a206d0	\C[1]???:\C[0]<br>...Holy shit.	
+f3b80834	You gave THE DEMONIC EYE to her.	
+3f1c1a28	\C[1]???:\C[0]<br>...Holy fuck.	
+0b3fecc3	\C[1]???:\C[0]<br>Okay. Time for a test, \C[3]Demon Boy\C[0].<br>I hope you did your homework.	
+7c2708ac	\C[1]???:\C[0]<br>Tell me the \C[4]>>>secret word<<<\C[0].	
+ad4c7b81	DICKFACE	
+89eb3aba	BUTTASS	
+5632431e	DICKBUTT	
+373eb6cc	BUTTFACE	
+e4b03201	\C[1]???:\C[0]<br>Dear \C[3]Demon Warrior\C[0]. I, Hugo, and everyone from<br>\C[3]THE ORGANIZATION\C[0] won't forget your good deeds.	
+1d88ac32	\C[1]???:\C[0]<br>You've proven yourself worthy.<br>We will get in touch with you in the near future.	
+4dfc2b82	\C[1]???:\C[0]<br>I have to go now.<br>The fate of the world depends on this.<br>I don't think I'll survive.	
+5ef35a9a	You got a container of normal looking beak polish.	
+552ea46c	\C[1]???:\C[0]<br>Please give this to my wife \C[3]Nadie\C[0].<br>And tell her I love her.	
+9d195c7f	\C[1]???:\C[0]<br>Goodbye, dear friend.	
+d1eb00e8	\C[1]???:\C[0]<br>Have you heard some rumors?<br>I did.	
+c23bdb7a	\C[1]???:\C[0]<br>I've heard there is a gate, deep into the sewers.<br>They say the worst of abominations live there.	
+757ec0ee	\C[1]Bob:\C[0]<br>Eets trooh!!<br>Ayy've seen eet!!	
+a19f6374	\C[1]???:\C[0]<br>Probably a hoax, though.	
+e1828c1f	\C[1]???:\C[0]<br>I've also heard a nihilistic girl fell<br>and saw no reason to get up.	
+3855947f	\C[1]???:\C[0]<br>The legends say she has been on<br>the ground for about a week now.	
+656bbe4b	\C[1]Sophie:\C[0]<br>Not anymore, bitch.	
+9d094ccc	\C[1]Sophie:\C[0]<br>...	
+d9f8c6fe	\C[1]???:\C[0]<br>Probably another hoax, though.	
+372722ba	\C[1]???:\C[0]<br>But do you wanna know the biggest hoax ever?	
+105e29d8	\C[1]???:\C[0]<br>Someone told me you can buy gamer<br>girl piss for about two thousand bucks!!	
+98dbc843	\C[1]???:\C[0]<br>So ridiculous, right?<br>Clearly a hoax.	
+cfabefc4	\C[1]Zack:\C[0]<br>...	
+b6ff4486	\C[2]Lenny:\C[0]<br>...	
+e5651f02	\C[1]Lenny:\C[0]<br>...	
+# Event: EV005
+# Event: EV006
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: EV008
+# Event: EV009
+# Event: EV010
+# Event: Save Chan
+# Event: EV012
+de17a6dd	You found one empty bottle.	
+# Event: porco
+9f062d19	\C[1]Policeman:\C[0]<br>I am completely lost.<br>I was searching for watermelons and...	
+6c26746f	\C[1]Policeman:\C[0]<br>...All I found is water. No melons.<br>Water everywhere.	
+bb1f78cc	\C[1]Policeman:\C[0]<br>...At least I won't be thirsty for a while??	
+# Event: Monk
+4548d746	\C[1]Mage:\C[0]<br>Heh heh heh, hey kid. Wanna get some...<br>Really good spells?	
+89ff3bc3	HELL YEAH	
+ff1ed45a	Creepy	
+da35eae1	\C[1]Mage:\C[0]<br>Then find all 4 mages hidden everywhere.<br>And defeat them in a fight.<br>Heh heh heh, can you do it, kid?	
+ab2dcc33	\C[1]Mage:\C[0]<br>Once you defeate every mage, talk to me again.<br>I will give you a real challenge. Heeeeh...	
+ae840ae0	\C[1]Mage:\C[0]<br>Then get out of my face, kid.<br>Heh heh, you are no match for REAL magic.	
+22e75a95	\C[1]Mage:\C[0]<br>Heh heh heh. You did it, huh?<br>Let's do it, kid.	
+d1392263	Fuck yeah	
+cdd302d0	Fuck no	
+17b2a55e	\C[1]Mage:\C[0]<br>Heh heh heh. Nice. Very nice.<br>Good job, kid.	
+453fb028	You got alternate ULTIMATE skills, and also<br>one item as a proof.	
+e02c969b	Leorio can use 4 new ultimates now!	
+42eb1817	Rachel can use 4 new ultimates now!	
+95a2400a	Beatrice can use 4 new ultimates now!	
+1de5ae76	Anitta can use 4 new ultimates now!	
+bacd826a	Ivan can use 4 new ultimates now!	
+367d1779	Terry can use 4 new ultimates now!	
+6c1ddb39	Abby can use 4 new ultimates now!	
+aaf64c5c	Matias can use 4 new ultimates now!	
+6c360712	Bite can use 4 new ultimates now!	
+7e40e846	Ying can use 4 new ultimates now!	
+d1134339	Maria can use 4 new ultimates now!	
+e2ec9288	But nobody in your team<br>can use this skill right now.	
+961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
+bedde6a9	\C[1]Mage:\C[0]<br>Alternate Ultimates. Heh heh heeeeeh...<br>Now you know everything I wanted to teach you.<br>Go. Do your thing.	
+cba55c0c	\C[1]Zack:\C[0]<br>Yoooo, that was a thing.	
+d4eb60bb	\C[1]Mage:\C[0]<br>Heeeeeeh. Chicken.	
+c4d02ec1	\C[1]Mage:\C[0]<br>Find all 4 mages hidden everywhere.<br>And defeat them in a fight.<br>Heh heh heh, can you do it kid?	
+b385f4b5	\C[1]Mage:\C[0]<br>Once you defeat every mage, talk to me again.<br>I will give you a real challenge. Heeeeh...	
+2fb03c44	You feel like you missed something important.	
+# Event: EV015
+1400851f	You found used socks x3.	
+# Event: maso
+0eba9468	\C[1]Anchorboy:\C[0]<br>That's a lot of water, huh.<br>Talking about water...	
+4e3d3e49	\C[1]Anchorboy:\C[0]<br>Sometimes you gotta cry, and that<br>doesn't make you any less manly.	
+ef57c6a9	\C[1]Anchorboy:\C[0]<br>In fact, if you take those tears and use them<br>to oil up your muscly body, that's EXTRA manly!	
+# Event: EV017
+# Event: EV018
+# Event: EV019
+a957925f	\C[1]???:\C[0]<br>So you appeared. Just like they said you would.	
+1de7afcb	\C[1]???:\C[0]<br>Duster is severely hurt because of you.<br>How could you do something like that?	
+06738d93	\C[2]Save-chan:\C[0]<br>Just like this.	
+7a6dbccf	She barely manages to run away.	
+21498335	\C[1]Blaze:\C[0]<br>I am \C[3]Blaze\C[0]. His technology gave me legs.<br>And with these legs, I am going to destroy you.	
+6d9b98f2	Blaze barely managed to run away.<br>Cardinals are faster than you thought.<br>Maybe the robot legs helped.	
+2f08bde4	\C[2]Lenny:\C[0]<br>(I didnt even get a moment to talk.)	
+97f433f2	\C[1]Lenny:\C[0]<br>(She didn't even give me a chance<br>to say anything. This is getting worse.)	
+# Event: EV020
+# Event: EV021
+# Event: EV022
+# Event: EV023
+# Event: EV024
+# Event: lixeira
+# Event: reckless
+b7d9406a	\C[1]Policeman:\C[0]<br>Gotcha.	
+# Event: EV027
+# Event: EV028
+72cb617b	Stick found.	
+# Event: EV029
+# Event: lixeira
+# Event: EV031
+# Event: EV032
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: bebis lady
+303bd7f0	A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.	
+3a9f1300	Very cool.	
+# Event: noite
+# Event: EV043
+# Event: porco
+06a8c62a	\C[1]Policeman:\C[0]<br>If firemen stop fires, why<br>can’t I be called a crimeman?	
+29bc46d6	\C[1]Policeman:\C[0]<br>On that note, chefs should be called hungermen.	
+# Event: BUG
+feb0f928	\C[1]Policeman:\C[0]<br>I swear I almost had them!...	
+f7c77107	\C[1]Policeman:\C[0]<br>I saw some criminals carrying some watermelons<br>and I jumped in the water to follow them...	
+2f410edb	\C[1]Policeman:\C[0]<br>But I forgot to bring my swimsuit! How am I<br>supposed to enjoy swimming-- I mean, follow<br>the criminals like this?	
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: porco
+98d442c9	\C[1]???:\C[0]<br>I think I got it.<br>Our master is here.<br>Somewhere.	
+# Event: BUG
+50a1568b	\C[1]Policeman:\C[0]<br>Our boss said demons have pink eyes.	
+bf58aa28	\C[1]Policeman:\C[0]<br>That can't be true, right?<br>I mean, our own commander has pink eyes.	
+270c52cd	\C[1]Policeman:\C[0]<br>This can't be right.	
+# Event: lixeira
+# Event: gH0STT
+ae244e44	Out of bounds.	
+# Event: bebis lady
+# Event: EV063
+# Event: EV064
+# Event: EV065
+ef118402	\C[27]By the way, this shop's loop is broken<br>and I don't know why.<br>But it still works so I didn't bother.	
+38dadd70	\C[1]Krea:\C[0]<br>Welcome to Krea's shop! This shop is definitely<br>legit and there is nothing downstairs!	
+f7cec497	Buy	
+3bac7f43	Sell	
+3f167a85	Talk	
+4f7ad7d4	Bye	
+b55a645a	\C[1]Krea:\C[0]<br>You actually bought it.<br>Crap. Okay, don't tell anybody, dummy.	
+02aebbd0	\C[1]Krea:\C[0]<br>The ticket is only one time use.<br>I won't let you leave here with proof.	
+81f2fcf7	\C[1]???:\C[0]<br>...Hey scum. What's gonna be?	
+29765e9b	\C[1]Krea:\C[0]<br>Come back anytime!	
+dc252995	\C[1]???:\C[0]<br>...Oooooh. A client. What's gonna be, darling?<br>Just pick what you want and go. Fast.	
+e4069689	\C[1]???:\C[0]<br>You fucking bastard.<br>Want me to piss in front of you as well?	
+4daa7349	Yes	
+e3407723	YES	
+691ae54f	\C[1]???:\C[0]<br>There you go, scum of the earth.	
+bf3b726f	You are a very depraved person.	
+0454e4ae	Lenny learned "recharge".	
+6b83f1e3	Zack learned "recharge".	
+48b552d6	\C[1]???:\C[0]<br>Goodbye.	
+e5cf09c7	\C[1]Krea:\C[0]<br>...Weirdo.	
+9d0cdc45	\C[1]Krea:\C[0]<br>Don't tell anyone, okay?<br>Seriously, I'll kill you.	
+4157f66b	\C[1]Krea:\C[0]<br>No, no, no, \C[3]I\C[0] sell things to \C[3]YOU\C[0]. Get it?<br>Also no refunds. Shut up, I hate you.	
+4c71e075	\C[1]Krea:\C[0]<br>Legends say that theres a better shop somewhere.<br>But most products out there are bootlegs!	
+ae9791ed	\C[1]Krea:\C[0]<br>You don't like being scammed, do you?<br>Thats why you are buying my very very VERY legit<br>equipment, right??	
+# Event: Mido
+71ecacd6	\C[27]Okay, this part is funny.<br>It's funny because IN THE WHOLE GAME<br>your choices are important.	
+f598ac01	\C[27]But then this black sheep appears and<br>flips this concept on its head while<br>making the player mad as hell.	
+f4424b61	\C[27]It's so dumb.	
+ddf44057	\C[1]???:\C[0]<br>Hello there, also you look terrible.	
+1c18af90	\C[1]???:\C[0]<br>Hello there, big boy.	
+fd147483	\C[1]???:\C[0]<br>I'm here to interview you.	
+952ac4fb	\C[1]Zack:\C[0]<br>Oh my god, I'm famous!!	
+a1452998	\C[1]???:\C[0]<br>Not you, dumbass, the \C[3]yellow doggy\C[0] boy.	
+134a4d1e	\C[2]Lenny:\C[0]<br>Leave me alone.	
+3e67bca7	\C[1]???:\C[0]<br>Just because I'm a black sheep?<br>How dare you.	
+67ce8b26	\C[2]Lenny:\C[0]<br>I didn't say that.	
+552d5920	\C[1]Lenny:\C[0]<br>...Just leave me alone.	
+aed18399	\C[1]Lenny:\C[0]<br>I didn't say that.	
+5d9d777e	\C[2]Lenny:\C[0]<br>I don't want to.	
+0d67e26e	\C[1]Lenny:\C[0]<br>...Can I refuse??	
+276cb7db	\C[1]Lenny:\C[0]<br>...I didn't say that!!	
+574448d0	\C[1]???:\C[0]<br>Are you sure? Fufufu.	
+d89ad3c5	\C[1]???:\C[0]<br>If you didn't notice yet, \C[3]I can spread<br>information really fast\C[0].	
+7cd80f3d	\C[1]???:\C[0]<br>So if you don't wanna be hated by<br>everyone, please cooperate, kekekekeh.	
+eaeaecc8	...Sure	
+24fba52d	\C[1]???:\C[0]<br>What is your \C[3]favorite color\C[0]?	
+3e04658a	Blue	
+d7a8e9a9	Yellow	
+115bc125	Green	
+c22c196f	Red	
+1b0cb8db	\C[1]???:\C[0]<br>What's your \C[3]favorite food\C[0]?	
+7269c708	Fruits	
+775133f0	Vegetables	
+9cafb633	Wood	
+6bd7db6f	Weed	
+54030db8	\C[1]???:\C[0]<br>Do you like \C[3]baseball bats\C[0]?	
+8a175b48	Sure	
+bacaca54	Nah	
+d0b81b6e	\C[1]???:\C[0]<br>Do you watch \C[3]anime\C[0]?	
+be130201	Yea	
+d07aeaa6	Nay	
+4cc8a0c4	\C[1]???:\C[0]<br>How much of this anime is \C[3]actually porn\C[0]?	
+d9fa47fc	100%	
+a025b45d	a LOT	
+26ec0f22	\C[1]???:\C[0]<br>How did you \C[3]kill heavy loser\C[0]?	
+344a16a3	\C[2]Lenny:\C[0]<br>I didn't.	
+9226be4e	\C[1]???:\C[0]<br>I didn't ask if you killed him or not.<br>I asked HOW did you kill him.	
+e105f760	\C[2]Lenny:\C[0]<br>Sure.	
+42af2f9e	\C[1]Lenny:\C[0]<br>I didn't.	
+425371c9	\C[1]Lenny:\C[0]<br>Sure.	
+b6cf982f	\C[2]Lenny:\C[0]<br>I didn't kill him.	
+7c1ed71a	\C[2]Lenny:\C[0]<br>I still didnt.	
+d3ed9cff	\C[1]Lenny:\C[0]<br>...But I didn't kill him!	
+0b3d36f1	\C[1]Lenny:\C[0]<br>I didn't kill him!!!	
+beff1518	\C[1]???:\C[0]<br>Did you kill him with a \C[3]baseball bat\C[0]?	
+f22e0cbd	No	
+62e9b8ef	Just no	
+4778cca9	\C[1]???:\C[0]<br>But you just said you \C[3]like baseball bats\C[0].<br>You certainly used that to kill him.	
+f7d70ea4	\C[1]???:\C[0]<br>Okay, maybe you are saying the truth.<br>You just said you \C[3]don't like baseball bats\C[0].<br>I guess you used another weapon.	
+16ca717c	\C[1]???:\C[0]<br>But anyway,<br>how many people have you \C[3]killed\C[0] so far?	
+1964b988	Stop	
+c67b5faa	You're next	
+92d8031f	\C[1]???:\C[0]<br>Now here comes the \C[3]MOST IMPORTANT\C[0] question.<br>Fufufufufufuh.	
+061c9433	\C[1]???:\C[3]<br>What are your inspirations?	
+6d1ade1d	Fuck you	
+f26d8f39	FUCK YOU	
+818190d2	\C[1]???:\C[0]<br>Thanks for your input, \C[3]Demon Warrior\C[0]-kun.<br>See you later.	
+67b8d437	She ran away.<br>Black sheep are faster than you thought.	
+8184860f	\C[1]Ying:\C[0]<br>What was THAT all about?	
+0028bbce	\C[1]Yiu:\C[0]<br>I'm confused.	
+8c3cb6b5	\C[1]Beatrice:\C[0]<br>That was... not good.	
+164a9e8f	\C[1]Maria:\C[0]<br>That was... awesome!!<br>Also completely pointless.	
+b62a3236	\C[1]Phillip:\C[0]<br>POINTLESS. HEH HEH HEH.	
+1f04fe9c	\C[1]Robin:\C[0]<br>At least it didn't take much time.<br>Cuz' you know, time IS money.	
+4e52c738	\C[1]Zack:\C[0]<br>I bet my ass this bullshit is gonna<br>backfire like crazy.	
+# Event: gH0STT
+# Event: ASCEND
+b5aef528	\C[2]M<br>                 O          TH <br>                                    E<br>                                            R	
+# Event: gH0STT
+# Event: gH0STT
+# Event: gH0STT
+# Event: gH0STT
+# Event: EV073
+51825bde	\C[1]???:\C[0]<br>Yo Lenny, nice to see you!<br>...Even though it's \C[3]Wednesday\C[0].	
+0f1706b2	\C[1]???:\C[0]<br>Aren't you supposed to be playing<br>with your toy swords back in \C[3]Nerd City\C[0]?	
+0d61610d	\C[2]Lenny:\C[0]<br>Yo \C[3]Hugo\C[0]. How ya doing.	
+07ceaebe	\C[1]Lenny:\C[0]<br>Heya \C[3]Hugo\C[0]! How you doing?	
+bc287cdb	\C[1]Hugo:\C[0]<br>...Did you know? you can press \C[3]SHIFT\C[0] to run.	
+b1576bf3	\C[2]Lenny:\C[0]<br>...Shit.	
+69f62670	\C[1]Lenny:\C[0]<br>...Sure.	
+b1c1f935	\C[1]Hugo:\C[0]<br>Also, if anything shines,<br>it means you can \C[3]interact\C[0] with it.	
+deabea7a	\C[2]Lenny:\C[0]<br>I knew that too.	
+36efa207	\C[1]Lenny:\C[0]<br>...Oh no.	
+5c0e4c3d	\C[1]Hugo:\C[0]<br>You are always healed up between battles.<br>So don't worry about preserving anything!	
+be7dfe9f	\C[2]Lenny:\C[0]<br>Hmnm.	
+8988da7d	\C[1]Hugo:\C[0]<br>By the way! Every character has<br>a \C[1]BLUE\C[0] bar and a \C[3]GREEN\C[0] bar.	
+f24915fa	\C[1]Hugo:\C[0]<br>The \C[1]BLUE BAR\C[0] starts full, but the<br>\C[3]GREEN BAR\C[0] fills over time.	
+650d3f6c	\C[1]Lenny:\C[0]<br>Yes.	
+980ba0af	\C[1]Hugo:\C[0]<br>You can also...	
+a422767a	\C[2]Lenny:\C[0]<br>THANK YOU VERY MUCH HUGO. BYE.	
+95d6d24c	\C[1]Lenny:\C[0]<br>Sorry but I have to take my<br>grandma to the dentist. Bye!!	
+d1d9ccb3	\C[1]Hugo:\C[0]<br>So you DID talk with me again!<br>It means you forgot something, right??	
+f10a8eea	\C[1]Hugo:\C[0]<br>...Wait.	
+39bf7e82	\C[1]Hugo:\C[0]<br>...No way.	
+ee0fc3d8	You gave THE BOX to Hugo.	
+bc1b58db	\C[1]Hugo:\C[0]<br>...Do you have any idea of what<br>Pete made you carry?	
+681ddc6f	\C[1]Hugo:\C[0]<br>...Inside \C[3]THE BOX\C[0]... there is... nevermind.	
+da47cff7	\C[1]Hugo:\C[0]<br>\C[3]Demon Warrior\C[0].<br>You've just proven yourself worthy of our trust.	
+5393df5d	\C[1]Hugo:\C[0]<br>Here, take this.	
+dbf355fd	You got... THE DEMONIC EYE.	
+2d83affb	\C[1]Hugo:\C[0]<br>I need you to send this to the \C[3]Rumor Girl\C[0].	
+a2797305	\C[1]Hugo:\C[0]<br>I was on my way to send her this.<br>She is in this city, even.	
+942c1023	\C[1]Hugo:\C[0]<br>But... \C[3]THE BOX\C[0] has more urgency.<br>Thank you, \C[3]Demon Warrior\C[0].	
+129843ef	\C[1]Hugo:\C[0]<br>\C[3]THE ORGANIZATION\C[0] won't forget what you did for us.<br>They will be in touch with you in the near future.	
+f90813d2	\C[1]Hugo:\C[0]<br>In case I don't survive, please tell them.<br>The \C[3]secret code\C[0] is \C[4]>>>DICKBUTT<<<\C[0].<br>Don't you forget. Seriously.	
+b6a8b959	\C[1]Hugo:\C[0]<br>The fate of the world depends on this.<br>I have to go now. Goodbye.	
+45220986	\C[2]Lenny:\C[0]<br>...Maybe.	
+48664fa0	\C[1]Lenny:\C[0]<br>Maaaaaybe....	
+badd726e	\C[1]Hugo:\C[0]<br>You can press \C[3]SHIFT\C[0] to run.	
+971cf612	\C[1]Hugo:\C[0]<br>You are always healed up inbetween battles.<br>So don't worry about preserving anything!	
+e8cc9467	\C[1]Lenny:\C[0]<br>Right. Thanks a ton.	

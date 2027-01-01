@@ -1,0 +1,89 @@
+# Event: lixeira
+f1a38a05	You cannot open this trash can.<br>It is sealed by a very powerful magic spell.	
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+a62f5a57	This is where she belongs.	
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+e3695b7b	You feel a ridiculously big power.<br>Very, very menacing power.	
+b03534ea	Trash power.	
+d2f598bf	All the filth. All the dirty garbage.<br>Concentrated in a single spot.	
+d56e1997	It's coming.	
+61ddc154	\C[2]???:\C[0]<br>Hello.	
+ef531c34	\C[2]Timmy:\C[0]<br>I am \C[3]Timmy\C[0].<br>The trashlord of this land.	
+d7d09171	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>And my cute little son.	
+6bdd3a8e	\C[2]Timmy:\C[0]<br>Shut up, daaad.	
+cc4bc3cc	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Such a nice kid.	
+05693250	\C[2]Timmy:\C[0]<br>I hate you.<br>Anyway...	
+c7e31fc0	\C[2]Timmy:\C[0]<br>I am the trash expert.<br>Garbage is my domain.	
+ed0172df	\C[2]Timmy:\C[0]<br>I learned how to make the best magic<br>seal in the universe to protect my garbo.<br>I am also not willing to give you any.	
+97c5611a	\C[2]Timmy:\C[0]<br>BUT. If you want to sell me anything,<br>no matter how trash it is, give it to me.<br>I'll take care of it forever.	
+0b8f7a84	\C[2]Timmy:\C[0]<br>And I mean FOREVER.<br>Nothing is leaving here.	
+8303c363	\C[2]Timmy:\C[0]<br>Don't you forget to bring something<br>for the almighty trashlord next time.	
+de93b6e3	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>See you later Timmy.	
+05287146	\C[27]Now you may ask.	
+051fa9e1	\C[27]"Why is there so much<br>trash in this game?"	
+46586c17	\C[27]Bruh.	
+10747a88	\C[27]This game IS trash.	
+d26f5387	\C[2]Timmy:\C[0]<br>So. What's gonna be?	
+3bac7f43	Sell	
+327aac00	Not really	
+4fbaf925	\C[2]Timmy:\C[0]<br>...Wait, this isn't trash, this is a fox.	
+10a8dac4	\C[1]Sophie:\C[0]<br>I feel like trash, so what's the <br>difference?	
+88cb88f2	\C[2]Timmy:\C[0]<br>Trash doesn't talk.	
+9d094ccc	\C[1]Sophie:\C[0]<br>...	
+a94a0862	\C[2]Timmy:\C[0]<br>There, that's a good trashpile.	
+e97c79c9	\C[1]Suzan:\C[0]<br>Kinky.	
+b89e10b5	\C[2]Timmy:\C[0]<br>Is that really...\C[3]Naughty Suicide\C[0]??<br>The legendary item??	
+8d0c3e8b	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Just a little gift for<br>my dirty little son.	
+5d9ce20b	\C[2]Timmy:\C[0]<br>...Thanks dad.	
+2bf7a847	\C[2]Timmy:\C[0]<br>...Sweet.	
+791960ab	Lenny learns "NAUGHTY SUICIDE".	
+# Event: lixeira
+# Event: EV046
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	

@@ -1,0 +1,19 @@
+# Event: Steve
+3b65ff28	\C[1]Steve:\C[0]<br>Did you know?<br>I've built this place in a way that I<br>can manipulate it any way I want.	
+501b95b7	\C[1]Steve:\C[0]<br>Just like that.	
+f6add08f	\C[1]Zack:\C[0]<br>What a weird, specific ability to have.	
+42d40c33	\C[1]Beatrice:\C[0]<br>Why didn't you make a infinite bullet<br>instant kill gun or something instead?	
+75057988	\C[1]Anitta:\C[0]<br>Heh heh heh.<br>Infinite bullet instant kill gun.	
+64262873	\C[2]Lenny:\C[0]<br>So what.	
+5d5e8533	\C[1]Lenny:\C[0]<br>So what.	
+eb2698f0	\C[1]Steve:\C[0]<br>It means I can also do THIS!!	
+7fbc0b12	\C[1]Steve:\C[0]<br>Heh heh heh heh heh	
+0e57683b	\C[1]Zack:\C[0]<br>Just so he can do that??<br>Why????	
+cc1e8b50	\C[1]Anitta:\C[0]<br>I am disappointed.	
+46037d73	\C[1]Matias:\C[0]<br>I hate this guy.<br>Such a time waster.	
+9776b30f	\C[1]Beatrice:\C[0]<br>I can't believe he invented something<br>worse than a infinite bullet<br>instant kill gun.	
+988bb3a6	\C[1]Beatrice:\C[0]<br>He invented \C[3]boredom\C[0].	
+# Event: EV002
+2c484bb2	\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.	
+# Event: EV003
+# Event: EV004

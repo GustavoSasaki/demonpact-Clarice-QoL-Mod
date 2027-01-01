@@ -1,0 +1,253 @@
+# Event: EV001
+6268bd65	Nah.	
+# Event: EV002
+# Event: mage
+7f083e15	\C[1]Mage:\C[0]<br>Heeeeeeeeh heeeeeeh.....<br>Yeah, yeah, congrats for finding me, yara yara.<br>Wanna learn fire type spells?	
+8a175b48	Sure	
+0be3902e	Nope	
+c5943581	You got earth skills, and also<br>the "Fire emblem" as a proof.<br>No relation to the tactics RPG.	
+3ae8a1d5	Leorio can use this skill now!	
+60d6fd32	Beatrice can use this skill now!	
+a22ebac8	Keila can use this skill now!	
+b0229d91	Matias can use this skill now!	
+5d706e91	Ivan can use this skill now!	
+e387b462	Terry can use this skill now!	
+0bfa7057	Abby can use this skill now!	
+067ed7c3	Suzan can use this skill now!	
+832cc42f	Zack can use this skill now!	
+0c66d13b	Ying can use this skill now!	
+94508ca7	Joe can use this skill now!	
+e2ec9288	But nobody in your team<br>can use this skill right now.	
+961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
+5a2ad586	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.<br>You can practice new skills fighting<br>against me whenever you want.	
+9f2f4d69	\C[1]Mage:\C[0]<br>Heh heh. Get out.	
+732d494f	\C[1]Mage:\C[0]<br>Wanna practice a bit, kid?	
+994786c2	Of course	
+37257f8c	Nop	
+a8799ca4	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.	
+# Event: EV004
+c005a756	Lenny refuses to do this bullshit.	
+768fdc2d	Whatever is done is done.	
+# Event: EV005
+# Event: EV006
+# Event: Basil
+0d2418be	\C[1]???:\C[0]<br>...You see, this is a robot that understands people.<br>It can talk with you.	
+74b8e959	\C[1]Zack:\C[0]<br>Really?? That's very cool!	
+160863a2	\C[1]???:\C[0]<br>Sometimes it can even understand<br>what you need, and get it for you.	
+dbade110	\C[1]Matias:\C[0]<br>Sounds neat.	
+c309133f	\C[1]Anitta:\C[0]<br>Sounds convenient.	
+cac5c0b2	\C[1]???:\C[0]<br>...This is the project of my life,<br>since... 3 years ago, I think?	
+aca9eab2	\C[1]Beatrice:\C[0]<br>That's really great.	
+b7186143	\C[1]???:\C[0]<br>Sometimes I say it's only 1 year<br>because I am embarassed of people thinking I<br>took this long by procrastinating a lot.	
+c997589c	\C[1]???:\C[0]<br>But that's... Not true at all...<br>Everybody makes robots all the time.	
+ed219ca2	\C[1]Keila:\C[0]<br>You are being too harsh on yourself.	
+a9ff3f9f	\C[1]???:\C[0]<br>...You can't just make another one yourself.<br>You have to stand out. That's why I took so long.	
+b6ff4486	\C[2]Lenny:\C[0]<br>...	
+ac378be7	\C[1]Lenny:\C[0]<br>You shoudn't think like that.	
+97d88498	\C[1]Robin:\C[0]<br>You still made something.<br>Doesn't that count?	
+66cfd531	\C[1]Bite:\C[0]<br>You still made something.<br>Doesn't that count?	
+b5cafe39	\C[1]???:\C[0]<br>...Who ARE you anyway?<br>I don't need your pity.	
+cc7aaf7c	\C[1]???:\C[0]<br>...Leave me alone.	
+f5e4965d	Broken pieces.	
+# Event: EV008
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: scroll of light
+79482c7b	You found a scroll of light.	
+# Event: lixeira
+# Event: lixeira
+# Event: noite
+# Event: SOPH
+# Event: lixeira
+# Event: porco
+d253d579	\C[1]Policeman:\C[0]<br>This city is so calm and peaceful<br>when compared to the others, right?	
+1f2f8387	\C[1]Policeman:\C[0]<br>There is absolutely nothing weird or suspicious<br>going on!! At least that's what my commander says.	
+# Event: EV026
+60ff5f3d	Why would you do that?	
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: EV037
+# Event: EV038
+# Event: EV039
+# Event: EV040
+# Event: Save Chan
+# Event: Save Chan
+# Event: murhynok
+067442b4	\C[1]???:\C[0]<br>Are you looking for some...<br>Good stuff?	
+b8d0dbc9	\C[1]???:\C[0]<br>5000 bucks, now or never.	
+f22e0cbd	No	
+4daa7349	Yes	
+93416049	\C[1]???:\C[0]<br>Get lost.	
+b17a1861	You bought the thing.	
+deb8278b	\C[1]???:\C[0]<br>No refunds.	
+a11e1ac8	You don't have enough money.	
+9e6a57fd	\C[1]???:\C[0]<br>I am not dealing with broke ass fools like you.	
+3df3052e	\C[1]Zack:\C[0]<br>Aaaaaand you actually bought it.	
+e85d4e26	\C[1]Beatrice:\C[0]<br>Did you really buy this?<br>I can't believe it.	
+e5651f02	\C[1]Lenny:\C[0]<br>...	
+1f80f00b	\C[1]Zack:\C[0]<br>Do you even have any<br>idea of what this is.	
+fb482992	\C[1]Beatrice:\C[0]<br>Do you even know<br>what "the stuff" is?	
+8f8be20e	\C[2]Lenny:\C[0]<br>Yes.	
+d97fc0d1	\C[1]Lenny:\C[0]<br>What?<br>Was it a bad idea?	
+d2faa4d6	\C[1]Lenny:\C[0]<br>A rare item that can make us stronger?	
+cfabefc4	\C[1]Zack:\C[0]<br>...	
+6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
+d77b2bf3	The suspicious dude dissapeared.	
+# Event: SOPH
+# Event: EV045
+2bd23913	You notice a little elevation on the ground.	
+db518f1a	Then you notice it's actually a person.	
+123e9cb0	\C[2]Save-chan:\C[0]<br>...Okay.<br>I'll leave this one for you.	
+77a54d87	\C[2]Save-chan:\C[0]<br>Gotta have fun with something.	
+7a387124	\C[1]???:\C[0]<br>...I fell.	
+f9d5a2c0	\C[2]Lenny:\C[0]<br>...And?	
+36be5c6c	\C[1]Lenny:\C[0]<br>...So?	
+0d74e1a0	\C[1]Lenny:\C[0]<br>...Ummm, are you hurt?	
+bf4ac760	\C[1]???:\C[0]<br>...Not really, but...	
+133f049b	\C[1]???:\C[0]<br>...I see no reason to get up.	
+7d432d96	\C[1]Yui:\C[0]<br>I get you.	
+b931cc66	\C[1]???:\C[0]<br>...Nothing I do is relevant.<br>...It's not worth anything.	
+6cd40cc4	\C[1]Anitta:\C[0]<br>Relatable.	
+122690d5	\C[1]???:\C[0]<br>...Even if my work had any importance...<br>One day I will die and lose everything.	
+899473b8	\C[1]Phillip:\C[0]<br>CORRECT.	
+4c02abd7	\C[1]???:\C[0]<br>...And after a while, my existence and<br>all my work will be forgotten as well.	
+4175fae6	\C[2]Nell:\C[0]<br>Yeah kinda.	
+6c9d5034	\C[1]???:\C[0]<br>...I ...see no future at all.	
+d5f7fd96	\C[2]Lenny:\C[0]<br>...And you think being on<br>the ground crying will change shit?	
+0ec87172	\C[2]Lenny:\C[0]<br>Thinking about it only makes it worse.<br>Work with what you have.	
+5408a56b	\C[2]Lenny:\C[0]<br>And enjoy your life while<br>you still have it, dumbass.	
+c0e0d052	\C[1]Suzan:\C[0]<br>...Harsh.	
+009e44f7	\C[1]Matias:\C[0]<br>...You aren't supposed to say that.<br>Not like this.	
+89cb07b1	\C[1]Matias:\C[0]<br>...Doesn't mean it's not true.	
+91a6a62d	\C[1]Lenny:\C[0]<br>...And you think acting<br>like that will change anything?	
+ee029f46	\C[1]Lenny:\C[0]<br>You should just... enjoy your life.<br>While you still have it.	
+29bea4f2	\C[1]Keila:\C[0]<br>...You know.<br>I agree with Lenny.	
+9a297266	\C[1]Anitta:\C[0]<br>Eh... we all know she won't take any<br>of your advice. Just move on.<br>She's a lost cause.	
+d3bebdf0	\C[1]Keila:\C[0]<br>Sorry for having empathy.	
+37900e11	\C[1]Keila:\C[0]<br>Being like this won't solve anything.	
+688b2bba	\C[1]Keila:\C[0]<br>...Just have fun while you can.<br>Do what makes you happy.	
+d19a1522	\C[1]Zack:\C[0]<br>...Deep.	
+5e4c718c	\C[1]Sophie:\C[0]<br>...I'm \C[3]Sophie\C[0].	
+32876d74	\C[2]Lenny:\C[0]<br>Lenny.	
+2de4f9ae	\C[1]Lenny:\C[0]<br>I'm Lenny.	
+7b16596b	\C[1]Lenny:\C[0]<br>I'm Lenny!<br>Nice to meet you.	
+cbf7ce07	\C[1]Sophie:\C[0]<br>...Nice to meet you.	
+197ea623	Sophie is too depressed to join your team.	
+a6599a54	You get one "fox" as an item.	
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: BUG
+149d9f1b	\C[1]fHs3Uio:\C[0]<br>aaaaaaaa	
+# Event: anabel
+a14dee47	\C[1]???:\C[0]<br>Huehuehuehuehuehue.	
+7d522e11	\C[2]Lenny:\C[0]<br>...What was that all about??	
+788ce51d	\C[1]Lenny:\C[0]<br>I'm sorry but who are you--\^	
+b494b64b	\C[1]Lenny:\C[0]<br>What was that all about??	
+79a2aad8	\C[1]???:\C[0]<br>Now with that out of the way,<br>Do you want to have a meaningful conversation?	
+327aac00	Not really	
+97ba1f71	Let's go	
+5558e7a7	\C[1]???:\C[0]<br>That's what I thought.	
+261a16a3	\C[1]???:\C[0]<br>You know, depression is skyrocketing these<br>days. Theres a lot more depressed people<br>now than years ago.	
+5c203747	\C[1]???:\C[0]<br>I have something in my mind about it.<br>I am probably wrong but, anywaaaaaay.	
+c64aaaa9	\C[1]???:\C[0]<br>There is something my dad used to say a lot.<br>If your mind is occupied with things, there is<br>not time to be depressed.	
+b225b51b	\C[1]???:\C[0]<br>He had his first job at age... 15? maybe even<br>before that. Since then he did never stop.	
+0a20fa3e	\C[1]???:\C[0]<br>He always woke up early and came<br>back home late since he was pretty much a kid.	
+6b7e6266	\C[1]???:\C[0]<br>When I feel down myself, he always says...<br>"What if I get depressed? Guess what?<br>I got no time for it. I have to keep going."	
+4127985c	\C[1]???:\C[0]<br>Then you may ask.<br>"Why the hell are you saying that, \C[3]Anabel\C[0]??"	
+9b8fb5b2	\C[1]Anabel:\C[0]<br>That's my name, by the way.<br>Nice to meet you.	
+7a835806	\C[1]Anabel:\C[0]<br>But anyway, what the frick is my point anyway?<br>Just compare that with our generation.	
+e8062bcf	\C[1]Anabel:\C[0]<br>Most of us finish high school at 17 and go to<br>college to study more. More time thinking about<br>pretty much useless crap most of the time.	
+c2eb6511	\C[1]Anabel:\C[0]<br>We end up worried about things that are<br>actually simple and unworthy of losing our time.	
+76787080	\C[1]Anabel:\C[0]<br>We end up thinking we don't do anything useful<br>because we end up just studying and studying.	
+aa50bd12	\C[1]Anabel:\C[0]<br>Nothing happens. Feijoada. Get it?	
+62d4b5be	\C[1]Anabel:\C[0]<br>Go to someone with depression and ask them what<br>they do everyday. They usually don't do anything.	
+a169672e	\C[1]Anabel:\C[0]<br>But that's the point, they are too depressed to<br>do shit. Can't do shit because depression.<br>Depression because can't do shit.	
+973630ac	\C[1]Anabel:\C[0]<br>It's a downward spiral.	
+2c5fb81d	\C[1]Anabel:\C[0]<br>Depending on the reason of your depression,<br>it only gets worse.	
+085b8030	\C[1]Anabel:\C[0]<br>Also, since we have the money of our probably rich<br>and successful parents, we can't even be homeless.	
+120dc18b	\C[1]Anabel:\C[0]<br>At least homeless people have things to do,<br>like, trying not to starve. I dunno.	
+4026b0f6	\C[1]Anabel:\C[0]<br>What was my point again? Whatever.<br>See? I am talking about crap again,<br>instead of doing something meaningful.	
+4b6f3d8f	\C[1]Anabel:\C[0]<br>Don't worry about it.	
+2f07d97c	\C[1]Anabel:\C[0]<br>Goodbye.	
+f998f411	\C[2]Lenny:\C[0]<br>(I honestly thought she<br>wouldn't stop talking.)	
+91e6796c	\C[1]Anabel:\C[0]<br>What?<br>Something for me?	
+4c49d1b3	You give Anabel the secret brew.	
+26785c74	\C[1]Anabel:\C[0]<br>Okay.	
+bbab1eea	\C[1]Anabel:\C[0]<br>This is epic.	
+889e2aeb	\C[1]Anabel:\C[0]<br>Since Emily trusts you enough, I will too.<br>I need you to deliver this very rare hentai<br>to my \C[3]Rat Nerd\C[0] friend.	
+a1e55681	\C[1]Anabel:\C[0]<br>She told me the library doesnt have good stuff.<br>And I can't visit Nerd City today.<br>Can you do that for me?	
+0495f93b	You got the very rare hentai porn.	
+f0c02b3b	\C[1]Anabel:\C[0]<br>Please do it, \C[3]Demon Warrior\C[0]-kun. Since<br>apparently you can leave the city on \C[3]Wednesdays\C[0].	
+49f017d6	\C[1]Anabel:\C[0]<br>What?<br>Did you deliver the thing to \C[3]Rat Girl\C[0] yet?	
+fcea4d85	\C[1]Anabel:\C[0]<br>Thanks bro.	
+# Event: gatekeeper anchor
+77e2719b	\C[2]Save-chan\C[0]<br>If you enter, Rachel dies.<br>I'm not letting that happen.	
+e44a844c	\C[1]???:\C[0]<br>Welcome to our very criminal hideout.	
+5ea4ef19	\C[1]Matias:\C[0]<br>Oh. Sure.	
+1b32681f	\C[2]Lenny:\C[0]<br>Oh yeah?<br>Tell me more about it.	
+296dc55a	\C[1]Lenny:\C[0]<br>You are pretty straight forward, huh.	
+a9c0ad2f	\C[1]Anitta:\C[0]<br>I like your boldness.	
+7d585a97	\C[1]Criminal:\C[0]<br>That's right! This very powerful girl<br>with this very big sword came in.	
+4ccc229b	\C[1]Criminal:\C[0]<br>She is so strong!!<br>With her power, we will be unbeatable.	
+c55f3582	\C[1]Matias:\C[0]<br>Does she wear armor?	
+a4bbc383	\C[2]Lenny:\C[0]<br>Let me guess.<br>She wears armor.	
+4247c7b0	\C[1]Lenny:\C[0]<br>Does she wear armor?	
+226334fe	\C[1]Criminal:\C[0]<br>Yes, yes, that one.<br>Very shiny!	
+1aa49413	\C[1]Anitta:\C[0]<br>And she has pink fur.	
+b22ff9e2	\C[2]Lenny:\C[0]<br>Let me guess.<br>She has pink fur.	
+7c4acc1f	\C[1]Lenny:\C[0]<br>And she has pink fur.	
+028b95b2	\C[1]Criminal:\C[0]<br>Yes, yes, that one.<br>Very pinky!	
+3a563fc4	\C[1]Zack:\C[0]<br>It's this girl called Rachel?	
+de97861a	\C[2]Lenny:\C[0]<br>Let me guess.<br>Her name is Rachel.	
+ac961abb	\C[1]Lenny:\C[0]<br>Is this girl called Rachel?	
+a09e1d9c	\C[1]Criminal:\C[0]<br>Yes, yes, that one.<br>Very strong!	
+06afd5ef	\C[2]Lenny:\C[0]<br>Wow.	
+f7b58569	\C[1]Lenny:\C[0]<br>Okay then.	
+cd7b45ee	\C[1]Zack:\C[0]<br>Holy shit.<br>She is inside there?	
+faec7f52	\C[1]Yui:\C[0]<br>...So like...<br>...Do you guys want to see her again?	
+6f43a348	\C[1]Ying:\C[0]<br>Isn't she the demon<br>you keep mentioning?	
+d784cfc2	\C[2]Lenny:\C[0]<br>Hey you.<br>I'm joining too.	
+539c07e1	\C[1]Lenny:\C[0]<br>Yeah, so...<br>Can we join too?	
+cbfc06b5	\C[1]Keila:\C[0]<br>What? We are criminals now?<br>Yay???	
+d7b3a317	\C[1]Criminal:\C[0]<br>Wowie. So many new criminals!<br>Feels good, man.	
+306be9aa	\C[1]Criminal:\C[0]<br>Whenever you feel ready, come in.	
+1ed39a5a	\C[1]Criminal:\C[0]<br>Are you ready??	
+60a4f82c	\C[2]Save-chan:\C[0]<br>By the way. Rachel is my friend.<br>Please be nice to her.	
+fcab62f3	\C[1]Criminal:\C[0]<br>Feels bad, man.	
+8b0d846e	\C[1]Criminal:\C[0]<br>I'm glad you are joining us!<br>Later I'm coming inside too.	
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: cryveil
+40838e9b	\C[1]???:\C[0]<br>You are the \C[3]Demon Warrior\C[0], right?<br>Is it true that you can't<br>leave Nerd City in Wednesdays?	
+38329f8a	\C[1]???:\C[0]<br>You see...<br>Apparently we can't in Aquarium City either.	
+# Event: EV062
+# Event: cone
+edddc18c	Seems like this plain ol' traffic<br>cone is blocking your way.	
+8fb7fd1c	And you conveniently feel too lazy to remove it.	

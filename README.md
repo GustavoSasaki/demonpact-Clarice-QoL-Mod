@@ -5,7 +5,7 @@ and streamline the gameplay with several improvements to the user experience,
 without changing the battles, the story or the characters.**
 
 You need your own copy of the game: this repository holds only the mod and
-contains no game files.
+contains no game files, apart from the game's text inside `Languages/`.
 
 - [Features](#features)
 - [Install](#install)
@@ -137,6 +137,8 @@ go build -o demonpact-mod-windows.exe .
 | `main.go` | Starts the installer |
 | `installer/` | The installer, which puts those scripts into `Game.rgss3a`, and its tests |
 | `tests/` | Ruby tests for the mod |
+| `Languages/` | One folder per language, for translating the game |
+| `tools/lang/` | Writes the language files from your unpacked game |
 | `tools/unpack.py` | Unpacks your copy of the game |
 
 
@@ -150,3 +152,9 @@ DEMONPACT_GAME="$PWD/game" ./test.sh
 
 If you have already installed the mod, unpack `Game.rgss3a.before-mod` instead.
 The `game` folder is ignored by git. Never commit it.
+
+After a game or mod update, this adds the new texts and keeps the translations:
+
+```sh
+ruby tools/lang/extract.rb game/Data game/Scripts Languages
+```

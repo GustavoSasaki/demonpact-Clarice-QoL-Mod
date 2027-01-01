@@ -1,0 +1,105 @@
+# Event: EV001
+# Event: Bob
+f746fdae	\C[1]Bob:\C[0]<br>Yoo mai frien. Bob like yoo!!	
+2dc29d4d	Later	
+5b56ae16	Let's chat	
+5a420402	\C[1]Bob:\C[0]<br>Yuo really talk mee? Reeeallee??	
+01d9e349	\C[1]Bob:\C[0]<br>Me hav nothin' to talkabout and ya know dat.	
+28d889e0	\C[1]Bob:\C[0]<br>NOOoo	
+# Event: Phill
+2d1bcdb8	\C[1]Phillip:\C[0]<br>WHY ARE WE STILL HERE.<br>END MY SUFFERING.	
+2edd64d4	\C[2]Lenny:\C[0]<br>Be careful with what you wish for.	
+5e60aee5	\C[1]Lenny:\C[0]<br>Why are you so hurt?	
+3bbfb659	\C[1]Phillip:\C[0]<br>WAY PAST HURT.<br>ONLY DESPAIR.	
+8af3463c	\C[1]Lenny:\C[0]<br>(Maybe I should talk in his language.)	
+e5fd040e	\C[1]Lenny:\C[0]<br>WHY SO MUCH DESPAIR.	
+eebf9447	\C[1]Phillip:\C[0]<br>DECADES AGO. LOST FAMILY.<br>LOST FRIENDS. LOST MONEY.	
+ca2b0d0d	\C[1]Lenny:\C[0]<br>WHAT ELSE.	
+11aa4e41	\C[1]Phillip:\C[0]<br>DRUGS. ALCOHOL. WHORES. NEED MORE AND MORE.<br>NOTHING WORKS ANYMORE. DESPAIR COMES.	
+9124baa8	\C[1]Lenny:\C[0]<br>THAT SUCKS.	
+b68acf63	\C[1]Phillip:\C[0]<br>SUCKS INDEED.<br>NOTHING LEFT.<br>END ME.	
+ad0ed5c6	Befriend him	
+b4d9c2aa	End him	
+eee635a3	\C[1]Lenny:\C[0]<br>GET MORE FRIENDS AND FAMILY AGAIN.<br>END DESPAIR INSTEAD.	
+ade08286	\C[1]Phillip:\C[0]<br>...	
+7694f9a0	\C[1]Lenny:\C[0]<br>NO MORE DRUGS, ALCOHOL OR BITCHES.	
+860d1409	Phillip stops for a while.	
+bb8d9387	\C[1]Phillip:\C[0]<br>You don't get it, Lenny.	
+0c0e48e6	\C[1]Lenny:\C[0]<br>You are still alive.<br>You just have to try again!	
+2ff488b0	\C[1]Phillip:\C[0]<br>It's too late for me, Lenny.<br>I see nothing but the void.<br>I can't be fixed.	
+e5651f02	\C[1]Lenny:\C[0]<br>...	
+6a76ca47	\C[1]Lenny:\C[0]<br>HOW TO END YOU.	
+c1bd163b	\C[1]Phillip:\C[0]<br>REALLY POWERFUL ATTACK.	
+19742e1c	\C[1]Phillip:\C[0]<br>ERASE ME.<br>UNTIL NOTHING LEFT.	
+59bcf9e7	\C[1]Lenny:\C[0]<br>...I will remember that.	
+360c844e	\C[1]Phillip:\C[0]<br>...<br>Thank you, Lenny.	
+4ed491f8	Phillip's defenses decreased to zero.	
+c1391eef	Phillip learned "Remedy" and "Pill shower".	
+# Event: EV004
+# Event: EV005
+d4717c3a	Several robot parts are littered over the desk.<br>You wonder how the pieces fit together, but it's<br>way too complex for you.	
+# Event: EV006
+# Event: EV007
+1e4b210c	"How the Universe Works"	
+# Event: EV008
+7677389e	"Complex Mathematics and Robotics"	
+# Event: EV009
+# Event: EV010
+# Event: EV011
+a531e500	"Neurodegenerative Illnesses and Possible Cures"	
+# Event: EV012
+# Event: EV013
+c4d726e5	"Living Alone 101"	
+# Event: EV014
+# Event: Beatrice
+9a889570	\C[1]Beatrice:\C[0]<br>Adventure, huh.<br>Just like in the RPG's.	
+05ea2f32	\C[1]Beatrice:\C[0]<br>So. Tell me about Ying's interest in<br>"The Misadventures of my Butthole".	
+52e89e16	\C[2]Lenny:\C[0]<br>Pfffft.<br>Get outta here with that shit.	
+3989a7c0	\C[1]Lenny:\C[0]<br>No way.	
+0e7a9678	\C[1]Beatrice:\C[0]<br>Heh.	
+6ce4ad11	\C[1]Beatrice:\C[0]<br>You know.<br>If it wasn't for art, I would be dead by now.	
+9e9d31d7	\C[1]Beatrice:\C[0]<br>I get no satisfaction working from 9 to 5.<br>Because... anyone can do that.	
+01c3ee3f	\C[1]Beatrice:\C[0]<br>Literally. Just get your degree and find a job.<br>You will know the formulas and how to do everything.	
+8e6b3f69	\C[1]Beatrice:\C[0]<br>That's so boring.	
+ba269e98	\C[1]Beatrice:\C[0]<br>But in art, there is no formula.<br>There is no ceiling.<br>You will die while still learning.	
+c84a0a53	\C[1]Beatrice:\C[0]<br>And it is not something anyone can do.<br>Only masochistic fucks like me.	
+c852500f	\C[2]Lenny:\C[0]<br>(What was that all about.)	
+e2eee087	\C[1]Lenny:\C[0]<br>(What was that all about.)	
+a9719a82	Beatrice learned "Study" and gained 30MP <br>permanently.	
+6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
+c33eb2b5	\C[1]Beatrice:\C[0]<br>Do you really care about me?	
+bd7f56b5	\C[2]Lenny:\C[0]<br>The hell is that supposed to mean.	
+d726df9a	\C[1]Lenny:\C[0]<br>Why this, all of a sudden?	
+52df4bfb	\C[1]Beatrice:\C[0]<br>You don't have to talk with me if you don't want to.<br>I get it. Demons. Let's defeat them.	
+f02c6840	\C[1]Beatrice:\C[0]<br>No need for small talk.<br>I just want to get this over with.	
+33ff49a4	\C[1]Beatrice:\C[0]<br>I just want to go back to my home.<br>I have things to do after this.	
+82dd4e0f	\C[1]Beatrice:\C[0]<br>I need my dark, claustrophobic, smelly space back.	
+5d163561	\C[1]Beatrice:\C[0]<br>I don't want to talk with anybody.<br>I don't want to see anybody.	
+358a5b32	\C[1]Beatrice:\C[0]<br>I'm scared. I hate this.	
+6c2a7bbf	\C[1]Beatrice:\C[0]<br>I...	
+3abeb0be	Look elsewhere	
+c85832ad	Comfort her	
+dde79799	Lenny can't look at her.	
+573f17eb	\C[1]Beatrice:\C[0]<br>I know we can do it.<br>But...	
+4e5f9e1b	\C[1]Beatrice:\C[0]<br>At least \V[13] people I know died today,<br>and I...	
+9533d5b2	\C[1]Beatrice:\C[0]<br>I think I am going to snap.	
+8491f80c	\C[1]Beatrice:\C[0]<br>Any time now.	
+4f44a8a5	\C[2]Lenny:\C[0]<br>Look, Beatrice, I...	
+770b3f4c	\C[1]Beatrice:\C[0]<br>Stop with that bullshit.	
+fb4fe0db	\C[2]Lenny:\C[0]<br>What.	
+762cb356	\C[1]Beatrice:\C[0]<br>Your eyes. I know you are one of them.	
+1ddd4ed3	\C[2]Lenny:\C[0]<br>No. You don't understand.	
+06166e52	\C[1]Beatrice:\C[0]<br>What kind of sick, twisted,<br>perverse plan do you have?	
+53ed49bc	\C[2]Lenny:\C[0]<br>None.	
+c6258edd	\C[1]Beatrice:\C[0]<br>Who is that little chick that appears sometimes?<br>What are you doing to her?	
+3c7e6672	\C[2]Lenny:\C[0]<br>Grrrrr...	
+4a34ff0f	\C[1]Beatrice:\C[0]<br>Leave me alone.	
+d88e2a53	Beatrice learned "Infuriate".	
+22c25bff	\C[1]Lenny:\C[0]<br>Look, Beatrice, I...	
+f1477413	\C[1]Beatrice:\C[0]<br>Lenny.<br>Promise me.	
+14a6631d	\C[1]Beatrice:\C[0]<br>During one of these fights... If I die.<br>Leave me and keep fighting, okay?	
+1f4f8ccb	\C[1]Lenny:\C[0]<br>I could never...	
+044c3237	\C[1]Beatrice:\C[0]<br>You will. And it will be okay.<br>Okay?	
+88d726fb	Beatrice learned "DEPRESSO EXPRESSO".	
+9581d07d	how	
+fda078b0	\C[1]Beatrice:\C[0]<br>You will. And it will be okay.	

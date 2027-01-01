@@ -1,0 +1,118 @@
+# Event: EV001
+# Event: EV002
+# Event: Joe
+ae190055	\C[1]Joe:\C[0]<br>This place is really big, isn't it?	
+66622e0b	\C[1]Joe:\C[0]<br>But not as big as HOW IMPORTANT I AM!!	
+a1c5be39	\C[1]Lenny:\C[0]<br>(...Get outta here.)	
+# Event: Ying
+6aedc8fa	\C[1]Ying:\C[0]<br>Hey, big brother!<br>Having a good time?	
+2dc29d4d	Later	
+5b56ae16	Let's chat	
+2182f774	\C[1]Ying:\C[0]<br>There is something I really wanted to ask you,<br>dear big brother.	
+2d570f1d	\C[1]Ying:\C[0]<br>Why are you still using my clothes?	
+7a276d51	\C[2]Lenny:\C[0]<br>More defense.	
+c9b34092	\C[1]Lenny:\C[0]<br>More defense.	
+16ee8c25	\C[1]Ying:\C[0]<br>Oh, really?	
+ae6d9dfb	\C[2]Lenny:\C[0]<br>Also distracting skills,<br>which are pretty good.	
+283a4aba	\C[1]Lenny:\C[0]<br>Also distracting skills,<br>which are pretty good.	
+fd39271e	\C[1]Ying:\C[0]<br>Oh, don't you tell me.<br>Any more excuses?	
+ed3a0e65	\C[2]Lenny:\C[0]<br>...Okay, you got me.	
+80bcfd3f	\C[1]Lenny:\C[0]<br>...Okay, you got me.	
+914fc295	\C[1]Ying:\C[0]<br>Just be honest.	
+1d926306	It looks cute	
+cb8af9ae	It's legit strong	
+bd017cff	I want to understand you	
+57dffad5	\C[1]Ying:\C[0]<br>I know, right?<br>women clothes just... Look better.	
+d3d11704	\C[1]Ying:\C[0]<br>Wow. Sure. I mean, in comparison, yeah.<br>It must be very worth it to gain ONE defense point.	
+7d7c8a5b	\C[1]Ying:\C[0]<br>...	
+0dc10e44	\C[1]Ying:\C[0]<br>Thank you, big brother.	
+f83fd6cd	\C[1]Ying:\C[0]<br>...You depraved bitch.	
+f224b3aa	\C[2]Lenny:\C[0]<br>Yeah, yeah, sure.	
+5424759d	\C[2]Lenny:\C[0]<br>But anyway...	
+55047d06	Cheer him up	
+f57d82d0	Pressure him	
+9434c52d	Ask why he crossdress	
+3d8e7aa4	\C[1]Lenny:\C[0]<br>Okay, geez... Anyway.	
+7c3e9ba0	\C[1]Ying:\C[0]<br>We came to Winner City so easily.<br>Isn't is weird?	
+b7adb9bb	\C[1]Ying:\C[0]<br>I thought the cops, demons, bounty hunters and<br>everything else would try to get us.	
+86d19eba	\C[1]Ying:\C[0]<br>But they weren't even there.	
+75889d0e	\C[1]Ying:\C[0]<br>...Something feels off.	
+f59fd9d5	\C[1]Ying:\C[0]<br>...But whatever it takes to do what is right.<br>We can do it. Count on me, big brother.	
+18a64672	Ying learns "Healing words" and "Happy vibes".	
+c23c50ac	\C[1]Ying:\C[0]<br>...Also, there is something I want to tell you.	
+27b160bb	\C[1]Ying:\C[0]<br>...I don't know if we will really<br>make it alive in the end, so...	
+2b66e038	Let him	
+aa2b1d04	Don't let him	
+903edb1a	\C[1]Ying:\C[0]<br>...Thank you for letting me be who I am.	
+671697a4	\C[1]Ying:\C[0]<br>Sometimes rude motherfuckers try to<br>get under my fur, but then I remember<br>that nice people like you exist.	
+288f9056	\C[1]Ying:\C[0]<br>All I ever wanted was to just<br>be treated like anyone else.<br>And you did that.	
+a4722e07	\C[2]Lenny:\C[0]<br>Dear brother.<br>I get you.	
+3a82d4a2	\C[1]Lenny:\C[0]<br>Don't worry about it, Ying.<br>I got you, dear brother.	
+cf190bd5	\C[1]Ying:\C[0]<br>...Thank you.	
+8693fd8e	Ying's HP increased by 20 permanently.<br>Ying's defenses increased by 3 permanently.	
+8769c221	\C[1]Ying:\C[0]<br>...I know.<br>Don't waste your time, big brother.	
+6cb91d5c	\C[1]Ying:\C[0]<br>We will get out of this.	
+5d402957	\C[1]Ying:\C[0]<br>First of all. Rude.	
+10f6633e	\C[1]Ying:\C[0]<br>...But yes, I know.<br>Don't waste your time, big brother.	
+625bbc16	Ying learned "JUDGEMENT" and "GOD'S WRATH".	
+642ab42f	\C[1]Ying:\C[0]<br>I don't think we have much time for that,<br>big brother.	
+887679a2	\C[1]Ying:\C[0]<br>...But.	
+ec7fe158	\C[1]Ying:\C[0]<br>...You know.	
+700f7be2	\C[1]Ying:\C[0]<br>I am in a weird place in my life right now.	
+53377371	\C[1]Ying:\C[0]<br>Not because I'm confused, <br>but because most people are just... ignorant.	
+ea7fcacf	\C[1]Ying:\C[0]<br>You know, I believe that in the future,<br>this gender and preference crap will vanish.	
+eb5bb979	\C[1]Ying:\C[0]<br>Then labels will die.	
+080328c1	\C[1]Ying:\C[0]<br>And everyone will just dress up in<br>whatever way they like, and have<br>relationships with whoever they want.	
+74cd511f	\C[1]Ying:\C[0]<br>Too bad I had to exist in an old and<br>archaic society. Man, it really sucks.	
+aea0c337	\C[1]Ying:\C[0]<br>It makes me look like a weirdo, and I hate it.<br>I wish it didn't have to be this way.	
+7108d6ff	Ying learned "Infuriate".	
+0eb4d8e6	\C[1]Ying:\C[0]<br>Then why don't YOU tell ME.	
+35a2ed87	Ying points at your own clothes.	
+9353de21	\C[2]Lenny:\C[0]<br>Ying, I--	
+e5b6e71c	\C[1]Lenny:\C[0]<br>Ying, I--	
+f9297357	\C[1]Ying:\C[0]<br>That was a rhetorical question.<br>Stupid ass.	
+3e3b4196	\C[1]Ying:\C[0]<br>Big brother. I already told you.<br>Why won't you fucking listen?	
+ce799a8e	\C[1]Ying:\C[0]<br>No, I'm not trans.	
+8fe8cecf	\C[1]Ying:\C[0]<br>I am a boy and I like being a boy.	
+ce6e015d	\C[1]Ying:\C[0]<br>It's not my fault if everyone is<br>misjudging me at first sight.	
+a94a3e28	\C[1]Ying:\C[0]<br>Nobody ever asked me SHIT.	
+fbbfef3a	\C[1]Ying:\C[0]<br>Don't get me wrong, I get it.<br>Long hair, cutsy dress, soft voice.<br>The full package.	
+6e6f3958	\C[1]Ying:\C[0]<br>But like.<br>As my brother, you should have known at this point.<br>Just stop.	
+9f9f3428	Ying learned "MAD SPREAD".	
+4968036d	\C[1]Ying:\C[0]<br>...Anyway, uuuhm. 	
+db9f664c	\C[1]Ying:\C[0]<br>I hope we don't die to whatever plan demons have.<br>That would be bad, right?	
+96aed9ac	\C[1]Ying:\C[0]<br>So count on me.	
+# Event: Matias
+36989b16	\C[1]Matias:\C[0]<br>These guys aren't as dumb as I thought.<br>Still pretty dumb, don't get me wrong.	
+901c4393	\C[1]Matias:\C[0]<br>So...	
+83757994	\C[1]Matias:\C[0]<br>You really picked every book<br>we need in that librarby, huh?	
+5656fc01	\C[1]Matias:\C[0]<br>Did you read them yet?	
+9c728873	\C[2]Lenny:\C[0]<br>A little bit.	
+f3a10c76	\C[2]Lenny:\C[0]<br>I still didn't get "book 2" yet.	
+5cfe8389	\C[1]Matias:\C[0]<br>There is no need to read that<br>piece of garbage anyway. Trust me.	
+82169fd2	\C[1]Lenny:\C[0]<br>Not much.	
+f0ab2753	\C[1]Lenny:\C[0]<br>Not much.<br>But hey, I didn't get "book 2", yet.	
+d17a7711	\C[1]Matias:\C[0]<br>Hmmnmnm...<br>Let me give them a quick look.	
+c71adc7f	Skip books 1,3 and 4?<br>Useful if you've already read them.	
+f22e0cbd	No	
+4daa7349	Yes	
+ff0eebe3	\C[1]Matias:\C[0]<br>Okay, let's read "book 1"...	
+85ceb883	\C[1]Matias:\C[0]<br>Okay, let's read "book 3"...	
+08a63a8f	\C[1]Matias:\C[0]<br>That's right.<br>Forget about "book 2".	
+37ee6493	\C[1]Matias:\C[0]<br>Okay, let's read "book 4"...	
+c639b450	Lenny and Matias give a quick look<br>on books 1, 3 and 4.	
+f5747738	That's right, forget about book 2.	
+40ecc73e	\C[1]Matias:\C[0]<br>Anyway...	
+a5546302	\C[1]Matias:\C[0]<br>So... Not what I would call useful, huh.<br>These books were written by this old man<br>that died a couple decades ago, I think.	
+ed553409	\C[1]Matias:\C[0]<br>It's surprising how dead people with outdated<br>ideas get so much credit to this day.	
+dd19e305	\C[1]Matias:\C[0]<br>Just because he wrote a book with some new things<br>at the time doesn't mean he is important now.	
+dc3d3da6	\C[1]Matias:\C[0]<br>You DON'T need a book with a thousand pages to<br>understand anything. A couple sentences can do it.	
+340622ae	Matias got 20 HP permanently.	
+adb75122	\C[2]Lenny:\C[0]<br>(This bird is smart.<br>But holy shit he doesn't get the most<br>simple, easy, and braindead things.)	
+c7763aa0	\C[1]Lenny:\C[0]<br>(Didn't he get it?<br>This old man is clearly<br>the owner of this mansion.)	
+84d4dac1	\C[1]Matias:\C[0]<br>Oh. You didn't pick the books 1 to 4 yet.<br>But it's not like it would change anything.	
+34fc32bf	\C[1]Matias:\C[0]<br>Those books are written by this old man<br>that died a couple decades ago.<br>Doesn't matter.	
+cbe82d01	Matias will always cast "Study"<br>at the start of every battle now.	
+# Event: plant
+87ce21e3	You feel like you already saw this same plant<br>a thousand times at this point.	
+# Event: plant

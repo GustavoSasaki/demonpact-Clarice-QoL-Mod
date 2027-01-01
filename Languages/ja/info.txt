@@ -1,0 +1,3 @@
+# name: shown in the menu. font: leave empty to use the game font.
+name	日本語
+font	

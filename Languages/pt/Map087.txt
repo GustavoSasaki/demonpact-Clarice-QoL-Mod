@@ -1,0 +1,186 @@
+# Event: go backkk
+# Event: go backkk
+# Event: go backkk
+# Event: cor
+# Event: EV005
+# Event: penguingirl
+f41b4620	\C[1]???:\C[0]<br>Yo. You name is... Lenny if I recall correctly.	
+02955050	\C[1]Ingrid:\C[0]<br>You see...	
+193a2207	\C[1]Ingrid:\C[0]<br>Your bounty increased even more.<br>To the point that whoever kills you...	
+ff9f6e57	\C[1]Ingrid:\C[0]<br>Instantly gets a place in Winner City.	
+fb421078	\C[1]Ingrid:\C[0]<br>So yeah.	
+7d600814	\C[1]Ingrid:\C[0]<br>Let's go.	
+c1c2b4d0	\C[1]Ingrid:\C[0]<br>I hope you understand.	
+f80d31f9	\C[1]Ingrid:\C[0]<br>I'm sorry.	
+# Event: EV007
+d34e948f	The small robot stares at you.	
+3dd7ac61	\C[27]Your current cheating code count is \V[14].	
+62ce8672	\C[27]Some codes don't make the game easier.	
+939e1c33	\C[27]Some of them are just for fun, or to make<br>everything harder or just different.	
+d0337349	\C[27]But even then.	
+e837868b	\C[27]You are wracked with a perverted sentimentality.	
+04978850	\C[27]You cheated not only the game, but yourself.	
+a6a82800	\C[27]You didn't grow.	
+73e52478	\C[27]You didn't improve.	
+fce5e880	\C[27]You took a shortcut and gained nothing.	
+a94d398e	\C[27]You experienced a hollow victory.	
+31d5a9bf	\C[27]Nothing was risked and nothing was gained.	
+8d5ce8c7	\C[27]This kind of code is okay.	
+b0f23913	\C[27]Don't forget that.	
+b0c7be7e	\C[27]It's sad that you don't know the difference.	
+# Event: cor
+# Event: EV009
+# Event: PSG
+# Event: PSG
+# Event: cor
+# Event: cor
+# Event: EV014
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: cor
+# Event: Save Chan
+# Event: penguingirl
+b5b708d0	\C[1]Ingrid:\C[0]<br>Yo. Your name is... Lenny, if I recall correctly.	
+# Event: penguingirl
+# Event: penguingirl
+# Event: penguingirl
+# Event: cor
+# Event: cor
+# Event: cor
+# Event: terry
+c90e0e8d	\C[1]Terry:\C[0]<br>You.	
+f2612745	\C[1]???:\C[0]<br>You.	
+27e14d5d	\C[1]Terry:\C[0]<br>Do you know where my sister is?	
+3c5a5320	\C[2]Lenny:\C[0]<br>Well fuck.	
+055bbe9e	\C[1]Lenny:\C[0]<br>Well, shit.	
+06e1f5d8	\C[1]???:\C[0]<br>Do you know where my sister is?	
+9b35f9cf	\C[2]Lenny:\C[0]<br>What sister.	
+69621437	\C[1]Lenny:\C[0]<br>What sister.	
+c87b5871	\C[1]Terry:\C[0]<br>That's right, motherfucker.	
+071c6755	\C[1]???:\C[0]<br>That's right, motherfucker.	
+# Event: kanna
+4b3be4fb	\C[1]???:\C[0]<br>So... I've finally found you.	
+4df75397	\C[2]Lenny:\C[0]<br>Here we go again.	
+217cef51	\C[1]Lenny:\C[0]<br>What a pleasant surprise.	
+a3984395	\C[1]Lenny:\C[0]<br>Who are you.	
+80488386	\C[1]Kanna:\C[0]<br>I came to take my sweet revenge!!	
+44f6d9d3	\C[1]Kanna:\C[0]<br>...Also because the reward is crazy.	
+1a06200c	\C[1]Kanna:\C[0]<br>I am \C[3]Kanna\C[0].<br>Your worst nightmare!	
+26f37fce	\C[1]Kanna:\C[0]<br>Prepare yourself!!	
+# Event: kanna ded
+# Event: encounter kanna
+# Event: encounter kanna
+# Event: encounter kanna
+# Event: encounter kanna
+# Event: cor
+# Event: cor
+# Event: cor
+# Event: cor
+# Event: cor
+# Event: cor
+# Event: EV038
+c0fbdd84	\C[2]Lenny:\C[0]<br>A desert again.	
+65f3b6e8	\C[1]Lenny:\C[0]<br>A desert again.	
+c3a6f60d	\C[1]Zack:\C[0]<br>...Did we legit walk<br>around the world already?	
+be29b38d	\C[1]Suzan:\C[0]<br>There is nothing more<br>disappointing than this.	
+4a1d334d	\C[1]Yui:\C[0]<br>I mean, what did you expect?<br>A corrupted land filled with bones<br>and blood, filth and death?	
+8916a119	\C[1]Sophie:\C[0]<br>Yes!	
+7d629d20	\C[1]Anitta:\C[0]<br>Yes!!	
+2baf8c32	\C[1]Phillip:\C[0]<br>YES!!!	
+c166e797	\C[1]Beatrice:\C[0]<br>Why are you wondering about the<br>fucking environment?	
+99a04d60	\C[1]Beatrice:\C[0]<br>We have a world to save!!	
+24be1d41	\C[1]Matias:\C[0]<br>Let's finish this.	
+# Event: cor
+# Event: cor
+# Event: PSG
+bbae4c13	\C[2]???:\C[0]<br>So you are finally here, \C[3]Demon Warrior\C[0].	
+507fa743	\C[2]???:\C[0]<br>Very fitting name, for someone that<br>sold his soul.	
+a3f10eb6	\C[2]???:\C[0]<br>But aside from that,<br>there is not much.	
+fd80e5ee	\C[2]???:\C[0]<br>Not a very fitting name<br>for someone normal like you.	
+aad209e0	\C[2]???:\C[0]<br>Just a random guy,<br>nothing special.	
+8c33d5d4	\C[2]???:\C[0]<br>You shouldn't be here.	
+c3107956	\C[2]Lenny:\C[0]<br>...But I chose to.	
+6cac428d	\C[1]Lenny:\C[0]<br>...But I have to.	
+# Event: terry
+# Event: terry
+# Event: terry
+# Event: terry
+# Event: ASCEND
+aa6af405	\C[27]Oh yeah.<br>Heres a little thingy to mess you up<br>and make you question what the fuck<br>this game even is anymore.	
+1dee97c0	hello save chan	
+0e361822	\C[2]Load-chan:\C[0]<br>...What.	
+1fbabef1	i got something for you	
+4c5ac14d	we have to battle but<br>dont worry i wont hurt u	
+2ce98271	\C[2]Load-chan:\C[0]<br>Yeah, sure.	
+6fa4d90e	Have at you.	
+36e1dc62	\C[2]Load-chan:\C[0]<br>Was that...Doug?	
+efe365a1	\C[2]Load-chan:\C[0]<br>...I don't know why,<br>but I've completely forgot about him.	
+96f2252c	\C[2]Load-chan:\C[0]<br>But why?	
+c06ca241	\C[2]Load-chan:\C[0]<br>Do you think we can just...<br>Disappear like that?<br>And be completely forgotten?	
+fb7a0127	\C[2]Load-chan:\C[0]<br>That's terrible.	
+b2d5af83	There is something written on this piece of paper.<br>It's written \C[3]"douGGG"\C[0]. Whatever that means.	
+# Event: PSG
+# Event: Abby
+0bad15a5	\C[1]Abby:\C[0]<br>i cant believe you STILL cant lock down here	
+00370d10	\C[1]???:\C[0]<br>down here, 4head	
+d3ce57a6	\C[1]Abby:\C[0]<br>do u rly think you can get away from me<br>DO U???	
+17209619	\C[1]Zack:\C[0]<br>Yes.	
+81412e94	\C[1]Leorio:\C[0]<br>Of course.	
+8b469e65	\C[1]Beatrice:\C[0]<br>I mean...	
+4fe96d18	\C[1]Beatrice:\C[0]<br>Yes.	
+a8e41a11	\C[1]Abby:\C[0]<br>FEEL MAI WRATH BICHEEEEEEE	
+bcaa1bfd	\C[1]Zack:\C[0]<br>What's this eerie, edgy,<br>tiny little creature?	
+370c65d5	\C[1]???:\C[0]<br>so ure the \C[3]demon soyboy\C[0] huh	
+96ed3774	\C[1]Zack:\C[0]<br>It's talking about me, right?<br>It's talking about ME, RIGHT!?	
+1acb447c	\C[1]Zack:\C[0]<br>Wait! Does that mean I'm a soy boy!?<br>NoOOoOooOoOo!!	
+6ed478d3	\C[1]???:\C[0]<br>ofc not<br>get fucked doomer garbage<br>im talking about the sissyboy over there	
+79527694	\C[1]Ying:\C[0]<br>Who.	
+a1836583	\C[1]???:\C[0]<br>the crossdressing one	
+04b4b754	\C[1]Ying:\C[0]<br>MOTHERFUCKER WHO.	
+c18f0f26	\C[1]???:\C[0]<br>shut up jesus christ mama mia	
+75b53286	\C[2]Lenny:\C[0]<br>We are leaving.	
+e2d3bd01	\C[1]???:\C[0]<br>i wouldnt leave so easily<br>theres a big bounty on your head	
+4299e915	\C[1]???:\C[0]<br>...very big, in fact<br>and im a bounty hunter	
+e28bf1bf	\C[2]Lenny:\C[0]<br>And you are after it.	
+88faf9ef	\C[1]Lenny:\C[0]<br>Do you want anything?<br>If you don't, we are leaving.	
+4d2ea886	\C[1]???:\C[0]<br>str8 to the point huh<br>theres a decend bounty on your head	
+b5065f98	\C[1]???:\C[0]<br>...and im a bounty hunter	
+655853db	\C[1]Lenny:\C[0]<br>Are you after it?	
+a68c0924	\C[2]Lenny:\C[0]<br>What do you want.	
+387e0fe5	\C[1]???:\C[0]<br>str8 to the point huh<br>theres a mediocre bounty on your head	
+57c30f2b	\C[1]???:\C[0]<br>and im a bounty hunter	
+6904e133	\C[2]Lenny:\C[0]<br>So?	
+caf6c8f5	\C[1]Lenny:\C[0]<br>Do you want anything?	
+fa1fb1a7	\C[1]???:\C[0]<br>you know<br>theres a bounty on your head<br>tho it is just pennies basically	
+4345f05e	\C[1]???:\C[0]<br>and im a bounty hunter, so	
+22f98f1d	\C[1]Lenny:\C[0]<br>...and?	
+7fd678c9	\C[1]Beatrice:\C[0]<br>...Are we fighting, then?	
+37a52d25	\C[1]Abby:\C[0]<br>im \C[3]abby\C[0] btw<br>the killing specialist<br>dont u forget it	
+bdcb0dd5	\C[1]Abby:\C[0]<br>thats how it is on this bitch of a world	
+# Event: PSG
+# Event: sign
+011d25d1	What the fuck are you doing here, bro.<br>Do a favor to yourself and \C[3]GO BACK\C[0].	
+# Event: sign
+b775285a	WELCOME TO HELL.	
+# Event: EV052
+# Event: EV053
+df400880	dead>4	
+168784f0	Sim	
+91414be8	Não	
+86067b3b	julia	
+bc262660	spiked bat	
+9c9dcbab	save chan	
+39ed5f3f	nell	
+# Event: EV054
+# Event: paper
+b97dd4b9	There is something written on this piece of paper.<br>It's written \C[3]"credit"\C[0]. Whatever that means.	
+# Event: EV056
+ff05992f	There is something written on this piece of paper.<br>It's written \C[3]"Alexie"\C[0]. Whatever that means.	
+# Event: Abby
+9015f738	\C[1]Abby:\C[0]<br>im abby<br>the killing specialist<br>i wanna join you in your quest	
+5cd688e0	\C[1]Abby:\C[0]<br>so thats how it is on this bitch of a world huh	
+fbeb886b	\C[1]Abby:\C[0]<br>i want the reward for your hed so<br>you know<br>im gonna kill you now	
+abf26ee5	\C[1]Abby:\C[0]<br>what a shaem	
+# Event: Abby

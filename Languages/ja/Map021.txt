@@ -1,0 +1,105 @@
+# Event: maso
+# Event: maso
+# Event: maso
+# Event: maso
+# Event: EV005
+# Event: suzan
+7ec1bcd2	\C[1]Suzan:\C[0]<br>What's up? I am \C[3]Suzan\C[0], the leader<br>of the hedgehogs.	
+0a2e5f99	\C[2]Lenny:\C[0]<br>Zack. Don't.	
+f879b261	\C[1]Lenny:\C[0]<br>Zack. Don't.	
+b6acff7c	\C[1]Zack:\C[0]<br>...I didn't even think about it.<br>Honest.	
+70fb242f	\C[1]Suzan:\C[0]<br>I heard you came all the way from<br>Nerd City. Is that true?	
+bb060568	\C[1]Suzan:\C[0]<br>Then you must be pretty good at fights.<br>Right?<br>I have a minigame for you.	
+10ab0b4a	\C[1]Suzan:\C[0]<br>I will call my slaves to fight you,<br>but you have to hit them with the right<br>element or else they won't take damage.	
+a39b339c	\C[1]Bite:\C[0]<br>Classic.	
+bf7e51ae	\C[1]Suzan:\C[0]<br>Glad to see you too.	
+6d79190d	\C[1]Robin:\C[0]<br>You didn't change a bit.	
+6f878860	\C[1]Robin:\C[0]<br>You even wear the same clothes.<br>Come on, aren't you like 40 years old?	
+2b9619a2	\C[1]Suzan:\C[0]<br>What if we change the target?<br>Let's beat up the green bird to death.	
+3c554c50	\C[1]Robin:\C[0]<br>Also, how will you pay for the job?<br>You are broke.	
+dac96b33	\C[1]Suzan:\C[0]<br>Can someone break this bird's beak?<br>So annoying.	
+6cbfecea	\C[1]Suzan:\C[0]<br>Anyway...	
+8b605358	\C[1]Suzan:\C[0]<br>Do you think you have what it takes<br>to destroy my children's asses?	
+97ba1f71	Let's go	
+effd1816	Maybe not	
+f8625ca8	\C[1]Suzan:\C[0]<br>GUYS!! IN POSITION!!	
+1a117599	\C[1]Masochists:\C[0]<br>YES MOM!!	
+3ffe858b	\C[1]Suzan:\C[0]<br>Meh, I'm not done yet.<br>Let's go to the next one.	
+0a6070dc	\C[1]Suzan:\C[0]<br>Okay, you are pretty good.<br>I'm impressed.	
+18c15e8b	\C[1]Zack:\C[0]<br>I know, right?<br>Now can you please be my girlfrie--	
+5956d6bd	\C[1]Suzan:\C[0]<br>Your mom? You silly, I'm already<br>your mom. Want some milk?	
+cfabefc4	\C[1]Zack:\C[0]<br>...	
+70b5fb24	\C[1]Suzan:\C[0]<br>I got you, didn't I?<br>No, I won't be your girlfriend.	
+56448207	\C[1]Suzan:\C[0]<br>I already have all these masochists<br>to take care of and have fun with.	
+0434c521	\C[1]Suzan:\C[0]<br>That's it, then. I am kinda happy with<br>the help you gave me. Don't you want<br>anything so we are even?	
+5a7c1910	\C[1]Beatrice:\C[0]<br>(Can she do anything about the demons?)	
+6065f4df	\C[2]Lenny:\C[0]<br>(Probably not.)	
+2f727b1f	\C[1]Beatrice:\C[0]<br>(Then why did we came here?<br>Do you like beating people up for fun?)	
+107164b6	\C[2]Lenny:\C[0]<br>(Good question.)	
+defc1af1	\C[1]Lenny:\C[0]<br>(Well, to be honest...)	
+4a21aa19	\C[1]Lenny:\C[0]<br>(NO.)	
+4b964263	\C[1]Zack:\C[0]<br>(I do.)	
+faa6c8a9	\C[1]Bite:\C[0]<br>(I DO.)	
+f1678ea7	Choose wisely.<br>What exactly do you want?	
+ce561b46	Suzan joined your team.	
+761e3ce0	Money	
+6a4b2ea4	Power	
+b4915e0a	Happiness	
+5e263ef6	You	
+16134d2f	\C[1]Suzan:\C[0]<br>Of course it's money.<br>It just had to be, huh.	
+a7eb1d91	\C[1]Suzan:\C[0]<br>But I'm broke and I'm not sorry.<br>Ask for \C[3]something else\C[0].	
+13cda795	\C[1]Suzan:\C[0]<br>So you like hitting really hard, eh?<br>Me too <3.	
+94c4a992	\C[1]Suzan:\C[0]<br>But I don't think that's<br>what you \C[3]REALLY\C[0] want.	
+60cccc23	\C[1]Suzan:\C[0]<br>...Do you really think it's that easy?<br>No, it's not.	
+72277329	\C[1]Suzan:\C[0]<br>And trust me, that's \C[3]NOT\C[0] what you want.	
+954d66ad	\C[1]Suzan:\C[0]<br>Aren't you satisfied just by looking<br>at me?	
+199fd470	\C[1]Suzan:\C[0]<br>Alright, I will go with you in your<br>adventure.	
+3d781c3c	\C[1]Suzan:\C[0]<br>Just let me have a \C[3]little talk\C[0]<br>with my kids one last time.	
+53f193c9	\C[1]Suzan:\C[0]<br>Well, don't worry, sweetheart.<br>Even if you can't do much in battle,<br>at least you are cute.	
+706fa7c5	\C[1]Suzan:\C[0]<br>I won't lie, though, I thought you<br>could do better than this crap.	
+f13d1e6a	\C[1]Suzan:\C[0]<br>But you can try again if you want.<br>my children here want to get beaten up<br>anyway.	
+01772eca	\C[1]Suzan:\C[0]<br>Well, maybe you don't<br>like this kind of stuff, huh.	
+7e62c20a	\C[1]Suzan:\C[0]<br>What a bummer, maybe next time.	
+c118e9b9	\C[27]I created Suzan literally so NSFW<br>artists had a character to make art of.	
+a45d242b	\C[27]I personally hate this character trope,<br>but let's face it.<br>Those horny bastards love it.	
+# Event: EV007
+# Event: EV008
+# Event: EV009
+# Event: EV010
+# Event: EV011
+# Event: EV012
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: EV016
+72cb617b	Stick found.	
+# Event: watermelons2
+7cdae6e6	\C[2]Lenny:\C[0]<br>This is just blood.	
+2447e1f7	\C[1]Lenny:\C[0]<br>...Watermelons.	
+63a47f9c	\C[2]Lenny:\C[0]<br>Watermelons, huh.	
+421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
+# Event: watermelons2
+# Event: lixeira
+# Event: lixeira
+# Event: demonshit
+41c3c382	Smells like Hellish fire and hot chicks.<br>Maybe it's better to not mess with it.	
+# Event: lixeira
+# Event: EV023
+# Event: EV024
+efe20616	20 bucks found.	
+92865a59	Has seen better days.	
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: bloqueio
+4572480f	It's seen better days.	
+# Event: porco
+7219a385	\C[1]???:\C[0]<br>Thanks for keeping it up.	
+# Event: bloqueio
+# Event: lixeira
+# Event: EV031
+# Event: EV032
+# Event: scroll of darkness
+d5aa2550	You found a scroll of darkness.	
+# Event: lixeira

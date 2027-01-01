@@ -1,0 +1,170 @@
+# Event: EV001
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: EV005
+# Event: EV006
+# Event: EV007
+# Event: EV008
+# Event: EV009
+# Event: noite
+# Event: bloqueio
+4572480f	It's seen better days.	
+# Event: EV012
+72cb617b	Stick found.	
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: EV016
+# Event: EV017
+# Event: EV018
+# Event: EV019
+# Event: EV020
+# Event: EV021
+# Event: EV022
+# Event: EV023
+# Event: EV024
+45d5ba2b	Something is happening in front of you.	
+cd28437b	\C[1]???:\C[0]<br>So...<br>Did you have fun?	
+85967424	\C[1]???:\C[0]<br>Wait, let me guess.<br>Another million dollar winner guy.	
+7fb5e0c9	\C[1]???:\C[0]<br>That's right!!<br>I worked for years and earned ONE MILLION dollars!!	
+0f73703b	\C[1]???:\C[0]<br>It means I am a winner now, doesn't it??	
+6b46196b	\C[1]???:\C[0]<br>Sure.	
+6d7a2f4f	\C[1]???:\C[0]<br>You can pull up your gun now.	
+c71bbcc2	\C[1]???:\C[0]<br>That's also right!!<br>...How did you know??	
+243edd57	\C[1]???:\C[0]<br>Rather die a winner than live enough to<br>be a loser again.	
+67ea3550	\C[1]???:\C[0]<br>...bitch.	
+275595c6	\C[1]???:\C[0]<br>They never stop comin', huh.<br>Where does all that money come from?	
+52e89ffb	\C[2]Nell:\C[0]<br>Leave him alone.<br>You cannot own a corpse.	
+69f948ce	He is gone.	
+858d5dc5	His million dollars include his clothes and gun.<br>If you take them, he won't be a winner anymore.	
+bdfa82c8	Here lies a winner.<br>19XX - 19XX<br>Rest in peace.	
+# Event: EV025
+68defec1	\C[1]???:\C[0]<br>You are the \C[3]Demon Warrior\C[0], right?<br>I am just a \C[3]heavy loser\C[0]. Don't even have a name.	
+576ce826	\C[1]Heavy loser:\C[0]<br>The black sheep girl warned us about you.<br>You killed one of us, didn't you.	
+344a16a3	\C[2]Lenny:\C[0]<br>I didn't.	
+42af2f9e	\C[1]Lenny:\C[0]<br>I didn't.	
+b8e3004a	\C[1]Heavy loser:\C[0]<br>I didn't ask you.	
+cdbd3e9d	\C[1]Heavy loser:\C[0]<br>By the way, \C[1]BLUE\C[0] is my favorite color, too.	
+8e97700b	\C[1]Heavy loser:\C[0]<br>By the way, I hate \C[14]YELLOW\C[0].	
+0a1c809c	\C[1]Heavy loser:\C[0]<br>By the way, \C[3]GREEN\C[0] is a very nice color.	
+d45f8ea7	\C[1]Heavy loser:\C[0]<br>By the way, I think \C[18]RED\C[0] is overrated.	
+8923ad71	\C[1]Heavy loser:\C[0]<br>The other heavy losers ran away.<br>This is not worth it.	
+6b97dd44	\C[1]Heavy loser:\C[0]<br>The only reason I'm here is because<br>I have nowhere to go, anyway.	
+d96548b0	\C[1]Heavy loser:\C[0]<br>So have fun killing everyone.	
+11e9bf8b	\C[1]Heavy loser:\C[0]<br>Have fun killing everyone.	
+# Event: loser2
+187112c6	Here lies a winner.<br>18XX - 19XX<br>Rest in peace.	
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: loser2
+# Event: EV040
+709260e7	\C[1]???:\C[0]<br>You are the \C[3]Demon Warrior\C[0], right?<br>I am \C[3]G0R5\C[0], a robot maid.	
+585c1320	\C[1]G0R5:\C[0]<br>My master was expecting you. Please come.	
+8a175b48	Sure	
+3b4168b6	No way	
+edf896ea	\C[1]G0R5:\C[0]<br>Follow me.	
+# Event: EV041
+468baac4	Locked.	
+# Event: EV042
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: EV044
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: porco
+d9469801	\C[1]???:\C[0]<br>I am error.	
+# Event: SOPH
+# Event: very succesful girl
+a633e1f0	\C[1]???:\C[0]<br>Can anyone be a winner now?<br>Is this a joke?	
+22df5775	\C[2]Lenny\C[0]<br>...	
+0b17e387	\C[1]Lenny\C[0]<br>...	
+4828f3b6	\C[1]???:\C[0]<br>...	
+96186e1c	\C[1]???:\C[0]<br>Lenny? Is that you?	
+472684cf	\C[1]???:\C[0]<br>...Nevermind.<br>This place was lame anyway.	
+# Event: very succesful guy
+3415a281	As you reach the door, it opens before you<br>as if it was waiting for you.	
+d6b87f1e	\C[1]Suzan:\C[0]<br>...Is that... my darling?	
+ebdb2eb1	\C[1]Robin:\C[0]<br>...Boss?? Outta nowhere??<br>Just like that??	
+637c0392	\C[1]Bite:\C[0]<br>...Are you...<br>THE MAN??	
+a69d9f36	\C[1]George:\C[0]<br>So. What's up.	
+42aefb0f	\C[1]???:\C[0]<br>So. What's up.	
+5b9c1274	\C[1]Bite:\C[0]<br>You are just as big as I remember, boss.	
+0b638fd9	\C[1]Robin:\C[0]<br>Are you really our George?<br>...You look... You look...	
+78a9988e	\C[1]Suzan:\C[0]<br>You look old and beaten.	
+c88fa8b7	\C[1]Robin:\C[0]<br>Hey, don't be so harsh to our MAN.	
+18221750	\C[1]Bite:\C[0]<br>Well, you are a bit beaten.<br>Not gonna lie.	
+1d12b0c9	\C[1]George:\C[0]<br>Yeah.<br>Your body isn't so nice once you get over the 40s.	
+9f23f878	\C[1]George:\C[0]<br>So.<br>You can't be here just to see an old retired man.	
+9f5fd8bb	\C[1]George:\C[0]<br>...	
+87f0ada7	\C[1]George:\C[0]<br>Where is Bite?	
+7f0f6e5f	\C[1]George:\C[0]<br>Where is Robin?	
+05bd1c11	\C[1]George:\C[0]<br>Where is Suzan?	
+01c58477	\C[1]Robin:\C[0]<br>...We need your strength back.	
+ae762105	\C[1]Bite:\C[0]<br>...We need your help, MAN.	
+7ae25801	\C[1]Suzan:\C[0]<br>...Let's go, daddy.	
+6da35823	His aura is overwhelming.<br>His presence is menaning.	
+ae7e208c	\C[1]George:\C[0]<br>I guess some things never change.	
+eb6ef079	\C[1]George:\C[0]<br>Let's go.	
+d36c6a00	George joined your team.	
+6b21ecb0	So you just decide to let him leave.	
+6a04b370	\C[1]???:\C[0]<br>Wait a second.	
+3e2e3b10	\C[1]???:\C[0]<br>You know something.	
+144c14a7	\C[1]???:\C[0]<br>What happened to my kids?	
+217657d4	\C[2]Lenny:\C[0]<br>Who are you talking about.	
+f8f709cd	\C[1]???:\C[0]<br>Robin, Bite, and Suzan.<br>I feel like something bad happened to 'em today.	
+37cb6505	\C[2]Lenny:\C[0]<br>They are dead.<br>Who are you?	
+3615966a	\C[1]???:\C[0]<br>Who killed them?	
+18a607d5	\C[2]Lenny:\C[0]<br>The person I'm about to kill today.	
+855a9d3e	\C[1]???:\C[0]<br>...What a coincidence.<br>Me too.	
+75ecbcfb	\C[1]???:\C[0]<br>I will show you who I am, little boy.	
+617ac7ae	\C[1]Lenny:\C[0]<br>Who are you talking about?	
+d482d2a7	\C[1]Lenny:\C[0]<br>They are dead.<br>Who are you?	
+523f70a1	\C[1]Lenny:\C[0]<br>The person I'm about to kill today.	
+c673d2cd	\C[1]George:\C[0]<br>I wish I could see them one more time.<br>I guess life is that unfair.	
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: bebis lady
+303bd7f0	A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.	
+3a9f1300	Very cool.	
+# Event: loser2
+# Event: loser2
+# Event: loser2
+9d78f2cd	Here lies a winner.<br>20XX - 20XX<br>Rest in peace.	
+# Event: loser2
+# Event: loser2
+# Event: loser2
+1578cb38	Here lies a winner.<br>17XX - 18XX<br>Rest in peace.	
+# Event: very succesful guy
+270341d3	\C[1]???:\C[0]<br>Sorry, kid. No autographs.	
+# Event: gH0STT
+ae244e44	Out of bounds.	
+# Event: ASCEND
+12d8d5ac	\C[2]F<br>               UC       <br>                           KE<br>                                                   R	
+# Event: gH0STT
+# Event: gH0STT
+# Event: gH0STT
+# Event: gH0STT
+# Event: gH0STT

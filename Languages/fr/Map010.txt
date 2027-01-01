@@ -1,0 +1,196 @@
+# Event: lixeira
+# Event: lixeira
+# Event: EV003
+# Event: EV004
+# Event: EV005
+# Event: EV006
+# Event: porco
+32224c1f	\C[1]Policeman:\C[0]<br>People don’t seem to  trust the police as much<br>as they use to. That makes me so mad!!<br>I think I’ll arrest someone to cool off.	
+# Event: EV008
+# Event: EV009
+# Event: EV010
+# Event: EV011
+# Event: EV012
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: EV016
+# Event: EV017
+# Event: EV018
+# Event: lixeira
+# Event: watermelons
+9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
+# Event: watermelons
+# Event: EV022
+# Event: EV023
+# Event: EV024
+34c1e372	\C[1]???:\C[0]<br>So you are REALLY leaving, huh?<br>I dunno why you would, but good luck, I guess.	
+bdda92d9	\C[2]Lenny:\C[0]<br>We're just visiting a friend, \C[3]Asuka\C[0].<br>Nothing crazy.	
+a38bb2ac	\C[1]Lenny:\C[0]<br>Thanks, \C[3]Asuka\C[0]. We're just visiting<br>a friend, nothing crazy.	
+98cf7f4a	\C[1]Asuka:\C[0]<br>So you are risking your own life<br>just to see a friend?	
+9e41c31b	\C[1]Asuka:\C[0]<br>You friggin' weirdo.	
+c6e515ed	\C[1]Zack:\C[0]<br>It's pronounced FUCKING weirdo.<br>You are welcome.	
+6bede34d	\C[1]Leorio:\C[0]<br>Damn fucking right, bruh.	
+af8abcda	\C[1]Asuka:\C[0]<br>Who is this guy?	
+b7bff711	\C[2]Lenny:\C[0]<br>Don't mind him, it's just my very very<br>VERY rude slave. Doesn't know manners.	
+2c254dfe	\C[1]Lenny:\C[0]<br>Don't mind him, it's just my very very<br>VERY rude slave. Doesn't know manners.	
+d258f94e	\C[2]Rachel:\C[0]<br>Oh. That explains everything.	
+f688e06e	\C[1]Matias:\C[0]<br>Oh. That explains everything.	
+7776da39	\C[1]Zack:\C[0]<br>...Fuck you.	
+7770397f	\C[2]Lenny:\C[0]<br>I told you.	
+7c984a2d	\C[1]Lenny:\C[0]<br>See?	
+faf5b110	\C[1]Asuka:\C[0]<br>Have a good adventure, I guess.	
+# Event: EV025
+c005a756	Lenny refuses to do this bullshit.	
+768fdc2d	Whatever is done is done.	
+# Event: EV026
+72cb617b	Stick found.	
+# Event: lixeira
+# Event: lixeira
+# Event: lixeira
+# Event: EV030
+# Event: EV031
+# Event: noite
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: evento losers
+abbe7847	\C[1]David:\C[0]<br>...Hey, assface.	
+c90d0962	\C[1]Zack:\C[0]<br>Come on, you guys again!?	
+56c3f53a	\C[1]David:\C[0]<br>Don't worry about it. We are here to help you.<br>Please hear me out. If you try to leave, our<br>boss is going to straight up kill you.	
+0b0cf494	\C[1]David:\C[0]<br>And since he is our boss, we must<br>help him and do what he says.	
+2625c6f5	\C[1]Lenny:\C[0]<br>We still have to go anyway.	
+cf0821a2	\C[1]David:\C[0]<br>...Alright. Next time we meet, we will<br>be real enemies. But until then...	
+94734b9d	You got a baseball bat.	
+e4bd9ac5	\C[1]David:\C[0]<br>You know, we are too afraid to fight back.<br>But if you really wanna break the system...	
+b40904b9	Zack equips the baseball bat.<br>Lenny won't use it anyway.	
+227c22d2	Zack learned "Homerun".	
+c47427f6	Zack learned "Wipe Out" as an alternative ultimate.	
+97a56319	\C[1]David:\C[0]<br>I wish you the best.	
+# Event: evento losers
+# Event: evento losers
+# Event: evento losers
+# Event: EV038
+# Event: lixeira
+# Event: EV040
+# Event: loser
+# Event: EV042
+# Event: lixeira
+# Event: evento losers
+# Event: lixeira
+# Event: SOPH
+# Event: EV047
+272933bb	(There's something written on the wall...)	
+34c46ba1	"If you read this, you've got the big gay!"	
+cac9c012	\C[2]Lenny:\C[0]<br>Whatever.	
+e2e51074	\C[1]Lenny:\C[0]<br>Rude...	
+# Event: lixeira
+# Event: scroll of light
+79482c7b	You found a scroll of light.	
+# Event: EV050
+# Event: SOPH
+# Event: bloqueio
+# Event: lixeira
+# Event: lixeira
+# Event: SOPH
+# Event: SOPH
+# Event: watermelons
+# Event: EV058
+de17a6dd	You found one empty bottle.	
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: SOPH
+# Event: BUG
+35932a04	\C[1]???:\C[0]<br>So.<br>For how long will you continue like that?	
+# Event: SOPH
+# Event: SOPH
+# Event: lixeira
+# Event: sign
+b4fdc2ab	Welcome to \C[3]Nerd City\C[0]!!<br>East: \C[3]Crossroads\C[0].	
+# Event: EV068
+# Event: lixeira
+# Event: lixeira
+# Event: EV071
+# Event: EV072
+b8e78df7	\C[2]Lenny:\C[0]<br>Oh shit. It's \C[3]Joe\C[0].	
+7bfa0ead	\C[1]Lenny:\C[0]<br>(Oh no. It's \C[3]Joe\C[0].)	
+fb83105f	\C[2]Save-chan:\C[0]<br>There is this quote I heard once.	
+5f6392d9	\C[2]Save-chan:\C[0]<br>It was from this crappy triple<br>A shooter game or whatever.	
+661b01df	\C[2]Save-chan:\C[0]<br>"What's the definition of insanity?"	
+9ce5630e	\C[2]Save-chan:\C[0]<br>Wait. No no no.<br>It was like...	
+f173b2df	\C[2]Save-chan:\C[0]<br>"Do you know what's the definition of insanity?"	
+5f041c9a	\C[2]Save-chan:\C[0]<br>Or was it?<br>Fuck.	
+6c5b8607	\C[2]Save-chan:\C[0]<br>Anyway uuuhhh I've been doing<br>the same thing over and over.	
+ae3b6744	\C[2]Save-chan:\C[0]<br>YOU watched me doing the<br>same thing over and over.	
+3ac7a940	\C[2]Save-chan:\C[0]<br>Isn't that... insane?	
+7d7abe68	Joe ceased to exist.	
+342d6232	\C[1]Zack:\C[0]<br>(Any problem with this guy?<br>He seems fine.)	
+8fa1753e	\C[2]Lenny:\C[0]<br>You will change your opinion.<br>REALLY fast.	
+a3137293	\C[1]Lenny:\C[0]<br>(Just wait 10 more seconds.)	
+982a8845	\C[1]Joe:\C[0]<br>That's right!!<br>Once I knew you went out of \C[3]Nerd City\C[0],<br>I HAD to do the same!!	
+dfc39ea7	\C[1]Joe:\C[0]<br>That's right!!<br>Once I knew you wanted to leave \C[3]Nerd City\C[0],<br>I HAD to do the same!!	
+365012ae	\C[1]Anitta:\C[0]<br>(Oh no.)	
+de7874d6	\C[1]Joe:\C[0]<br>Except I did it all alone!!<br>Because I'm the best!!	
+5ecb7c12	\C[1]Beatrice:\C[0]<br>(I hate this guy already.<br>That's a record.)	
+60cf27ef	\C[1]Joe:\C[0]<br>That's right!! The \C[3]BEST\C[0]!!!!	
+f2859895	\C[1]Bite:\C[0]<br>(I want to punch him.)	
+edbe74b7	\C[1]Joe:\C[0]<br>And I'm also the sexiest.	
+40aa9f59	\C[2]Lenny:\C[0]<br>(Let's kill him.)	
+25a15f02	\C[1]Lenny:\C[0]<br>(I think he is the only person I hate.)	
+079a14af	\C[1]Zack:\C[0]<br>(...He is worse than me.<br>How can someone even manage to do that?)	
+25682db7	\C[1]Matias:\C[0]<br>(...So you acknowledge how much<br>of an annoyance you are?)	
+9b4cc500	\C[1]Zack:\C[0]<br>(...Sometimes?)	
+065f52d3	\C[1]Matias:\C[0]<br>(W H A T.)	
+927b122d	\C[1]Joe:\C[0]<br>Here's the thing, though.<br>I wanted to buy me some \C[3]Bebis\C[0] first.	
+70108102	\C[1]Joe:\C[0]<br>But I am broke as hell!!<br>Can you give me some \C[3]Bebis\C[0]??	
+907bac59	\C[1]Matias:\C[0]<br>(What if we give him poison instead?)	
+903372ff	\C[1]Robin:\C[0]<br>(Let's give him drugs instead.<br>Maybe he will overdose to death.)	
+49625487	Give him Bebis?	
+4daa7349	Yes	
+f22e0cbd	No	
+152ae440	You gave him one Bebis.	
+f5eddf19	\C[1]Joe:\C[0]<br>That's the stuuuuuf!!<br>Now, as your reward, I shall join you.	
+3051661a	\C[1]Joe:\C[0]<br>For liberty of the nerds!!<br>For glory and fame!!	
+9485a031	Joe joins your party.	
+49c30514	You don't have any.	
+e1fdeb09	\C[2]Lenny:\C[0]<br>Thank GOD.	
+dc2faa5f	\C[1]Lenny:\C[0]<br>(Thank god.)	
+bb690a6c	\C[2]Lenny:\C[0]<br>I don't have any.<br>Goodbye.	
+62372863	\C[1]Lenny:\C[0]<br>Sorry but I...<br>Have to go!!	
+fcf8ff66	\C[1]Joe:\C[0]<br>Can you give me some \C[3]Bebis\C[0]??	
+1286e176	You gave him one bebis.	
+# Event: EV073
+4572480f	It's seen better days.	
+# Event: monk
+210c4878	\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.<br>As a reward, I want to show you the path<br>to... Recycling!!	
+fc94ec1d	\C[1]Zack:\C[0]<br>Why would I want that??	
+09226e73	\C[1]Anitta:\C[0]<br>Hey, that's the best skill in the game!	
+9a51febf	\C[1]Monk:\C[0]<br>When using this skill, you will... actually not<br>recycle anything. You will just take trash and<br>throw at the enemies sometimes.	
+7543ff95	\C[1]Zack:\C[0]<br>No. Seriously.	
+7d1045a4	\C[1]Anitta:\C[0]<br>That's how I will be able to pick trash<br>to sell it again! It's the best.	
+858cb0d2	\C[1]Zack:\C[0]<br>...You do you.	
+1678ce80	\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.	
+119726aa	Of course?	
+dbe48d14	Never	
+7929aad6	You got the "Recycle" skill, and also<br>one item as a proof.	
+e3cb0a45	Lenny can use this skill now!	
+832cc42f	Zack can use this skill now!	
+90a5df2b	George can use this skill now!	
+621ff4d2	Bite can use this skill now!	
+bc5f20fc	Nell can use this skill now!	
+9882a685	Bob can use this skill now!	
+5d706e91	Ivan can use this skill now!	
+e2ec9288	But nobody in your team<br>can use this skill right now.	
+961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
+7165b112	\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.	
+7ce0fe94	\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.	
+6b73d22d	\C[1]Zack\C[0]<br>Greater good my ass.<br>What a shitty skill, to be honest.	
+f29cac11	\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.	
+3ec974d7	\C[1]Monk:\C[0]<br>You have a lot to learn, kid...<br>You know what? I can't blame you.	
+ebf8d015	\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?	
+e6d22573	Yeah	
+37257f8c	Nop	
+18187d21	\C[1]Monk:\C[0]<br>I will always be here.	
+1a55857e	\C[1]Monk:\C[0]<br>You have a lot to learn, kid.	

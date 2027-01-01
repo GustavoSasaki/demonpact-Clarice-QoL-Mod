@@ -1,0 +1,16 @@
+# Event: EV001
+73089127	\C[1]???:\C[0]<br>Come oooon, you cannot leave now!	
+# Event: EV002
+34d447df	\C[1]???:\C[0]<br>It's so dark here, right?<br>Can you go up there and turn on the switch?	
+# Event: EV003
+27d48ac4	Turn the switch on?	
+6c270538	NO WAY	
+4daa7349	Yes	
+83973910	\C[1]Zack:\C[0]<br>Shit.	
+97311153	\C[1]Matias:\C[0]<br>Told you.	
+2233bda9	\C[1]Suzan:\C[0]<br>Still fun anyway.	
+c1ea27a0	\C[2]Load-chan:\C[0]<br>I wish I could help you.	
+382e3843	\C[2]Save-chan:\C[0]<br>You know what?<br>You can do this one.	
+279248e0	\C[2]Lenny:\C[0]<br>Where is she?	
+913e8bd1	\C[2]\N[20]:\C[0]<br>You really wanted to have fun,<br>didn't you? I can get her.	
+ac93a371	Lenny learned "VIOLATE".	

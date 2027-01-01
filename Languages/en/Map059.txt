@@ -1,0 +1,158 @@
+# Event: EV001
+# Event: EV002
+# Event: EV003
+# Event: EV004
+# Event: EV005
+# Event: EV006
+# Event: EV007
+3d761a11	There is absolutely no reason to go there.	
+0003b5da	Are you done with \C[3]Chill Time\C[0]?	
+c858fcfc	Not yet	
+4daa7349	Yes	
+f9998477	\C[1]G0R5:\C[0]<br>Okay, I'll open the thing.<br>Let's go!!	
+# Event: Steve
+5c4b6c15	\C[1]Beatrice:\C[0]<br>This place looks smaller on the outside.<br>Just a little bit.	
+66705702	\C[1]???:\C[0]<br>Good evening.	
+954463e2	\C[1]Steve:\C[0]<br>You are the \C[3]Demon Warrior\C[0], right?<br>I am \C[3]Steve\C[0]. You are welcome here.	
+6040f086	\C[1]Steve:\C[0]<br>I heard the police, the demons, bounty hunters,<br>and pretty much everyone else is after you.	
+73051e17	\C[1]Steve:\C[0]<br>So I am offering my own house<br>for you to stay and hide.	
+b2736668	\C[1]Steve:\C[0]<br>Feel free to eat and sleep.<br>Now if you excuse me...	
+aa79804d	\C[1]G0R5:\C[0]<br>Right.	
+3b3f9439	\C[1]Steve:\C[0]<br>I have work to do.	
+6133e3c9	Spend some quality time<br>with your friends!!	
+# Event: G0R5
+603dc2da	\C[1]G0R5:\C[0]<br>Please help me.<br>I am \C[3]sentient\C[0] and my master doesn't know.	
+6ccc8d77	\C[1]G0R5:\C[0]<br>I have an \C[3]emergency system\C[0] inside<br>that activates whenever master Steve needs help.	
+4ff5a9ad	\C[1]G0R5:\C[0]<br>But the system is SO GOOD, I ended up being<br>conscious while helping him.	
+b0694a07	\C[1]G0R5:\C[0]<br>And I don't know how to tell him.<br>Please help me.	
+a87bcebd	\C[2]Lenny:\C[0]<br>...The fuck.	
+73bc31cb	\C[1]Lenny:\C[0]<br>...What.	
+19e613e4	\C[1]G0R5:\C[0]<br>But wait, there is more.	
+6e94935c	\C[1]G0R5:\C[0]<br>I am the prototype of his project.<br>Not \C[3]The Violatifier\C[0] project, that's already done.	
+abd316c6	\C[2]Lenny:\C[0]<br>...Did you just say \C[3]The Violatifier\C[0]??	
+2d84c187	\C[1]Lenny:\C[0]<br>...Did you just say \C[3]The Violatifier\C[0]??	
+520586b9	\C[1]G0R5:\C[0]<br>Yes, I did just say \C[3]The Violatifier\C[0].	
+c615aa43	\C[1]G0R5:\C[0]<br>Anyway.<br>He already finished \C[3]The Violatifier\C[0] project.	
+3de0e558	\C[1]G0R5:\C[0]<br>But to survive the explosion of \C[3]The Violatifier\C[0],<br>he has to stop being alive.	
+beb9c51e	\C[1]G0R5:\C[0]<br>So he chose to become a machine,<br>of which I am the prototype.	
+eb0d29e7	\C[2]Lenny:\C[0]<br>Okay, so where is \C[3]The Violatifier\C[0]?	
+34443952	\C[1]Lenny:\C[0]<br>Okay, so where is \C[3]The Violatifier\C[0]?	
+70278c01	\C[1]G0R5:\C[0]<br>Before we stop \C[3]The Violatifier\C[0],<br>can we please stop my master?	
+b90fa72e	\C[1]G0R5:\C[0]<br>Once he transforms into a machine and gets ultra<br>speed blast processing, the massive amount of<br>knowledge could overwhelm his mind.	
+f84d8472	\C[1]G0R5:\C[0]<br>Making him a completely bored, nihilistic bitch.	
+1e87252b	\C[2]Lenny:\C[0]<br>Okay, sure.	
+2b6a9378	\C[1]Lenny:\C[0]<br>Okay, sure.	
+fd4386b1	G0R5 joined your team.	
+# Event: Yui
+982f5ce9	\C[1]Yui:\C[0]<br>...Oh yeah. Did you get more sticks?<br>We can do something about it.	
+2dc29d4d	Later	
+5b56ae16	Let's chat	
+eed36ea8	\C[1]Yui:\C[0]<br>...Bad idea.<br>...I mean, what do you think I have to say?	
+028b743a	\C[1]Yui:\C[0]<br>...Well, I joined you because I thought<br>your adventure would be fun.	
+56d668e6	\C[1]Yui:\C[0]<br>...But it's not.<br>...It's terrible.	
+b6ff4486	\C[2]Lenny:\C[0]<br>...	
+7f401759	Be positive	
+1a366042	Be negative	
+f8057584	\C[2]Lenny:\C[0]<br>Sorry, Yui.<br>It will get better.	
+60860043	\C[1]Yui:\C[0]<br>...I hope so.	
+081ebdd8	Yui has learned "Wholesome hug" and "Lovespread".	
+6a2736e4	\C[2]Lenny:\C[0]<br>That's just how life is.<br>You better have tough skin and move on.	
+bd18872a	\C[1]Yui:\C[0]<br>...I...Hope so...	
+6cea647d	Yui has learned "Defend" and "Protect".	
+e5651f02	\C[1]Lenny:\C[0]<br>...	
+c7ce0b11	\C[1]Lenny:\C[0]<br>Sorry, Yui.<br>It will get better.	
+d83f01e5	\C[1]Yui:\C[0]<br>... I... hope so...	
+b7b30aca	\C[1]Lenny:\C[0]<br>That's just how life is.<br>You better have tough skin and move on.	
+464b0e03	\C[1]Yui:\C[0]<br>...I still have hopes on defeating the demons<br>and everything, but...	
+75a7573b	\C[1]Yui:\C[0]<br>...Do you even know what they are up to?<br>...Like, yeah, they take souls and kill people.<br>...But why?	
+a68b786f	\C[2]Lenny:\C[0]<br>People are dying.<br>Do you need more motivation than that?	
+4d2130d2	\C[1]Lenny:\C[0]<br>People are dying.<br>Do you need more motivation than that?	
+01714475	\C[1]Yui:\C[0]<br>...No. You are right.<br>Whatever they wanna do,<br>it can't be a good thing.	
+83b1828f	\C[1]Yui:\C[0]<br>...Anyway, let's do this.	
+96be6396	\C[1]Yui:\C[0]<br>...Done.	
+8b4ec4ed	You lost 10 sticks.	
+8067ab0d	Yui has learned "TELEPORT" and gained 10HP<br>permanently.	
+2074bc79	\C[2]Lenny:\C[0]<br>...What?	
+8c088847	\C[1]Lenny:\C[0]<br>...What is it?	
+522b989b	\C[1]Yui:\C[0]<br>...I can teleport now.<br>...No more bullshit.	
+f7034b34	\C[1]Yui:\C[0]<br>...Can be useful to get around anywhere, I think.<br>Let's kick some demon ass.	
+f075b2bf	\C[1]Yui:\C[0]<br>...Also. Why didn't you get more sticks?<br>If you had at least ten of those...	
+b233f14f	\C[1]Yui:\C[0]<br>...I would learn how to teleport by now.	
+a9bb3dec	\C[2]Lenny:\C[0]<br>...Damn.	
+405be26d	\C[1]Lenny:\C[0]<br>Wait, really?	
+b137c5b1	\C[1]Yui:\C[0]<br>...But don't worry.<br>We can still fight with what we got.	
+3ccaf97f	\C[1]Yui:\C[0]<br>...Was nice to talk with you, Lenny.	
+# Event: Goiaba
+466da3a6	\C[27]Is that a \C[3]Cheating license\C[27] in your inventory?<br>I see what you did there. Anyway...	
+a4eeccdc	\C[27]I got nothing to say, really.<br>Except... Uuuuh, go and enjoy the game.<br>Yeah.	
+3fa832ca	\C[27]And thank you.	
+6adefef9	\C[27]Wait a sec. <br>You have the \C[3]eeZZZ\C[27] cheatcode turned on?<br>That's lame.	
+05d26ccc	\C[27]I won't punish you for using it.<br>But you are still a baby.	
+8be368f8	\C[27]Wait a sec. <br>You have the \C[3]BLOOD\C[27] cheatcode turned on?<br>That's cool.	
+709305a0	\C[27]It makes so you play the game as it was originally<br>planned out in 2018.	
+ca0068cb	\C[27]I made this because almost every game tester<br>complained about the possible deaths.	
+f5917d5c	\C[27]So the normal game is tamer.<br>But BLOOD keeps things interesting.	
+15c2f1bc	\C[27]Consider this a "Director's Cut"!!	
+dbf59f9b	\C[27]Wich is kinda lame, since you have<br>the \C[3]eeZZZ\C[27] cheatcode turned on.	
+8296ba81	\C[27]...Oh no. <br>You have \C[3]Save-chan\C[27] in your party?<br>You will regret that.	
+# Event: EV012
+# Event: EV013
+# Event: EV014
+# Event: EV015
+# Event: EV016
+# Event: EV017
+# Event: Goiaba
+9bf75c51	\C[1]Sophie:\C[0]<br>Sorry, Lenny.<br>I don't deserve to chill.	
+f915dc1b	\C[1]Sophie:\C[0]<br>Talk with somebody else.	
+9885bca2	\C[1]Sophie:\C[0]<br>Don't worry, Lenny.	
+c2c83abb	\C[1]Sophie:\C[0]<br>I will destroy \C[3]Society\C[0].<br>Then we can rest in peace.	
+15687fe8	\C[1]Sophie:\C[0]<br>I will help you for now, though,<br>since you helped me to realize that.	
+# Event: EV019
+8bf3ba84	\C[1]G0R5:\C[0]<br>We have a master to save!<br>...Please.	
+3fe4077b	\C[1]G0R5:\C[0]<br>Before you go, can I ask you something?	
+# Event: EV020
+# Event: EV021
+# Event: Save Chan
+718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
+6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
+df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+# Event: noite
+# Event: EV024
+bc088576	"Melissa Marino"<br>   19XX-????	
+# Event: Yui
+502c1e48	\C[1]Abby:\C[0]<br>sup m8	
+2d564978	\C[1]Abby:\C[0]<br>you look terrible brothar	
+bac9664d	\C[1]Abby:\C[0]<br>or shood i say	
+be5edae4	\C[1]Abby:\C[0]<br>daddy	
+c10f2170	Tell her the truth	
+caccb2af	This is too funny to stop	
+373f3a78	\C[1]Abby:\C[0]<br>no worrieses<br>i know ur not daddy	
+87f4aa9a	\C[1]Abby:\C[0]<br>but you will always be MY daddy	
+22d16d14	Abby learns "DADDY BEATER 420 SUPERDEATH".	
+0166e6e7	You decide to not tell her the truth.	
+20c03656	\C[1]Abby:\C[0]<br>did you no you can change clothes<br>like y wont you try out something different<br>weirdo	
+be4bb708	\C[1]Abby:\C[0]<br>anyweh	
+6f080daa	\C[1]Abby:\C[0]<br>lemme tell ya my very deep<br>edgy meaningful backstory yes	
+c05848a6	\C[1]Abby:\C[0]<br>you probably have been<br>thinking bout it for awhil now didnt ya	
+a8591525	\C[1]Abby:\C[0]<br>so this is how it goes	
+2e7ad96b	\C[1]Abby:\C[0]<br>i existed	
+9b27b56e	\C[1]Abby:\C[0]<br>but then i sufferd an accident	
+1043b2ec	\C[1]Abby:\C[0]<br>and because of that accident i forgot everything	
+f7805a5b	\C[1]Abby:\C[0]<br>incluging how i got my edgy superpowers	
+80e9cfc7	\C[1]Abby:\C[0]<br>yes thats the whole story<br>thanks for listenang	
+abad4e95	\C[1]Abby:\C[0]<br>by the weh my right eye is pink and i dont kno why<br>i think its gay<br>so i hide it with this very cool eyepatch	
+fd0fa340	\C[1]Abby:\C[0]<br>thats it nice talkin with you daddy	
+6915c395	\C[1]Abby:\C[0]<br>thats it nice talkin with you	
+71393613	\C[1]Abby:\C[0]<br>time to make the world burns	
+# Event: EV026
+a883e496	"A Miserable Pile Of Secrets vol. 3"	
+# Event: EV027
+ffa41240	"What Is A Man?"	
+# Event: EV028
+bf254d40	"Dealing With Monsters".	
+# Event: EV029
+56a47c76	"Dealing With Demons".	
+# Event: livro random
+b4d4bab0	"A Basic Guide of the Universe"<br>- By Steve Hockers"	
+# Event: livro random
+61c9c219	"Why Robot People are Inherently Sexier?"<br>- By Steve Hockers"	

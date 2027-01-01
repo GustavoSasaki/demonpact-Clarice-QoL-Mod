@@ -1,0 +1,3 @@
+# Event: EV001
+7ffa8a14	\C[27]This machine is just an interface<br>between you and me. Don't worry about it.	
+# Event: EV002

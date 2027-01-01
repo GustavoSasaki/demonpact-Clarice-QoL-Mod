@@ -1,0 +1,43 @@
+# Event: penta1
+# Event: penta2
+# Event: tp
+# Event: brenoev
+82ad7406	\C[1]Breno:\C[0]<br>Dude. This is crazy.	
+ce02e089	\C[1]Pedro:\C[0]<br>Crazy what? what are you talking about?	
+b31e1f43	\C[1]Breno:\C[0]<br>Boo. The freaking pentagram, of course.	
+3d36243e	\C[1]Pedro:\C[0]<br>Ok, I give up. This is a demon summoning ritual.<br>If you step on it, a succubus will appear and eat<br>your soul.	
+2bc92f7a	\C[1]Breno:\C[0]<br>Succubus? I heard they look pretty tho.<br>Don't you think it is worth it?	
+89de4db9	\C[1]Pedro:\C[0]<br>...Nooooooooooo???	
+db2aded5	\C[1]Breno:\C[0]<br>Boo. I am going to step on it. Right now.	
+89e14209	\C[1]Pedro:\C[0]<br>Nah, you won't.	
+c5aed33c	\C[1]Breno:\C[0]<br>...Do I have to wait?	
+a30c9cfb	\C[1]Pedro:\C[0]<br>...I am glad it doesn't work???????????	
+4b2769da	\C[1]Breno:\C[0]<br>Ffffffffffffffffffffffffffuuuuuuuuuuuuuuuuuuuuuck.<br>I am dead. Completely dead.	
+e4b67669	\C[1]Rachel:\C[0]<br>So, what is your wish, little boi?	
+e6f45eee	\C[1]Breno:\C[0]<br>Dang, she is hot.	
+3ba75f9c	\C[1]Pedro:\C[0]<br>Yes.	
+9f96cfcb	\C[1]Breno:\C[0]<br>Dammit. I... I want to see you naked!!!	
+584c3e84	\C[1]Rachel:\C[0]<br>Silly, I am already naked.	
+110d846e	\C[1]Pedro:\C[0]<br>God dammit, you waSTED MY WISH ON NOTHING!!!	
+b4b03e1d	\C[1]Rachel:\C[0]<br>Now I am eating your soul.<br>Any last words?	
+4efd40b7	\C[1]Breno:\C[0]<br>Well, uuh, you see... I already lost my soul<br>on a bet. You can't take it.	
+ae49072c	\C[1]Rachel:\C[0]<br>So where is the owner(s) of your soul, so I can<br>kill them and take your soul afterwards?	
+51c7a1df	\C[1]Breno:\C[0]<br>You know the fuck is going on, right?	
+b84c7ff2	\C[1]Pedro:\C[0]<br>...I do??????	
+645f4e60	\C[1]Breno:\C[0]<br>We gotta see Goiaba! Maybe he knows how to resolve<br>this situation!	
+14ebb6e7	\C[1]Pedro:\C[0]<br>Please don't. I don't wanna see that degenerate<br>again.	
+bda08115	\C[1]Rachel:\C[0]<br>I will also eat YOUR soul, by the way.	
+1c90bae1	\C[1]Pedro:\C[0]<br>LET'S SEE GOIABA	
+eca40bb9	Rachel joined you.	
+# Event: thunder1
+# Event: thunder2
+# Event: rachel
+# Event: EV008
+cc819715	\C[1]Breno:\C[0]<br>Now that's a lot of junk.	
+2c9ab478	\C[1]Pedro:\C[0]<br>What did you expect?	
+95bf9f07	\C[1]Breno:\C[0]<br>You know what? if I get a wish, I wanna be like<br>a powerful mage, dude. I wanna throw some<br>fireballs and shit.	
+ad079dee	\C[1]Pedro:\C[0]<br>Fine?? I mean, it's not like I lost years without<br>going outside building a ritual or something.	
+# Event: EV009
+609e9306	100\G were found!	
+# Event: torch
+# Event: torch
