@@ -103,7 +103,7 @@ module SecretCodes
     ['GOLDDD', 'Golden stick'],
     ['h0kaGe', 'Abomination counter +20'],
     ['ENGAGE', 'Clarice joins'],
-    ['naKAMA', 'Most characters join']
+    ['naCAMA', 'Most characters joins']
   ]
   CODES = LIST.map {|row| row[0] }
 
@@ -164,11 +164,10 @@ class Game_Interpreter
     return secret_say(Lang.t("\\C[27]Not possible: %s.") % reason) if reason
     return unless secret_everyone
     secret_say("\\C[27]Don't go near guava trees,\nthey will hit you.")
-    secret_say("\\C[27](Just a joke, the code recruits\nmost of the characters.)")
   end
 
   def secret_everyone
-    warning = "\\C[27]The naKAMA secret code is from the QoL mod,\n" +
+    warning = "\\C[27]The naCAMA secret code is from the QoL mod,\n" +
               "it is not from the base game.\nDo you want to activate it?"
     # The 2 makes Esc mean No.
     return unless secret_ask(warning, ['Yes', 'No'], 2) == 0
@@ -201,10 +200,9 @@ end
 module SecretCodes
   EVENT = 21
   # The mod's own code, which the game's event doesn't have.
-  EVERYONE = 'naKAMA'
-  # Every character who can join, except those who force an ending:
-  # Julia (20), Save-chan (24) and Clarice (27). Nell (17) is left out too.
-  ACTORS = [*1..9, *11..16, 18, 19, 21, 22, 25, 26, 28, *32..37]
+  EVERYONE = 'naCAMA'
+  # Every character who can join. Actor 20 gets the name Julia on joining.
+  ACTORS = [*1..9, *11..22, *24..28, *32..37]
 
   class << self
     def active?(code)
@@ -224,7 +222,8 @@ module SecretCodes
     # Adds the characters and counts one cheat, like the game's own codes.
     def everyone_commands
       joins = ACTORS.map {|id| RPG::EventCommand.new(129, 0, [id, 0, false]) }
-      joins + [RPG::EventCommand.new(122, 0, [14, 14, 1, 0, 1])]
+      joins + [RPG::EventCommand.new(320, 0, [20, 'Julia']),
+               RPG::EventCommand.new(122, 0, [14, 14, 1, 0, 1])]
     end
 
     def commands(code)
@@ -292,7 +291,7 @@ end
 
 # Ticks, and why a code can't be applied right now.
 module SecretCodes
-  START_ONLY = ['BLOOD', 'gH0STT', 'fl0ppy', 'naKAMA']
+  START_ONLY = ['BLOOD', 'gH0STT', 'fl0ppy', 'naCAMA']
   CLASHING = ['gH0STT', 'fl0ppy', 'ENGAGE']
 
   class << self
@@ -319,6 +318,7 @@ module SecretCodes
     def locked_reason(code)
       return 'active' if active?(code) || in_effect?(code)
       return 'new game only' if START_ONLY.include?(code) && $game_switches[1]
+      return everyone_clash if code == EVERYONE
       CLASHING.include?(code) ? clash_reason(code) : nil
     end
 
@@ -334,7 +334,16 @@ module SecretCodes
 
     # The same refusals as the game's own event (actor 27 is Clarice, 24 is
     # Save-chan, switch 62 is walking through walls).
+    # Everyone includes Save-chan and Clarice, so only walls get in the way.
+    def everyone_clash
+      return 'you can walk through walls' if $game_switches[62]
+      'clashes with gH0STT' if ticked?('gH0STT') && !active?('gH0STT')
+    end
+
     def clash_reason(code)
+      if code == 'gH0STT' && ticked?(EVERYONE) && !active?(EVERYONE)
+        return Lang.t('clashes with %s') % EVERYONE
+      end
       party = $game_party.members.map {|actor| actor.id }
       return 'Clarice is in the party' if code != 'ENGAGE' && party.include?(27)
       return 'Save-chan is in the party' if code != 'fl0ppy' && party.include?(24)
