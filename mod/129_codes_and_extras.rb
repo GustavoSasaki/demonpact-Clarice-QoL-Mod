@@ -163,7 +163,8 @@ class Game_Interpreter
     reason = SecretCodes.locked_reason(SecretCodes::EVERYONE)
     return secret_say(Lang.t("\\C[27]Not possible: %s.") % reason) if reason
     return unless secret_everyone
-    secret_say("\\C[27]Don't go near guava trees,\nthey will hit you.")
+    secret_say("\\C[27]Don't go near guava trees,\nthey will hit you.\n" +
+               "(just a joke, this makes most\ncharacters join)")
   end
 
   def secret_everyone

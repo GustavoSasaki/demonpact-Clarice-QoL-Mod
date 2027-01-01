@@ -4,7 +4,8 @@ require_relative 'event_helper'
 class EveryoneTest < EventTestCase
   EVERYONE = [*1..9, *11..16, *18..22, 25, 26, 28, *32..37]
   WARNING = 'The naCAMA secret code is from the QoL mod'
-  JOKE = "Don't go near guava trees,\nthey will hit you."
+  JOKE = "Don't go near guava trees,\nthey will hit you.\n" \
+         "(just a joke, this makes most\ncharacters join)"
 
   def type_it(*answers)
     SceneManager.typed << 'naCAMA'

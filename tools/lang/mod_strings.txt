@@ -40,7 +40,7 @@ Write down
 \C[27]Do you know any... \C[3]secret code\C[27]?
 \C[27]Nevermind.
 \C[3]You can skip text already seen<br>by holding Esc or C.
-\C[27]Don't go near guava trees,<br>they will hit you.
+\C[27]Don't go near guava trees,<br>they will hit you.<br>(just a joke, this makes most<br>characters join)
 \C[27]The naCAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?
 Yes
 No

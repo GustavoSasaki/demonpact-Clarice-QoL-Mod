@@ -84,8 +84,7 @@ bacaca54;;;Nah;;;Nah
 ebe00642;;;\C[27]Do you know any... \C[3]secret code\C[27]?;;;\C[27]¿Conoces algún... \C[3]código secreto\C[27]?
 5f954c15;;;\C[27]Nevermind.;;;\C[27]Olvídalo.
 3bce1520;;;\C[3]You can skip text already seen<br>by holding Esc or C.;;;\C[3]Puedes saltar el texto que ya viste<br>manteniendo Esc o C.
-7e9882bf;;;\C[27]Don't go near guava trees,<br>they will hit you.;;;\C[27]No te acerques a los guayabos,<br>te van a pegar.
-2893098f;;;\C[27](Just a joke, the code recruits<br>most of the characters.);;;\C[27](Es broma, el código recluta<br>a casi todos los personajes.)
+ed271755;;;\C[27]Don't go near guava trees,<br>they will hit you.<br>(just a joke, this makes most<br>characters join);;;\C[27]No te acerques a los guayabos,<br>te van a pegar.<br>(Es broma, el código recluta<br>a casi todos los personajes.)
 73e6a328;;;\C[27]The naCAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?;;;\C[27]El código secreto naCAMA es del mod QoL,<br>no es del juego original.<br>¿Quieres activarlo?
 4daa7349;;;Yes;;;Sí
 f22e0cbd;;;No;;;No
