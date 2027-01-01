@@ -1,8 +1,8 @@
 require_relative 'event_helper'
 
-# naCAMA, the mod's own code: every character joins at the start of a game.
+# naCAMA, the mod's own code: most characters join at the start of a game.
 class EveryoneTest < EventTestCase
-  EVERYONE = [*1..9, *11..22, *24..28, *32..37]
+  EVERYONE = [*1..9, *11..16, *18..22, 25, 26, 28, *32..37]
   WARNING = 'The naCAMA secret code is from the QoL mod'
   JOKE = "Don't go near guava trees,\nthey will hit you."
 
@@ -22,6 +22,11 @@ class EveryoneTest < EventTestCase
     assert_includes SecretCodes.discovered, 'naCAMA'
     refute said?('Wrong code')
     assert said?(JOKE)
+  end
+
+  def test_it_leaves_out_nell_save_chan_and_clarice
+    type_it 'Yes'
+    [17, 24, 27].each {|id| refute_includes $game_party.ids, id }
   end
 
   def test_no_changes_nothing

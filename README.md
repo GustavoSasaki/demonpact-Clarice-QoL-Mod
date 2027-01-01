@@ -93,7 +93,8 @@ person or object to use it.
 
 ### New secret code: naCAMA
 
-Type `naCAMA` on a new game to recruit most characters. 
+Type `naCAMA` on a new game to recruit most characters (all but Save-chan,
+Clarice and Nell).
 
 ## Install
 

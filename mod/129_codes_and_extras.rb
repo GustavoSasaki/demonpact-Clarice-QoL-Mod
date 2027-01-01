@@ -184,7 +184,7 @@ class Game_Interpreter
     SecretCodes.discover('ENGAGE') if $game_actors[10].name == 'FUCKER'
   end
 
-  # With everyone in the party, the game may still offer another version of a
+  # With the recruits in the party, the game may still offer another version of a
   # character, such as the second Sophie. Nothing happens then.
   def secret_already_here?
     id = @params[0]
@@ -201,8 +201,9 @@ module SecretCodes
   EVENT = 21
   # The mod's own code, which the game's event doesn't have.
   EVERYONE = 'naCAMA'
-  # Every character who can join. Actor 20 gets the name Julia on joining.
-  ACTORS = [*1..9, *11..22, *24..28, *32..37]
+  # Who the mod's code recruits: all but Nell (17), Save-chan (24) and
+  # Clarice (27). Actor 20 gets the name Julia on joining.
+  ACTORS = [*1..9, *11..16, *18..22, 25, 26, 28, *32..37]
 
   class << self
     def active?(code)
@@ -334,7 +335,7 @@ module SecretCodes
 
     # The same refusals as the game's own event (actor 27 is Clarice, 24 is
     # Save-chan, switch 62 is walking through walls).
-    # Everyone includes Save-chan and Clarice, so only walls get in the way.
+    # The mod's own code adds neither, so only walls and gH0STT get in the way.
     def everyone_clash
       return 'you can walk through walls' if $game_switches[62]
       'clashes with gH0STT' if ticked?('gH0STT') && !active?('gH0STT')
