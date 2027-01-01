@@ -85,7 +85,7 @@ ebe00642;;;\C[27]Do you know any... \C[3]secret code\C[27]?;;;
 5f954c15;;;\C[27]Nevermind.;;;
 3bce1520;;;\C[3]You can skip text already seen<br>by holding Esc or C.;;;
 ed271755;;;\C[27]Don't go near guava trees,<br>they will hit you.<br>(just a joke, this makes most<br>characters join);;;
-73e6a328;;;\C[27]The naCAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?;;;
+f614a2ca;;;\C[27]The naCAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?;;;
 4daa7349;;;Yes;;;
 f22e0cbd;;;No;;;
 e76a1a13;;;\C[27]Not possible: %s.;;;
