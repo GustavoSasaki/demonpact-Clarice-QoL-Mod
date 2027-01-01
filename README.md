@@ -20,11 +20,6 @@ Codes you find are saved, so you can toggle them on in a new game instead of
 writing them down. You can still type any code, now with your keyboard.
 
 
-#### A new code: naKAMA
-
-Type `naKAMA` on a new game to have every character join. It is not in the base
-game, so it asks before doing anything.
-
 #### Support to Keyboard for typing for secret codes  manually
 
 ### Languages
@@ -90,6 +85,12 @@ The warning appears only until you first reach the code prompt.
 
 Left click confirms, right click cancels. On the map, click to walk, or click a
 person or object to use it.
+
+### New secret code: naKAMA (recruits most of the game's characters)
+
+Type `naKAMA` on a new game to have most characters join (all but Save-chan, Julia and
+Clarice, who force endings, and Nell). It is not in the base
+game, so it asks before doing anything.
 
 ## Install
 

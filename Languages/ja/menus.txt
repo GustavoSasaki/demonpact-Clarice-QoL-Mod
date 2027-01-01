@@ -67,7 +67,7 @@ e00dcca1	The STOOPID DEBUG ITEM
 fbe18f26	Golden stick	
 8aed4476	Abomination counter +20	
 f4b86e59	Clarice joins	
-2855a219	Every character joins	
+d0ba1435	Most characters join	
 02e762c2	DON'T IGNORE ME	
 47c7543f	Julia	
 68b68e6f	Demonpact: Zack	
@@ -85,7 +85,8 @@ ebe00642	\C[27]Do you know any... \C[3]secret code\C[27]?
 5f954c15	\C[27]Nevermind.	
 3bce1520	\C[3]You can skip text already seen<br>by holding Esc or C.	
 7e9882bf	\C[27]Don't go near guava trees,<br>they will hit you.	
-4191a91e	\C[27]This is a secret mode from the mod,<br>it is not in the base game.<br>Do you want to activate it?	
+2893098f	\C[27](Just a joke, the code recruits<br>most of the characters.)	
+73e6a328	\C[27]The naKAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?	
 4daa7349	Yes	
 f22e0cbd	No	
 e76a1a13	\C[27]Not possible: %s.	

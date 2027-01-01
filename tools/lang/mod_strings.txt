@@ -23,7 +23,7 @@ The Cross
 Golden stick
 Abomination counter +20
 Clarice joins
-Every character joins
+Most characters join
 DON'T IGNORE ME
 Julia
 Demonpact: Zack
@@ -41,7 +41,8 @@ Write down
 \C[27]Nevermind.
 \C[3]You can skip text already seen<br>by holding Esc or C.
 \C[27]Don't go near guava trees,<br>they will hit you.
-\C[27]This is a secret mode from the mod,<br>it is not in the base game.<br>Do you want to activate it?
+\C[27](Just a joke, the code recruits<br>most of the characters.)
+\C[27]The naKAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?
 Yes
 No
 \C[27]Not possible: %s.

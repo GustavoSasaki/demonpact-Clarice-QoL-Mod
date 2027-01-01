@@ -67,7 +67,7 @@ e00dcca1	The STOOPID DEBUG ITEM	El OBJETO DEBUG ESTÚPIDO
 fbe18f26	Golden stick	Palo dorado
 8aed4476	Abomination counter +20	Contador de abominación +20
 f4b86e59	Clarice joins	Clarice se une
-2855a219	Every character joins	Todos los personajes se unen
+d0ba1435	Most characters join	Casi todos los personajes se unen
 02e762c2	DON'T IGNORE ME	NO ME IGNORES
 47c7543f	Julia	
 68b68e6f	Demonpact: Zack	
@@ -85,7 +85,8 @@ ebe00642	\C[27]Do you know any... \C[3]secret code\C[27]?	\C[27]¿Conoces algún
 5f954c15	\C[27]Nevermind.	\C[27]Olvídalo.
 3bce1520	\C[3]You can skip text already seen<br>by holding Esc or C.	\C[3]Puedes saltar el texto que ya viste<br>manteniendo Esc o C.
 7e9882bf	\C[27]Don't go near guava trees,<br>they will hit you.	\C[27]No te acerques a los guayabos,<br>te van a pegar.
-4191a91e	\C[27]This is a secret mode from the mod,<br>it is not in the base game.<br>Do you want to activate it?	\C[27]Este es un modo secreto del mod,<br>no está en el juego original.<br>¿Quieres activarlo?
+2893098f	\C[27](Just a joke, the code recruits<br>most of the characters.)	\C[27](Es broma, el código recluta<br>a casi todos los personajes.)
+73e6a328	\C[27]The naKAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?	\C[27]El código secreto naKAMA es del mod QoL,<br>no es del juego original.<br>¿Quieres activarlo?
 4daa7349	Yes	Sí
 f22e0cbd	No	No
 e76a1a13	\C[27]Not possible: %s.	\C[27]No se puede: %s.
