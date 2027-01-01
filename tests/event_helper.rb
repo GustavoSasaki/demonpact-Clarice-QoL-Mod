@@ -85,6 +85,7 @@ class FakeParty
   def add_actor(id); @ids << id unless @ids.include?(id); end
   def remove_actor(id); @ids.delete(id); end
   def members; @ids.map { |id| $game_actors[id] }; end
+  def all_members; members; end
   def gain_item(item, n, *); @items[item] += n; end
   def gain_gold(n); @gold += n; end
 end
@@ -237,9 +238,9 @@ module SceneManager
   end
 
   FakeScene = Struct.new(:kind) do
-    def prepare(actor_id, _max)
+    def prepare(actor_id, max)
       SceneManager.prefills << $game_actors[actor_id].name
-      $game_actors[actor_id].name = SceneManager.typed.shift
+      $game_actors[actor_id].name = SceneManager.typed.shift[0, max]
     end
   end
 end

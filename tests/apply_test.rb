@@ -6,7 +6,8 @@ class ApplyTest < EventTestCase
     run_event [command, RPG::EventCommand.new]
   end
 
-  SecretCodes::CODES.each do |code|
+  # naKAMA asks first; everyone_test.rb covers it.
+  (SecretCodes::CODES - ['naKAMA']).each do |code|
     define_method("test_#{code}_applies_without_asking") do
       apply code
       assert_equal [], $game_message.menus

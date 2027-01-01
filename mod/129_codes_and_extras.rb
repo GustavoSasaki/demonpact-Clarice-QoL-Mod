@@ -102,7 +102,8 @@ module SecretCodes
     ['CRO55',  'The Cross'],
     ['GOLDDD', 'Golden stick'],
     ['h0kaGe', 'Abomination counter +20'],
-    ['ENGAGE', 'Clarice joins']
+    ['ENGAGE', 'Clarice joins'],
+    ['naKAMA', 'Every character joins']
   ]
   CODES = LIST.map {|row| row[0] }
 
@@ -148,18 +149,54 @@ class Game_Interpreter
     # so the word before it was right.
     first = @list.index {|c| c.code == 303 }
     $game_actors[10].name = '' if @params[0] == 10 && first != @index
+    return secret_base_303 unless @params[0] == 10
     secret_base_303
-    return unless @params[0] == 10
     name = $game_actors[10].name
     SecretCodes.discover(name) unless name == 'ENGAGE'
+    secret_type_everyone if name == SecretCodes::EVERYONE
+    secret_tell_joke if name == 'Goiaba'
+  end
+
+  # A joke of the mod's own. Like above, switch 94 stops "Wrong code".
+  def secret_tell_joke
+    $game_switches[94] = true
+    secret_say("\\C[27]Don't go near guava trees,\nthey will hit you.")
+  end
+
+  # The game's event doesn't know this code, so it is answered here. Switch 94
+  # keeps the event from calling it wrong.
+  def secret_type_everyone
+    $game_switches[94] = true
+    reason = SecretCodes.locked_reason(SecretCodes::EVERYONE)
+    return secret_say("\\C[27]Not possible: #{reason}.") if reason
+    secret_everyone
+  end
+
+  def secret_everyone
+    warning = "\\C[27]This is a secret mode from the mod,\n" +
+              "it is not in the base game.\nDo you want to activate it?"
+    # The 2 makes Esc mean No.
+    return unless secret_ask(warning, ['Yes', 'No'], 2) == 0
+    secret_run(SecretCodes.everyone_commands)
   end
 
   # Clarice joining while the last puzzle word is the typed one means the
   # puzzle was solved.
   def command_129
+    return if secret_already_here?
     secret_base_129
     return unless @params[0] == 27 && @params[1] == 0
     SecretCodes.discover('ENGAGE') if $game_actors[10].name == 'FUCKER'
+  end
+
+  # With everyone in the party, the game may still offer another version of a
+  # character, such as the second Sophie. Nothing happens then.
+  def secret_already_here?
+    id = @params[0]
+    return false unless @params[1] == 0 && SecretCodes.active?(SecretCodes::EVERYONE)
+    return false if SecretCodes::ACTORS.include?(id)
+    name = $data_actors[id].name
+    $game_party.all_members.any? {|actor| actor.name == name }
   end
 end
 
@@ -167,6 +204,10 @@ end
 # "are you sure?" questions, so it does exactly what typing it does.
 module SecretCodes
   EVENT = 21
+  # The mod's own code, which the game's event doesn't have.
+  EVERYONE = 'naKAMA'
+  # Every character who can join. Actor 20 gets the name Julia on joining.
+  ACTORS = [*1..9, *11..22, *24..28, *32..37]
 
   class << self
     def active?(code)
@@ -175,8 +216,19 @@ module SecretCodes
 
     def apply(code, interpreter)
       $game_actors[10].name = code
-      interpreter.secret_run(commands(code))
+      if code == EVERYONE
+        interpreter.secret_everyone
+      else
+        interpreter.secret_run(commands(code))
+      end
       $game_actors[10].name = ''
+    end
+
+    # Adds the characters and counts one cheat, like the game's own codes.
+    def everyone_commands
+      joins = ACTORS.map {|id| RPG::EventCommand.new(129, 0, [id, 0, false]) }
+      joins + [RPG::EventCommand.new(320, 0, [20, 'Julia']),
+               RPG::EventCommand.new(122, 0, [14, 14, 1, 0, 1])]
     end
 
     def commands(code)
@@ -244,7 +296,7 @@ end
 
 # Ticks, and why a code can't be applied right now.
 module SecretCodes
-  START_ONLY = ['BLOOD', 'gH0STT', 'fl0ppy']
+  START_ONLY = ['BLOOD', 'gH0STT', 'fl0ppy', 'naKAMA']
   CLASHING = ['gH0STT', 'fl0ppy', 'ENGAGE']
 
   class << self
@@ -271,6 +323,7 @@ module SecretCodes
     def locked_reason(code)
       return 'active' if active?(code) || in_effect?(code)
       return 'new game only' if START_ONLY.include?(code) && $game_switches[1]
+      return everyone_clash if code == EVERYONE
       CLASHING.include?(code) ? clash_reason(code) : nil
     end
 
@@ -286,7 +339,16 @@ module SecretCodes
 
     # The same refusals as the game's own event (actor 27 is Clarice, 24 is
     # Save-chan, switch 62 is walking through walls).
+    # Everyone includes Save-chan and Clarice, so only walls get in the way.
+    def everyone_clash
+      return 'you can walk through walls' if $game_switches[62]
+      'clashes with gH0STT' if ticked?('gH0STT') && !active?('gH0STT')
+    end
+
     def clash_reason(code)
+      if code == 'gH0STT' && ticked?(EVERYONE) && !active?(EVERYONE)
+        return "clashes with #{EVERYONE}"
+      end
       party = $game_party.members.map {|actor| actor.id }
       return 'Clarice is in the party' if code != 'ENGAGE' && party.include?(27)
       return 'Save-chan is in the party' if code != 'fl0ppy' && party.include?(24)
@@ -380,13 +442,13 @@ class Game_Interpreter
     wait_for_message
   end
 
-  def secret_ask(text, choices)
+  def secret_ask(text, choices, cancel = 0)
     wait_for_message
     $game_message.face_name = ''
     $game_message.background = 0
     $game_message.position = 2
     $game_message.add(text)
-    setup_choices([choices, 0])
+    setup_choices([choices, cancel])
     wait_for_message
     @branch[@indent]
   end

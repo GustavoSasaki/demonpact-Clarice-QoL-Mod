@@ -36,8 +36,8 @@ class EndingTest < EventTestCase
     reach good_ending
     new_game
     SecretStore.reload
-    assert_equal 24, SecretCodes.rows.size
-    assert_equal ['BLOOD'] + [nil] * 23, SecretCodes.rows
+    assert_equal 25, SecretCodes.rows.size
+    assert_equal ['BLOOD'] + [nil] * 24, SecretCodes.rows
   end
 
   def test_question_mark_rows_have_no_box_and_cannot_be_chosen
@@ -45,7 +45,7 @@ class EndingTest < EventTestCase
     SecretStore[:blood_done] = true
     scene = Scene_SecretCodes.new
     scene.start
-    assert_equal 25, scene.list.item_max
+    assert_equal 26, scene.list.item_max
     assert_includes scene.list.drawn, '??????'
     assert_equal 1, scene.list.drawn.count('[ ]')
     scene.list.select(1)

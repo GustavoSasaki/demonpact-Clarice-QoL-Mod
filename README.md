@@ -20,6 +20,11 @@ Codes you find are saved, so you can toggle them on in a new game instead of
 writing them down. You can still type any code, now with your keyboard.
 
 
+#### A new code: naKAMA
+
+Type `naKAMA` on a new game to have every character join. It is not in the base
+game, so it asks before doing anything.
+
 #### Support to Keyboard for typing for secret codes  manually
 
 ### Enemy status box
