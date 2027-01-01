@@ -1,16 +1,13 @@
-# Event: little girl
-595599cf	\C[2]???:\C[0]<br>...	
-d19f5eef	\C[2]???:\C[0]<br>So you still love small things, huh?	
-4db64d7b	\C[2]???:\C[0]<br>I guess some things never change.	
-1030e8a1	\C[2]???:\C[0]<br>Doesn't matter how hard you try.	
-1adbeada	\C[1]Zack:\C[0]<br>...You okay, buddy?	
-75400184	\C[1]Beatrice:\C[0]<br>You are not okay at all.	
-b418b82c	\C[1]Matias:\C[0]<br>You stood there staring at the<br>void for some good 5 minutes.	
-54a09bb3	\C[1]Beatrice:\C[0]<br>You stood there staring at the<br>void for some good 5 minutes.	
-c4570dcd	\C[1]Zack:\C[0]<br>You stood there staring at the<br>void for some good 5 minutes.	
-c4530020	\C[1]Anitta:\C[0]<br>Are you daydreaming or something?<br>You need to rest a bit, I think.	
-48654ebf	\C[1]Lenny:\C[0]<br>...I'm fine.	
-026b0825	\C[2]Nell:\C[0]<br>...	
-# Event: lennyev
-d379c9c9	Lenny doesn't want to be here.	
-# Event: EV003
+595599cf;;;\C[2]???:\C[0]<br>...;;;
+d19f5eef;;;\C[2]???:\C[0]<br>So you still love small things, huh?;;;
+4db64d7b;;;\C[2]???:\C[0]<br>I guess some things never change.;;;
+1030e8a1;;;\C[2]???:\C[0]<br>Doesn't matter how hard you try.;;;
+1adbeada;;;\C[1]Zack:\C[0]<br>...You okay, buddy?;;;
+75400184;;;\C[1]Beatrice:\C[0]<br>You are not okay at all.;;;
+b418b82c;;;\C[1]Matias:\C[0]<br>You stood there staring at the<br>void for some good 5 minutes.;;;
+54a09bb3;;;\C[1]Beatrice:\C[0]<br>You stood there staring at the<br>void for some good 5 minutes.;;;
+c4570dcd;;;\C[1]Zack:\C[0]<br>You stood there staring at the<br>void for some good 5 minutes.;;;
+c4530020;;;\C[1]Anitta:\C[0]<br>Are you daydreaming or something?<br>You need to rest a bit, I think.;;;
+48654ebf;;;\C[1]Lenny:\C[0]<br>...I'm fine.;;;
+026b0825;;;\C[2]Nell:\C[0]<br>...;;;
+d379c9c9;;;Lenny doesn't want to be here.;;;

@@ -3,7 +3,7 @@
 # Translations
 #
 # Each folder in Languages/ is a language pack. Its .txt files hold one text a
-# line: ID, English and translation, separated by Tabs. Only the ID (the CRC32
+# line: ID, English and translation, separated by ;;;. Only the ID (the CRC32
 # of the English) and the translation are read. Text is translated as it is
 # read or drawn, so saves and event data stay in English.
 #==============================================================================
@@ -105,7 +105,7 @@ module Lang
     def read(path)
       File.open(path, 'r:BOM|UTF-8') {|f| f.read }.split(/\r?\n/)
           .reject {|line| line.empty? || line[0] == '#' }
-          .map {|line| line.split("\t", -1) }
+          .map {|line| line.split(/;;;(?!;)/, -1) }
     end
 
     def info(code)

@@ -1,43 +1,17 @@
-# Event: gun dropper
-c4fcdeea	\C[1]Sophie:\C[0]<br>Oh no, I dropped my precious gun!<br>Without it, I can't end society...	
-96ab55be	Get the gun back?	
-994786c2	Of course	
-dab4cf39	Are you serious	
-46ef33db	Sophie equipped the gun again.	
-# Event: Sophie
-88c5d206	\C[1]???:\C[0]<br>Hey you!<br>Aren't you the guy that summoned the plant?	
-75bae7be	\C[1]Zack:\C[0]<br>...Maybe?	
-501fd7e4	\C[1]???:\C[0]<br>Hell yeah!<br>Thanks to the curse, now I have A GUN!!<br>Isn't that cool?	
-35ca72c7	\C[1]Zack:\C[0]<br>What? nice.<br>Can you be my girlfriend, then?	
-cf1629cd	\C[1]???:\C[0]<br>Nope.	
-7718ac93	\C[1]Zack:\C[0]<br>What a shame.<br>Some things never change.	
-7691f4bb	\C[1]Sophie:\C[0]<br>But still, count on me!<br>I bet you probably want to summon even more plants,<br>So everyone gets their own gun, too!!	
-2a73927a	\C[1]Lenny:\C[0]<br>Ha. That's funny.	
-6a9c99ac	\C[1]Sophie:\C[0]<br>I am NOT joking.	
-84790c78	\C[1]Lenny:\C[0]<br>Oh no.	
-103c63ed	Sophie joins your team.	
-# Event: EV003
-72cb617b	Stick found.	
-# Event: EV004
-# Event: noite
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: lixeira
-# Event: EV012
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: lixeira
-# Event: Pumpkin
-# Event: lixeira
-# Event: Pumpkin
-# Event: lixeira
-# Event: Pumpkin
-# Event: EV027
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
+c4fcdeea;;;\C[1]Sophie:\C[0]<br>Oh no, I dropped my precious gun!<br>Without it, I can't end society...;;;
+96ab55be;;;Get the gun back?;;;
+994786c2;;;Of course;;;
+dab4cf39;;;Are you serious;;;
+46ef33db;;;Sophie equipped the gun again.;;;
+88c5d206;;;\C[1]???:\C[0]<br>Hey you!<br>Aren't you the guy that summoned the plant?;;;
+75bae7be;;;\C[1]Zack:\C[0]<br>...Maybe?;;;
+501fd7e4;;;\C[1]???:\C[0]<br>Hell yeah!<br>Thanks to the curse, now I have A GUN!!<br>Isn't that cool?;;;
+35ca72c7;;;\C[1]Zack:\C[0]<br>What? nice.<br>Can you be my girlfriend, then?;;;
+cf1629cd;;;\C[1]???:\C[0]<br>Nope.;;;
+7718ac93;;;\C[1]Zack:\C[0]<br>What a shame.<br>Some things never change.;;;
+7691f4bb;;;\C[1]Sophie:\C[0]<br>But still, count on me!<br>I bet you probably want to summon even more plants,<br>So everyone gets their own gun, too!!;;;
+2a73927a;;;\C[1]Lenny:\C[0]<br>Ha. That's funny.;;;
+6a9c99ac;;;\C[1]Sophie:\C[0]<br>I am NOT joking.;;;
+84790c78;;;\C[1]Lenny:\C[0]<br>Oh no.;;;
+103c63ed;;;Sophie joins your team.;;;
+72cb617b;;;Stick found.;;;

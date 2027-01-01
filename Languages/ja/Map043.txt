@@ -1,102 +1,65 @@
-# Event: maso
-# Event: maso
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: EV020
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: EV030
-19fe57b6	\C[1]Gatekeeper:\C[0]<br>YOU. LUCKY.<br>FEW. SLOTS. LEFT.	
-7d87b26a	\C[1]Zack:\C[0]<br>What? slots for what?	
-e97ad545	\C[1]Lenny:\C[0]<br>...Slots?	
-3663c99b	\C[1]Gatekeeper:\C[0]<br>TO WATCH. THE SHOW.<br>YAN'S SHOW.	
-3e3ef6ad	\C[1]Lenny:\C[0]<br>...oh.	
-46c302bc	\C[1]Matias:\C[0]<br>I heard this city has a lot of...<br>Hidden places. They do illegal stuff.	
-1f7f32ea	\C[1]Matias:\C[0]<br>Wich is funny, because this city<br>looks so clean from the outside, huh?	
-fbe2357c	\C[1]Suzan:\C[0]<br>Considering how this city works,<br>I bet this is not a "normal" show.	
-49d4a988	\C[1]Bite:\C[0]<br>Heh. You say like that's a bad thing.<br>If people starts dancing half naked,<br>I know you will like it.	
-4ae54854	\C[1]Suzan:\C[0]<br>I'm not complaining at all, big boy.	
-aad273c0	\C[1]Beatrice:\C[0]<br>I honestly think we shouldn't be here.<br>Let's continue the adventure BS.	
-# Event: EV031
-1a817c31	this part is not done yet.<br>go back.	
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: watcher
-# Event: EV038
-28e170d4	Yo. What's up. Take a seat.	
-6ada1c9c	I said I wouldn't put any dumb secrets<br>in the game without permission,<br>do you remember?	
-9042eb3c	Well, players will never reach this room.<br>So... <br>One could argue that this isn't<br>actually in the game.	
-a38996f4	Though, one could also argue that it is.	
-de039394	Whatever.	
-0c6ddbcc	I'm probably going to pussy out and<br>tell you about this so you can<br>delete it before uploading.<br>That would be very on-brand.	
-2ed71af6	But whatever happens, this is the<br>safest place to put a secret like this.	
-1e1a43d5	Even if I made it invisible to a player,<br>I could never put this in a normal area.<br>I feel like I'm violating your work<br>as is just by "fixing" its text.	
-c1abfd99	Plus, if I know for sure you'll just read<br>it in the editor, I won't need to spice<br>it up with pauses, graphics, or<br>ch-ch-ch-choices.	
-1d4d7009	If you think about it, probably the only<br>reason I talk with you as much as I do<br>is because I found that secret message<br>after Ending #10.	
-064687da	So now that I'm in here, I thought<br>it would be fitting if I returned<br>the favor.	
-9ada8668	So flattering.	
-9aab6ecf	Truly poetic.	
-88a0af54	I wonder. If I don't tell you about it,<br>how long will it be before you see this?<br>Under what circumstances?	
-28f247dc	Maybe years from now, someone<br>will give you the fucking awful idea<br>to make a true sequel to Demonpact.<br>And you'll think to add this map.	
-66a453cd	Or maybe you'll be like...<br>"I bet that nerd Abbock hid something<br>in an unused room. Let's see..."	
-a63b5c07	I can imagine getting a message from<br>you minutes after you find it.<br>All caps, keymashing.<br>It's gloriously vivid in my mind.	
-1a43b61b	...	
-cd20b196	But what comes after the keymash,<br>I don't know. 	
-1acedc1d	Would you find it funny?	
-7474c12d	Would you get angry?	
-6dd9cc88	Would it even be possible<br>for you to contact me?	
-3f6e8499	Maybe.	
-c73e10e1	Yeah.	
-64f7ecff	This is good reason to not delete<br>this. To give myself something<br>to look forward to. Something to keep<br>me going. 	
-c63a3b5f	"Heheh, hoo boy, times may be tough,<br>but when Goiaba finally decides to<br>open up that map and sees my message<br>for her, it's gonna be HIIIIIILARIOUS!"	
-a38fc15d	Yeah. Right.	
-f0e78151	It's so fucked up.<br>I thought about what would happen if<br>I just completely vanished<br>after I sent you this build.	
-9266da81	If I'd be better off.<br>Or if you'd be better off.<br>Or if after about a week, we'd realize<br>it didn't really matter either way.	
-358ff8ee	We'll always be the same pathetic<br>sacks of sorrow and pain no<br>matter what. Not improving things,<br>but not making things any worse.	
-07f5837b	I don't even remember where I was<br>going with this. Or why I started.	
-55b77b0c	But I'm sorry.	
-7662f469	I'm so so sorry.	
-bb0358b1	I feel like I need to be punished<br>somehow. I've done so much wrong<br>already. Something has to make me <br>want to stop.	
-36112d55	This is why I hate sharing my feelings.<br>They're rotton. No good. Wrong.<br>All of them.<br>Even the ones that feel nice.	
-9498b5fa	ESPECIALLY the nice ones.<br>They make me do things.<br>Terrible, terrible things.<br>I'm at my best when I'm at my worst.	
-c00c4aaa	I do not need or want comfort.<br>Especially from you.<br>I'm past that already.	
-6230f9cd	I just want to help you with your <br>projects and maybe photoshop some <br>low effort memes along the way.	
-4afccd42	"ur not a machine that will just stay <br>there when i need"	
-f009a6d4	Just fucking watch me.	
-52d40201	In the end, I can't help but give my<br>all into helping who I care about.<br>At least helping in the ways I can.	
-a6f12309	And helping make games?<br>That's literally my job.<br>I sure as hell can do that.	
-67e88359	That probably creeps you out.<br>Or just makes you uncomfortable.<br>Maybe even in the way you don't<br>like, somehow.	
-0fa0cbc3	But it's a large part of who I am.<br>I don't see it changing any time soon.	
-3f8106ab	If I can't figure out a happy medium...<br>Or you can't find it in you to force me<br>to back the fuck off and stop offering<br>to help...	
-61775e3a	It's going to get worse.	
-f60b3538	And one of us is going to snap.	
-2101b58f	I hope it's you.<br>Then I won't have to feel responsible.<br>And you'll get to feel like you were<br>right and won't be as hurt.	
-0d2f94da	I promised I wouldn't abandon you.<br>I won't be like the others that<br>were disgusted by your edgy<br>shenanigans.	
-d4b2f9d8	...<br>I'm gonna be ok.<br>I'm going to keep my promise.	
-f3ece318	I just wanted to say something.<br>There's a lot of pent up emotion.	
-b6385589	Thanks for everything.	
-8797986f	It's so easy to speak my mind when the listener is from the future.	
+19fe57b6;;;\C[1]Gatekeeper:\C[0]<br>YOU. LUCKY.<br>FEW. SLOTS. LEFT.;;;
+7d87b26a;;;\C[1]Zack:\C[0]<br>What? slots for what?;;;
+e97ad545;;;\C[1]Lenny:\C[0]<br>...Slots?;;;
+3663c99b;;;\C[1]Gatekeeper:\C[0]<br>TO WATCH. THE SHOW.<br>YAN'S SHOW.;;;
+3e3ef6ad;;;\C[1]Lenny:\C[0]<br>...oh.;;;
+46c302bc;;;\C[1]Matias:\C[0]<br>I heard this city has a lot of...<br>Hidden places. They do illegal stuff.;;;
+1f7f32ea;;;\C[1]Matias:\C[0]<br>Wich is funny, because this city<br>looks so clean from the outside, huh?;;;
+fbe2357c;;;\C[1]Suzan:\C[0]<br>Considering how this city works,<br>I bet this is not a "normal" show.;;;
+49d4a988;;;\C[1]Bite:\C[0]<br>Heh. You say like that's a bad thing.<br>If people starts dancing half naked,<br>I know you will like it.;;;
+4ae54854;;;\C[1]Suzan:\C[0]<br>I'm not complaining at all, big boy.;;;
+aad273c0;;;\C[1]Beatrice:\C[0]<br>I honestly think we shouldn't be here.<br>Let's continue the adventure BS.;;;
+1a817c31;;;this part is not done yet.<br>go back.;;;
+28e170d4;;;Yo. What's up. Take a seat.;;;
+6ada1c9c;;;I said I wouldn't put any dumb secrets<br>in the game without permission,<br>do you remember?;;;
+9042eb3c;;;Well, players will never reach this room.<br>So... <br>One could argue that this isn't<br>actually in the game.;;;
+a38996f4;;;Though, one could also argue that it is.;;;
+de039394;;;Whatever.;;;
+0c6ddbcc;;;I'm probably going to pussy out and<br>tell you about this so you can<br>delete it before uploading.<br>That would be very on-brand.;;;
+2ed71af6;;;But whatever happens, this is the<br>safest place to put a secret like this.;;;
+1e1a43d5;;;Even if I made it invisible to a player,<br>I could never put this in a normal area.<br>I feel like I'm violating your work<br>as is just by "fixing" its text.;;;
+c1abfd99;;;Plus, if I know for sure you'll just read<br>it in the editor, I won't need to spice<br>it up with pauses, graphics, or<br>ch-ch-ch-choices.;;;
+1d4d7009;;;If you think about it, probably the only<br>reason I talk with you as much as I do<br>is because I found that secret message<br>after Ending #10.;;;
+064687da;;;So now that I'm in here, I thought<br>it would be fitting if I returned<br>the favor.;;;
+9ada8668;;;So flattering.;;;
+9aab6ecf;;;Truly poetic.;;;
+88a0af54;;;I wonder. If I don't tell you about it,<br>how long will it be before you see this?<br>Under what circumstances?;;;
+28f247dc;;;Maybe years from now, someone<br>will give you the fucking awful idea<br>to make a true sequel to Demonpact.<br>And you'll think to add this map.;;;
+66a453cd;;;Or maybe you'll be like...<br>"I bet that nerd Abbock hid something<br>in an unused room. Let's see...";;;
+a63b5c07;;;I can imagine getting a message from<br>you minutes after you find it.<br>All caps, keymashing.<br>It's gloriously vivid in my mind.;;;
+1a43b61b;;;...;;;
+cd20b196;;;But what comes after the keymash,<br>I don't know. ;;;
+1acedc1d;;;Would you find it funny?;;;
+7474c12d;;;Would you get angry?;;;
+6dd9cc88;;;Would it even be possible<br>for you to contact me?;;;
+3f6e8499;;;Maybe.;;;
+c73e10e1;;;Yeah.;;;
+64f7ecff;;;This is good reason to not delete<br>this. To give myself something<br>to look forward to. Something to keep<br>me going. ;;;
+c63a3b5f;;;"Heheh, hoo boy, times may be tough,<br>but when Goiaba finally decides to<br>open up that map and sees my message<br>for her, it's gonna be HIIIIIILARIOUS!";;;
+a38fc15d;;;Yeah. Right.;;;
+f0e78151;;;It's so fucked up.<br>I thought about what would happen if<br>I just completely vanished<br>after I sent you this build.;;;
+9266da81;;;If I'd be better off.<br>Or if you'd be better off.<br>Or if after about a week, we'd realize<br>it didn't really matter either way.;;;
+358ff8ee;;;We'll always be the same pathetic<br>sacks of sorrow and pain no<br>matter what. Not improving things,<br>but not making things any worse.;;;
+07f5837b;;;I don't even remember where I was<br>going with this. Or why I started.;;;
+55b77b0c;;;But I'm sorry.;;;
+7662f469;;;I'm so so sorry.;;;
+bb0358b1;;;I feel like I need to be punished<br>somehow. I've done so much wrong<br>already. Something has to make me <br>want to stop.;;;
+36112d55;;;This is why I hate sharing my feelings.<br>They're rotton. No good. Wrong.<br>All of them.<br>Even the ones that feel nice.;;;
+9498b5fa;;;ESPECIALLY the nice ones.<br>They make me do things.<br>Terrible, terrible things.<br>I'm at my best when I'm at my worst.;;;
+c00c4aaa;;;I do not need or want comfort.<br>Especially from you.<br>I'm past that already.;;;
+6230f9cd;;;I just want to help you with your <br>projects and maybe photoshop some <br>low effort memes along the way.;;;
+4afccd42;;;"ur not a machine that will just stay <br>there when i need";;;
+f009a6d4;;;Just fucking watch me.;;;
+52d40201;;;In the end, I can't help but give my<br>all into helping who I care about.<br>At least helping in the ways I can.;;;
+a6f12309;;;And helping make games?<br>That's literally my job.<br>I sure as hell can do that.;;;
+67e88359;;;That probably creeps you out.<br>Or just makes you uncomfortable.<br>Maybe even in the way you don't<br>like, somehow.;;;
+0fa0cbc3;;;But it's a large part of who I am.<br>I don't see it changing any time soon.;;;
+3f8106ab;;;If I can't figure out a happy medium...<br>Or you can't find it in you to force me<br>to back the fuck off and stop offering<br>to help...;;;
+61775e3a;;;It's going to get worse.;;;
+f60b3538;;;And one of us is going to snap.;;;
+2101b58f;;;I hope it's you.<br>Then I won't have to feel responsible.<br>And you'll get to feel like you were<br>right and won't be as hurt.;;;
+0d2f94da;;;I promised I wouldn't abandon you.<br>I won't be like the others that<br>were disgusted by your edgy<br>shenanigans.;;;
+d4b2f9d8;;;...<br>I'm gonna be ok.<br>I'm going to keep my promise.;;;
+f3ece318;;;I just wanted to say something.<br>There's a lot of pent up emotion.;;;
+b6385589;;;Thanks for everything.;;;
+8797986f;;;It's so easy to speak my mind when the listener is from the future.;;;

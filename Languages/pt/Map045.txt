@@ -1,45 +1,28 @@
-# Event: EV001
-# Event: Save Chan
-31d8e89c	\C[2]Save-chan:\C[0]<br>Be careful!! Also \C[3]SAVE\C[0] twice in a row!!	
-bda93be5	\C[2]Save-chan:\C[0]<br>...	
-ec337c73	\C[2]Save-chan:\C[0]<br>Good luck, big boy.	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: EV003
-91d4ebe9	Once you open this door, everything will change.<br>Are you ready?	
-4daa7349	Yes	
-f22e0cbd	No	
-242ded27	Why would you?	
-# Event: EV004
-# Event: EV005
-ce3c2332	\C[1]???:\C[0]<br>So you are the \C[3]Demon Warrior\C[0], huh?	
-123b4d17	\C[1]???:\C[0]<br>You are the bastard who defeated Blaze and Duster.	
-d278c2bd	\C[1]Amelia:\C[0]<br>I am \C[3]Amelia\C[0]. The Right Arm.<br>You may have defeated The Left Arm and The Legs...	
-7c1dbc2d	\C[1]Amelia:\C[0]<br>But I...<br>I will...	
-8ac29b46	\C[1]Amelia:\C[0]<br>You look terrible.<br>Even worse than I imagined.	
-f31b71d3	\C[2]Lenny:\C[0]<br>Get the fuck outta my way, bitch.<br>I got demons to kill.	
-5765f316	\C[1]Lenny:\C[0]<br>Get the fuck outta my way, bitch.<br>I got demons to kill.	
-6c9105de	\C[2]Lenny:\C[0]<br>Please. I did nothing wrong.<br>Leave me alone.	
-b3d8156b	\C[1]Lenny:\C[0]<br>Please. I did nothing wrong.<br>Leave me alone.	
-54403dc7	\C[1]Lenny:\C[0]<br>...Please.	
-445ff2e0	\C[1]Amelia:\C[0]<br>Y-You...	
-fc045890	\C[1]Amelia:\C[0]<br>You'll have to try harder than that!!	
-7d63d3a4	<br>\C[3]Objective:\C[0]<br>Revenge.	
-5a1cfe9f	<br>\C[3]Objective:\C[0]<br>Survival.	
-27b15bb7	What a horrible night to have a curse.	
-0675c53c	Everyone hides at night<br>and more powerful enemies might appear.	
-7ca3708b	Try to \C[3]find them all\C[0] and have fun.	
-c980723b	Try to \C[3]avoid them\C[0] at all costs.	
-# Event: EV006
-72cb617b	Stick found.	
-# Event: EV007
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: noite
-# Event: SOPH
-# Event: SOPH
-# Event: a
-490bad92	You feel a dark, menacing power in the air.<br>Maybe you should turn around?	
-# Event: lixeira
+31d8e89c;;;\C[2]Save-chan:\C[0]<br>Be careful!! Also \C[3]SAVE\C[0] twice in a row!!;;;
+bda93be5;;;\C[2]Save-chan:\C[0]<br>...;;;
+ec337c73;;;\C[2]Save-chan:\C[0]<br>Good luck, big boy.;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+91d4ebe9;;;Once you open this door, everything will change.<br>Are you ready?;;;
+4daa7349;;;Yes;;;
+f22e0cbd;;;No;;;
+242ded27;;;Why would you?;;;
+ce3c2332;;;\C[1]???:\C[0]<br>So you are the \C[3]Demon Warrior\C[0], huh?;;;
+123b4d17;;;\C[1]???:\C[0]<br>You are the bastard who defeated Blaze and Duster.;;;
+d278c2bd;;;\C[1]Amelia:\C[0]<br>I am \C[3]Amelia\C[0]. The Right Arm.<br>You may have defeated The Left Arm and The Legs...;;;
+7c1dbc2d;;;\C[1]Amelia:\C[0]<br>But I...<br>I will...;;;
+8ac29b46;;;\C[1]Amelia:\C[0]<br>You look terrible.<br>Even worse than I imagined.;;;
+f31b71d3;;;\C[2]Lenny:\C[0]<br>Get the fuck outta my way, bitch.<br>I got demons to kill.;;;
+5765f316;;;\C[1]Lenny:\C[0]<br>Get the fuck outta my way, bitch.<br>I got demons to kill.;;;
+6c9105de;;;\C[2]Lenny:\C[0]<br>Please. I did nothing wrong.<br>Leave me alone.;;;
+b3d8156b;;;\C[1]Lenny:\C[0]<br>Please. I did nothing wrong.<br>Leave me alone.;;;
+54403dc7;;;\C[1]Lenny:\C[0]<br>...Please.;;;
+445ff2e0;;;\C[1]Amelia:\C[0]<br>Y-You...;;;
+fc045890;;;\C[1]Amelia:\C[0]<br>You'll have to try harder than that!!;;;
+7d63d3a4;;;<br>\C[3]Objective:\C[0]<br>Revenge.;;;
+5a1cfe9f;;;<br>\C[3]Objective:\C[0]<br>Survival.;;;
+27b15bb7;;;What a horrible night to have a curse.;;;
+0675c53c;;;Everyone hides at night<br>and more powerful enemies might appear.;;;
+7ca3708b;;;Try to \C[3]find them all\C[0] and have fun.;;;
+c980723b;;;Try to \C[3]avoid them\C[0] at all costs.;;;
+72cb617b;;;Stick found.;;;
+490bad92;;;You feel a dark, menacing power in the air.<br>Maybe you should turn around?;;;

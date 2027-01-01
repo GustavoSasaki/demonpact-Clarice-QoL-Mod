@@ -1,122 +1,121 @@
-# Event: THE END
-3e9f3198	You walk inside for a bit.	
-b45d3cbb	You feel like somebody should be here to stop you.	
-91ee8c5d	But there is not.	
-8c9c3f90	\C[2]Commander:\C[0]<br>Oh.	
-d7257760	\C[2]Commander:\C[0]<br>You.	
-b663d05b	\C[2]???:\C[0]<br>Oh.	
-78fc5d6a	\C[2]???:\C[0]<br>You guys don't stop showing up.	
-e7670f65	\C[2]Commander:\C[0]<br>...So.	
-590cb22d	\C[2]Commander:\C[0]<br>Aren't you the guy trying to stop us?	
-8e797650	\C[2]???:\C[0]<br>...So.	
-e6ca4ea4	\C[2]???:\C[0]<br>Aren't you the guy trying to stop us?	
-b6ff4486	\C[2]Lenny:\C[0]<br>...	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-f97a20ec	\C[2]Commander:\C[0]<br>Let me get this straight.	
-e69dd7a3	\C[2]Commander:\C[0]<br>You can't.	
-d1dffc34	\C[2]Commander:\C[0]<br>As the \C[3]commander\C[0] of all troops,<br>I made sure not even the police can stop us.	
-fcf118e8	\C[2]Commander:\C[0]<br>\C[3]The Violatifier\C[0] is already done.<br>And I bet you don't even know what that is.	
-82912cc3	\C[2]Nell:\C[0]<br>When \C[3]The Violatifier\C[0] activates,<br>everyone's souls will be sucked out<br>and they'll all die.	
-7faffed9	\C[2]Lenny:\C[0]<br>What?<br>How did you know that?	
-e3547ce3	\C[1]Lenny:\C[0]<br>What?<br>How do you know that?	
-6f2d1356	\C[2]Nell:\C[0]<br>They wanted me to help, but I refused.	
-2f3e9b8a	\C[2]Nell:\C[0]<br>Can't you tell? I am one of them.<br>But I refused to help.	
-12aeb7de	\C[2]Nell:\C[0]<br>I didn't want Zack to die so horribly.	
-6834deb5	\C[2]Commander:\C[0]<br>Nell. You disappoint us immensely.	
-eca04364	\C[2]???:\C[0]<br>Nell. You disappoint us immensely.	
-5a6a93f3	\C[2]Commander:\C[0]<br>We are a thousand steps ahead of you.	
-71128e5f	\C[2]???:\C[0]<br>Let me get this straight.	
-9a676acc	\C[2]???:\C[0]<br>You can't.	
-a4dfd868	\C[1]Bite:\C[0]<br>You won't be a single step<br>ahead if you're dead.	
-c5d24c66	\C[1]Keila:\C[0]<br>...I am still here.<br>And your evil deeds are still evil.	
-edb6284e	\C[1]Suzan:\C[0]<br>It's not like I will be sitting here.	
-0723dc0c	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>This girl looks worse than<br>the garbage I throw away.	
-aaf145b2	\C[1]Ying:\C[0]<br>Well, I'm fighting.	
-8304fddf	\C[2]Commander:\C[0]<br>Let's go, then.	
-d26c692a	There is only one path.<br>You continue going.	
-e3a73d7c	\C[2]Rick:\C[0]<br>You.	
-daa61d7f	\C[2]Rick:\C[0]<br>Now we will have to revive a LOT<br>more than just \C[3]Clarice\C[0].	
-8cfc6f95	\C[2]Rick:\C[0]<br>Do you understand how much of a hassle this is?	
-75695d8e	\C[2]Rick:\C[0]<br>You sick sonsabitches.	
-5ff76fcb	It feels like you are still far away.	
-dc5aefd8	You continue going down.	
-4a786275	\C[2]???:\C[0]<br>If only I had more time to corrupt you.	
-6fed9281	\C[2]???:\C[0]<br>This is not worth it.	
-dc01ef26	She ran away.	
-336667a4	It's here.	
-cbf7e595	You reach the end of the line.	
-d6b4bff9	\C[2]Erick:\C[0]<br>...	
-0e048a24	\C[2]Erick:\C[0]<br>...Did you really defeat the others?	
-d6d593ff	\C[2]Erick:\C[0]<br>...Sigh.	
-d543e082	\C[1]Ivan:\C[0]<br>Before I beat your ass.<br>I want to know.	
-763fa6b5	\C[1]Ivan:\C[0]<br>My brother, \C[3]Billy\C[0].<br>Kinda looks like me, but smaller.<br>Disappeared in the \C[3]watermelon incident\C[0].	
-d2a20d95	\C[2]Erick:\C[0]<br>In the \C[3]watermelon incident\C[0], you say?<br>Do you have any idea of what happened to all the<br>victims of the incident?	
-5db7cff6	\C[1]Ivan:\C[0]<br>Tell me.	
-15bb62ad	\C[2]Erick:\C[0]<br>You really are just a bunch of clueless nerds.<br>Unbelievable.	
-f9aebe1a	\C[1]Ivan:\C[0]<br>TELL ME.	
-1db7d200	\C[2]Erick:\C[0]<br>He's fucking dead.<br>Deal with it.	
-50ed1550	\C[2]Erick:\C[0]<br>...Why are you taking so long, \C[3]Julia\C[0]?	
-4aa9cb44	\C[2]\N[20]:\C[0]<br>...	
-889c7afa	\C[2]\N[20]:\C[0]<br>...I can't.	
-28d34738	\C[2]\N[20]:\C[0]<br>We love each other.	
-f44201aa	\C[2]Erick:\C[0]<br>YOU love him.	
-dec7ff18	\C[2]Erick:\C[0]<br>Stop this stupidity.	
-c56ac842	\C[2]Erick:\C[0]<br>You know what really pisses me off?	
-5a7a91fe	\C[2]Erick:\C[0]<br>You don't know when to give up.	
-aabf49a3	\C[2]Erick:\C[0]<br>It's over.	
-7c5d2796	\C[2]Erick:\C[0]<br>...I can't...<br>...Believe.	
-a00143ba	\C[2]Erick:\C[0]<br>...I cAN't...<br>...BeLiEve.	
-51e67e5d	Erick is down but he will survive.	
-2c9efb30	A switch was easy to find.<br>The Violatifier was simply turned off.	
-32aab264	\C[1]Matias:\C[0]<br>...	
-25c2998d	\C[1]Matias:\C[0]<br>That was surprisingly easy.	
-fb19ad51	\C[1]Keila:\C[0]<br>...	
-a91d74f2	\C[1]Keila:\C[0]<br>What an unfortunate event.<br>All this to revive one person??	
-d1b2cd7e	\C[1]George:\C[0]<br>Job's done.	
-37eaaf17	\C[1]Bite:\C[0]<br>Yup.<br>We did it.	
-c0a11432	\C[1]Ying:\C[0]<br>Soooooo.<br>This is it, isnt it?	
-4f73810b	\C[1]Beatrice:\C[0]<br>...What now?	
-308c49de	\C[2]Lenny:\C[0]<br>...Now what?	
-c2dba426	\C[1]Lenny:\C[0]<br>...Now what?	
-30ac57ff	\C[1]Zack:\C[0]<br>I guess...<br>It's over...?	
-68b4cb13	\C[2]Lenny:\C[0]<br>...Is it over?	
-6a6acc34	\C[1]Lenny:\C[0]<br>...Is it over?	
-66df6caa	\C[1]Anitta:\C[0]<br>Aye.	
-167e1e8c	\C[1]Suzan:\C[0]<br>I mean.	
-11b8eb65	\C[1]Suzan:\C[0]<br>Yea.	
-05aaad80	\C[2]\N[20]:\C[0]<br>...So like...<br>I'll never see Clarice again?	
-25e4e611	\C[2]\N[20]:\C[0]<br>This feels so weird.	
-64c66339	\C[1]Joe:\C[0]<br>Of course I win.<br>I always win.	
-0d13ce23	\C[2]Lenny:\C[0]<br>Shut your goddamn fuckin' mouth you piece<br>of disgusting dumpster fire garbage.	
-3d3dab70	\C[1]Lenny:\C[0]<br>Shut your goddamn fuckin' mouth you piece<br>of disgusting dumpster fire garbage.	
-4999e38d	\C[1]Joe:\C[0]<br>...	
-effe72c2	\C[1]Sophie:\C[0]<br>Underwhelming.	
-a91a0e18	\C[1]Sophie:\C[0]<br>We've only delayed death.	
-8c7462dc	\C[1]Robin:\C[0]<br>Guys.	
-d89b9bbc	\C[1]Robin:\C[0]<br>The samurai wolf dude is still<br>alive and breathing.	
-f8695dc6	\C[1]Maria:\C[0]<br>Do we kill the samurai wolf dude?	
-87df07a5	\C[1]Yui:\C[0]<br>...Is it possible to kill<br>this samurai wolf dude?	
-67d62fa6	\C[1]Beatrice:\C[0]<br>Woah, Yui.<br>I didn't expect that from YOU.	
-2c36dc04	\C[1]Suzan:\C[0]<br>Wow, our kid is growing up.<br>Get' em, Ying.	
-973a4d2b	\C[1]Yui:\C[0]<br>...That's not my name.	
-ae968ccd	\C[1]Suzan:\C[0]<br>Yeah sure, Ying.<br>You can name yourself whatever you want.<br>Get' em.	
-7d7c8a5b	\C[1]Ying:\C[0]<br>...	
-6a58c911	\C[2]Lenny:\C[0]<br>No survivors.	
-cbe855e1	\C[1]Lenny:\C[0]<br>Why would anyone risk it.	
-6efcfc74	\C[2]Lenny:\C[0]<br>There is still one thing left.	
-7cb023ea	\C[1]Lenny:\C[0]<br>We are not done yet.	
-c723b31f	Lenny does the job alone.	
-6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
-cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
-2426ac53	\C[1]Zack:\C[0]<br>...I can finish him off, Lenny.<br>You don't have to look.	
-968840d0	\C[1]Bite:\C[0]<br>Want me to finish the job, boss?	
-efc73a86	\C[1]George:\C[0]<br>It's time to finish what we started.	
-c5b85dce	\C[1]G0R5:\C[0]<br>Erick is still alive. <br>What shall we do?	
-e5623203	\C[1]Lenny:\C[0]<br>There's been enough death for one day.	
-426e0d05	\C[1]Lenny:\C[0]<br>Let's smash this crap and go home.	
-2ade06db	The Violatifier is wrecked beyond repair.	
-deb78f7e	Do you want to see the credits?	
-ce390fe2	Yeah!!	
-bacaca54	Nah	
-4f1e37fc	This is it.<br>Once you leave, it's game over.	
-949e0d78	Thank you for playing<br>\C[1]Demonpact: Clarice\C[0]!!	
+3e9f3198;;;You walk inside for a bit.;;;
+b45d3cbb;;;You feel like somebody should be here to stop you.;;;
+91ee8c5d;;;But there is not.;;;
+8c9c3f90;;;\C[2]Commander:\C[0]<br>Oh.;;;
+d7257760;;;\C[2]Commander:\C[0]<br>You.;;;
+b663d05b;;;\C[2]???:\C[0]<br>Oh.;;;
+78fc5d6a;;;\C[2]???:\C[0]<br>You guys don't stop showing up.;;;
+e7670f65;;;\C[2]Commander:\C[0]<br>...So.;;;
+590cb22d;;;\C[2]Commander:\C[0]<br>Aren't you the guy trying to stop us?;;;
+8e797650;;;\C[2]???:\C[0]<br>...So.;;;
+e6ca4ea4;;;\C[2]???:\C[0]<br>Aren't you the guy trying to stop us?;;;
+b6ff4486;;;\C[2]Lenny:\C[0]<br>...;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+f97a20ec;;;\C[2]Commander:\C[0]<br>Let me get this straight.;;;
+e69dd7a3;;;\C[2]Commander:\C[0]<br>You can't.;;;
+d1dffc34;;;\C[2]Commander:\C[0]<br>As the \C[3]commander\C[0] of all troops,<br>I made sure not even the police can stop us.;;;
+fcf118e8;;;\C[2]Commander:\C[0]<br>\C[3]The Violatifier\C[0] is already done.<br>And I bet you don't even know what that is.;;;
+82912cc3;;;\C[2]Nell:\C[0]<br>When \C[3]The Violatifier\C[0] activates,<br>everyone's souls will be sucked out<br>and they'll all die.;;;
+7faffed9;;;\C[2]Lenny:\C[0]<br>What?<br>How did you know that?;;;
+e3547ce3;;;\C[1]Lenny:\C[0]<br>What?<br>How do you know that?;;;
+6f2d1356;;;\C[2]Nell:\C[0]<br>They wanted me to help, but I refused.;;;
+2f3e9b8a;;;\C[2]Nell:\C[0]<br>Can't you tell? I am one of them.<br>But I refused to help.;;;
+12aeb7de;;;\C[2]Nell:\C[0]<br>I didn't want Zack to die so horribly.;;;
+6834deb5;;;\C[2]Commander:\C[0]<br>Nell. You disappoint us immensely.;;;
+eca04364;;;\C[2]???:\C[0]<br>Nell. You disappoint us immensely.;;;
+5a6a93f3;;;\C[2]Commander:\C[0]<br>We are a thousand steps ahead of you.;;;
+71128e5f;;;\C[2]???:\C[0]<br>Let me get this straight.;;;
+9a676acc;;;\C[2]???:\C[0]<br>You can't.;;;
+a4dfd868;;;\C[1]Bite:\C[0]<br>You won't be a single step<br>ahead if you're dead.;;;
+c5d24c66;;;\C[1]Keila:\C[0]<br>...I am still here.<br>And your evil deeds are still evil.;;;
+edb6284e;;;\C[1]Suzan:\C[0]<br>It's not like I will be sitting here.;;;
+0723dc0c;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>This girl looks worse than<br>the garbage I throw away.;;;
+aaf145b2;;;\C[1]Ying:\C[0]<br>Well, I'm fighting.;;;
+8304fddf;;;\C[2]Commander:\C[0]<br>Let's go, then.;;;
+d26c692a;;;There is only one path.<br>You continue going.;;;
+e3a73d7c;;;\C[2]Rick:\C[0]<br>You.;;;
+daa61d7f;;;\C[2]Rick:\C[0]<br>Now we will have to revive a LOT<br>more than just \C[3]Clarice\C[0].;;;
+8cfc6f95;;;\C[2]Rick:\C[0]<br>Do you understand how much of a hassle this is?;;;
+75695d8e;;;\C[2]Rick:\C[0]<br>You sick sonsabitches.;;;
+5ff76fcb;;;It feels like you are still far away.;;;
+dc5aefd8;;;You continue going down.;;;
+4a786275;;;\C[2]???:\C[0]<br>If only I had more time to corrupt you.;;;
+6fed9281;;;\C[2]???:\C[0]<br>This is not worth it.;;;
+dc01ef26;;;She ran away.;;;
+336667a4;;;It's here.;;;
+cbf7e595;;;You reach the end of the line.;;;
+d6b4bff9;;;\C[2]Erick:\C[0]<br>...;;;
+0e048a24;;;\C[2]Erick:\C[0]<br>...Did you really defeat the others?;;;
+d6d593ff;;;\C[2]Erick:\C[0]<br>...Sigh.;;;
+d543e082;;;\C[1]Ivan:\C[0]<br>Before I beat your ass.<br>I want to know.;;;
+763fa6b5;;;\C[1]Ivan:\C[0]<br>My brother, \C[3]Billy\C[0].<br>Kinda looks like me, but smaller.<br>Disappeared in the \C[3]watermelon incident\C[0].;;;
+d2a20d95;;;\C[2]Erick:\C[0]<br>In the \C[3]watermelon incident\C[0], you say?<br>Do you have any idea of what happened to all the<br>victims of the incident?;;;
+5db7cff6;;;\C[1]Ivan:\C[0]<br>Tell me.;;;
+15bb62ad;;;\C[2]Erick:\C[0]<br>You really are just a bunch of clueless nerds.<br>Unbelievable.;;;
+f9aebe1a;;;\C[1]Ivan:\C[0]<br>TELL ME.;;;
+1db7d200;;;\C[2]Erick:\C[0]<br>He's fucking dead.<br>Deal with it.;;;
+50ed1550;;;\C[2]Erick:\C[0]<br>...Why are you taking so long, \C[3]Julia\C[0]?;;;
+4aa9cb44;;;\C[2]\N[20]:\C[0]<br>...;;;
+889c7afa;;;\C[2]\N[20]:\C[0]<br>...I can't.;;;
+28d34738;;;\C[2]\N[20]:\C[0]<br>We love each other.;;;
+f44201aa;;;\C[2]Erick:\C[0]<br>YOU love him.;;;
+dec7ff18;;;\C[2]Erick:\C[0]<br>Stop this stupidity.;;;
+c56ac842;;;\C[2]Erick:\C[0]<br>You know what really pisses me off?;;;
+5a7a91fe;;;\C[2]Erick:\C[0]<br>You don't know when to give up.;;;
+aabf49a3;;;\C[2]Erick:\C[0]<br>It's over.;;;
+7c5d2796;;;\C[2]Erick:\C[0]<br>...I can't...<br>...Believe.;;;
+a00143ba;;;\C[2]Erick:\C[0]<br>...I cAN't...<br>...BeLiEve.;;;
+51e67e5d;;;Erick is down but he will survive.;;;
+2c9efb30;;;A switch was easy to find.<br>The Violatifier was simply turned off.;;;
+32aab264;;;\C[1]Matias:\C[0]<br>...;;;
+25c2998d;;;\C[1]Matias:\C[0]<br>That was surprisingly easy.;;;
+fb19ad51;;;\C[1]Keila:\C[0]<br>...;;;
+a91d74f2;;;\C[1]Keila:\C[0]<br>What an unfortunate event.<br>All this to revive one person??;;;
+d1b2cd7e;;;\C[1]George:\C[0]<br>Job's done.;;;
+37eaaf17;;;\C[1]Bite:\C[0]<br>Yup.<br>We did it.;;;
+c0a11432;;;\C[1]Ying:\C[0]<br>Soooooo.<br>This is it, isnt it?;;;
+4f73810b;;;\C[1]Beatrice:\C[0]<br>...What now?;;;
+308c49de;;;\C[2]Lenny:\C[0]<br>...Now what?;;;
+c2dba426;;;\C[1]Lenny:\C[0]<br>...Now what?;;;
+30ac57ff;;;\C[1]Zack:\C[0]<br>I guess...<br>It's over...?;;;
+68b4cb13;;;\C[2]Lenny:\C[0]<br>...Is it over?;;;
+6a6acc34;;;\C[1]Lenny:\C[0]<br>...Is it over?;;;
+66df6caa;;;\C[1]Anitta:\C[0]<br>Aye.;;;
+167e1e8c;;;\C[1]Suzan:\C[0]<br>I mean.;;;
+11b8eb65;;;\C[1]Suzan:\C[0]<br>Yea.;;;
+05aaad80;;;\C[2]\N[20]:\C[0]<br>...So like...<br>I'll never see Clarice again?;;;
+25e4e611;;;\C[2]\N[20]:\C[0]<br>This feels so weird.;;;
+64c66339;;;\C[1]Joe:\C[0]<br>Of course I win.<br>I always win.;;;
+0d13ce23;;;\C[2]Lenny:\C[0]<br>Shut your goddamn fuckin' mouth you piece<br>of disgusting dumpster fire garbage.;;;
+3d3dab70;;;\C[1]Lenny:\C[0]<br>Shut your goddamn fuckin' mouth you piece<br>of disgusting dumpster fire garbage.;;;
+4999e38d;;;\C[1]Joe:\C[0]<br>...;;;
+effe72c2;;;\C[1]Sophie:\C[0]<br>Underwhelming.;;;
+a91a0e18;;;\C[1]Sophie:\C[0]<br>We've only delayed death.;;;
+8c7462dc;;;\C[1]Robin:\C[0]<br>Guys.;;;
+d89b9bbc;;;\C[1]Robin:\C[0]<br>The samurai wolf dude is still<br>alive and breathing.;;;
+f8695dc6;;;\C[1]Maria:\C[0]<br>Do we kill the samurai wolf dude?;;;
+87df07a5;;;\C[1]Yui:\C[0]<br>...Is it possible to kill<br>this samurai wolf dude?;;;
+67d62fa6;;;\C[1]Beatrice:\C[0]<br>Woah, Yui.<br>I didn't expect that from YOU.;;;
+2c36dc04;;;\C[1]Suzan:\C[0]<br>Wow, our kid is growing up.<br>Get' em, Ying.;;;
+973a4d2b;;;\C[1]Yui:\C[0]<br>...That's not my name.;;;
+ae968ccd;;;\C[1]Suzan:\C[0]<br>Yeah sure, Ying.<br>You can name yourself whatever you want.<br>Get' em.;;;
+7d7c8a5b;;;\C[1]Ying:\C[0]<br>...;;;
+6a58c911;;;\C[2]Lenny:\C[0]<br>No survivors.;;;
+cbe855e1;;;\C[1]Lenny:\C[0]<br>Why would anyone risk it.;;;
+6efcfc74;;;\C[2]Lenny:\C[0]<br>There is still one thing left.;;;
+7cb023ea;;;\C[1]Lenny:\C[0]<br>We are not done yet.;;;
+c723b31f;;;Lenny does the job alone.;;;
+6e1cfff9;;;\C[1]Beatrice:\C[0]<br>...;;;
+cfabefc4;;;\C[1]Zack:\C[0]<br>...;;;\C[1]Zack:\C[0]<br>...
+2426ac53;;;\C[1]Zack:\C[0]<br>...I can finish him off, Lenny.<br>You don't have to look.;;;
+968840d0;;;\C[1]Bite:\C[0]<br>Want me to finish the job, boss?;;;
+efc73a86;;;\C[1]George:\C[0]<br>It's time to finish what we started.;;;
+c5b85dce;;;\C[1]G0R5:\C[0]<br>Erick is still alive. <br>What shall we do?;;;
+e5623203;;;\C[1]Lenny:\C[0]<br>There's been enough death for one day.;;;
+426e0d05;;;\C[1]Lenny:\C[0]<br>Let's smash this crap and go home.;;;
+2ade06db;;;The Violatifier is wrecked beyond repair.;;;
+deb78f7e;;;Do you want to see the credits?;;;
+ce390fe2;;;Yeah!!;;;
+bacaca54;;;Nah;;;
+4f1e37fc;;;This is it.<br>Once you leave, it's game over.;;;
+949e0d78;;;Thank you for playing<br>\C[1]Demonpact: Clarice\C[0]!!;;;

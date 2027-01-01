@@ -1,21 +1,18 @@
-# Event: little girl
-595599cf	\C[2]???:\C[0]<br>...	
-f31c05d6	\C[2]???:\C[0]<br>You are so interesting.	
-b94674fe	\C[2]???:\C[0]<br>Even though you are trying so hard to deny it.	
-86dd2799	\C[2]???:\C[0]<br>Don't ignore me.	
-6883abe4	\C[2]???:\C[0]<br>Accept me in your heart.	
-63c04245	\C[2]???:\C[0]<br>You need me.	
-c40cb52e	\C[1]Zack:\C[0]<br>...Hey dude.	
-73bc31cb	\C[1]Lenny:\C[0]<br>...What.	
-664acca6	\C[1]Lenny:\C[0]<br>...Hey.	
-7b0f7efd	\C[1]Zack:\C[0]<br>WHAT THE FUCK IS GOING ON??	
-f414adad	\C[1]Beatrice:\C[0]<br>Again??? For this long???<br>What's happening, Lenny?	
-af13ddc3	\C[1]Ying:\C[0]<br>Can you like, explain??<br>I'm worried. Really worried.	
-4ff3f867	\C[1]Matias:\C[0]<br>Come on. I can help you out.<br>You just have to ask.	
-b382c1ab	\C[1]Lenny:\C[0]<br>Okay, okay, I just have to rest a bit.	
-d9bb45e1	\C[1]Lenny:\C[0]<br>(...This can't be my imagination.<br>This has to be a demon or something.)	
-4b2febcb	\C[1]Lenny:\C[0]<br>(I have to do something about it.)	
-56be482c	\C[1]Lenny:\C[0]<br>(This crap HAS to die with me.<br>I am NOT telling anyone. Ever.)	
-# Event: lennyev
-2c0a4340	Lenny is filled with disgust.	
-# Event: EV003
+595599cf;;;\C[2]???:\C[0]<br>...;;;
+f31c05d6;;;\C[2]???:\C[0]<br>You are so interesting.;;;
+b94674fe;;;\C[2]???:\C[0]<br>Even though you are trying so hard to deny it.;;;
+86dd2799;;;\C[2]???:\C[0]<br>Don't ignore me.;;;
+6883abe4;;;\C[2]???:\C[0]<br>Accept me in your heart.;;;
+63c04245;;;\C[2]???:\C[0]<br>You need me.;;;
+c40cb52e;;;\C[1]Zack:\C[0]<br>...Hey dude.;;;
+73bc31cb;;;\C[1]Lenny:\C[0]<br>...What.;;;
+664acca6;;;\C[1]Lenny:\C[0]<br>...Hey.;;;
+7b0f7efd;;;\C[1]Zack:\C[0]<br>WHAT THE FUCK IS GOING ON??;;;
+f414adad;;;\C[1]Beatrice:\C[0]<br>Again??? For this long???<br>What's happening, Lenny?;;;
+af13ddc3;;;\C[1]Ying:\C[0]<br>Can you like, explain??<br>I'm worried. Really worried.;;;
+4ff3f867;;;\C[1]Matias:\C[0]<br>Come on. I can help you out.<br>You just have to ask.;;;
+b382c1ab;;;\C[1]Lenny:\C[0]<br>Okay, okay, I just have to rest a bit.;;;
+d9bb45e1;;;\C[1]Lenny:\C[0]<br>(...This can't be my imagination.<br>This has to be a demon or something.);;;
+4b2febcb;;;\C[1]Lenny:\C[0]<br>(I have to do something about it.);;;
+56be482c;;;\C[1]Lenny:\C[0]<br>(This crap HAS to die with me.<br>I am NOT telling anyone. Ever.);;;
+2c0a4340;;;Lenny is filled with disgust.;;;

@@ -1,11 +1,8 @@
-# Event: Nell
-2ba3bcd7	\C[1]Nell:\C[0]<br>...	
-4828f3b6	\C[1]???:\C[0]<br>...	
-# Event: Nell
-c7f50638	\C[1]Zack:\C[0]<br>SHIT IN MY FACE AND CALL ME PRESIDENT.<br>LET'S GET THE FUCK OUT.	
-0f6e7b97	\C[1]Lenny:\C[0]<br>What? What happened?	
-164aad2a	\C[1]Zack:\C[0]<br>Do not, and I repeat,<br>do NOT talk with her.	
-c968c105	\C[1]Zack:\C[0]<br>Just to clarify.<br>\C[3]DO NOT TALK WITH HER.\C[0]<br>I swear, Lenny.	
-d64615f5	\C[1]Lenny:\C[0]<br>What's her problem??	
-b479fedd	\C[1]Zack:\C[0]<br>Let's just go away and<br>pretend this never happened.	
-# Event: EV003
+2ba3bcd7;;;\C[1]Nell:\C[0]<br>...;;;
+4828f3b6;;;\C[1]???:\C[0]<br>...;;;
+c7f50638;;;\C[1]Zack:\C[0]<br>SHIT IN MY FACE AND CALL ME PRESIDENT.<br>LET'S GET THE FUCK OUT.;;;
+0f6e7b97;;;\C[1]Lenny:\C[0]<br>What? What happened?;;;
+164aad2a;;;\C[1]Zack:\C[0]<br>Do not, and I repeat,<br>do NOT talk with her.;;;
+c968c105;;;\C[1]Zack:\C[0]<br>Just to clarify.<br>\C[3]DO NOT TALK WITH HER.\C[0]<br>I swear, Lenny.;;;
+d64615f5;;;\C[1]Lenny:\C[0]<br>What's her problem??;;;
+b479fedd;;;\C[1]Zack:\C[0]<br>Let's just go away and<br>pretend this never happened.;;;

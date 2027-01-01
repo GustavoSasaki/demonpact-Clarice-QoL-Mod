@@ -13,7 +13,7 @@ class CheckTest < Minitest::Test
   end
 
   def line(english, translation)
-    [Pack.id(Pack.unescape(english)), english, translation].join("\t")
+    [Pack.id(Pack.unescape(english)), english, translation].join(";;;")
   end
 
   def problems(*lines)
@@ -26,8 +26,8 @@ class CheckTest < Minitest::Test
                               line('Bye', ''))
   end
 
-  def test_a_missing_tab_is_reported_with_file_and_line
-    assert_equal ['es/a.txt:2: needs an ID, the English and the translation, separated by Tabs'],
+  def test_a_missing_separator_is_reported_with_file_and_line
+    assert_equal ['es/a.txt:2: needs an ID, the English and the translation, separated by ;;;'],
                  problems('# note', 'abc Hello Hola')
   end
 
@@ -39,7 +39,7 @@ class CheckTest < Minitest::Test
 
   def test_an_id_that_does_not_match_its_english_is_reported
     assert_equal ['es/a.txt:1: the ID does not match the English; do not edit either'],
-                 problems("00000000\tHi\tHola")
+                 problems("00000000;;;Hi;;;Hola")
   end
 
   def test_progress_counts_translated_lines

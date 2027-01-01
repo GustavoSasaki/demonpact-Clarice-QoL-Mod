@@ -1,55 +1,34 @@
-# Event: EV001
-3b796742	\C[27]Okay, this NPC was very fun to make.	
-9675ce76	\C[1]???:\C[0]<br>...Don't tell anyone.	
-a450591b	\C[1]???:\C[0]<br>There is absolutely nothing here.<br>Trust me.	
-# Event: mesa
-# Event: EV003
-# Event: EV004
-# Event: EV005
-dd7fc32a	Just a table.	
-# Event: EV006
-# Event: EV007
-# Event: EV008
-f475c8fc	There's nothing inside.	
-# Event: EV009
-# Event: EV010
-# Event: EV011
-05dac68a	Just a plant.<br>You've seen a thousand of those up to this point.	
-# Event: EV012
-# Event: EV013
-4064c927	A bed with nothing underneath.	
-# Event: EV014
-# Event: EV015
-0151a0e5	Books about the most boring subjects possible.	
-# Event: EV016
-# Event: EV017
-# Event: EV018
-# Event: BUG
-1fb1fd08	\C[1]Bartender:\C[0]<br>The little desk right there.<br>It's so far away from anything else.	
-ef7c37e1	\C[1]Bartender:\C[0]<br>It kinda pops out, don't you think?	
-# Event: mage
-0c868434	\C[1]Mage:\C[0]<br>Heeeeeeeeh heeeeeeh.....<br>Yeah, yeah, congrats for finding me, yara yara.<br>Wanna learn earth type spells?	
-8a175b48	Sure	
-0be3902e	Nope	
-70a590f8	You got earth skills, and also<br>the "Earth emblem" as a proof.	
-3ae8a1d5	Leorio can use this skill now!	
-60d6fd32	Beatrice can use this skill now!	
-a22ebac8	Keila can use this skill now!	
-b0229d91	Matias can use this skill now!	
-5d706e91	Ivan can use this skill now!	
-e387b462	Terry can use this skill now!	
-0bfa7057	Abby can use this skill now!	
-067ed7c3	Suzan can use this skill now!	
-832cc42f	Zack can use this skill now!	
-0c66d13b	Ying can use this skill now!	
-94508ca7	Joe can use this skill now!	
-e2ec9288	But nobody in your team<br>can use this skill right now.	
-961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
-5a2ad586	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.<br>You can practice new skills fighting<br>against me whenever you want.	
-9f2f4d69	\C[1]Mage:\C[0]<br>Heh heh. Get out.	
-732d494f	\C[1]Mage:\C[0]<br>Wanna practice a bit, kid?	
-994786c2	Of course	
-37257f8c	Nop	
-a8799ca4	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.	
-# Event: paper
-9ff28db6	There is something written on this piece of paper.<br>It's written \C[3]"n3oS0L"\C[0]. Whatever that means.	
+3b796742;;;\C[27]Okay, this NPC was very fun to make.;;;
+9675ce76;;;\C[1]???:\C[0]<br>...Don't tell anyone.;;;
+a450591b;;;\C[1]???:\C[0]<br>There is absolutely nothing here.<br>Trust me.;;;
+dd7fc32a;;;Just a table.;;;
+f475c8fc;;;There's nothing inside.;;;
+05dac68a;;;Just a plant.<br>You've seen a thousand of those up to this point.;;;
+4064c927;;;A bed with nothing underneath.;;;
+0151a0e5;;;Books about the most boring subjects possible.;;;
+1fb1fd08;;;\C[1]Bartender:\C[0]<br>The little desk right there.<br>It's so far away from anything else.;;;
+ef7c37e1;;;\C[1]Bartender:\C[0]<br>It kinda pops out, don't you think?;;;
+0c868434;;;\C[1]Mage:\C[0]<br>Heeeeeeeeh heeeeeeh.....<br>Yeah, yeah, congrats for finding me, yara yara.<br>Wanna learn earth type spells?;;;
+8a175b48;;;Sure;;;
+0be3902e;;;Nope;;;
+70a590f8;;;You got earth skills, and also<br>the "Earth emblem" as a proof.;;;
+3ae8a1d5;;;Leorio can use this skill now!;;;
+60d6fd32;;;Beatrice can use this skill now!;;;
+a22ebac8;;;Keila can use this skill now!;;;
+b0229d91;;;Matias can use this skill now!;;;
+5d706e91;;;Ivan can use this skill now!;;;
+e387b462;;;Terry can use this skill now!;;;
+0bfa7057;;;Abby can use this skill now!;;;
+067ed7c3;;;Suzan can use this skill now!;;;
+832cc42f;;;Zack can use this skill now!;;;
+0c66d13b;;;Ying can use this skill now!;;;
+94508ca7;;;Joe can use this skill now!;;;
+e2ec9288;;;But nobody in your team<br>can use this skill right now.;;;
+961d3441;;;By the way.<br>If you add a character,<br>they might also have this skill.;;;
+5a2ad586;;;\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.<br>You can practice new skills fighting<br>against me whenever you want.;;;
+9f2f4d69;;;\C[1]Mage:\C[0]<br>Heh heh. Get out.;;;
+732d494f;;;\C[1]Mage:\C[0]<br>Wanna practice a bit, kid?;;;
+994786c2;;;Of course;;;
+37257f8c;;;Nop;;;
+a8799ca4;;;\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.;;;
+9ff28db6;;;There is something written on this piece of paper.<br>It's written \C[3]"n3oS0L"\C[0]. Whatever that means.;;;

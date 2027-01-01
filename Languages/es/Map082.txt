@@ -1,18 +1,16 @@
-# Event: Steve
-c43630ac	\C[2]Lenny:\C[0]<br>...Did I just walk in circles??	
-fbfd4e39	\C[1]Lenny:\C[0]<br>...Did I just walk in circles??	
-c48640a5	\C[1]Steve:\C[0]<br>Nope. I literally did a copy-paste.	
-05d1f921	\C[1]Zack:\C[0]<br>Why the fuck are you doing that.	
-0b595b71	\C[1]Anitta:\C[0]<br>Okay, this is depressing.	
-36078a5b	\C[1]Matias:\C[0]<br>This is infuriating.	
-5c4dfcee	\C[1]Steve:\C[0]<br>...I want you to feel...	
-9f106aef	\C[1]Steve:\C[0]<br>...The pain of decades in this<br>god forsaken land, all alone.	
-4e9935cf	\C[1]Steve:\C[0]<br>...While my illness takes my whole<br>body away...	
-65b0aec2	\C[1]Steve:\C[0]<br>...You fucking pricks, trying to mess<br>up my perfect plan.	
-b231284c	\C[1]Steve:\C[0]<br>...I will show you...<br>The true meaning of\C[3] FRUSTRATION\C[0]!!!	
-6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
-98e116da	\C[1]Zack:\C[0]<br>You can't do that forever, old man.	
-8719b15e	\C[1]Maria:\C[0]<br>I got stuck in that church searching<br>scrolls for so long as well.	
-a5f685b5	\C[1]Maria:\C[0]<br>I get this guy.	
-# Event: EV002
-2c484bb2	\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.	
+c43630ac;;;\C[2]Lenny:\C[0]<br>...Did I just walk in circles??;;;
+fbfd4e39;;;\C[1]Lenny:\C[0]<br>...Did I just walk in circles??;;;
+c48640a5;;;\C[1]Steve:\C[0]<br>Nope. I literally did a copy-paste.;;;
+05d1f921;;;\C[1]Zack:\C[0]<br>Why the fuck are you doing that.;;;
+0b595b71;;;\C[1]Anitta:\C[0]<br>Okay, this is depressing.;;;
+36078a5b;;;\C[1]Matias:\C[0]<br>This is infuriating.;;;
+5c4dfcee;;;\C[1]Steve:\C[0]<br>...I want you to feel...;;;
+9f106aef;;;\C[1]Steve:\C[0]<br>...The pain of decades in this<br>god forsaken land, all alone.;;;
+4e9935cf;;;\C[1]Steve:\C[0]<br>...While my illness takes my whole<br>body away...;;;
+65b0aec2;;;\C[1]Steve:\C[0]<br>...You fucking pricks, trying to mess<br>up my perfect plan.;;;
+b231284c;;;\C[1]Steve:\C[0]<br>...I will show you...<br>The true meaning of\C[3] FRUSTRATION\C[0]!!!;;;
+6e1cfff9;;;\C[1]Beatrice:\C[0]<br>...;;;
+98e116da;;;\C[1]Zack:\C[0]<br>You can't do that forever, old man.;;;
+8719b15e;;;\C[1]Maria:\C[0]<br>I got stuck in that church searching<br>scrolls for so long as well.;;;
+a5f685b5;;;\C[1]Maria:\C[0]<br>I get this guy.;;;
+2c484bb2;;;\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.;;;

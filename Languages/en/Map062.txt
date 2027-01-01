@@ -1,27 +1,23 @@
-# Event: EV001
-# Event: EV002
-f2d2d772	Too late.	
-# Event: Julia
-91e81077	\C[2]\N[20]:\C[0]<br>About time.	
-45ac09b3	\C[2]\N[20]:\C[0]<br>Now, come here.	
-543c73bd	\N[20] learned "Distract" and "Flash".	
-8d779f48	\C[2]\N[20]:\C[0]<br>...I was alone, and scared to death.	
-10a1cb3d	\C[2]\N[20]:\C[0]<br>...I thought becoming a demon would<br>help me, because I was so lonely.	
-12697bb3	\C[2]\N[20]:\C[0]<br>I'm glad I met you.	
-795445d4	\C[2]\N[20]:\C[0]<br>I love you.	
-9e8e941f	\N[20] learned "Perverse touch"<br>and "Perverse wind".	
-e3bbb1e7	\N[20] doesn't feel like<br>procrastinating anymore.	
-918d5388	\N[20] doesn't feel<br>like crying anymore.	
-073b73f2	\N[20]'s MP was increased by<br>100 points permanently.	
-9ab5b57c	\C[2]\N[20]:\C[0]<br>...You know.	
-bd9c38b0	\C[2]\N[20]:\C[0]<br>The other demons...	
-18a7cbd6	\C[2]\N[20]:\C[0]<br>They want to kill everyone.	
-8f1f6023	\C[2]\N[20]:\C[0]<br>If they suck enough souls using<br>\C[3]The Violatifier\C[0]...<br>They can revive someone.	
-51506425	\C[2]\N[20]:\C[0]<br>The first demon, \C[3]Clarice\C[0].<br>Because you know... She died, obviously.	
-97a07823	\C[2]\N[20]:\C[0]<br>Since then, \C[3]Erick\C[0] has...<br>He has been trying to build this...<br>massive machine.	
-637e4643	\C[2]\N[20]:\C[0]<br>It won't stop \C[3]sucking every soul\C[0] within<br>its reach until she revives.<br>Demons don't have souls, so...	
-acac3ae8	\C[2]\N[20]:\C[0]<br>...We'll be fine.<br>But your friends will not.	
-a5dc80e9	\C[2]\N[20]:\C[0]<br>Then \C[3]Clarice\C[0] will ascend again.<br>That's Erick's plan.	
-f1b1a274	\C[2]\N[20]:\C[0]<br>Be careful, darling.	
-# Event: EV004
-2fb03c44	You feel like you missed something important.	
+f2d2d772;;;Too late.;;;
+91e81077;;;\C[2]\N[20]:\C[0]<br>About time.;;;
+45ac09b3;;;\C[2]\N[20]:\C[0]<br>Now, come here.;;;
+543c73bd;;;\N[20] learned "Distract" and "Flash".;;;
+8d779f48;;;\C[2]\N[20]:\C[0]<br>...I was alone, and scared to death.;;;
+10a1cb3d;;;\C[2]\N[20]:\C[0]<br>...I thought becoming a demon would<br>help me, because I was so lonely.;;;
+12697bb3;;;\C[2]\N[20]:\C[0]<br>I'm glad I met you.;;;
+795445d4;;;\C[2]\N[20]:\C[0]<br>I love you.;;;
+9e8e941f;;;\N[20] learned "Perverse touch"<br>and "Perverse wind".;;;
+e3bbb1e7;;;\N[20] doesn't feel like<br>procrastinating anymore.;;;
+918d5388;;;\N[20] doesn't feel<br>like crying anymore.;;;
+073b73f2;;;\N[20]'s MP was increased by<br>100 points permanently.;;;
+9ab5b57c;;;\C[2]\N[20]:\C[0]<br>...You know.;;;
+bd9c38b0;;;\C[2]\N[20]:\C[0]<br>The other demons...;;;
+18a7cbd6;;;\C[2]\N[20]:\C[0]<br>They want to kill everyone.;;;
+8f1f6023;;;\C[2]\N[20]:\C[0]<br>If they suck enough souls using<br>\C[3]The Violatifier\C[0]...<br>They can revive someone.;;;
+51506425;;;\C[2]\N[20]:\C[0]<br>The first demon, \C[3]Clarice\C[0].<br>Because you know... She died, obviously.;;;
+97a07823;;;\C[2]\N[20]:\C[0]<br>Since then, \C[3]Erick\C[0] has...<br>He has been trying to build this...<br>massive machine.;;;
+637e4643;;;\C[2]\N[20]:\C[0]<br>It won't stop \C[3]sucking every soul\C[0] within<br>its reach until she revives.<br>Demons don't have souls, so...;;;
+acac3ae8;;;\C[2]\N[20]:\C[0]<br>...We'll be fine.<br>But your friends will not.;;;
+a5dc80e9;;;\C[2]\N[20]:\C[0]<br>Then \C[3]Clarice\C[0] will ascend again.<br>That's Erick's plan.;;;
+f1b1a274;;;\C[2]\N[20]:\C[0]<br>Be careful, darling.;;;
+2fb03c44;;;You feel like you missed something important.;;;

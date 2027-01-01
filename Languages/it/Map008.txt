@@ -1,266 +1,170 @@
-# Event: EV001
-# Event: EV002
-de17a6dd	You found one empty bottle.	
-# Event: EV003
-1edb1c97	The city is clean now.<br>Nothing is blocking your way anymore.	
-# Event: evento losers
-e7ce37f0	\C[2]Save-chan\C[0]<br>I think you already got the idea.	
-863fa185	Lenny learns "Support".	
-348a4ace	Lenny learns "Healing words".	
-627d110a	\C[1]Nick:\C[0]<br>...Why are you so goddamn persistent??	
-0b3f1af6	\C[1]???:\C[0]<br>Hey, dickface! Where do you think you are going??	
-13b65967	\C[1]Lenny:\C[0]<br>Good morning, \C[3]Nick\C[0]! We are going out<br>of the city today. To visit a friend!	
-ce809e7c	\C[1]Lenny:\C[0]<br>I also see \C[3]David\C[0] back there! You<br>two are always together, huh?	
-515e3dcd	\C[1]Nick:\C[0]<br>Are you implying something?	
-42b9b73d	\C[1]Zack:\C[0]<br>He said you two are GAY.	
-7315a376	\C[1]Lenny:\C[0]<br>I did NOT say that.	
-feb950bf	\C[1]Nick:\C[0]<br>Maybe you didn't notice yet,<br>but SOMEBODY is dressing up like a girl.	
-83171ce7	\C[1]Nick:\C[0]<br>And that's NOT ME.<br>Dumbass. Now, moving on...	
-94f122c9	\C[1]Nick:\C[0]<br>Fuck you.<br>Anyway, moving on...	
-180458ef	\C[1]Nick:\C[0]<br>Today is \C[3]Wednesday\C[0].<br>Losers cannot leave \C[3]Nerd City\C[0] today, remember?	
-0d14ea55	\C[1]Lenny:\C[0]<br>\C[3]Wednesday\C[0]?? Oh snap.<br>Why did it have to be today???	
-29246f64	\C[1]Zack:\C[0]<br>But why are \C[3]Wednesdays\C[0] so import--	
-f7f30233	\C[1]Lenny:\C[0]<br>Today is roleplaying day!!<br>I wanna stay home and play<br>some RPG's with my friends.	
-5019108b	\C[2]Rachel:\C[0]<br>So you are breaking our deal.<br>Can I devour your soul now?	
-7d24f54a	\C[1]Lenny:\C[0]<br>Nevermind. No roleplaying today.	
-d3e60588	\C[1]Nick:\C[0]<br>How did she do that??	
-802e998f	\C[1]Zack:\C[0]<br>...Magic???	
-345a5045	\C[1]Nick:\C[0]<br>...Of course.	
-76d955fa	\C[1]Nick:\C[0]<br>Look, long story short, you shall not pass.	
-8ed87c44	\C[2]Rachel:\C[0]<br>(Leaving the city can't be that bad,<br>right?)	
-24a74acf	\C[2]Rachel:\C[0]<br>(I just want to see what changed<br>after 50 years.)	
-0aff1884	\C[2]Rachel:\C[0]<br>Just kick their asses.	
-be77b6f7	\C[1]Nick:\C[0]<br>Okay. You win.<br>Wow. Congratulations.	
-3af04674	\C[1]Nick:\C[0]<br>But before we go, we have something to say.	
-5d877d38	\C[1]Nick:\C[0]<br>We don't forgive. We don't forget.<br>We are nerds, but we are everywhere.	
-0bac6cb6	\C[1]Nick:\C[0]<br>You guys are NOT the heroes here.<br>You are a bunch of nerds just like us.	
-038f1177	\C[1]Nick:\C[0]<br>You don't even have any baseball bats.<br>Everybody knows main characters have them.	
-765ae3bb	\C[1]Nick:\C[0]<br>You will regret this.<br>Don't forget it.	
-a843d15f	\C[1]Nick:\C[0]<br>Let's go, David.	
-a4631721	\C[1]Zack:\C[0]<br>...Hey, dude.<br>Let me ask you somethin'.	
-561e5aea	\C[2]Save-chan\C[0]<br>No you can't.	
-00207ce7	\C[1]Lenny:\C[0]<br>Just say it.	
-39f04a1e	\C[1]Zack:\C[0]<br>Why are you so passive??<br>Healing is USELESS.	
-98a4e467	\C[1]Zack:\C[0]<br>If the enemy keeps hitting us,<br>they will win eventually.	
-e206634c	\C[1]Zack:\C[0]<br>Why don't you smash them before they smash you?	
-ecf4f132	\C[1]Lenny:\C[0]<br>...I can't even imagine myself hurting another<br>person.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
-cec08284	\C[1]Zack:\C[0]<br>Just have in mind that someday, you will have to <br>\C[3]kill or die\C[0].	
-7767ff55	Agree	
-2be9426b	Disagree	
-f28210a1	\C[1]Lenny:\C[0]<br>...Maybe you're right.	
-f10da874	\C[1]Lenny:\C[0]<br>I'll leave that to you.<br>I'm sorry.	
-75c5da17	\C[1]Nick:\C[0]<br>Eat shit! Now go back to your house.	
-eba96c14	\C[1]Zack:\C[0]<br>Dammit.	
-# Event: EV005
-# Event: EV006
-72cb617b	Stick found.	
-# Event: EV007
-# Event: noite
-# Event: loser
-# Event: porco
-34396ddd	\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.	
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: EV014
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: EV016
-00a72ff9	\C[1]Lenny:\C[0]<br>...Wait.	
-d7d6c37e	\C[1]Lenny:\C[0]<br>...Did someone die or something?	
-08207d35	\C[1]Policeman:\C[0]<br>Not really, nobody died.	
-0c0c9221	\C[2]Save-chan\C[0]<br>Yeah, let's skip this too.<br>This cop always says the same thing.	
-669ddeae	\C[1]Zack:\C[0]<br>So were they sent to a hospital<br>in time?	
-c0e79a1a	\C[1]Policeman:\C[0]<br>Not really, nobody got hurt.	
-d24073e6	\C[2]Rachel:\C[0]<br>If nobody died, then why is<br>blood everywhere?	
-a2102efa	\C[1]Policeman:\C[0]<br>They had watermelons,<br>but those didn't survive.	
-7464835e	\C[1]Policeman:\C[0]<br>How does she do that??	
-9f738f75	\C[1]Zack:\C[0]<br>...Magic?	
-403a4c71	\C[1]Policeman:\C[0]<br>Of course.	
-01672a60	\C[1]Zack:\C[0]<br>Okay, but can you explain what happened?	
-1746fbf4	\C[1]Policeman:\C[0]<br>Not really.<br>We are still investigating.	
-# Event: watermelons
-9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
-# Event: watermelons
-# Event: EV019
-# Event: EV020
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: EV024
-ae2a3ba3	\C[1]Duster:\C[0]<br>Hey dude! Do you remember me?<br>I'm \C[3]Duster\C[0]! The Card Master.<br>Wanna play some cards!?	
-93ba826a	\C[1]Zack:\C[0]<br>Sure, why not?	
-33c65a16	\C[1]Lenny:\C[0]<br>Uuh, not really.<br>He uses some ultra rare, very<br>powerful monsters. It's no fun.	
-cb55f263	\C[1]Zack:\C[0]<br>Oh no.<br>Nevermind, I wanna go home.	
-e43368a0	\C[1]Duster:\C[0]<br>My turn! I summon Green Eyes Gray Dragon!!<br>I also activate Pot of Cupidity. It allows me to<br>draw two cards!!	
-a249914d	\C[1]Zack:\C[0]<br>...Wasn't that card banned??<br>Also, I didn't even pick my cards yet.	
-a78bd372	\C[1]Duster:\C[0]<br>Now I special summon two Summoned Skeletons!!<br>Everyone has over 99999 attack combined.<br>I attack you and I win.	
-a71720a6	\C[1]Zack:\C[0]<br>Shit. He destroyed me before I drew<br>my first card. What even is this game?	
-5e871e29	\C[1]Zack:\C[0]<br>...Bitch ass children's<br>card game for kids.	
-673a3220	\C[1]Lenny:\C[0]<br>Just leave him be.	
-b838dfb5	\C[1]Duster:\C[0]<br>Hey dude!<br>Wanna play some cards?	
-d4b29063	\C[1]Zack:\C[0]<br>Not again...	
-120015c5	\C[1]Duster:\C[0]<br>Hell yeah, that's right!<br>I have the 5 pieces of Exordona, the Ass-Eater!<br>I instantly win the match.	
-75a1ce4d	\C[1]Duster:\C[0]<br>...	
-460cc3e2	\C[1]Duster:\C[0]<br>Yo, dude. Can I ask you something?	
-d8894ab4	\C[1]Lenny:\C[0]<br>Ask away.	
-e7eea3a5	\C[1]Duster:\C[0]<br>...Have you seen any demons lately?	
-500072f9	\C[2]Rachel:\C[0]<br>...	
-026b0825	\C[2]Nell:\C[0]<br>...	
-bda93be5	\C[2]Save-chan:\C[0]<br>...	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-fb22ce76	\C[1]Duster:\C[0]<br>...Nevermind.	
-13ca9219	\C[1]Duster:\C[0]<br>Take care.	
-# Event: Monk
-97e34dc2	\C[2]Monk master:\C[0]<br>Greetings. I am the \C[3]monk master\C[0].<br>I have a challenge for you.	
-c3c61dbf	\C[2]Monk master:\C[0]<br>There are \C[3]monks hidden everywhere\C[0] in this city,<br>just waiting to be found.	
-2cfe56c0	\C[2]Monk master:\C[0]<br>Once you fight against any of them and win,<br>they will give you an item as reward,<br>and a very secret and powerful skill.	
-3732bf1f	\C[2]Monk master:\C[0]<br>You CAN go through your journey without<br>aditional skills, but that's boring as hell.	
-fa2fc0cb	\C[2]Monk master:\C[0]<br>Once you win against all of them, come back here.<br>I will have something for you as a reward.	
-9653d6d6	\C[2]Monk master:\C[0]<br>You did it. All the requirements are fulfilled.<br>Congratulations.	
-dff3f2b3	\C[2]Monk master:\C[0]<br>Now it's time for your very last challenge.<br>Are you ready!?	
-8e0d888b	Hell yeah	
-81bdd47e	Hell no	
-6231b6f9	\C[2]Monk master:\C[0]<br>...Well, well. This was AWESOME.<br>Here is your reward. You earned it.	
-453fb028	You got alternate ULTIMATE skills, and also<br>one item as a proof.	
-a0ad2555	Lenny can use "HYPER GUARD"!	
-0a498ed2	Beatrice can use "THE UNDERGROUND"!	
-70e7c8ec	Rachel can use "DEVOUR"!	
-8272513b	Yui can use "CORRUPTING WAVE"!	
-dc46385b	Save-chan can use "RABBIT RAGE"!	
-66fb6ae2	Anitta can use "JUNKYARD CLEANER" and<br>"ENERGY OVERFLOW"!	
-58b71ef9	Matias can use "PSYCHIC WAVE"!	
-5d31a720	Zack can use "TOTAL DETONATION"!<br>Zack can use "WIPE OUT" as well!!	
-0ebcd2d5	Zack can use "TOTAL DETONATION"!	
-dbec64f9	Ying can use "THRASH"!	
-7d44178f	Ivan can use "BEAR SPREAD"!	
-6e569048	Leorio can use "EAR RAPER 9000"!	
-aa85aaee	Joe can use "TRUE ZERO" and EARTHQUAKE"!	
-e2ec9288	But nobody in your team<br>can use this skill right now.	
-961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
-c5ddbebb	\C[2]Monk master:\C[0]<br>Alternate Ultimates! Pretty good, right?<br>Now you know everything I wanted to teach you.<br>Go. Do your thing.	
-90be2f51	\C[1]Zack:\C[0]<br>Okay. That was epic.	
-bbcba786	\C[2]Lenny:\C[0]<br>Not bad.	
-0b6f85dc	\C[1]Lenny:\C[0]<br>I had quite some fun, to be honest.	
-dfebb2db	\C[2]Monk master:\C[0]<br>...Well, that's disappointing. You've got a lot to<br>learn, kid. Come back later when you are ready.	
-123ddbe4	\C[2]Monk master:\C[0]<br>...Really?? ...Uhm, you've got a lot to learn, kid.<br>Come back later when you are ready.	
-988b9eb3	\C[2]Monk master:\C[0]<br>Your journey isn't done yet.<br>Try finding all the hidden monks!	
-48d99757	\C[2]Monk master:\C[0]<br>Once you win against all of them, come back<br>here. I will have something for you as a<br>reward.	
-2fb03c44	You feel like you missed something important.	
-# Event: EV027
-# Event: EV028
-# Event: lixeira
-# Event: lixeira
-# Event: EV031
-7ffa8a14	\C[27]This machine is just an interface<br>between you and me. Don't worry about it.	
-# Event: SOPH
-# Event: BUG
-f6bb3224	\C[1]???:\C[0]<br>I can breathe.	
-bf142aa3	\C[1]???:\C[0]<br>I can talk.	
-6ac6d45e	\C[1]???:\C[0]<br>I can feel.	
-# Event: BUG
-b615c17a	\C[1]???:\C[0]<br>Isn't it weird?<br>I wasn't supposed to exist.	
-017b91c7	\C[1]???:\C[0]<br>And yet here I am.	
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: porco
-4c8a7ba7	\C[1]Policeman:\C[0]<br>I saw your silly fight there. If I<br>wasn't investigating this case, you<br>would certainly be grounded.	
-# Event: EV039
-# Event: EV040
-# Event: EV041
-# Event: EV042
-# Event: EV043
-# Event: EV044
-# Event: EV045
-# Event: EV046
-# Event: EV047
-# Event: EV048
-# Event: EV049
-# Event: EV050
-# Event: SOPH
-# Event: watermelons
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: bebis lady
-303bd7f0	A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.	
-3a9f1300	Very cool.	
-# Event: EV061
-582f3cf5	\C[1]Anitta:\C[0]<br>Nice, let's do this.	
-37c6f600	Anitta joined your team.	
-7c92ff58	\C[1]???:\C[0]<br>Hey, pretty nice fight back there.	
-6cab0458	\C[1]Zack:\C[0]<br>Yeah, we rock!<br>Can you please be my girlfriend?	
-e99d46d2	\C[1]???:\C[0]<br>No.	
-2ade4e9c	\C[1]Lenny:\C[0]<br>What's up, \C[3]Anitta\C[0]?<br>Usually you don't go outside at all.	
-2d432385	\C[1]Anitta:\C[0]<br>Just chilling, for now.<br>But I wanna get out of the city, just like you.	
-fe934d5c	\C[1]Lenny:\C[0]<br>Wait, how did you know that?	
-80cfdf20	\C[1]Anitta:\C[0]<br>\C[3]Nerd City\C[0] has like 10 people living in it,<br>so of course news spreads very fast.	
-45b0f1ca	\C[1]Anitta:\C[0]<br>Did you hear the latest news though?<br>There is some \C[3]weird conspiracy\C[0] going on here.	
-696babed	\C[1]Anitta:\C[0]<br>Some say we are NOT nerds and this city is<br>actually a prison to hold us from society.	
-a66e92b8	\C[1]Anitta:\C[0]<br>But only on \C[3]Wednesdays\C[0], though.<br>For whatever reason. Don't know why.	
-bf0740dc	\C[1]Zack:\C[0]<br>Thats such a weird and specific thing,<br>so of course it is true, right??	
-2f21438c	\C[1]Anitta:\C[0]<br>And if anyone ever tries to escape,<br>they get straight up murdered.	
-de1a8494	\C[1]Anitta:\C[0]<br>So my plan is... I will hang out with you guys and<br>help you out.	
-b5388b0b	\C[1]Anitta:\C[0]<br>If they catch us, you can use me as<br>distraction and a meat shield, and sneak out.	
-61771a17	\C[1]Zack:\C[0]<br>(I don't trust this girl, Lenny.<br>But damn she is hot.)	
-05879e60	\C[1]Lenny:\C[0]<br>(Shut up.)	
-50a5fcfc	\C[1]Anitta:\C[0]<br>Then, if I get outside, I wanna make my business<br>and get rich selling garbage I find in the trash.	
-a570af90	\C[1]Anitta:\C[0]<br>Pretty good plan, right?<br>Wanna help me out?	
-8a175b48	Sure	
-bacaca54	Nah	
-681734f5	\C[1]Anitta:\C[0]<br>At least I tried, I guess.	
-298faae8	\C[1]Anitta:\C[0]<br>So, did you change your mind?<br>I still might help you out.	
-bdf003d1	\C[1]Anitta:\C[0]<br>Let's make a deal.<br>I give you 50 bucks.	
-8b813398	\C[1]Zack:\C[0]<br>50 bucks!? SHE IS IN.	
-6b8b682c	\C[1]Anitta:\C[0]<br>Thanks!	
-faad72b2	\C[1]Lenny:\C[0]<br>Welcome, I guess?	
-c5f50aba	\C[1]Zack:\C[0]<br>Can you PLEASE be my girlfriend, though?	
-20f77a20	\C[1]Anitta:\C[0]<br>No.	
-d97e92fc	Anitta joined your team.<br>You got 50 bucks.	
-# Event: SOPH
-# Event: lixeira
-# Event: SOPH
-# Event: lixeira
-# Event: lixeira
-# Event: SOPH
-# Event: lixeira
-# Event: SOPH
-# Event: SOPH
-# Event: lixeira
-# Event: SOPH
-# Event: SOPH
-# Event: EV074
-# Event: SOPH
-# Event: lixeira
-# Event: lixeira
-# Event: paper
-bf027750	There is something written on this piece of paper.<br>It's written \C[3]"eeZZZ"\C[0]. Whatever that means.	
-# Event: watermelons
-# Event: watermelons
-# Event: porco
-1701638b	\C[1]Policeman:\C[0]<br>I am a great officer because I know ALL the laws!<br>Like...for example...Uuhh...	
-4f08261e	\C[1]Policeman:\C[0]<br>Don't bug an officer when he's on duty!!<br>That's a good one.	
-# Event: EV082
-# Event: bebis lady
-# Event: bloqueio
-# Event: bloqueio
-# Event: lixeira
-# Event: lixeira
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: watermelons
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: EV098
+de17a6dd;;;You found one empty bottle.;;;
+1edb1c97;;;The city is clean now.<br>Nothing is blocking your way anymore.;;;
+e7ce37f0;;;\C[2]Save-chan\C[0]<br>I think you already got the idea.;;;
+863fa185;;;Lenny learns "Support".;;;
+348a4ace;;;Lenny learns "Healing words".;;;
+627d110a;;;\C[1]Nick:\C[0]<br>...Why are you so goddamn persistent??;;;
+0b3f1af6;;;\C[1]???:\C[0]<br>Hey, dickface! Where do you think you are going??;;;
+13b65967;;;\C[1]Lenny:\C[0]<br>Good morning, \C[3]Nick\C[0]! We are going out<br>of the city today. To visit a friend!;;;
+ce809e7c;;;\C[1]Lenny:\C[0]<br>I also see \C[3]David\C[0] back there! You<br>two are always together, huh?;;;
+515e3dcd;;;\C[1]Nick:\C[0]<br>Are you implying something?;;;
+42b9b73d;;;\C[1]Zack:\C[0]<br>He said you two are GAY.;;;
+7315a376;;;\C[1]Lenny:\C[0]<br>I did NOT say that.;;;
+feb950bf;;;\C[1]Nick:\C[0]<br>Maybe you didn't notice yet,<br>but SOMEBODY is dressing up like a girl.;;;
+83171ce7;;;\C[1]Nick:\C[0]<br>And that's NOT ME.<br>Dumbass. Now, moving on...;;;
+94f122c9;;;\C[1]Nick:\C[0]<br>Fuck you.<br>Anyway, moving on...;;;
+180458ef;;;\C[1]Nick:\C[0]<br>Today is \C[3]Wednesday\C[0].<br>Losers cannot leave \C[3]Nerd City\C[0] today, remember?;;;
+0d14ea55;;;\C[1]Lenny:\C[0]<br>\C[3]Wednesday\C[0]?? Oh snap.<br>Why did it have to be today???;;;
+29246f64;;;\C[1]Zack:\C[0]<br>But why are \C[3]Wednesdays\C[0] so import--;;;
+f7f30233;;;\C[1]Lenny:\C[0]<br>Today is roleplaying day!!<br>I wanna stay home and play<br>some RPG's with my friends.;;;
+5019108b;;;\C[2]Rachel:\C[0]<br>So you are breaking our deal.<br>Can I devour your soul now?;;;
+7d24f54a;;;\C[1]Lenny:\C[0]<br>Nevermind. No roleplaying today.;;;
+d3e60588;;;\C[1]Nick:\C[0]<br>How did she do that??;;;
+802e998f;;;\C[1]Zack:\C[0]<br>...Magic???;;;
+345a5045;;;\C[1]Nick:\C[0]<br>...Of course.;;;
+76d955fa;;;\C[1]Nick:\C[0]<br>Look, long story short, you shall not pass.;;;
+8ed87c44;;;\C[2]Rachel:\C[0]<br>(Leaving the city can't be that bad,<br>right?);;;
+24a74acf;;;\C[2]Rachel:\C[0]<br>(I just want to see what changed<br>after 50 years.);;;
+0aff1884;;;\C[2]Rachel:\C[0]<br>Just kick their asses.;;;
+be77b6f7;;;\C[1]Nick:\C[0]<br>Okay. You win.<br>Wow. Congratulations.;;;
+3af04674;;;\C[1]Nick:\C[0]<br>But before we go, we have something to say.;;;
+5d877d38;;;\C[1]Nick:\C[0]<br>We don't forgive. We don't forget.<br>We are nerds, but we are everywhere.;;;
+0bac6cb6;;;\C[1]Nick:\C[0]<br>You guys are NOT the heroes here.<br>You are a bunch of nerds just like us.;;;
+038f1177;;;\C[1]Nick:\C[0]<br>You don't even have any baseball bats.<br>Everybody knows main characters have them.;;;
+765ae3bb;;;\C[1]Nick:\C[0]<br>You will regret this.<br>Don't forget it.;;;
+a843d15f;;;\C[1]Nick:\C[0]<br>Let's go, David.;;;
+a4631721;;;\C[1]Zack:\C[0]<br>...Hey, dude.<br>Let me ask you somethin'.;;;
+561e5aea;;;\C[2]Save-chan\C[0]<br>No you can't.;;;
+00207ce7;;;\C[1]Lenny:\C[0]<br>Just say it.;;;
+39f04a1e;;;\C[1]Zack:\C[0]<br>Why are you so passive??<br>Healing is USELESS.;;;
+98a4e467;;;\C[1]Zack:\C[0]<br>If the enemy keeps hitting us,<br>they will win eventually.;;;
+e206634c;;;\C[1]Zack:\C[0]<br>Why don't you smash them before they smash you?;;;
+ecf4f132;;;\C[1]Lenny:\C[0]<br>...I can't even imagine myself hurting another<br>person.;;;
+cfabefc4;;;\C[1]Zack:\C[0]<br>...;;;
+cec08284;;;\C[1]Zack:\C[0]<br>Just have in mind that someday, you will have to <br>\C[3]kill or die\C[0].;;;
+7767ff55;;;Agree;;;
+2be9426b;;;Disagree;;;
+f28210a1;;;\C[1]Lenny:\C[0]<br>...Maybe you're right.;;;
+f10da874;;;\C[1]Lenny:\C[0]<br>I'll leave that to you.<br>I'm sorry.;;;
+75c5da17;;;\C[1]Nick:\C[0]<br>Eat shit! Now go back to your house.;;;
+eba96c14;;;\C[1]Zack:\C[0]<br>Dammit.;;;
+72cb617b;;;Stick found.;;;
+34396ddd;;;\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+00a72ff9;;;\C[1]Lenny:\C[0]<br>...Wait.;;;
+d7d6c37e;;;\C[1]Lenny:\C[0]<br>...Did someone die or something?;;;
+08207d35;;;\C[1]Policeman:\C[0]<br>Not really, nobody died.;;;
+0c0c9221;;;\C[2]Save-chan\C[0]<br>Yeah, let's skip this too.<br>This cop always says the same thing.;;;
+669ddeae;;;\C[1]Zack:\C[0]<br>So were they sent to a hospital<br>in time?;;;
+c0e79a1a;;;\C[1]Policeman:\C[0]<br>Not really, nobody got hurt.;;;
+d24073e6;;;\C[2]Rachel:\C[0]<br>If nobody died, then why is<br>blood everywhere?;;;
+a2102efa;;;\C[1]Policeman:\C[0]<br>They had watermelons,<br>but those didn't survive.;;;
+7464835e;;;\C[1]Policeman:\C[0]<br>How does she do that??;;;
+9f738f75;;;\C[1]Zack:\C[0]<br>...Magic?;;;
+403a4c71;;;\C[1]Policeman:\C[0]<br>Of course.;;;
+01672a60;;;\C[1]Zack:\C[0]<br>Okay, but can you explain what happened?;;;
+1746fbf4;;;\C[1]Policeman:\C[0]<br>Not really.<br>We are still investigating.;;;
+9e871026;;;\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.;;;
+ae2a3ba3;;;\C[1]Duster:\C[0]<br>Hey dude! Do you remember me?<br>I'm \C[3]Duster\C[0]! The Card Master.<br>Wanna play some cards!?;;;
+93ba826a;;;\C[1]Zack:\C[0]<br>Sure, why not?;;;
+33c65a16;;;\C[1]Lenny:\C[0]<br>Uuh, not really.<br>He uses some ultra rare, very<br>powerful monsters. It's no fun.;;;
+cb55f263;;;\C[1]Zack:\C[0]<br>Oh no.<br>Nevermind, I wanna go home.;;;
+e43368a0;;;\C[1]Duster:\C[0]<br>My turn! I summon Green Eyes Gray Dragon!!<br>I also activate Pot of Cupidity. It allows me to<br>draw two cards!!;;;
+a249914d;;;\C[1]Zack:\C[0]<br>...Wasn't that card banned??<br>Also, I didn't even pick my cards yet.;;;
+a78bd372;;;\C[1]Duster:\C[0]<br>Now I special summon two Summoned Skeletons!!<br>Everyone has over 99999 attack combined.<br>I attack you and I win.;;;
+a71720a6;;;\C[1]Zack:\C[0]<br>Shit. He destroyed me before I drew<br>my first card. What even is this game?;;;
+5e871e29;;;\C[1]Zack:\C[0]<br>...Bitch ass children's<br>card game for kids.;;;
+673a3220;;;\C[1]Lenny:\C[0]<br>Just leave him be.;;;
+b838dfb5;;;\C[1]Duster:\C[0]<br>Hey dude!<br>Wanna play some cards?;;;
+d4b29063;;;\C[1]Zack:\C[0]<br>Not again...;;;
+120015c5;;;\C[1]Duster:\C[0]<br>Hell yeah, that's right!<br>I have the 5 pieces of Exordona, the Ass-Eater!<br>I instantly win the match.;;;
+75a1ce4d;;;\C[1]Duster:\C[0]<br>...;;;
+460cc3e2;;;\C[1]Duster:\C[0]<br>Yo, dude. Can I ask you something?;;;
+d8894ab4;;;\C[1]Lenny:\C[0]<br>Ask away.;;;
+e7eea3a5;;;\C[1]Duster:\C[0]<br>...Have you seen any demons lately?;;;
+500072f9;;;\C[2]Rachel:\C[0]<br>...;;;
+026b0825;;;\C[2]Nell:\C[0]<br>...;;;
+bda93be5;;;\C[2]Save-chan:\C[0]<br>...;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+fb22ce76;;;\C[1]Duster:\C[0]<br>...Nevermind.;;;
+13ca9219;;;\C[1]Duster:\C[0]<br>Take care.;;;
+97e34dc2;;;\C[2]Monk master:\C[0]<br>Greetings. I am the \C[3]monk master\C[0].<br>I have a challenge for you.;;;
+c3c61dbf;;;\C[2]Monk master:\C[0]<br>There are \C[3]monks hidden everywhere\C[0] in this city,<br>just waiting to be found.;;;
+2cfe56c0;;;\C[2]Monk master:\C[0]<br>Once you fight against any of them and win,<br>they will give you an item as reward,<br>and a very secret and powerful skill.;;;
+3732bf1f;;;\C[2]Monk master:\C[0]<br>You CAN go through your journey without<br>aditional skills, but that's boring as hell.;;;
+fa2fc0cb;;;\C[2]Monk master:\C[0]<br>Once you win against all of them, come back here.<br>I will have something for you as a reward.;;;
+9653d6d6;;;\C[2]Monk master:\C[0]<br>You did it. All the requirements are fulfilled.<br>Congratulations.;;;
+dff3f2b3;;;\C[2]Monk master:\C[0]<br>Now it's time for your very last challenge.<br>Are you ready!?;;;
+8e0d888b;;;Hell yeah;;;
+81bdd47e;;;Hell no;;;
+6231b6f9;;;\C[2]Monk master:\C[0]<br>...Well, well. This was AWESOME.<br>Here is your reward. You earned it.;;;
+453fb028;;;You got alternate ULTIMATE skills, and also<br>one item as a proof.;;;
+a0ad2555;;;Lenny can use "HYPER GUARD"!;;;
+0a498ed2;;;Beatrice can use "THE UNDERGROUND"!;;;
+70e7c8ec;;;Rachel can use "DEVOUR"!;;;
+8272513b;;;Yui can use "CORRUPTING WAVE"!;;;
+dc46385b;;;Save-chan can use "RABBIT RAGE"!;;;
+66fb6ae2;;;Anitta can use "JUNKYARD CLEANER" and<br>"ENERGY OVERFLOW"!;;;
+58b71ef9;;;Matias can use "PSYCHIC WAVE"!;;;
+5d31a720;;;Zack can use "TOTAL DETONATION"!<br>Zack can use "WIPE OUT" as well!!;;;
+0ebcd2d5;;;Zack can use "TOTAL DETONATION"!;;;
+dbec64f9;;;Ying can use "THRASH"!;;;
+7d44178f;;;Ivan can use "BEAR SPREAD"!;;;
+6e569048;;;Leorio can use "EAR RAPER 9000"!;;;
+aa85aaee;;;Joe can use "TRUE ZERO" and EARTHQUAKE"!;;;
+e2ec9288;;;But nobody in your team<br>can use this skill right now.;;;
+961d3441;;;By the way.<br>If you add a character,<br>they might also have this skill.;;;
+c5ddbebb;;;\C[2]Monk master:\C[0]<br>Alternate Ultimates! Pretty good, right?<br>Now you know everything I wanted to teach you.<br>Go. Do your thing.;;;
+90be2f51;;;\C[1]Zack:\C[0]<br>Okay. That was epic.;;;
+bbcba786;;;\C[2]Lenny:\C[0]<br>Not bad.;;;
+0b6f85dc;;;\C[1]Lenny:\C[0]<br>I had quite some fun, to be honest.;;;
+dfebb2db;;;\C[2]Monk master:\C[0]<br>...Well, that's disappointing. You've got a lot to<br>learn, kid. Come back later when you are ready.;;;
+123ddbe4;;;\C[2]Monk master:\C[0]<br>...Really?? ...Uhm, you've got a lot to learn, kid.<br>Come back later when you are ready.;;;
+988b9eb3;;;\C[2]Monk master:\C[0]<br>Your journey isn't done yet.<br>Try finding all the hidden monks!;;;
+48d99757;;;\C[2]Monk master:\C[0]<br>Once you win against all of them, come back<br>here. I will have something for you as a<br>reward.;;;
+2fb03c44;;;You feel like you missed something important.;;;
+7ffa8a14;;;\C[27]This machine is just an interface<br>between you and me. Don't worry about it.;;;
+f6bb3224;;;\C[1]???:\C[0]<br>I can breathe.;;;
+bf142aa3;;;\C[1]???:\C[0]<br>I can talk.;;;
+6ac6d45e;;;\C[1]???:\C[0]<br>I can feel.;;;
+b615c17a;;;\C[1]???:\C[0]<br>Isn't it weird?<br>I wasn't supposed to exist.;;;
+017b91c7;;;\C[1]???:\C[0]<br>And yet here I am.;;;
+4c8a7ba7;;;\C[1]Policeman:\C[0]<br>I saw your silly fight there. If I<br>wasn't investigating this case, you<br>would certainly be grounded.;;;
+303bd7f0;;;A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.;;;
+3a9f1300;;;Very cool.;;;
+582f3cf5;;;\C[1]Anitta:\C[0]<br>Nice, let's do this.;;;
+37c6f600;;;Anitta joined your team.;;;
+7c92ff58;;;\C[1]???:\C[0]<br>Hey, pretty nice fight back there.;;;
+6cab0458;;;\C[1]Zack:\C[0]<br>Yeah, we rock!<br>Can you please be my girlfriend?;;;
+e99d46d2;;;\C[1]???:\C[0]<br>No.;;;
+2ade4e9c;;;\C[1]Lenny:\C[0]<br>What's up, \C[3]Anitta\C[0]?<br>Usually you don't go outside at all.;;;
+2d432385;;;\C[1]Anitta:\C[0]<br>Just chilling, for now.<br>But I wanna get out of the city, just like you.;;;
+fe934d5c;;;\C[1]Lenny:\C[0]<br>Wait, how did you know that?;;;
+80cfdf20;;;\C[1]Anitta:\C[0]<br>\C[3]Nerd City\C[0] has like 10 people living in it,<br>so of course news spreads very fast.;;;
+45b0f1ca;;;\C[1]Anitta:\C[0]<br>Did you hear the latest news though?<br>There is some \C[3]weird conspiracy\C[0] going on here.;;;
+696babed;;;\C[1]Anitta:\C[0]<br>Some say we are NOT nerds and this city is<br>actually a prison to hold us from society.;;;
+a66e92b8;;;\C[1]Anitta:\C[0]<br>But only on \C[3]Wednesdays\C[0], though.<br>For whatever reason. Don't know why.;;;
+bf0740dc;;;\C[1]Zack:\C[0]<br>Thats such a weird and specific thing,<br>so of course it is true, right??;;;
+2f21438c;;;\C[1]Anitta:\C[0]<br>And if anyone ever tries to escape,<br>they get straight up murdered.;;;
+de1a8494;;;\C[1]Anitta:\C[0]<br>So my plan is... I will hang out with you guys and<br>help you out.;;;
+b5388b0b;;;\C[1]Anitta:\C[0]<br>If they catch us, you can use me as<br>distraction and a meat shield, and sneak out.;;;
+61771a17;;;\C[1]Zack:\C[0]<br>(I don't trust this girl, Lenny.<br>But damn she is hot.);;;
+05879e60;;;\C[1]Lenny:\C[0]<br>(Shut up.);;;
+50a5fcfc;;;\C[1]Anitta:\C[0]<br>Then, if I get outside, I wanna make my business<br>and get rich selling garbage I find in the trash.;;;
+a570af90;;;\C[1]Anitta:\C[0]<br>Pretty good plan, right?<br>Wanna help me out?;;;
+8a175b48;;;Sure;;;
+bacaca54;;;Nah;;;
+681734f5;;;\C[1]Anitta:\C[0]<br>At least I tried, I guess.;;;
+298faae8;;;\C[1]Anitta:\C[0]<br>So, did you change your mind?<br>I still might help you out.;;;
+bdf003d1;;;\C[1]Anitta:\C[0]<br>Let's make a deal.<br>I give you 50 bucks.;;;
+8b813398;;;\C[1]Zack:\C[0]<br>50 bucks!? SHE IS IN.;;;
+6b8b682c;;;\C[1]Anitta:\C[0]<br>Thanks!;;;
+faad72b2;;;\C[1]Lenny:\C[0]<br>Welcome, I guess?;;;
+c5f50aba;;;\C[1]Zack:\C[0]<br>Can you PLEASE be my girlfriend, though?;;;
+20f77a20;;;\C[1]Anitta:\C[0]<br>No.;;;
+d97e92fc;;;Anitta joined your team.<br>You got 50 bucks.;;;
+bf027750;;;There is something written on this piece of paper.<br>It's written \C[3]"eeZZZ"\C[0]. Whatever that means.;;;
+1701638b;;;\C[1]Policeman:\C[0]<br>I am a great officer because I know ALL the laws!<br>Like...for example...Uuhh...;;;
+4f08261e;;;\C[1]Policeman:\C[0]<br>Don't bug an officer when he's on duty!!<br>That's a good one.;;;

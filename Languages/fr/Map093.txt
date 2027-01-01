@@ -1,147 +1,60 @@
-# Event: EV001
-# Event: EV002
-41ef4a68	You already went here.	
-# Event: EV003
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: EV006
-72cb617b	Stick found.	
-# Event: EV007
-# Event: noite
-# Event: loser
-# Event: porco
-34396ddd	\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.	
-# Event: Pumpkin
-# Event: matias
-81d07a5e	\C[1]???:\C[0]<br>Don't even bother trying to enter the library.<br>The plants took over it.	
-# Event: evento losers
-97fdb7ca	\C[1]Nick:\C[0]<br>...Why are you so goddamn persistant??	
-a50a83df	\C[1]???:\C[0]<br>Hey, dickface! Where do you think you're going??	
-2d5d10ca	\C[1]Lenny:\C[0]<br>Good morning, Nick! We will fix<br>the costume curse!	
-324ec24e	\C[1]Nick:\C[0]<br>What? So this is a curse?	
-42d6b5c5	\C[1]Zack:\C[0]<br>Yup! the plant creature did it.<br>And then run away.	
-6cfb7dcf	\C[1]Nick:\C[0]<br>...Weren't plants exiled to pretty far away?	
-3afd9005	\C[1]Beatrice:\C[0]<br>Zack summoned one.	
-e71d4617	\C[1]Nick:\C[0]<br>So this is all YOUR fault, huh.	
-08a86052	\C[1]Zack:\C[0]<br>...Nooooooo?	
-be77b6f7	\C[1]Nick:\C[0]<br>Okay. You win.<br>Wow. Congratulations.	
-3af04674	\C[1]Nick:\C[0]<br>But before we go, we have something to say.	
-5d877d38	\C[1]Nick:\C[0]<br>We don't forgive. We don't forget.<br>We are nerds, but we are everywhere.	
-0bac6cb6	\C[1]Nick:\C[0]<br>You guys are NOT the heroes here.<br>You are a bunch of nerds just like us.	
-038f1177	\C[1]Nick:\C[0]<br>You don't even have any baseball bats.<br>Everybody knows main characters have them.	
-e8a2840b	\C[1]Nick:\C[0]<br>You will regret abandoning us.<br>Don't forget that.	
-a843d15f	\C[1]Nick:\C[0]<br>Let's go, David.	
-a4631721	\C[1]Zack:\C[0]<br>...Hey, dude.<br>Let me ask you somethin'.	
-561e5aea	\C[2]Save-chan\C[0]<br>No you can't.	
-00207ce7	\C[1]Lenny:\C[0]<br>Just say it.	
-39f04a1e	\C[1]Zack:\C[0]<br>Why are you so passive??<br>Healing is USELESS.	
-c37df68d	\C[1]Zack:\C[0]<br>If the enemy keep beating us,<br>they will win eventually.	
-696ae340	\C[1]Zack:\C[0]<br>Why don't you smash them instead?	
-71a28167	\C[1]Lenny:\C[0]<br>...I can't even imagine myself<br>hurting another person.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
-d59b0a8b	\C[1]Zack:\C[0]<br>Just have in mind that someday,<br>you will have to \C[3]kill or die\C[0].	
-99bec4b3	\C[1]Lenny:\C[0]<br>I'll leave this job for you.<br>I'm sorry.	
-863fa185	Lenny learns "Support".	
-75c5da17	\C[1]Nick:\C[0]<br>Eat shit! Now go back to your house.	
-eba96c14	\C[1]Zack:\C[0]<br>Dammit.	
-# Event: EV014
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: EV016
-00a72ff9	\C[1]Lenny:\C[0]<br>...Wait.	
-e66f4b70	\C[1]Lenny:\C[0]<br>...So the whole city was<br>contaminated by Willow's curse?	
-fe6005be	\C[1]Policeman:\C[0]<br>My job doesn't pay enough for this.	
-437be2a8	\C[1]Zack:\C[0]<br>Okay.<br>Maybe we should fix this.	
-37b61114	\C[1]Lenny:\C[0]<br>Yeah, maybe.	
-# Event: evento losers
-# Event: Pumpkin
-# Event: evento losers
-# Event: Pumpkin
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: teleport
-# Event: Pumpkin
-# Event: teleport
-# Event: EV028
-# Event: lixeira
-# Event: lixeira
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: teleport
-# Event: teleport
-# Event: teleport
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: EV043
-# Event: EV044
-# Event: EV045
-# Event: EV046
-# Event: EV047
-# Event: EV048
-# Event: EV049
-# Event: Pumpkin
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: bebis lady
-303bd7f0	A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.	
-3a9f1300	Very cool.	
-# Event: anitta
-7c92ff58	\C[1]???:\C[0]<br>Hey, pretty nice fight back there.	
-6cab0458	\C[1]Zack:\C[0]<br>Yeah, we rock!<br>Can you please be my girlfriend?	
-e99d46d2	\C[1]???:\C[0]<br>No.	
-0673f0be	\C[1]Lenny:\C[0]<br>What's up, Anitta?<br>Usually you don't go outside at all.	
-b9c943a0	\C[1]Anitta:\C[0]<br>You are correct.<br>Except this time everyone looks cute.	
-d184dc33	\C[1]Anitta:\C[0]<br>Seeing you in this outfit kinda makes it worth it.	
-2cc539a8	\C[1]Lenny:\C[0]<br>...Did you look in the mirror.	
-44c4f33a	\C[1]Anitta:\C[0]<br>This costume seriously looks like<br>someting I would wear ocasionally.<br>I don't mind at all.	
-2a76de29	\C[1]Beatrice:\C[0]<br>Good hentai doujin material.	
-08f27776	\C[1]Zack:\C[0]<br>Did you really say the words<br>"good hentai doujin material" out loud?	
-4fe96d18	\C[1]Beatrice:\C[0]<br>Yes.	
-0eada240	\C[1]Zack:\C[0]<br>Amazing.	
-8d44ab7c	\C[1]Anitta:\C[0]<br>Also hey, this is unrelated, but...	
-29b20c25	\C[1]Anitta:\C[0]<br>Do you know if anyone is trying<br>to get out next \C[3]Wednesday\C[0]?	
-57244ef3	\C[1]Lenny:\C[0]<br>Nope!<br>Why would anyone leave<br>in the roleplaying day?	
-f441e6d8	\C[1]Anitta:\C[0]<br>I was just wondering, don't worry about it.<br>Okay then. See you around.	
-49af68a5	\C[1]Anitta:\C[0]<br>Seeing you in this outfit kinda<br>makes it worth it to be alive today.	
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: Pumpkin
-# Event: lixeira
-# Event: lixeira
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: EV082
-# Event: bebis lady
-# Event: bloqueio
-# Event: bloqueio
-# Event: lixeira
-# Event: lixeira
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: Pumpkin
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: Pumpkin
-# Event: EV098
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: lixeira
+41ef4a68;;;You already went here.;;;
+72cb617b;;;Stick found.;;;
+34396ddd;;;\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.;;;
+81d07a5e;;;\C[1]???:\C[0]<br>Don't even bother trying to enter the library.<br>The plants took over it.;;;
+97fdb7ca;;;\C[1]Nick:\C[0]<br>...Why are you so goddamn persistant??;;;
+a50a83df;;;\C[1]???:\C[0]<br>Hey, dickface! Where do you think you're going??;;;
+2d5d10ca;;;\C[1]Lenny:\C[0]<br>Good morning, Nick! We will fix<br>the costume curse!;;;
+324ec24e;;;\C[1]Nick:\C[0]<br>What? So this is a curse?;;;
+42d6b5c5;;;\C[1]Zack:\C[0]<br>Yup! the plant creature did it.<br>And then run away.;;;
+6cfb7dcf;;;\C[1]Nick:\C[0]<br>...Weren't plants exiled to pretty far away?;;;
+3afd9005;;;\C[1]Beatrice:\C[0]<br>Zack summoned one.;;;
+e71d4617;;;\C[1]Nick:\C[0]<br>So this is all YOUR fault, huh.;;;
+08a86052;;;\C[1]Zack:\C[0]<br>...Nooooooo?;;;
+be77b6f7;;;\C[1]Nick:\C[0]<br>Okay. You win.<br>Wow. Congratulations.;;;
+3af04674;;;\C[1]Nick:\C[0]<br>But before we go, we have something to say.;;;
+5d877d38;;;\C[1]Nick:\C[0]<br>We don't forgive. We don't forget.<br>We are nerds, but we are everywhere.;;;
+0bac6cb6;;;\C[1]Nick:\C[0]<br>You guys are NOT the heroes here.<br>You are a bunch of nerds just like us.;;;
+038f1177;;;\C[1]Nick:\C[0]<br>You don't even have any baseball bats.<br>Everybody knows main characters have them.;;;
+e8a2840b;;;\C[1]Nick:\C[0]<br>You will regret abandoning us.<br>Don't forget that.;;;
+a843d15f;;;\C[1]Nick:\C[0]<br>Let's go, David.;;;
+a4631721;;;\C[1]Zack:\C[0]<br>...Hey, dude.<br>Let me ask you somethin'.;;;
+561e5aea;;;\C[2]Save-chan\C[0]<br>No you can't.;;;
+00207ce7;;;\C[1]Lenny:\C[0]<br>Just say it.;;;
+39f04a1e;;;\C[1]Zack:\C[0]<br>Why are you so passive??<br>Healing is USELESS.;;;
+c37df68d;;;\C[1]Zack:\C[0]<br>If the enemy keep beating us,<br>they will win eventually.;;;
+696ae340;;;\C[1]Zack:\C[0]<br>Why don't you smash them instead?;;;
+71a28167;;;\C[1]Lenny:\C[0]<br>...I can't even imagine myself<br>hurting another person.;;;
+cfabefc4;;;\C[1]Zack:\C[0]<br>...;;;
+d59b0a8b;;;\C[1]Zack:\C[0]<br>Just have in mind that someday,<br>you will have to \C[3]kill or die\C[0].;;;
+99bec4b3;;;\C[1]Lenny:\C[0]<br>I'll leave this job for you.<br>I'm sorry.;;;
+863fa185;;;Lenny learns "Support".;;;
+75c5da17;;;\C[1]Nick:\C[0]<br>Eat shit! Now go back to your house.;;;
+eba96c14;;;\C[1]Zack:\C[0]<br>Dammit.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+00a72ff9;;;\C[1]Lenny:\C[0]<br>...Wait.;;;
+e66f4b70;;;\C[1]Lenny:\C[0]<br>...So the whole city was<br>contaminated by Willow's curse?;;;
+fe6005be;;;\C[1]Policeman:\C[0]<br>My job doesn't pay enough for this.;;;
+437be2a8;;;\C[1]Zack:\C[0]<br>Okay.<br>Maybe we should fix this.;;;
+37b61114;;;\C[1]Lenny:\C[0]<br>Yeah, maybe.;;;
+303bd7f0;;;A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.;;;
+3a9f1300;;;Very cool.;;;
+7c92ff58;;;\C[1]???:\C[0]<br>Hey, pretty nice fight back there.;;;
+6cab0458;;;\C[1]Zack:\C[0]<br>Yeah, we rock!<br>Can you please be my girlfriend?;;;
+e99d46d2;;;\C[1]???:\C[0]<br>No.;;;
+0673f0be;;;\C[1]Lenny:\C[0]<br>What's up, Anitta?<br>Usually you don't go outside at all.;;;
+b9c943a0;;;\C[1]Anitta:\C[0]<br>You are correct.<br>Except this time everyone looks cute.;;;
+d184dc33;;;\C[1]Anitta:\C[0]<br>Seeing you in this outfit kinda makes it worth it.;;;
+2cc539a8;;;\C[1]Lenny:\C[0]<br>...Did you look in the mirror.;;;
+44c4f33a;;;\C[1]Anitta:\C[0]<br>This costume seriously looks like<br>someting I would wear ocasionally.<br>I don't mind at all.;;;
+2a76de29;;;\C[1]Beatrice:\C[0]<br>Good hentai doujin material.;;;
+08f27776;;;\C[1]Zack:\C[0]<br>Did you really say the words<br>"good hentai doujin material" out loud?;;;
+4fe96d18;;;\C[1]Beatrice:\C[0]<br>Yes.;;;
+0eada240;;;\C[1]Zack:\C[0]<br>Amazing.;;;
+8d44ab7c;;;\C[1]Anitta:\C[0]<br>Also hey, this is unrelated, but...;;;
+29b20c25;;;\C[1]Anitta:\C[0]<br>Do you know if anyone is trying<br>to get out next \C[3]Wednesday\C[0]?;;;
+57244ef3;;;\C[1]Lenny:\C[0]<br>Nope!<br>Why would anyone leave<br>in the roleplaying day?;;;
+f441e6d8;;;\C[1]Anitta:\C[0]<br>I was just wondering, don't worry about it.<br>Okay then. See you around.;;;
+49af68a5;;;\C[1]Anitta:\C[0]<br>Seeing you in this outfit kinda<br>makes it worth it to be alive today.;;;

@@ -1,338 +1,218 @@
-# Event: EV001
-# Event: EV002
-13991734	battle	
-# Event: EV003
-e6b4490f	teste	
-b14c4eb9	esquerda	
-cf26552e	meio	
-74644017	direita	
-# Event: EV004
-22583a87	after richard event thing	
-# Event: EV005
-# Event: EV006
-# Event: noite
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: EV009
-daf85625	\V[26]	
-# Event: EV010
-72cb617b	Stick found.	
-# Event: EV011
-# Event: EV012
-# Event: EV013
-700db164	I HAVE A GUN	
-# Event: EV014
-3cbad0ba	somebody died.	
-# Event: EV015
-a28fbf80	I HAVE TRASH	
-# Event: Nell
-# Event: EV017
-# Event: EV018
-# Event: EV019
-19ab1842	pra onde ir?	
-90cddd45	church	
-01578ced	sewers	
-39ed5f3f	nell	
-2bba6eb2	aquarium	
-9179729d	no, she sucks	
-# Event: EV020
-# Event: EV021
-# Event: Save Chan
-# Event: EV023
-# Event: EV024
-# Event: porco
-34396ddd	\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.	
-# Event: EV026
-# Event: EV027
-# Event: EV028
-# Event: EV029
-# Event: EV030
-# Event: EV031
-# Event: EV032
-# Event: trashcreep
-# Event: EV034
-# Event: florianna
-34c69864	This flower smells very good.	
-001c5df9	Very, very good.	
-a4477256	Sniff it?	
-0be3902e	Nope	
-4daa7349	Yes	
-2fb03c44	You feel like you missed something important.	
-5c6771e9	\C[1]Anitta:\C[0]<br>This is gonna be great.	
-a791cc2f	Sniff sniff.	
-73d7b330	\C[1]Joe:\C[0]<br>But I am the best!!<br>I have THE RIGHT to smell this first!!	
-49e625f7	\C[1]Zack:\C[0]<br>Bro.<br>I wanna sniff this flower too.	
-0ec033fa	\C[1]Beatrice:\C[0]<br>Maybe you shouldn't do that.	
-b7058668	Sniff more?	
-400bd532	\C[1]Beatrice:\C[0]<br>Are you listening?<br>I'm telling you. Don't.	
-68894a5c	\C[1]Ying:\C[0]<br>Why not?<br>It's just a flower.	
-33b67692	Sniff inhale sniff.	
-8ec164a3	\C[1]Suzan:\C[0]<br>I knew you were horny bastards.<br>But not THIS much.	
-584d0ef5	\C[1]Matias:\C[0]<br>Do you \C[3]actually\C[0] know what you're doing?	
-e5db12a4	Keep sniffing.	
-9e69ffe3	Sniff yes yes sniff.	
-41cb6e81	\C[1]Beatrice:\C[0]<br>You guys really are the worst.	
-de414793	SNIFF SNIFF.	
-e97c79c9	\C[1]Suzan:\C[0]<br>Kinky.	
-48c89ee2	\C[1]Keila:\C[0]<br>If anyone asks,<br>I'll say I don't know you guys.<br>Seriously.	
-1abba97b	SNIFF *inhale* SNIFF.	
-d929ecb9	The flower is angry.	
-ae3322aa	\C[1]Matias:\C[0]<br>You see, plant flowers exist as means<br>for plants to \C[3]reproduce themselves\C[0].	
-ddb5a69a	Sniff more.	
-7a2ad873	You are trapped now	
-77b6c1b6	\C[1]Matias:\C[0]<br>Which means.	
-2a3214d9	You sniff violently.	
-a03a014b	\C[1]Matias:\C[0]<br>...Which means...	
-a53fe4c3	\C[2]Nell:\C[0]<br>Disgusting.	
-809cf119	\C[1]Maria:\C[0]<br>I think you are actually gone.<br>You are just a plant sniffer, now.	
-660a3afd	\C[1]Suzan:\C[0]<br>Okay.<br>Maybe you are going too far.	
-63188bca	SNIFF SNIFF INHALE SNIFF SMELL INHALE AAAAAAAAAAA	
-ffe33364	\C[1]Matias:\C[0]<br>...Which means you are technically<br>uncontrollably smelling \C[3]plant genilatia\C[0].	
-97742145	\C[1]Phillip:\C[0]<br>CAN YOU STOP.	
-52065642	The flower is moving.	
-db360fe9	\C[13]???:\C[0]<br>Stupid creatures.	
-db79a559	\C[13]???:\C[0]<br>Do you have any idea of what you are doing?	
-f12965db	\C[1]Beatrice:\C[0]<br>Unbelievable.	
-c5368b02	\C[13]???:\C[0]<br>Filthy scum.<br>You disgusting animals are always so nasty.	
-81ce765c	\C[1]Anitta:\C[0]<br>Haha.<br>Funny.	
-e3a31dae	\C[1]Zack:\C[0]<br>...Did we smell a dick this whole time?	
-d069f837	\C[2]lenny:\C[0]<br>...Oh really?	
-50fdb7c9	\C[2]lenny:\C[0]<br>Nice.	
-bad9d8c5	\C[2]lenny:\C[0]<br>...Oh really.	
-8a3fc0a7	\C[1]lenny:\C[0]<br>...Damn.	
-a12787df	\C[1]lenny:\C[0]<br>...Oh no.	
-f9da20f7	\C[1]Leorio:\C[0]<br>Oh yeah.	
-574fde96	\C[1]Ivan:\C[0]<br>Weirdos.	
-99bae6b6	\C[13]???:\C[0]<br>Behold. I am \C[3]Florianna\C[0].<br>\C[3]Florianna, The Love Queen\C[0].	
-4074daf8	\C[13]Florianna, the Love Queen:\C[0]<br>Fear me.	
-4698ed3f	\C[13]Florianna, the Love Queen:\C[0]<br>Haha.	
-05f09b7f	\C[1]Beatrice:\C[0]<br>She is a \C[3]queen\C[0], too.<br>We are royally fucked.	
-0d31f346	\C[1]Zack:\C[0]<br>(Hey, Lenny.<br>Do you think she has a boyfriend?)	
-2ef6ae56	\C[2]lenny:\C[0]<br>(Go suck a dick. Really.)	
-cb750fa6	\C[2]lenny:\C[0]<br>(Shut the fuck up, seriously.)	
-8a8a5be0	\C[1]lenny:\C[0]<br>(Fuck you.)	
-782e68ec	\C[1]lenny:\C[0]<br>(Shut up, dammit.)	
-4643a122	\C[13]Florianna, the Love Queen:\C[0]<br>...	
-10e3d77d	\C[13]Florianna, the Love Queen:\C[0]<br>You know what?<br>Today is your lucky day.	
-7a10b53f	\C[13]Florianna, the Love Queen:\C[0]<br>...I am actually overflowing with love.<br>Can you \C[3]help me out\C[0] by taking some?	
-7596625c	\C[13]Florianna, the Love Queen:\C[0]<br>It's pretty simple.<br>Bring me \C[3]empty bottles\C[0], so I can<br>fill them with my nutritious love nectar.	
-a6c09e99	\C[13]Florianna, the Love Queen:\C[0]<br>Please do.<br>If no one drinks my sweet sweet nectar...<br>My royal plant pride will be hurt.	
-9a19aaf9	\C[13]Florianna, the Love Queen:\C[0]<br>I'll be waiting.	
-4ba0b893	Sniff the plant?	
-044c7b38	\C[13]Florianna, the Love Queen:\C[0]<br>So?<br>Did you bring the empty bottles?	
-80c8e177	\C[13]Florianna, the Love Queen:\C[0]<br>Okay.<br>Now turn around and close your eyes while I do it.	
-dca72eb6	You lost empty bottle x1.<br>You gained love nectar x1.	
-82d5a100	\C[13]Florianna, the Love Queen:\C[0]<br>Good boy.<br>I feel way better.	
-fafd772e	\C[13]Florianna, the Love Queen:\C[0]<br>Now leave.<br>Unless you have more empty bottles.	
-57aa99ae	\C[13]Florianna, the Love Queen:\C[0]<br>You didn't.<br>You stupid nasty animal.<br>Don't waste my precious time like this.	
-# Event: EV036
-1ca48e7f	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I, \C[3]THE LEGENDARY TRASH MAN\C[0], love you.<br>Will you marry me and live a trashy life<br>with me forever?	
-# Event: EV037
-1f722610	no talk ivan, he angy	
-# Event: EV038
-7ffa8a14	\C[27]This machine is just an interface<br>between you and me. Don't worry about it.	
-# Event: EV039
-c005a756	Lenny refuses to do this bullshit.	
-768fdc2d	Whatever is done is done.	
-# Event: EV040
-e834ace3	WHO THE FUCK ARE YOU	
-54078e2f	CALL ME YOUR MOMMY	
-# Event: EV041
-2d9481c0	fadasdasdasd	
-# Event: EV042
-856a74cf	suzan dies	
-509dbf4d	reset	
-# Event: EV043
-f8236c56	bite dies	
-# Event: EV044
-80aab037	Robin dies	
-# Event: EV045
-# Event: EV046
-# Event: Yui
-13f3a470	FAST	
-# Event: EV048
-# Event: EV049
-e0d47eaa	Obtained the Debug Warp.	
-# Event: EV050
-574d1472	full heal	
-# Event: very succesful girl
-a633e1f0	\C[1]???:\C[0]<br>Can anyone be a winner now?<br>Is this a joke?	
-4828f3b6	\C[1]???:\C[0]<br>...	
-96186e1c	\C[1]???:\C[0]<br>Lenny? Is that you?	
-# Event: EV052
-# Event: EV053
-# Event: EV054
-5c774248	there is a special book here just for you, sky.	
-d55efac7	it says	
-1e856472	ASDASDASDASDADADADADASD	
-fb5e55a9	also eat my ass and balls	
-# Event: EV055
-# Event: EV056
-1558029f	normal lenny skills	
-# Event: EV057
-d32f3fa9	avenger lenny skills	
-# Event: EV058
-fb932ffb	trash goth skills	
-# Event: EV059
-55597908	shield zack skills	
-# Event: EV060
-c345bb6f	angel skills	
-# Event: EV061
-# Event: EV062
-3dd7ac61	\C[27]Your current cheating code count is \V[14].	
-62ce8672	\C[27]Some codes don't make the game easier.	
-939e1c33	\C[27]Some of them are just for fun, or to make<br>everything harder or just different.	
-d0337349	\C[27]But even then.	
-e837868b	\C[27]You are wracked with a perverted sentimentality.	
-04978850	\C[27]You cheated not only the game, but yourself.	
-a6a82800	\C[27]You didn't grow.	
-73e52478	\C[27]You didn't improve.	
-fce5e880	\C[27]You took a shortcut and gained nothing.	
-a94d398e	\C[27]You experienced a hollow victory.	
-31d5a9bf	\C[27]Nothing was risked and nothing was gained.	
-8d5ce8c7	\C[27]This kind of code is okay.	
-b0f23913	\C[27]Don't forget that.	
-# Event: EV071
-# Event: EV074
-# Event: EV076
-d5311670	skills	
-# Event: EV080
-# Event: EV081
-83dcefb7	1	
-1ad5be0d	2	
-f22e0cbd	No	
-# Event: EV082
-# Event: EV083
-# Event: EV084
-# Event: EV085
-# Event: Save Chan
-# Event: EV089
-53101d11	your house	
-3f2d4050	crossroads	
-4913db14	straight down	
-b67f8b86	to HELL	
-4ca9c8f2	hahaha<br>dont you get it?	
-c53efa43	we ALREADY are in hell	
-# Event: EV091
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: EV100
-3e71771b	asdasdasd	
-# Event: EV101
-# Event: EV102
-# Event: EV104
-81f18ed9	bEMPTYBOTTLRLRL	
-# Event: EV111
-# Event: watermelons
-9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
-# Event: watermelons
-# Event: watermelons
-# Event: watermelons
-# Event: EV117
-71beeff9	b	
-# Event: monk
-3427325d	\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.<br>As a reward, I want to show you the path<br>to the... "low blow" skill.	
-cb37c7e2	\C[1]Monk:\C[0]<br>...It deals triple damage against men.	
-b73b5704	\C[1]Monk:\C[0]<br>You know what? I will also give you a justice blow.<br>It is a fair and square move, so don't worry about<br>hitting anyone's ballsack.	
-249c7bfb	\C[1]Yui:\C[0]<br>...What if I don't fight?	
-903ea066	\C[1]Monk:\C[0]<br>...Then you get nothing.	
-50b720d6	\C[1]Yui:\C[0]<br>...Bullshit.	
-d62be844	\C[2]Rachel:\C[0]<br>Wait. Does this move hit right in<br>the chest of the target?	
-890bee16	\C[1]Monk:\C[0]<br>Yes! pretty fair, isn't it?	
-705eaf72	\C[2]Rachel:\C[0]<br>No. This hits right in the tits.<br>This move will destroy girls.	
-47ab3da2	\C[1]Monk:\C[0]<br>Oh.	
-9e2a1b61	\C[1]Monk:\C[0]<br>Anyway, do you want it or not?	
-64a11c01	\C[1]Anitta:\C[0]<br>Wait. Does this move hit right in<br>the chest of the target?	
-8a5a7e10	\C[1]Anitta:\C[0]<br>No. This hits right in the tits.<br>This move will destroy girls.	
-65f1732e	\C[2]Lenny:\C[0]<br>Don't you dare to give me a move<br>called "justice blow", you bastard.	
-13b325f4	\C[1]Lenny:\C[0]<br>I mean, "low blow" sounds cool and all,<br>but...How can I say...	
-f782afa7	\C[1]Zack:\C[0]<br>Why would I get such useless skill like a<br>"justice blow"?? This one is SHIT.	
-c1e0a994	\C[1]Lenny:\C[0]<br>ZACK!! Please be more polite.	
-1678ce80	\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.	
-e2201c94	\C[1]Zack:\C[0]<br>And I have to fight against you anyway??<br>ARE YOU KIDDING ME?	
-23381ac4	\C[1]Lenny:\C[0]<br>"Justice blow" is clearly trash.	
-eb981bc9	Of course!	
-464134ca	This sucks	
-8494b032	You got the "Low/Justice Blow" skill, and also<br>one item as a proof.	
-832cc42f	Zack can use this skill now!	
-0c66d13b	Ying can use this skill now!	
-ac98f1c7	Rachel can use this skill now!	
-94508ca7	Joe can use this skill now!	
-eaa23982	Save-chan can use this skill now!	
-e2ec9288	But nobody in your team<br>can use this skill right now.	
-961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
-7165b112	\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.	
-7ce0fe94	\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.	
-f29cac11	\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.	
-6a339dbd	\C[1] Monk:\C[0]<br>You have a lot to learn before you beat me.	
-ad1ac790	\C[1]Monk:\C[0]<br>Don't forget you also get the "low hit", kid!	
-4a9efba5	\C[1] Monk:\C[0]<br>You have a lot to learn, son.	
-ebf8d015	\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?	
-994786c2	Of course	
-37257f8c	Nop	
-18187d21	\C[1]Monk:\C[0]<br>I will always be here.	
-1a55857e	\C[1]Monk:\C[0]<br>You have a lot to learn, kid.	
-# Event: EV120
-# Event: EV121
-# Event: maso
-56b8ed06	\C[1]???:\C[0]<br>So...You managed to find this very very VERY<br>secret shop, huh? Good job.	
-ed4fc474	\C[1]???:\C[0]<br>I've got a lot of pirated movies, but I bet<br>you're only here for equipments, right?	
-470ac156	\C[1]Zack:\C[0]<br>THIS was the secret shop?<br>There are arrows all around the city<br>leading to here!	
-3d37f3ff	\C[1]???:\C[0]<br>So...You have a discount coupon, huh?<br>I will lower the prices a bit, just for you. Hehe.	
-06a2e545	\C[1]???:\C[0]<br>So...What will it be?	
-f7cec497	Buy	
-3bac7f43	Sell	
-ed94b74b	Nothing	
-92f929a3	\C[1]???:\C[0]<br>So...You didn't get it, did you?<br>I am here to sell, not buy things. Hehe.	
-b959ffdf	\C[1]???:\C[0]<br>So...Come back anytime.<br>As long as you have money. Hehe.	
-# Event: EV123
-# Event: EV124
-# Event: very succesful guy
-078fc30f	As you reach the door, It opens before you.<br>As if it was waiting for you.	
-c4d4300b	\C[1]Suzan:\C[0]<br>...Darling.	
-f248c3eb	\C[1]Robin:\C[0]<br>...Boss!!	
-af9ed707	\C[1]Bite:\C[0]<br>THE MAN!!	
-42aefb0f	\C[1]???:\C[0]<br>So. What's up.	
-# Event: EV127
-# Event:  
-# Event: EV129
-1e3d057f	adicionar	
-4ab84f2c	remover	
-888c0156	nada	
-# Event: EV130
-453bd08c	\C[2]Save-chan\C[0]<br>aaa	
-# Event: EV131
-# Event: paper
-0030da26	There is something written on this piece of paper.<br>It's written \C[3]"gH0STT"\C[0]. Whatever that means.	
-# Event: Mido
-5f9aa3b0	\C[1]???:\C[0]<br>Good luck, big boy.	
-# Event: EV134
-# Event: EV135
-# Event:  
-# Event: EV137
-# Event: EV138
-# Event:  
-# Event: EV140
-# Event:  
-# Event: EV142
-# Event: EV143
-# Event: EV144
-# Event: EV145
-# Event: EV146
-d58bf115	yes im invisible<br>and im not getting out of the way	
-# Event: EV147
-# Event: EV148
-f31b71d3	\C[2]Lenny:\C[0]<br>Get the fuck outta my way, bitch.<br>I got demons to kill.	
-# Event: EV149
-37cf2a77	Ending #4:<br>\C[3]The worst wednesday\C[0].	
-bab6eefb	Ending #5:<br>\C[3]I miss you, friend\C[0].	
-# Event: EV150
-0b4344b4	(There's a flower growing on the sidewalk.<br>Better not to step on it.)	
-# Event: EV151
-c641430f	\C[1]???:\C[0]<br>(Wait, I think my husband is here!<br>Quick, hide somewhere!!)	
-dcbaa062	\C[1]???:\C[0]<br>H-hello, honey! What a surprise! You're<br>earlier than usual...	
-7f85ed8c	\C[1]???:\C[0]<br>Hold on... You're not my husband!!<br>Get lost!!	
+13991734;;;battle;;;
+e6b4490f;;;teste;;;
+b14c4eb9;;;esquerda;;;
+cf26552e;;;meio;;;
+74644017;;;direita;;;
+22583a87;;;after richard event thing;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+daf85625;;;\V[26];;;
+72cb617b;;;Stick found.;;;
+700db164;;;I HAVE A GUN;;;
+3cbad0ba;;;somebody died.;;;
+a28fbf80;;;I HAVE TRASH;;;
+19ab1842;;;pra onde ir?;;;
+90cddd45;;;church;;;
+01578ced;;;sewers;;;
+39ed5f3f;;;nell;;;
+2bba6eb2;;;aquarium;;;
+9179729d;;;no, she sucks;;;
+34396ddd;;;\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.;;;
+34c69864;;;This flower smells very good.;;;
+001c5df9;;;Very, very good.;;;
+a4477256;;;Sniff it?;;;
+0be3902e;;;Nope;;;
+4daa7349;;;Yes;;;
+2fb03c44;;;You feel like you missed something important.;;;
+5c6771e9;;;\C[1]Anitta:\C[0]<br>This is gonna be great.;;;
+a791cc2f;;;Sniff sniff.;;;
+73d7b330;;;\C[1]Joe:\C[0]<br>But I am the best!!<br>I have THE RIGHT to smell this first!!;;;
+49e625f7;;;\C[1]Zack:\C[0]<br>Bro.<br>I wanna sniff this flower too.;;;
+0ec033fa;;;\C[1]Beatrice:\C[0]<br>Maybe you shouldn't do that.;;;
+b7058668;;;Sniff more?;;;
+400bd532;;;\C[1]Beatrice:\C[0]<br>Are you listening?<br>I'm telling you. Don't.;;;
+68894a5c;;;\C[1]Ying:\C[0]<br>Why not?<br>It's just a flower.;;;
+33b67692;;;Sniff inhale sniff.;;;
+8ec164a3;;;\C[1]Suzan:\C[0]<br>I knew you were horny bastards.<br>But not THIS much.;;;
+584d0ef5;;;\C[1]Matias:\C[0]<br>Do you \C[3]actually\C[0] know what you're doing?;;;
+e5db12a4;;;Keep sniffing.;;;
+9e69ffe3;;;Sniff yes yes sniff.;;;
+41cb6e81;;;\C[1]Beatrice:\C[0]<br>You guys really are the worst.;;;
+de414793;;;SNIFF SNIFF.;;;
+e97c79c9;;;\C[1]Suzan:\C[0]<br>Kinky.;;;
+48c89ee2;;;\C[1]Keila:\C[0]<br>If anyone asks,<br>I'll say I don't know you guys.<br>Seriously.;;;
+1abba97b;;;SNIFF *inhale* SNIFF.;;;
+d929ecb9;;;The flower is angry.;;;
+ae3322aa;;;\C[1]Matias:\C[0]<br>You see, plant flowers exist as means<br>for plants to \C[3]reproduce themselves\C[0].;;;
+ddb5a69a;;;Sniff more.;;;
+7a2ad873;;;You are trapped now;;;
+77b6c1b6;;;\C[1]Matias:\C[0]<br>Which means.;;;
+2a3214d9;;;You sniff violently.;;;
+a03a014b;;;\C[1]Matias:\C[0]<br>...Which means...;;;
+a53fe4c3;;;\C[2]Nell:\C[0]<br>Disgusting.;;;
+809cf119;;;\C[1]Maria:\C[0]<br>I think you are actually gone.<br>You are just a plant sniffer, now.;;;
+660a3afd;;;\C[1]Suzan:\C[0]<br>Okay.<br>Maybe you are going too far.;;;
+63188bca;;;SNIFF SNIFF INHALE SNIFF SMELL INHALE AAAAAAAAAAA;;;
+ffe33364;;;\C[1]Matias:\C[0]<br>...Which means you are technically<br>uncontrollably smelling \C[3]plant genilatia\C[0].;;;
+97742145;;;\C[1]Phillip:\C[0]<br>CAN YOU STOP.;;;
+52065642;;;The flower is moving.;;;
+db360fe9;;;\C[13]???:\C[0]<br>Stupid creatures.;;;
+db79a559;;;\C[13]???:\C[0]<br>Do you have any idea of what you are doing?;;;
+f12965db;;;\C[1]Beatrice:\C[0]<br>Unbelievable.;;;
+c5368b02;;;\C[13]???:\C[0]<br>Filthy scum.<br>You disgusting animals are always so nasty.;;;
+81ce765c;;;\C[1]Anitta:\C[0]<br>Haha.<br>Funny.;;;
+e3a31dae;;;\C[1]Zack:\C[0]<br>...Did we smell a dick this whole time?;;;
+d069f837;;;\C[2]lenny:\C[0]<br>...Oh really?;;;
+50fdb7c9;;;\C[2]lenny:\C[0]<br>Nice.;;;
+bad9d8c5;;;\C[2]lenny:\C[0]<br>...Oh really.;;;
+8a3fc0a7;;;\C[1]lenny:\C[0]<br>...Damn.;;;
+a12787df;;;\C[1]lenny:\C[0]<br>...Oh no.;;;
+f9da20f7;;;\C[1]Leorio:\C[0]<br>Oh yeah.;;;
+574fde96;;;\C[1]Ivan:\C[0]<br>Weirdos.;;;
+99bae6b6;;;\C[13]???:\C[0]<br>Behold. I am \C[3]Florianna\C[0].<br>\C[3]Florianna, The Love Queen\C[0].;;;
+4074daf8;;;\C[13]Florianna, the Love Queen:\C[0]<br>Fear me.;;;
+4698ed3f;;;\C[13]Florianna, the Love Queen:\C[0]<br>Haha.;;;
+05f09b7f;;;\C[1]Beatrice:\C[0]<br>She is a \C[3]queen\C[0], too.<br>We are royally fucked.;;;
+0d31f346;;;\C[1]Zack:\C[0]<br>(Hey, Lenny.<br>Do you think she has a boyfriend?);;;
+2ef6ae56;;;\C[2]lenny:\C[0]<br>(Go suck a dick. Really.);;;
+cb750fa6;;;\C[2]lenny:\C[0]<br>(Shut the fuck up, seriously.);;;
+8a8a5be0;;;\C[1]lenny:\C[0]<br>(Fuck you.);;;
+782e68ec;;;\C[1]lenny:\C[0]<br>(Shut up, dammit.);;;
+4643a122;;;\C[13]Florianna, the Love Queen:\C[0]<br>...;;;
+10e3d77d;;;\C[13]Florianna, the Love Queen:\C[0]<br>You know what?<br>Today is your lucky day.;;;
+7a10b53f;;;\C[13]Florianna, the Love Queen:\C[0]<br>...I am actually overflowing with love.<br>Can you \C[3]help me out\C[0] by taking some?;;;
+7596625c;;;\C[13]Florianna, the Love Queen:\C[0]<br>It's pretty simple.<br>Bring me \C[3]empty bottles\C[0], so I can<br>fill them with my nutritious love nectar.;;;
+a6c09e99;;;\C[13]Florianna, the Love Queen:\C[0]<br>Please do.<br>If no one drinks my sweet sweet nectar...<br>My royal plant pride will be hurt.;;;
+9a19aaf9;;;\C[13]Florianna, the Love Queen:\C[0]<br>I'll be waiting.;;;
+4ba0b893;;;Sniff the plant?;;;
+044c7b38;;;\C[13]Florianna, the Love Queen:\C[0]<br>So?<br>Did you bring the empty bottles?;;;
+80c8e177;;;\C[13]Florianna, the Love Queen:\C[0]<br>Okay.<br>Now turn around and close your eyes while I do it.;;;
+dca72eb6;;;You lost empty bottle x1.<br>You gained love nectar x1.;;;
+82d5a100;;;\C[13]Florianna, the Love Queen:\C[0]<br>Good boy.<br>I feel way better.;;;
+fafd772e;;;\C[13]Florianna, the Love Queen:\C[0]<br>Now leave.<br>Unless you have more empty bottles.;;;
+57aa99ae;;;\C[13]Florianna, the Love Queen:\C[0]<br>You didn't.<br>You stupid nasty animal.<br>Don't waste my precious time like this.;;;
+1ca48e7f;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I, \C[3]THE LEGENDARY TRASH MAN\C[0], love you.<br>Will you marry me and live a trashy life<br>with me forever?;;;
+1f722610;;;no talk ivan, he angy;;;
+7ffa8a14;;;\C[27]This machine is just an interface<br>between you and me. Don't worry about it.;;;
+c005a756;;;Lenny refuses to do this bullshit.;;;
+768fdc2d;;;Whatever is done is done.;;;
+e834ace3;;;WHO THE FUCK ARE YOU;;;
+54078e2f;;;CALL ME YOUR MOMMY;;;
+2d9481c0;;;fadasdasdasd;;;
+856a74cf;;;suzan dies;;;
+509dbf4d;;;reset;;;
+f8236c56;;;bite dies;;;
+80aab037;;;Robin dies;;;
+13f3a470;;;FAST;;;
+e0d47eaa;;;Obtained the Debug Warp.;;;
+574d1472;;;full heal;;;
+a633e1f0;;;\C[1]???:\C[0]<br>Can anyone be a winner now?<br>Is this a joke?;;;
+4828f3b6;;;\C[1]???:\C[0]<br>...;;;
+96186e1c;;;\C[1]???:\C[0]<br>Lenny? Is that you?;;;
+5c774248;;;there is a special book here just for you, sky.;;;
+d55efac7;;;it says;;;
+1e856472;;;ASDASDASDASDADADADADASD;;;
+fb5e55a9;;;also eat my ass and balls;;;
+1558029f;;;normal lenny skills;;;
+d32f3fa9;;;avenger lenny skills;;;
+fb932ffb;;;trash goth skills;;;
+55597908;;;shield zack skills;;;
+c345bb6f;;;angel skills;;;
+3dd7ac61;;;\C[27]Your current cheating code count is \V[14].;;;
+62ce8672;;;\C[27]Some codes don't make the game easier.;;;
+939e1c33;;;\C[27]Some of them are just for fun, or to make<br>everything harder or just different.;;;
+d0337349;;;\C[27]But even then.;;;
+e837868b;;;\C[27]You are wracked with a perverted sentimentality.;;;
+04978850;;;\C[27]You cheated not only the game, but yourself.;;;
+a6a82800;;;\C[27]You didn't grow.;;;
+73e52478;;;\C[27]You didn't improve.;;;
+fce5e880;;;\C[27]You took a shortcut and gained nothing.;;;
+a94d398e;;;\C[27]You experienced a hollow victory.;;;
+31d5a9bf;;;\C[27]Nothing was risked and nothing was gained.;;;
+8d5ce8c7;;;\C[27]This kind of code is okay.;;;
+b0f23913;;;\C[27]Don't forget that.;;;
+d5311670;;;skills;;;
+83dcefb7;;;1;;;
+1ad5be0d;;;2;;;
+f22e0cbd;;;No;;;
+53101d11;;;your house;;;
+3f2d4050;;;crossroads;;;
+4913db14;;;straight down;;;
+b67f8b86;;;to HELL;;;
+4ca9c8f2;;;hahaha<br>dont you get it?;;;
+c53efa43;;;we ALREADY are in hell;;;
+3e71771b;;;asdasdasd;;;
+81f18ed9;;;bEMPTYBOTTLRLRL;;;
+9e871026;;;\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.;;;
+71beeff9;;;b;;;
+3427325d;;;\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.<br>As a reward, I want to show you the path<br>to the... "low blow" skill.;;;
+cb37c7e2;;;\C[1]Monk:\C[0]<br>...It deals triple damage against men.;;;
+b73b5704;;;\C[1]Monk:\C[0]<br>You know what? I will also give you a justice blow.<br>It is a fair and square move, so don't worry about<br>hitting anyone's ballsack.;;;
+249c7bfb;;;\C[1]Yui:\C[0]<br>...What if I don't fight?;;;
+903ea066;;;\C[1]Monk:\C[0]<br>...Then you get nothing.;;;
+50b720d6;;;\C[1]Yui:\C[0]<br>...Bullshit.;;;
+d62be844;;;\C[2]Rachel:\C[0]<br>Wait. Does this move hit right in<br>the chest of the target?;;;
+890bee16;;;\C[1]Monk:\C[0]<br>Yes! pretty fair, isn't it?;;;
+705eaf72;;;\C[2]Rachel:\C[0]<br>No. This hits right in the tits.<br>This move will destroy girls.;;;
+47ab3da2;;;\C[1]Monk:\C[0]<br>Oh.;;;
+9e2a1b61;;;\C[1]Monk:\C[0]<br>Anyway, do you want it or not?;;;
+64a11c01;;;\C[1]Anitta:\C[0]<br>Wait. Does this move hit right in<br>the chest of the target?;;;
+8a5a7e10;;;\C[1]Anitta:\C[0]<br>No. This hits right in the tits.<br>This move will destroy girls.;;;
+65f1732e;;;\C[2]Lenny:\C[0]<br>Don't you dare to give me a move<br>called "justice blow", you bastard.;;;
+13b325f4;;;\C[1]Lenny:\C[0]<br>I mean, "low blow" sounds cool and all,<br>but...How can I say...;;;
+f782afa7;;;\C[1]Zack:\C[0]<br>Why would I get such useless skill like a<br>"justice blow"?? This one is SHIT.;;;
+c1e0a994;;;\C[1]Lenny:\C[0]<br>ZACK!! Please be more polite.;;;
+1678ce80;;;\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.;;;
+e2201c94;;;\C[1]Zack:\C[0]<br>And I have to fight against you anyway??<br>ARE YOU KIDDING ME?;;;
+23381ac4;;;\C[1]Lenny:\C[0]<br>"Justice blow" is clearly trash.;;;
+eb981bc9;;;Of course!;;;
+464134ca;;;This sucks;;;
+8494b032;;;You got the "Low/Justice Blow" skill, and also<br>one item as a proof.;;;
+832cc42f;;;Zack can use this skill now!;;;
+0c66d13b;;;Ying can use this skill now!;;;
+ac98f1c7;;;Rachel can use this skill now!;;;
+94508ca7;;;Joe can use this skill now!;;;
+eaa23982;;;Save-chan can use this skill now!;;;
+e2ec9288;;;But nobody in your team<br>can use this skill right now.;;;
+961d3441;;;By the way.<br>If you add a character,<br>they might also have this skill.;;;
+7165b112;;;\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.;;;
+7ce0fe94;;;\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.;;;
+f29cac11;;;\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.;;;
+6a339dbd;;;\C[1] Monk:\C[0]<br>You have a lot to learn before you beat me.;;;
+ad1ac790;;;\C[1]Monk:\C[0]<br>Don't forget you also get the "low hit", kid!;;;
+4a9efba5;;;\C[1] Monk:\C[0]<br>You have a lot to learn, son.;;;
+ebf8d015;;;\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?;;;
+994786c2;;;Of course;;;
+37257f8c;;;Nop;;;
+18187d21;;;\C[1]Monk:\C[0]<br>I will always be here.;;;
+1a55857e;;;\C[1]Monk:\C[0]<br>You have a lot to learn, kid.;;;
+56b8ed06;;;\C[1]???:\C[0]<br>So...You managed to find this very very VERY<br>secret shop, huh? Good job.;;;
+ed4fc474;;;\C[1]???:\C[0]<br>I've got a lot of pirated movies, but I bet<br>you're only here for equipments, right?;;;
+470ac156;;;\C[1]Zack:\C[0]<br>THIS was the secret shop?<br>There are arrows all around the city<br>leading to here!;;;
+3d37f3ff;;;\C[1]???:\C[0]<br>So...You have a discount coupon, huh?<br>I will lower the prices a bit, just for you. Hehe.;;;
+06a2e545;;;\C[1]???:\C[0]<br>So...What will it be?;;;
+f7cec497;;;Buy;;;
+3bac7f43;;;Sell;;;
+ed94b74b;;;Nothing;;;
+92f929a3;;;\C[1]???:\C[0]<br>So...You didn't get it, did you?<br>I am here to sell, not buy things. Hehe.;;;
+b959ffdf;;;\C[1]???:\C[0]<br>So...Come back anytime.<br>As long as you have money. Hehe.;;;
+078fc30f;;;As you reach the door, It opens before you.<br>As if it was waiting for you.;;;
+c4d4300b;;;\C[1]Suzan:\C[0]<br>...Darling.;;;
+f248c3eb;;;\C[1]Robin:\C[0]<br>...Boss!!;;;
+af9ed707;;;\C[1]Bite:\C[0]<br>THE MAN!!;;;
+42aefb0f;;;\C[1]???:\C[0]<br>So. What's up.;;;
+1e3d057f;;;adicionar;;;
+4ab84f2c;;;remover;;;
+888c0156;;;nada;;;
+453bd08c;;;\C[2]Save-chan\C[0]<br>aaa;;;
+0030da26;;;There is something written on this piece of paper.<br>It's written \C[3]"gH0STT"\C[0]. Whatever that means.;;;
+5f9aa3b0;;;\C[1]???:\C[0]<br>Good luck, big boy.;;;
+d58bf115;;;yes im invisible<br>and im not getting out of the way;;;
+f31b71d3;;;\C[2]Lenny:\C[0]<br>Get the fuck outta my way, bitch.<br>I got demons to kill.;;;
+37cf2a77;;;Ending #4:<br>\C[3]The worst wednesday\C[0].;;;
+bab6eefb;;;Ending #5:<br>\C[3]I miss you, friend\C[0].;;;
+0b4344b4;;;(There's a flower growing on the sidewalk.<br>Better not to step on it.);;;
+c641430f;;;\C[1]???:\C[0]<br>(Wait, I think my husband is here!<br>Quick, hide somewhere!!);;;
+dcbaa062;;;\C[1]???:\C[0]<br>H-hello, honey! What a surprise! You're<br>earlier than usual...;;;
+7f85ed8c;;;\C[1]???:\C[0]<br>Hold on... You're not my husband!!<br>Get lost!!;;;

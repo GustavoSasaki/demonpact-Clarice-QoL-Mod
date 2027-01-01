@@ -34,7 +34,6 @@ module LangExtract
         events = get(map, :events) || {}
         events.keys.sort.each do |key|
           event = events[key]
-          items << "Event: #{get(event, :name)}"
           get(event, :pages).each { |page| items.concat(texts(get(page, :list))) }
         end
         files[file.sub('.rvdata2', '.txt')] = items
@@ -138,7 +137,7 @@ module LangExtract
         id = Pack.id(text)
         next if seen[id]
         seen[id] = true
-        lines << [id, Pack.escape(text), done[id]].join("\t")
+        lines << [id, Pack.escape(text), done[id]].join(Pack::SEPARATOR)
       end
       return if seen.empty?
       File.write(path, lines.join("\n") + "\n", :encoding => 'UTF-8')

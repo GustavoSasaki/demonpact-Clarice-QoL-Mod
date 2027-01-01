@@ -1,88 +1,52 @@
-# Event: mage
-9ae87113	\C[1]Mage:\C[0]<br>Heeeeeeeeh heeeeeeh.....<br>Yeah, yeah, congrats for finding me, yara yara.<br>Wanna learn thunder type spells?	
-8a175b48	Sure	
-0be3902e	Nope	
-6e885efe	You got thunder skills, and also<br>the "Thunder emblem" as a proof.	
-3ae8a1d5	Leorio can use this skill now!	
-60d6fd32	Beatrice can use this skill now!	
-a22ebac8	Keila can use this skill now!	
-b0229d91	Matias can use this skill now!	
-5d706e91	Ivan can use this skill now!	
-e387b462	Terry can use this skill now!	
-0bfa7057	Abby can use this skill now!	
-067ed7c3	Suzan can use this skill now!	
-832cc42f	Zack can use this skill now!	
-0c66d13b	Ying can use this skill now!	
-94508ca7	Joe can use this skill now!	
-e2ec9288	But nobody in your team<br>can use this skill right now.	
-961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
-5a2ad586	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.<br>You can practice new skills fighting<br>against me whenever you want.	
-9f2f4d69	\C[1]Mage:\C[0]<br>Heh heh. Get out.	
-732d494f	\C[1]Mage:\C[0]<br>Wanna practice a bit, kid?	
-994786c2	Of course	
-37257f8c	Nop	
-a8799ca4	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.	
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-5f500b71	Even if you interact with it, this VLC Media<br>symbol refuses to play music at all.	
-# Event: EV006
-# Event: EV007
-# Event: EV008
-# Event: EV009
-# Event: Key D
-97e4d3e3	You just found "Sewer Key D" laying on the ground.<br>That's odd.	
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: maso
-3550f5a8	\C[1]Anchorboy:\C[0]<br>The secret to becoming a strong fighter<br>is to eat the pasta straight out of the box!!!	
-f82e456a	\C[1]Anchorboy:\C[0]<br>Wa zaaaa!!<br>The crunch adds character!!	
-# Event: bloqueio
-4572480f	It's seen better days.	
-# Event: noite
-# Event: EV016
-b72c7c07	\C[1]???:\C[0]<br>Hey you!<br>Wanna have some... fun?	
-4c10eaeb	\C[1]Zack:\C[0]<br>...Yes??	
-af1051c6	\C[1]Suzan:\C[0]<br>What a dumb question.	
-992b39bf	\C[1]Anitta:\C[0]<br>What's your definition of fun?	
-27a4c9ef	\C[1]???:\C[0]<br>Just come in this hole!<br>Me and my sisters will be waiting you.	
-59efe8b0	\C[1]Beatrice:\C[0]<br>Is it what I'm thinking about?<br>Is she even old enough for that?<br>Gross.	
-8b998f8f	\C[1]Matias:\C[0]<br>Clearly a trap.	
-# Event: EV017
-fd984609	Do you really want to go inside?<br>It's clearly a trap.	
-3b4168b6	No way	
-9322827a	HELL YEEE	
-b2b57496	Nothing to do here anymore.	
-# Event: EV018
-72cb617b	Stick found.	
-# Event: EV019
-# Event: EV020
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: bloqueio
-# Event: EV026
-4ae6ec0f	This vase is broken. Such a waste...	
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: porco
-6a9feba6	\C[1]???:\C[0]<br>This bunny girl.	
-f9956973	\C[1]???:\C[0]<br>She opened a hole.	
-# Event: EV031
-8d545024	I hope this is just paint.	
-# Event: EV032
-# Event: EV033
-# Event: EV034
-7e694fb8	Someone did a very bad job painting the streets.	
-# Event: bloqueio
-# Event: lixeira
-# Event: watermelons2
-7cdae6e6	\C[2]Lenny:\C[0]<br>This is just blood.	
-2447e1f7	\C[1]Lenny:\C[0]<br>...Watermelons.	
-63a47f9c	\C[2]Lenny:\C[0]<br>Watermelons, huh.	
-421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
+9ae87113;;;\C[1]Mage:\C[0]<br>Heeeeeeeeh heeeeeeh.....<br>Yeah, yeah, congrats for finding me, yara yara.<br>Wanna learn thunder type spells?;;;
+8a175b48;;;Sure;;;
+0be3902e;;;Nope;;;
+6e885efe;;;You got thunder skills, and also<br>the "Thunder emblem" as a proof.;;;
+3ae8a1d5;;;Leorio can use this skill now!;;;
+60d6fd32;;;Beatrice can use this skill now!;;;
+a22ebac8;;;Keila can use this skill now!;;;
+b0229d91;;;Matias can use this skill now!;;;
+5d706e91;;;Ivan can use this skill now!;;;
+e387b462;;;Terry can use this skill now!;;;
+0bfa7057;;;Abby can use this skill now!;;;
+067ed7c3;;;Suzan can use this skill now!;;;
+832cc42f;;;Zack can use this skill now!;;;
+0c66d13b;;;Ying can use this skill now!;;;
+94508ca7;;;Joe can use this skill now!;;;
+e2ec9288;;;But nobody in your team<br>can use this skill right now.;;;
+961d3441;;;By the way.<br>If you add a character,<br>they might also have this skill.;;;
+5a2ad586;;;\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.<br>You can practice new skills fighting<br>against me whenever you want.;;;
+9f2f4d69;;;\C[1]Mage:\C[0]<br>Heh heh. Get out.;;;
+732d494f;;;\C[1]Mage:\C[0]<br>Wanna practice a bit, kid?;;;
+994786c2;;;Of course;;;
+37257f8c;;;Nop;;;
+a8799ca4;;;\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.;;;
+5f500b71;;;Even if you interact with it, this VLC Media<br>symbol refuses to play music at all.;;;
+97e4d3e3;;;You just found "Sewer Key D" laying on the ground.<br>That's odd.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+3550f5a8;;;\C[1]Anchorboy:\C[0]<br>The secret to becoming a strong fighter<br>is to eat the pasta straight out of the box!!!;;;
+f82e456a;;;\C[1]Anchorboy:\C[0]<br>Wa zaaaa!!<br>The crunch adds character!!;;;
+4572480f;;;It's seen better days.;;;
+b72c7c07;;;\C[1]???:\C[0]<br>Hey you!<br>Wanna have some... fun?;;;
+4c10eaeb;;;\C[1]Zack:\C[0]<br>...Yes??;;;
+af1051c6;;;\C[1]Suzan:\C[0]<br>What a dumb question.;;;
+992b39bf;;;\C[1]Anitta:\C[0]<br>What's your definition of fun?;;;
+27a4c9ef;;;\C[1]???:\C[0]<br>Just come in this hole!<br>Me and my sisters will be waiting you.;;;
+59efe8b0;;;\C[1]Beatrice:\C[0]<br>Is it what I'm thinking about?<br>Is she even old enough for that?<br>Gross.;;;
+8b998f8f;;;\C[1]Matias:\C[0]<br>Clearly a trap.;;;
+fd984609;;;Do you really want to go inside?<br>It's clearly a trap.;;;
+3b4168b6;;;No way;;;
+9322827a;;;HELL YEEE;;;
+b2b57496;;;Nothing to do here anymore.;;;
+72cb617b;;;Stick found.;;;
+4ae6ec0f;;;This vase is broken. Such a waste...;;;
+6a9feba6;;;\C[1]???:\C[0]<br>This bunny girl.;;;
+f9956973;;;\C[1]???:\C[0]<br>She opened a hole.;;;
+8d545024;;;I hope this is just paint.;;;
+7e694fb8;;;Someone did a very bad job painting the streets.;;;
+7cdae6e6;;;\C[2]Lenny:\C[0]<br>This is just blood.;;;
+2447e1f7;;;\C[1]Lenny:\C[0]<br>...Watermelons.;;;
+63a47f9c;;;\C[2]Lenny:\C[0]<br>Watermelons, huh.;;;
+421f8897;;;\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.;;;

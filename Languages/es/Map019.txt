@@ -1,82 +1,71 @@
-# Event: maso
-# Event: salarydoor
-# Event: EV003
-# Event: EV004
-# Event: EV005
-# Event: auto
-7c7bcaf6	\C[1]Salarywoman:\C[0]<br>Hey there! Welcome to the Salarymans Club!	
-84bf04ea	\C[1]Beatrice:\C[0]<br>I believe you meant "salarymen".	
-329d094a	\C[1]Salarywoman:\C[0]<br>Shut the fuck up.	
-a53a40fc	\C[1]Salarywoman:\C[0]<br>Anyway, we are moneylenders!<br>Don't you want to buy stuff?<br>We can help you with that.	
-88f078d8	\C[1]Salarywoman:\C[0]<br>You can pick any amount of money,<br>just remember to pay us back later!	
-1fec4c76	\C[1]Keila:\C[0]<br>Free money??<br>Sweet!!	
-12f242a2	\C[1]Phillip:\C[0]<br>MONEY HAS NO PURPOSE.<br>NOTHING HAS PURPOSE.	
-a910b8a8	\C[2]Lenny:\C[0]<br>Yeah, buying stuff is nice.<br>But y'all are suspicious as fuck.	
-193ebc45	\C[1]Lenny:\C[0]<br>Yeah, buying stuff is nice.	
-21184ea8	\C[1]Lenny:\C[0]<br>These guys aren't suspicious at all.	
-5ee2a6fa	\C[1]Ying:\C[0]<br>Whoa!<br>I always wanted to get another dress.	
-dc6ca433	\C[1]Ying:\C[0]<br>Especially now that Lenny takes them<br>without my consent.	
-b6ff4486	\C[2]Lenny:\C[0]<br>...	
-9b88a477	\C[1]Lenny:\C[0]<br>They have better stats, dude.	
-5f6a70a7	\C[1]Sophie:\C[0]<br>I always wanted to buy a big ass gun.<br>Like one of those that \C[3]decrease HP<br>permanently\C[0]. I mean, think about it.	
-3834ebaf	\C[1]Sophie:\C[0]<br>...Can I buy happiness?	
-99d11340	\C[1]Phillip:\C[0]<br>NO.	
-287763d4	\C[1]Anitta:\C[0]<br>Yes you can!	
-84738445	\C[1]Phillip:\C[0]<br>AM I A JOKE TO YOU.	
-aba5adef	\C[1]Keila:\C[0]<br>What if we rebuild my church??	
-abff15e8	\C[1]Maria:\C[0]<br>Just so we could destroy it again!!<br>heheheheheheh	
-16571a2f	\C[1]Keila:\C[0]<br>You are kidding, right?	
-f62c535e	\C[1]Maria:\C[0]<br>NO!!!	
-b157d0d4	\C[1]Yui:\C[0]<br>You know what's bullshit?<br>Being poor.	
-0740fc28	\C[1]Zack:\C[0]<br>(What do THEY gain with this, though?<br>Isn't this kinda suspicious looking?)	
-72a41a28	\C[1]Leorio:\C[0]<br>(This BETTER go wrong so we<br>find some butt to kick.)	
-9eca118c	\C[1]Joe:\C[0]<br>What's the worst that can happen, anyway?	
-3c9c5bf0	\C[1]Salarywoman:\C[0]<br>So, what do you think!?<br>I give you 200$$ and you give us 250$$ back later!	
-d3014175	\C[1]Salarywoman:\C[0]<br>There you go!	
-3b74b242	You got 200 bucks.	
-ab02c401	\C[1]Salarywoman:\C[0]<br>GUYS!!<br>ANOTHER ONE BITES THE DUST!!	
-fd53da75	\C[1]Salarymans:\C[0]<br>We are here to get our money back.	
-052577b2	\C[1]Leorio:\C[0]<br>(HELL YEAH.)	
-9b97dc9f	\C[1]Abby:\C[0]<br>daddy i hope yall did this deliberately<br>to catch the bad guys	
-07e27ac4	\C[1]Abby:\C[0]<br>i hope yall did this deliberately<br>to catch the bad guys	
-9024189d	\C[1]Keila:\C[0]<br>Noooooooooo!!<br>Let me keep the money...	
-3269ed36	\C[2]Lenny:\C[0]<br>I knew it.	
-d8ea4c2c	\C[1]Lenny:\C[0]<br>...But I just got it...<br>Weren't we supposed to pay later?	
-dae7bd4c	\C[1]Salarymans:\C[0]<br>10 seconds have already passed.<br>Pay 250$$ or die.	
-7294dc24	\C[1]Joe:\C[0]<br>Now I'm sad.	
-094210a7	\C[1]Beatrice:\C[0]<br>I knew it.<br>They are not moneylenders at all.	
-c157b537	\C[1]Lenny:\C[0]<br>What do you mean?	
-49b99cca	\C[1]Ying:\C[0]<br>Wait a second! They are<br>not moneylenders at all!!	
-40302a84	\C[1]Bite:\C[0]<br>Loan sharks!!<br>...Why am I not one of them??	
-45ae8532	\C[1]Suzan:\C[0]<br>Because you are not smart enough.<br>...Fishy-boi.	
-064dd97f	\C[1]Bite:\C[0]<br>Ooooh yoooooou.	
-d77f0bfb	\C[1]Zack:\C[0]<br>Loan sharks!!	
-795bddbc	\C[1]Beatrice:\C[0]<br>Loan sharks.	
-38afe755	\C[1]Salaryman:\C[0]<br>Don't worry, we got money for hospital bills.	
-1f93611b	The salarymans are down but they will survive.	
-85d3905a	\C[1]Salarywoman:\C[0]<br>Oh, you are pretty good at fighting.	
-e386e799	\C[1]Salarywoman:\C[0]<br>Our leader, Robin, wants some bodyguards.<br>Why don't you go and meet her?	
-033e538f	\C[1]Matias:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.	
-74d40c30	\C[1]Zack:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.	
-83773c47	\C[2]Lenny:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.	
-b3595914	\C[1]Lenny:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.	
-8b648535	\C[1]Salarywoman:\C[0]<br>You can get lotsa money though.	
-0ece71c1	\C[1]Zack:\C[0]<br>I'm in!!	
-764f3238	\C[2]Lenny:\C[0]<br>You know what? We are already here,<br>anyway.	
-aaad5151	\C[1]Lenny:\C[0]<br>You know what? We are already here,<br>so why the hell not?	
-75ceec7c	\C[1]Beatrice:\C[0]<br>...Why are we here again??	
-79edc7df	\C[1]Beatrice:\C[0]<br>Didn't we have a plan about<br>defeating demons of something?	
-daa20169	\C[1]Beatrice:\C[0]<br>Nevermind.	
-d9018bdf	\C[1]Abby:\C[0]<br>i also hope yer doing this deliberately<br>too catch their leader daddy	
-94206b15	\C[1]Abby:\C[0]<br>i also hope yer doing this deliberately<br>too catch their leader	
-f42ce09b	\C[1]Matias:\C[0]<br>Abby.	
-15f91453	\C[1]Abby:\C[0]<br>wha	
-9a9c5a6e	\C[1]Matias:\C[0]<br>They legit thought this wasn't a trap.	
-cd2edcb8	\C[1]Abby:\C[0]<br>oh no	
-56e1d466	\C[1]Salarywoman:\C[0]<br>This way.	
-# Event: EV007
-# Event: maso
-# Event: maso
-# Event: watermelons2
-421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
-# Event: salarydoor
+7c7bcaf6;;;\C[1]Salarywoman:\C[0]<br>Hey there! Welcome to the Salarymans Club!;;;
+84bf04ea;;;\C[1]Beatrice:\C[0]<br>I believe you meant "salarymen".;;;
+329d094a;;;\C[1]Salarywoman:\C[0]<br>Shut the fuck up.;;;
+a53a40fc;;;\C[1]Salarywoman:\C[0]<br>Anyway, we are moneylenders!<br>Don't you want to buy stuff?<br>We can help you with that.;;;
+88f078d8;;;\C[1]Salarywoman:\C[0]<br>You can pick any amount of money,<br>just remember to pay us back later!;;;
+1fec4c76;;;\C[1]Keila:\C[0]<br>Free money??<br>Sweet!!;;;
+12f242a2;;;\C[1]Phillip:\C[0]<br>MONEY HAS NO PURPOSE.<br>NOTHING HAS PURPOSE.;;;
+a910b8a8;;;\C[2]Lenny:\C[0]<br>Yeah, buying stuff is nice.<br>But y'all are suspicious as fuck.;;;
+193ebc45;;;\C[1]Lenny:\C[0]<br>Yeah, buying stuff is nice.;;;
+21184ea8;;;\C[1]Lenny:\C[0]<br>These guys aren't suspicious at all.;;;
+5ee2a6fa;;;\C[1]Ying:\C[0]<br>Whoa!<br>I always wanted to get another dress.;;;
+dc6ca433;;;\C[1]Ying:\C[0]<br>Especially now that Lenny takes them<br>without my consent.;;;
+b6ff4486;;;\C[2]Lenny:\C[0]<br>...;;;
+9b88a477;;;\C[1]Lenny:\C[0]<br>They have better stats, dude.;;;
+5f6a70a7;;;\C[1]Sophie:\C[0]<br>I always wanted to buy a big ass gun.<br>Like one of those that \C[3]decrease HP<br>permanently\C[0]. I mean, think about it.;;;
+3834ebaf;;;\C[1]Sophie:\C[0]<br>...Can I buy happiness?;;;
+99d11340;;;\C[1]Phillip:\C[0]<br>NO.;;;
+287763d4;;;\C[1]Anitta:\C[0]<br>Yes you can!;;;
+84738445;;;\C[1]Phillip:\C[0]<br>AM I A JOKE TO YOU.;;;
+aba5adef;;;\C[1]Keila:\C[0]<br>What if we rebuild my church??;;;
+abff15e8;;;\C[1]Maria:\C[0]<br>Just so we could destroy it again!!<br>heheheheheheh;;;
+16571a2f;;;\C[1]Keila:\C[0]<br>You are kidding, right?;;;
+f62c535e;;;\C[1]Maria:\C[0]<br>NO!!!;;;
+b157d0d4;;;\C[1]Yui:\C[0]<br>You know what's bullshit?<br>Being poor.;;;
+0740fc28;;;\C[1]Zack:\C[0]<br>(What do THEY gain with this, though?<br>Isn't this kinda suspicious looking?);;;
+72a41a28;;;\C[1]Leorio:\C[0]<br>(This BETTER go wrong so we<br>find some butt to kick.);;;
+9eca118c;;;\C[1]Joe:\C[0]<br>What's the worst that can happen, anyway?;;;
+3c9c5bf0;;;\C[1]Salarywoman:\C[0]<br>So, what do you think!?<br>I give you 200$$ and you give us 250$$ back later!;;;
+d3014175;;;\C[1]Salarywoman:\C[0]<br>There you go!;;;
+3b74b242;;;You got 200 bucks.;;;
+ab02c401;;;\C[1]Salarywoman:\C[0]<br>GUYS!!<br>ANOTHER ONE BITES THE DUST!!;;;
+fd53da75;;;\C[1]Salarymans:\C[0]<br>We are here to get our money back.;;;
+052577b2;;;\C[1]Leorio:\C[0]<br>(HELL YEAH.);;;
+9b97dc9f;;;\C[1]Abby:\C[0]<br>daddy i hope yall did this deliberately<br>to catch the bad guys;;;
+07e27ac4;;;\C[1]Abby:\C[0]<br>i hope yall did this deliberately<br>to catch the bad guys;;;
+9024189d;;;\C[1]Keila:\C[0]<br>Noooooooooo!!<br>Let me keep the money...;;;
+3269ed36;;;\C[2]Lenny:\C[0]<br>I knew it.;;;
+d8ea4c2c;;;\C[1]Lenny:\C[0]<br>...But I just got it...<br>Weren't we supposed to pay later?;;;
+dae7bd4c;;;\C[1]Salarymans:\C[0]<br>10 seconds have already passed.<br>Pay 250$$ or die.;;;
+7294dc24;;;\C[1]Joe:\C[0]<br>Now I'm sad.;;;
+094210a7;;;\C[1]Beatrice:\C[0]<br>I knew it.<br>They are not moneylenders at all.;;;
+c157b537;;;\C[1]Lenny:\C[0]<br>What do you mean?;;;
+49b99cca;;;\C[1]Ying:\C[0]<br>Wait a second! They are<br>not moneylenders at all!!;;;
+40302a84;;;\C[1]Bite:\C[0]<br>Loan sharks!!<br>...Why am I not one of them??;;;
+45ae8532;;;\C[1]Suzan:\C[0]<br>Because you are not smart enough.<br>...Fishy-boi.;;;
+064dd97f;;;\C[1]Bite:\C[0]<br>Ooooh yoooooou.;;;
+d77f0bfb;;;\C[1]Zack:\C[0]<br>Loan sharks!!;;;
+795bddbc;;;\C[1]Beatrice:\C[0]<br>Loan sharks.;;;
+38afe755;;;\C[1]Salaryman:\C[0]<br>Don't worry, we got money for hospital bills.;;;
+1f93611b;;;The salarymans are down but they will survive.;;;
+85d3905a;;;\C[1]Salarywoman:\C[0]<br>Oh, you are pretty good at fighting.;;;
+e386e799;;;\C[1]Salarywoman:\C[0]<br>Our leader, Robin, wants some bodyguards.<br>Why don't you go and meet her?;;;
+033e538f;;;\C[1]Matias:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.;;;
+74d40c30;;;\C[1]Zack:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.;;;
+83773c47;;;\C[2]Lenny:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.;;;
+b3595914;;;\C[1]Lenny:\C[0]<br>Yeah, of course, let's forget how you<br>almost killed us and be friends forever.;;;
+8b648535;;;\C[1]Salarywoman:\C[0]<br>You can get lotsa money though.;;;
+0ece71c1;;;\C[1]Zack:\C[0]<br>I'm in!!;;;
+764f3238;;;\C[2]Lenny:\C[0]<br>You know what? We are already here,<br>anyway.;;;
+aaad5151;;;\C[1]Lenny:\C[0]<br>You know what? We are already here,<br>so why the hell not?;;;
+75ceec7c;;;\C[1]Beatrice:\C[0]<br>...Why are we here again??;;;
+79edc7df;;;\C[1]Beatrice:\C[0]<br>Didn't we have a plan about<br>defeating demons of something?;;;
+daa20169;;;\C[1]Beatrice:\C[0]<br>Nevermind.;;;
+d9018bdf;;;\C[1]Abby:\C[0]<br>i also hope yer doing this deliberately<br>too catch their leader daddy;;;
+94206b15;;;\C[1]Abby:\C[0]<br>i also hope yer doing this deliberately<br>too catch their leader;;;
+f42ce09b;;;\C[1]Matias:\C[0]<br>Abby.;;;
+15f91453;;;\C[1]Abby:\C[0]<br>wha;;;
+9a9c5a6e;;;\C[1]Matias:\C[0]<br>They legit thought this wasn't a trap.;;;
+cd2edcb8;;;\C[1]Abby:\C[0]<br>oh no;;;
+56e1d466;;;\C[1]Salarywoman:\C[0]<br>This way.;;;
+421f8897;;;\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.;;;

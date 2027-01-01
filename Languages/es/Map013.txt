@@ -1,251 +1,167 @@
-# Event: loser1
-f902e6bd	Here lies a heavy loser.<br>19XX - 20XX<br>Rest in peace.	
-# Event: loser2
-ed595dd9	Here lies a loser.<br>19XX - 20XX<br>Rest in peace.	
-# Event: loser3
-# Event: historia
-63312e6d	\C[1]???:\C[0]<br>...So.<br>Did you have fun?	
-b9e764ac	\C[1]Lenny:\C[0]<br>Hey there!<br>Nice to meet ya.	
-02f56920	\C[1]???:\C[0]<br>I can't really say the same.<br>But I can say that I'm a \C[3]heavy loser\C[0].	
-d41ec026	\C[1]Heavy loser:\C[0]<br>I'm just a bit stronger than a loser like you.<br>That's it. I don't even have a name.	
-c2e2d16c	\C[1]Heavy loser:\C[0]<br>You know, I came here to stop you.<br>Even if I have to kill you to do so.	
-d841a814	\C[1]Zack:\C[0]<br>So this guy is who the goth bird man<br>was talking about.	
-d57e31ac	\C[1]Anitta:\C[0]<br>So this guy is who my brother<br>was warning us about.	
-fee87864	\C[1]Zack:\C[0]<br>(So, if we obey the orders and don't<br>leave the city, Rachel kills us.)	
-8d1cabbe	\C[1]Zack:\C[0]<br>(But if we try to leave the city,<br>this random guy kills us too.)	
-f01f3265	\C[1]Zack:\C[0]<br>(There is no real choice.<br>We are doomed! This is so much fun.)	
-84d13d97	\C[2]Rachel:\C[0]<br>(I think this is escalating too much.)	
-fc596cfb	\C[2]Rachel:\C[0]<br>(...)	
-e15d84fd	\C[2]Rachel:\C[0]<br>(Okay. Maybe I am messing up.)	
-eeef2ec1	\C[2]Rachel:\C[0]<br>(But whatever happens, I can surely<br>protect everyone. It will be alright.)	
-1d5035de	\C[1]Heavy loser:\C[0]<br>So what do you say?	
-e39878ab	Quit	
-6d1ade1d	Fuck you	
-a1e30b12	\C[1]Heavy loser:\C[0]<br>Is that REALLY your choice?	
-032a96aa	Nevermind	
-a4f5c443	Eat shit	
-2a9aa62b	\C[1]Heavy loser:\C[0]<br>I can't believe this.<br>You are actually quite powerful.	
-5791c4e5	\C[1]Heavy loser:\C[0]<br>You suck. Just as I expected.	
-f58a1684	\C[1]Anitta:\C[0]<br>Why the FUCK are you giving up!?<br>We are supposed to defeat them together!!	
-98fa8d79	\C[1]Heavy loser:\C[0]<br>Alright, then.<br>Prepare to join all these graves.	
-3cffde23	\C[1]Heavy loser:\C[0]<br>But it doesn't matter.<br>I'm sorry, but you are joining all these graves.	
-85706d6f	\C[1]Lenny:\C[0]<br>Is that a GUN!?	
-db3bbe47	\C[1]Zack:\C[0]<br>There we go...	
-60f70655	\C[2]Rachel:\C[0]<br>This is low. You cowards.	
-4ec33202	Anitta jumps in front of Zack,<br>taking 3 shots in the chest instead of him.	
-8bbe4391	\C[1]Anitta:\C[0]<br>E-eek... Final-ly...	
-e7fcc502	\C[1]Lenny:\C[0]<br>Anitta!!	
-5e007fad	Anitta is dead.	
-2a79a739	Zack takes 3 shots to the chest.	
-ee783cdf	\C[1]Zack:\C[0]<br>Oof... A-ah...	
-ab5db703	\C[1]Lenny:\C[0]<br>Zack!!	
-0c061a78	Zack is dead.	
-500072f9	\C[2]Rachel:\C[0]<br>...	
-47a1cf91	\C[2]Rachel:\C[0]<br>I am gone for five seconds<br>and THIS is what happens.	
-ec66f410	\C[2]Rachel:\C[0]<br>Dammit, my rage is getting out of control again.<br>I cannot STAND cowards like them.	
-ec0f888d	\C[2]Rachel:\C[0]<br>I thought this would never happen again,<br>but the rage keeps coming back.	
-b1066cde	\C[2]Rachel:\C[0]<br>I want their blood.	
-d7aba8aa	\C[2]Rachel:\C[0]<br>I NEED their blood.	
-4a457df8	All enemies are dead.	
-5cd4eaea	\C[1]Lenny:\C[0]<br>Why did you kill them!?!?<br>They just did what they were told to!!	
-897dcc19	\C[2]Rachel:\C[0]<br>Didn't you see that gun?<br>I saved you.	
-c7a4fdfc	\C[1]Anitta:\C[0]<br>You FUCKING IDIOT. It's not like you<br>would DEFEND YOURSELF anyway.	
-f4099a2c	\C[1]Lenny:\C[0]<br>But if it wasn't for your dumb contract,<br>we wouldn't be in such danger in the<br>first place!	
-f46f6d28	\C[1]Zack:\C[0]<br>Dude. Calm down.	
-06ca99df	\C[2]Rachel:\C[0]<br>Hey, we made a deal.<br>Don't act like I am a monster.	
-2a50d770	\C[1]Lenny:\C[0]<br>But that's EXACTLY what you are.	
-a8254d83	\C[1]Zack:\C[0]<br>Dude.	
-7ac1498a	\C[1]Lenny:\C[0]<br>Why didn't you come earlier!?	
-590f4c33	Lenny holds Anitta in his arms.	
-8d366db8	\C[1]Lenny:\C[0]<br>...Come on, get up...	
-82d035fc	\C[1]Lenny:\C[0]<br>...You can't leave me like that.	
-a0bbc333	Lenny learns "RAISE THE DEAD".	
-d6e5d615	Lenny learns "SECOND CHANCE".	
-79e75cb4	But it doesn't work at all.	
-9a4d008e	\C[1]Lenny:\C[0]<br>Rachel, quick!! Help me treat her wounds!!	
-3d5041da	\C[2]Rachel:\C[0]<br>She is already dead.<br>There's nothing you can do now.	
-ac44e8fe	Lenny holds Zack in his arms.	
-7f95f977	\C[1]Lenny:\C[0]<br>Rachel, quick!! Help me treat his wounds!!	
-e4cf874d	\C[2]Rachel:\C[0]<br>He is already dead.<br>There's nothing you can do now.	
-e17a1dc4	\C[1]Lenny:\C[0]<br>Are you insane!? What if I die too??	
-fabe798d	\C[2]Rachel:\C[0]<br>You are bound to die anyway, because of the deal.<br>Don't act like you didn't know that.	
-3c4e7e11	\C[1]Lenny:\C[0]<br>Then my wish is to revive him.	
-380a0c9d	\C[2]Rachel:\C[0]<br>...What?	
-af5c1327	\C[1]Lenny:\C[0]<br>I said my wish is to revive Zack!!	
-f80e89eb	\C[1]Lenny:\C[0]<br>Then my wish is to revive her.	
-c7af4754	\C[1]Lenny:\C[0]<br>I said my wish is to revive Anitta!!	
-67bb3b87	\C[2]Rachel:\C[0]<br>...The wish was a lie.	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-b6282303	\C[1]Lenny:\C[0]<br>...Then there was no deal.	
-2e31cf1e	\C[1]Lenny:\C[0]<br>Why did you kill them!?!?<br>They were just doing as they were told!!	
-54cf41e4	\C[2]Rachel:\C[0]<br>Let's settle this up.	
-f7aae97e	\C[2]Rachel:\C[0]<br>I will go at full power against you.<br>You win, I leave. You lose, you die.	
-ee62f523	Lenny picks up Zack's baseball bat.	
-64bcdcb8	\C[1]Lenny:\C[0]<br>You were right, Zack. It's \C[3]kill or die\C[0].	
-096893a6	\C[1]Zack:\C[0]<br>Heh, it's nice to be right sometimes.<br>But not now.	
-8317d29b	\C[27]Goiaba:\C[0]<br>Dude. This battle is supposed to<br>be impossible to win.	
-97a18410	\C[27]Goiaba:\C[0]<br>I don't know what the hell you did to<br>win. Congrats or whatever. But you broke<br>the game, so...	
-1825c85a	\C[27]Goiaba:\C[0]<br>I am giving you a game over.<br>Please lose next time.<br>Thanks.	
-62b6d6b4	Fight her	
-170f0f22	Surrender	
-d083069d	\C[2]Rachel:\C[0]<br>...I'm sorry.	
-5e62ef89	Anitta is very mad because of your actions.<br>She sneaks out while nobody is looking.	
-# Event: EV005
-5aaa9f6c	Here lies Zack<br>19XX - 20XX<br>Rest in peace.	
-93d03058	\C[1]Lenny:\C[0]<br>You will be avenged, my friend.	
-861e44ac	Lenny learns "Enfuriate".	
-# Event: EV006
-# Event: EV007
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: EV013
-# Event: EV014
-# Event: EV015
-# Event: EV016
-# Event: EV017
-# Event: EV018
-# Event: EV019
-# Event: EV020
-# Event: SOPH
-# Event: EV022
-# Event: cone historia 12
-ba1243fc	This way doesn't go straight down.	
-# Event: cone historia 12
-# Event: cone historia 12
-# Event: cone historia 12
-968fc2a1	\C[1]Robin:\C[0]<br>Not now you stupid caveman.	
-1f24ef2a	\C[1]Robin:\C[0]<br>Let's get stealthy and do it at night.	
-6e661bd5	This way doesn't go to Aquarium City.	
-# Event: cone historia 12
-# Event: cone historia 12
-# Event: cone historia 12
-# Event: SOPH
-# Event: SOPH
-# Event: noite
-# Event: cone historia 12
-# Event: paper
-665adfed	There is something written on this piece of paper.<br>It's written \C[3]"PENgin"\C[0]. Whatever that means.	
-# Event: cone historia 12
-# Event: EV036
-# Event: EV037
-# Event: EV038
-# Event: EV039
-# Event: EV040
-# Event: EV041
-# Event: EV042
-# Event: EV043
-# Event: EV044
-# Event: EV045
-# Event: EV046
-# Event: loser2
-b60cc39d	Here lies a loser.<br>19XX - 19XX<br>Rest in peace.	
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: penguingirl
-519bd759	\C[1]???:\C[0]<br>Yo. You are Lenny, right?	
-e16bd295	\C[2]Save-chan:\C[0]<br>I won't change anything here.<br>One bullet is not enough, honestly.	
-e186ee19	\C[2]Save-chan:\C[0]<br>Have fun.	
-64ccc769	\C[1]Lenny:\C[0]<br>Uhm, yes.	
-aba0185e	\C[1]Zack:\C[0]<br>...How did you get here anyway?<br>I thought nobody had permission<br>to leave cities.	
-15a2da47	\C[1]Lenny:\C[0]<br>...But do you have a permission to<br>be outside on a \C[3]Wednesday\C[0]?	
-45b1f1fc	\C[1]???:\C[0]<br>That's the point.	
-367d87ae	\C[1]???:\C[0]<br>I have permission.	
-50a6ddcf	\C[1]???:\C[0]<br>As long as I kill you.	
-7d50acc1	\C[1]Lenny:\C[0]<br>Oooooh...<br>Is it too late to say<br>I don't know who Lenny is??	
-80e3c32f	\C[1]???:\C[0]<br>Since you are breaking the law...	
-f7dc84af	\C[1]???:\C[0]<br>They are giving a \C[3]reward\C[0] to capture you.<br>Dead or alive.	
-7cf41f13	\C[1]Ingrid:\C[0]<br>I am \C[3]Ingrid\C[0], a bounty hunter.	
-6d79b494	\C[1]Ingrid:\C[0]<br>Remember that.	
-26a3f0a2	She escaped.<br>Penguins are faster than you thought.	
-8e1b8290	Some time later...	Un rato después...
-8e261cfb	\C[1]Lenny:\C[0]<br>...What happened?	
-00e6506c	\C[1]Zack:\C[0]<br>That girl shot you.	
-0fdc89d8	\C[1]Ying:\C[0]<br>You had a bullet inside your left arm.<br>I removed it.	
-138a29a2	\C[1]Lenny:\C[0]<br>Marvelous.	
-c88985aa	\C[1]Lenny:\C[0]<br>(...This is like a downward spiral, huh?)	
-b71ce26c	\C[1]Lenny:\C[0]<br>(The more I continue, harder it gets.<br>There is no escape.)	
-d24b5dca	\C[1]Lenny:\C[0]<br>(Oh god, I hate \C[3]Wednesdays\C[0].)	
-1503cb09	\C[1]Ingrid:\C[0]<br>I'm \C[3]Ingrid\C[0], from \C[3]Aquarium City\C[0].<br>You see, I'm here to warn you.	
-f095c46b	\C[1]Ingrid:\C[0]<br>Since you are breaking the law...<br>They are giving a \C[3]reward\C[0] to capture you.	
-1c338a54	\C[1]Ingrid:\C[0]<br>I am a bounty hunter, and well...<br>They sent me to kill you here and now.	
-cc2f3e47	\C[1]Ingrid:\C[0]<br>But don't worry. I won't.	
-69ad3293	\C[1]Zack:\C[0]<br>Shit. They who?	
-fc787abd	\C[1]Lenny:\C[0]<br>Well, crap. They who?	
-f364fb54	\C[1]Ingrid:\C[0]<br>I dunno, winners, I think?<br>They dictate everything anyway.	
-680ba8f1	\C[1]Lenny:\C[0]<br>Yes, I get it, but...<br>Why are you helping me out?	
-5ad64cc6	\C[1]Ingrid:\C[0]<br>Oh. Yeah. I dunno.<br>I guess it's because I am cheering for you.<br>I want to be free too, you know.	
-420941bd	\C[1]Lenny:\C[0]<br>And all because I just wanted to<br>visit a friend? Isn't that much?	
-098ad7a5	\C[1]Zack:\C[0]<br>You forgot about the soul thing?<br>...Wait a second.	
-ba72684f	\C[1]Zack:\C[0]<br>Rachel isn't here anymore.<br>And she didn't kill me.<br>Does that mean my soul is still mine?	
-8c5bc85c	\C[1]Lenny:\C[0]<br>...How am I supposed to know?	
-2b69ab79	\C[1]Lenny:\C[0]<br>(...And all this because of a demon pact.<br>That's so dumb.)	
-e133fefe	\C[1]Ingrid:\C[0]<br>Well, I guess that's it. Please take care.<br>Since some randos want you dead now.	
-8d5cc795	\C[1]Lenny:\C[0]<br>Anyway, let's get going, I guess.<br>My friend lives in \C[3]Straight Down City\C[0].<br>So I guess we go... Straight down??	
-# Event: loser2
-# Event: EV076
-# Event: EV077
-# Event: SOPH
-# Event: sign
-b025b747	East: \C[3]Aquarium City\C[0].<br>West: \C[3]Nerd City\C[0].<br>North: \C[3]Winner City\C[0].<br>South: \C[3]Straight Down City\C[0].	
-# Event: EV080
-dc65b9a0	\C[1]G0R5:\C[0]<br>Now, now.<br>The only thing left for us to do...	
-ae01dad2	\C[1]G0R5:\C[0]<br>Is to walk \C[3]Straight Down\C[0] into \C[3]Hell\C[0].	
-f3c9ccab	\C[1]G0R5:\C[0]<br>Heh heh, I always wanted to say that.	
-2a4459cd	\C[2]Lenny:\C[0]<br>A straight line going down?<br>How convenient.	
-b1f4e4d4	\C[1]Lenny:\C[0]<br>...You mean a straight line going down?<br>How convenient.	
-3fe3741b	\C[1]Beatrice:\C[0]<br>I guess this is it.	
-19966a7a	\C[1]Beatrice:\C[0]<br>We are going to hell.	
-88ed33ed	\C[1]Anitta:\C[0]<br>I mean...<br>Hell is a nice place to end our journey,<br>I guess.	
-9cb280af	\C[1]Sophie:\C[0]<br>...First Hell.	
-0ecb2ab0	\C[1]Sophie:\C[0]<br>...then Heaven.	
-4e3a8b9c	\C[1]Sophie:\C[0]<br>...We'll be unstoppable.	
-1cb4a0ae	\C[1]Sophie:\C[0]<br>...Leave me here.<br>I'll be a burden if I come with you.	
-97bc005f	\C[1]Yui:\C[0]<br>I know it's not very far, but...<br>Use my teleport. We'll get there faster.	
-# Event: Key F
-54cb7d35	You just found "Sewer key F" laying on the ground.<br>That's odd.	
-# Event: EV083
-# Event: EV084
-# Event: EV085
-99091c76	\C[1]Beatrice:\C[0]<br>This place gives me the chills.	
-356664e8	\C[1]Robin:\C[0]<br>This place is creepy as hell.	
-8510e2a4	\C[1]Yui:\C[0]<br>...I want to go home...	
-aeaa2aca	\C[1]Matias:\C[0]<br>I honestly feel like<br>this place is haunted.	
-af5ca795	\C[1]Zack:\C[0]<br>Don't even mention it.	
-20fb874d	\C[1]Zack:\C[0]<br>This place is spooky, isn't it?	
-0d7cac5b	\C[1]Bite:\C[0]<br>I heard assassins hide corpses here.<br>There are so many corpses here already<br>that it's too hard to find any clues.	
-d903b717	\C[1]Maria:\C[0]<br>I heard this place was a battlefield.<br>Hundreds of people died here.	
-6d48bed3	\C[1]Keila:\C[0]<br>I've heard these graves are from<br>losers trying to invade \C[3]Winner City\C[0].	
-8e5a5c76	\C[1]Anitta:\C[0]<br>Oh yeah, my parents are here somewhere.	
-97f3805b	\C[1]Zack:\C[0]<br>My condolences.	
-d2a65279	\C[1]Beatrice:\C[0]<br>That sucks, girl.<br>I'm sorry to hear that.	
-1d8d149c	\C[1]Anitta:\C[0]<br>They didn't die in vain, though.<br>They died protecting me and my bro.	
-81212258	\C[1]Anitta:\C[0]<br>I know there is a better way to phrase<br>this, but I'm glad they died.	
-5972bca6	\C[2]Lenny:\C[0]<br>You know what?<br>Let's get those fuckers in Winner City.	
-0d3dbdba	\C[1]Lenny:\C[0]<br>Time to visit Winner City. If they are<br>really behind everything, I'll feel very<br>dumb for now going there sooner.	
+f902e6bd;;;Here lies a heavy loser.<br>19XX - 20XX<br>Rest in peace.;;;
+ed595dd9;;;Here lies a loser.<br>19XX - 20XX<br>Rest in peace.;;;
+63312e6d;;;\C[1]???:\C[0]<br>...So.<br>Did you have fun?;;;
+b9e764ac;;;\C[1]Lenny:\C[0]<br>Hey there!<br>Nice to meet ya.;;;
+02f56920;;;\C[1]???:\C[0]<br>I can't really say the same.<br>But I can say that I'm a \C[3]heavy loser\C[0].;;;
+d41ec026;;;\C[1]Heavy loser:\C[0]<br>I'm just a bit stronger than a loser like you.<br>That's it. I don't even have a name.;;;
+c2e2d16c;;;\C[1]Heavy loser:\C[0]<br>You know, I came here to stop you.<br>Even if I have to kill you to do so.;;;
+d841a814;;;\C[1]Zack:\C[0]<br>So this guy is who the goth bird man<br>was talking about.;;;
+d57e31ac;;;\C[1]Anitta:\C[0]<br>So this guy is who my brother<br>was warning us about.;;;
+fee87864;;;\C[1]Zack:\C[0]<br>(So, if we obey the orders and don't<br>leave the city, Rachel kills us.);;;
+8d1cabbe;;;\C[1]Zack:\C[0]<br>(But if we try to leave the city,<br>this random guy kills us too.);;;
+f01f3265;;;\C[1]Zack:\C[0]<br>(There is no real choice.<br>We are doomed! This is so much fun.);;;
+84d13d97;;;\C[2]Rachel:\C[0]<br>(I think this is escalating too much.);;;
+fc596cfb;;;\C[2]Rachel:\C[0]<br>(...);;;
+e15d84fd;;;\C[2]Rachel:\C[0]<br>(Okay. Maybe I am messing up.);;;
+eeef2ec1;;;\C[2]Rachel:\C[0]<br>(But whatever happens, I can surely<br>protect everyone. It will be alright.);;;
+1d5035de;;;\C[1]Heavy loser:\C[0]<br>So what do you say?;;;
+e39878ab;;;Quit;;;
+6d1ade1d;;;Fuck you;;;
+a1e30b12;;;\C[1]Heavy loser:\C[0]<br>Is that REALLY your choice?;;;
+032a96aa;;;Nevermind;;;
+a4f5c443;;;Eat shit;;;
+2a9aa62b;;;\C[1]Heavy loser:\C[0]<br>I can't believe this.<br>You are actually quite powerful.;;;
+5791c4e5;;;\C[1]Heavy loser:\C[0]<br>You suck. Just as I expected.;;;
+f58a1684;;;\C[1]Anitta:\C[0]<br>Why the FUCK are you giving up!?<br>We are supposed to defeat them together!!;;;
+98fa8d79;;;\C[1]Heavy loser:\C[0]<br>Alright, then.<br>Prepare to join all these graves.;;;
+3cffde23;;;\C[1]Heavy loser:\C[0]<br>But it doesn't matter.<br>I'm sorry, but you are joining all these graves.;;;
+85706d6f;;;\C[1]Lenny:\C[0]<br>Is that a GUN!?;;;
+db3bbe47;;;\C[1]Zack:\C[0]<br>There we go...;;;
+60f70655;;;\C[2]Rachel:\C[0]<br>This is low. You cowards.;;;
+4ec33202;;;Anitta jumps in front of Zack,<br>taking 3 shots in the chest instead of him.;;;
+8bbe4391;;;\C[1]Anitta:\C[0]<br>E-eek... Final-ly...;;;
+e7fcc502;;;\C[1]Lenny:\C[0]<br>Anitta!!;;;
+5e007fad;;;Anitta is dead.;;;
+2a79a739;;;Zack takes 3 shots to the chest.;;;
+ee783cdf;;;\C[1]Zack:\C[0]<br>Oof... A-ah...;;;
+ab5db703;;;\C[1]Lenny:\C[0]<br>Zack!!;;;
+0c061a78;;;Zack is dead.;;;
+500072f9;;;\C[2]Rachel:\C[0]<br>...;;;
+47a1cf91;;;\C[2]Rachel:\C[0]<br>I am gone for five seconds<br>and THIS is what happens.;;;
+ec66f410;;;\C[2]Rachel:\C[0]<br>Dammit, my rage is getting out of control again.<br>I cannot STAND cowards like them.;;;
+ec0f888d;;;\C[2]Rachel:\C[0]<br>I thought this would never happen again,<br>but the rage keeps coming back.;;;
+b1066cde;;;\C[2]Rachel:\C[0]<br>I want their blood.;;;
+d7aba8aa;;;\C[2]Rachel:\C[0]<br>I NEED their blood.;;;
+4a457df8;;;All enemies are dead.;;;
+5cd4eaea;;;\C[1]Lenny:\C[0]<br>Why did you kill them!?!?<br>They just did what they were told to!!;;;
+897dcc19;;;\C[2]Rachel:\C[0]<br>Didn't you see that gun?<br>I saved you.;;;
+c7a4fdfc;;;\C[1]Anitta:\C[0]<br>You FUCKING IDIOT. It's not like you<br>would DEFEND YOURSELF anyway.;;;
+f4099a2c;;;\C[1]Lenny:\C[0]<br>But if it wasn't for your dumb contract,<br>we wouldn't be in such danger in the<br>first place!;;;
+f46f6d28;;;\C[1]Zack:\C[0]<br>Dude. Calm down.;;;
+06ca99df;;;\C[2]Rachel:\C[0]<br>Hey, we made a deal.<br>Don't act like I am a monster.;;;
+2a50d770;;;\C[1]Lenny:\C[0]<br>But that's EXACTLY what you are.;;;
+a8254d83;;;\C[1]Zack:\C[0]<br>Dude.;;;
+7ac1498a;;;\C[1]Lenny:\C[0]<br>Why didn't you come earlier!?;;;
+590f4c33;;;Lenny holds Anitta in his arms.;;;
+8d366db8;;;\C[1]Lenny:\C[0]<br>...Come on, get up...;;;
+82d035fc;;;\C[1]Lenny:\C[0]<br>...You can't leave me like that.;;;
+a0bbc333;;;Lenny learns "RAISE THE DEAD".;;;
+d6e5d615;;;Lenny learns "SECOND CHANCE".;;;
+79e75cb4;;;But it doesn't work at all.;;;
+9a4d008e;;;\C[1]Lenny:\C[0]<br>Rachel, quick!! Help me treat her wounds!!;;;
+3d5041da;;;\C[2]Rachel:\C[0]<br>She is already dead.<br>There's nothing you can do now.;;;
+ac44e8fe;;;Lenny holds Zack in his arms.;;;
+7f95f977;;;\C[1]Lenny:\C[0]<br>Rachel, quick!! Help me treat his wounds!!;;;
+e4cf874d;;;\C[2]Rachel:\C[0]<br>He is already dead.<br>There's nothing you can do now.;;;
+e17a1dc4;;;\C[1]Lenny:\C[0]<br>Are you insane!? What if I die too??;;;
+fabe798d;;;\C[2]Rachel:\C[0]<br>You are bound to die anyway, because of the deal.<br>Don't act like you didn't know that.;;;
+3c4e7e11;;;\C[1]Lenny:\C[0]<br>Then my wish is to revive him.;;;
+380a0c9d;;;\C[2]Rachel:\C[0]<br>...What?;;;
+af5c1327;;;\C[1]Lenny:\C[0]<br>I said my wish is to revive Zack!!;;;
+f80e89eb;;;\C[1]Lenny:\C[0]<br>Then my wish is to revive her.;;;
+c7af4754;;;\C[1]Lenny:\C[0]<br>I said my wish is to revive Anitta!!;;;
+67bb3b87;;;\C[2]Rachel:\C[0]<br>...The wish was a lie.;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+b6282303;;;\C[1]Lenny:\C[0]<br>...Then there was no deal.;;;
+2e31cf1e;;;\C[1]Lenny:\C[0]<br>Why did you kill them!?!?<br>They were just doing as they were told!!;;;
+54cf41e4;;;\C[2]Rachel:\C[0]<br>Let's settle this up.;;;
+f7aae97e;;;\C[2]Rachel:\C[0]<br>I will go at full power against you.<br>You win, I leave. You lose, you die.;;;
+ee62f523;;;Lenny picks up Zack's baseball bat.;;;
+64bcdcb8;;;\C[1]Lenny:\C[0]<br>You were right, Zack. It's \C[3]kill or die\C[0].;;;
+096893a6;;;\C[1]Zack:\C[0]<br>Heh, it's nice to be right sometimes.<br>But not now.;;;
+8317d29b;;;\C[27]Goiaba:\C[0]<br>Dude. This battle is supposed to<br>be impossible to win.;;;
+97a18410;;;\C[27]Goiaba:\C[0]<br>I don't know what the hell you did to<br>win. Congrats or whatever. But you broke<br>the game, so...;;;
+1825c85a;;;\C[27]Goiaba:\C[0]<br>I am giving you a game over.<br>Please lose next time.<br>Thanks.;;;
+62b6d6b4;;;Fight her;;;
+170f0f22;;;Surrender;;;
+d083069d;;;\C[2]Rachel:\C[0]<br>...I'm sorry.;;;
+5e62ef89;;;Anitta is very mad because of your actions.<br>She sneaks out while nobody is looking.;;;
+5aaa9f6c;;;Here lies Zack<br>19XX - 20XX<br>Rest in peace.;;;
+93d03058;;;\C[1]Lenny:\C[0]<br>You will be avenged, my friend.;;;
+861e44ac;;;Lenny learns "Enfuriate".;;;
+ba1243fc;;;This way doesn't go straight down.;;;
+968fc2a1;;;\C[1]Robin:\C[0]<br>Not now you stupid caveman.;;;
+1f24ef2a;;;\C[1]Robin:\C[0]<br>Let's get stealthy and do it at night.;;;
+6e661bd5;;;This way doesn't go to Aquarium City.;;;
+665adfed;;;There is something written on this piece of paper.<br>It's written \C[3]"PENgin"\C[0]. Whatever that means.;;;
+b60cc39d;;;Here lies a loser.<br>19XX - 19XX<br>Rest in peace.;;;
+519bd759;;;\C[1]???:\C[0]<br>Yo. You are Lenny, right?;;;
+e16bd295;;;\C[2]Save-chan:\C[0]<br>I won't change anything here.<br>One bullet is not enough, honestly.;;;
+e186ee19;;;\C[2]Save-chan:\C[0]<br>Have fun.;;;
+64ccc769;;;\C[1]Lenny:\C[0]<br>Uhm, yes.;;;
+aba0185e;;;\C[1]Zack:\C[0]<br>...How did you get here anyway?<br>I thought nobody had permission<br>to leave cities.;;;
+15a2da47;;;\C[1]Lenny:\C[0]<br>...But do you have a permission to<br>be outside on a \C[3]Wednesday\C[0]?;;;
+45b1f1fc;;;\C[1]???:\C[0]<br>That's the point.;;;
+367d87ae;;;\C[1]???:\C[0]<br>I have permission.;;;
+50a6ddcf;;;\C[1]???:\C[0]<br>As long as I kill you.;;;
+7d50acc1;;;\C[1]Lenny:\C[0]<br>Oooooh...<br>Is it too late to say<br>I don't know who Lenny is??;;;
+80e3c32f;;;\C[1]???:\C[0]<br>Since you are breaking the law...;;;
+f7dc84af;;;\C[1]???:\C[0]<br>They are giving a \C[3]reward\C[0] to capture you.<br>Dead or alive.;;;
+7cf41f13;;;\C[1]Ingrid:\C[0]<br>I am \C[3]Ingrid\C[0], a bounty hunter.;;;
+6d79b494;;;\C[1]Ingrid:\C[0]<br>Remember that.;;;
+26a3f0a2;;;She escaped.<br>Penguins are faster than you thought.;;;
+8e1b8290;;;Some time later...;;;Un rato después...
+8e261cfb;;;\C[1]Lenny:\C[0]<br>...What happened?;;;
+00e6506c;;;\C[1]Zack:\C[0]<br>That girl shot you.;;;
+0fdc89d8;;;\C[1]Ying:\C[0]<br>You had a bullet inside your left arm.<br>I removed it.;;;
+138a29a2;;;\C[1]Lenny:\C[0]<br>Marvelous.;;;
+c88985aa;;;\C[1]Lenny:\C[0]<br>(...This is like a downward spiral, huh?);;;
+b71ce26c;;;\C[1]Lenny:\C[0]<br>(The more I continue, harder it gets.<br>There is no escape.);;;
+d24b5dca;;;\C[1]Lenny:\C[0]<br>(Oh god, I hate \C[3]Wednesdays\C[0].);;;
+1503cb09;;;\C[1]Ingrid:\C[0]<br>I'm \C[3]Ingrid\C[0], from \C[3]Aquarium City\C[0].<br>You see, I'm here to warn you.;;;
+f095c46b;;;\C[1]Ingrid:\C[0]<br>Since you are breaking the law...<br>They are giving a \C[3]reward\C[0] to capture you.;;;
+1c338a54;;;\C[1]Ingrid:\C[0]<br>I am a bounty hunter, and well...<br>They sent me to kill you here and now.;;;
+cc2f3e47;;;\C[1]Ingrid:\C[0]<br>But don't worry. I won't.;;;
+69ad3293;;;\C[1]Zack:\C[0]<br>Shit. They who?;;;
+fc787abd;;;\C[1]Lenny:\C[0]<br>Well, crap. They who?;;;
+f364fb54;;;\C[1]Ingrid:\C[0]<br>I dunno, winners, I think?<br>They dictate everything anyway.;;;
+680ba8f1;;;\C[1]Lenny:\C[0]<br>Yes, I get it, but...<br>Why are you helping me out?;;;
+5ad64cc6;;;\C[1]Ingrid:\C[0]<br>Oh. Yeah. I dunno.<br>I guess it's because I am cheering for you.<br>I want to be free too, you know.;;;
+420941bd;;;\C[1]Lenny:\C[0]<br>And all because I just wanted to<br>visit a friend? Isn't that much?;;;
+098ad7a5;;;\C[1]Zack:\C[0]<br>You forgot about the soul thing?<br>...Wait a second.;;;
+ba72684f;;;\C[1]Zack:\C[0]<br>Rachel isn't here anymore.<br>And she didn't kill me.<br>Does that mean my soul is still mine?;;;
+8c5bc85c;;;\C[1]Lenny:\C[0]<br>...How am I supposed to know?;;;
+2b69ab79;;;\C[1]Lenny:\C[0]<br>(...And all this because of a demon pact.<br>That's so dumb.);;;
+e133fefe;;;\C[1]Ingrid:\C[0]<br>Well, I guess that's it. Please take care.<br>Since some randos want you dead now.;;;
+8d5cc795;;;\C[1]Lenny:\C[0]<br>Anyway, let's get going, I guess.<br>My friend lives in \C[3]Straight Down City\C[0].<br>So I guess we go... Straight down??;;;
+b025b747;;;East: \C[3]Aquarium City\C[0].<br>West: \C[3]Nerd City\C[0].<br>North: \C[3]Winner City\C[0].<br>South: \C[3]Straight Down City\C[0].;;;
+dc65b9a0;;;\C[1]G0R5:\C[0]<br>Now, now.<br>The only thing left for us to do...;;;
+ae01dad2;;;\C[1]G0R5:\C[0]<br>Is to walk \C[3]Straight Down\C[0] into \C[3]Hell\C[0].;;;
+f3c9ccab;;;\C[1]G0R5:\C[0]<br>Heh heh, I always wanted to say that.;;;
+2a4459cd;;;\C[2]Lenny:\C[0]<br>A straight line going down?<br>How convenient.;;;
+b1f4e4d4;;;\C[1]Lenny:\C[0]<br>...You mean a straight line going down?<br>How convenient.;;;
+3fe3741b;;;\C[1]Beatrice:\C[0]<br>I guess this is it.;;;
+19966a7a;;;\C[1]Beatrice:\C[0]<br>We are going to hell.;;;
+88ed33ed;;;\C[1]Anitta:\C[0]<br>I mean...<br>Hell is a nice place to end our journey,<br>I guess.;;;
+9cb280af;;;\C[1]Sophie:\C[0]<br>...First Hell.;;;
+0ecb2ab0;;;\C[1]Sophie:\C[0]<br>...then Heaven.;;;
+4e3a8b9c;;;\C[1]Sophie:\C[0]<br>...We'll be unstoppable.;;;
+1cb4a0ae;;;\C[1]Sophie:\C[0]<br>...Leave me here.<br>I'll be a burden if I come with you.;;;
+97bc005f;;;\C[1]Yui:\C[0]<br>I know it's not very far, but...<br>Use my teleport. We'll get there faster.;;;
+54cb7d35;;;You just found "Sewer key F" laying on the ground.<br>That's odd.;;;
+99091c76;;;\C[1]Beatrice:\C[0]<br>This place gives me the chills.;;;
+356664e8;;;\C[1]Robin:\C[0]<br>This place is creepy as hell.;;;
+8510e2a4;;;\C[1]Yui:\C[0]<br>...I want to go home...;;;
+aeaa2aca;;;\C[1]Matias:\C[0]<br>I honestly feel like<br>this place is haunted.;;;
+af5ca795;;;\C[1]Zack:\C[0]<br>Don't even mention it.;;;
+20fb874d;;;\C[1]Zack:\C[0]<br>This place is spooky, isn't it?;;;
+0d7cac5b;;;\C[1]Bite:\C[0]<br>I heard assassins hide corpses here.<br>There are so many corpses here already<br>that it's too hard to find any clues.;;;
+d903b717;;;\C[1]Maria:\C[0]<br>I heard this place was a battlefield.<br>Hundreds of people died here.;;;
+6d48bed3;;;\C[1]Keila:\C[0]<br>I've heard these graves are from<br>losers trying to invade \C[3]Winner City\C[0].;;;
+8e5a5c76;;;\C[1]Anitta:\C[0]<br>Oh yeah, my parents are here somewhere.;;;
+97f3805b;;;\C[1]Zack:\C[0]<br>My condolences.;;;
+d2a65279;;;\C[1]Beatrice:\C[0]<br>That sucks, girl.<br>I'm sorry to hear that.;;;
+1d8d149c;;;\C[1]Anitta:\C[0]<br>They didn't die in vain, though.<br>They died protecting me and my bro.;;;
+81212258;;;\C[1]Anitta:\C[0]<br>I know there is a better way to phrase<br>this, but I'm glad they died.;;;
+5972bca6;;;\C[2]Lenny:\C[0]<br>You know what?<br>Let's get those fuckers in Winner City.;;;
+0d3dbdba;;;\C[1]Lenny:\C[0]<br>Time to visit Winner City. If they are<br>really behind everything, I'll feel very<br>dumb for now going there sooner.;;;

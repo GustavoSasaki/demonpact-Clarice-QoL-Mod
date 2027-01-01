@@ -1,5 +1,1 @@
-# Event: Steve
-# Event: EV002
-2c484bb2	\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.	
-# Event: EV003
-# Event: EV004
+2c484bb2;;;\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.;;;

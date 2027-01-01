@@ -1,250 +1,250 @@
 # Troops: Losers
-9567852e	\C[1]Lenny:\C[0]<br>What if we just... talk??	
-fb9a7e02	\C[1]Zack:\C[0]<br>NO.	
-98912db4	\C[2]Rachel:\C[0]<br>Don't even try.	
-95ab955f	\C[2]Save-chan:\C[0]<br>Let's have some fun.	
-1e1d14c2	\C[1]Nick and David:\C[0]<br>Let's go!!	
+9567852e;;;\C[1]Lenny:\C[0]<br>What if we just... talk??;;;
+fb9a7e02;;;\C[1]Zack:\C[0]<br>NO.;;;
+98912db4;;;\C[2]Rachel:\C[0]<br>Don't even try.;;;
+95ab955f;;;\C[2]Save-chan:\C[0]<br>Let's have some fun.;;;
+1e1d14c2;;;\C[1]Nick and David:\C[0]<br>Let's go!!;;;
 # Troops: Rachel 1
-30722a7d	\C[2]Rachel:\C[0]<br>En garde.	
-45272a9c	\C[1]Zack:\C[0]<br>Let's go!!	
-a07b9e07	\C[2]Rachel:\C[0]<br>You know? You guys aren't as bad as I<br>thought. But you aren't any good either.	
-fdbde2f9	\C[2]Rachel:\C[0]<br>Let's finish this.	
+30722a7d;;;\C[2]Rachel:\C[0]<br>En garde.;;;
+45272a9c;;;\C[1]Zack:\C[0]<br>Let's go!!;;;
+a07b9e07;;;\C[2]Rachel:\C[0]<br>You know? You guys aren't as bad as I<br>thought. But you aren't any good either.;;;
+fdbde2f9;;;\C[2]Rachel:\C[0]<br>Let's finish this.;;;
 # Troops: Monk 1
 # Troops: Heavy loser
-e0ab6b5a	\C[1]Heavy Loser:\C[0]<br>Just don't say I didn't warn you.	
-74befcd4	\C[1]Heavy Loser:\C[0]<br>Let's go.	
-4c6bd29d	\C[2]Save-chan:\C[0]<br>You asked for it.	
-cffe58d8	\C[1]Heavy Loser:\C[0]<br>Oh. I guess I have to get serious.	
-cee938f9	\C[10]Blood Loser:\C[0]<br>Prepare yourself!	
-16fc5d00	\C[1]Heavy Loser:\C[0]<br>Prepare yourself!	
+e0ab6b5a;;;\C[1]Heavy Loser:\C[0]<br>Just don't say I didn't warn you.;;;
+74befcd4;;;\C[1]Heavy Loser:\C[0]<br>Let's go.;;;
+4c6bd29d;;;\C[2]Save-chan:\C[0]<br>You asked for it.;;;
+cffe58d8;;;\C[1]Heavy Loser:\C[0]<br>Oh. I guess I have to get serious.;;;
+cee938f9;;;\C[10]Blood Loser:\C[0]<br>Prepare yourself!;;;
+16fc5d00;;;\C[1]Heavy Loser:\C[0]<br>Prepare yourself!;;;
 # Troops: Rachel 2
-06d39d1e	\C[2]Rachel:\C[0]<br>So it's \C[3]kill or die\C[0], huh.<br>En garde.	
-ad663c7b	\C[2]Rachel:\C[0]<br>I'm really sorry, Lenny.<br>But I cannot let you win this one.	
+06d39d1e;;;\C[2]Rachel:\C[0]<br>So it's \C[3]kill or die\C[0], huh.<br>En garde.;;;
+ad663c7b;;;\C[2]Rachel:\C[0]<br>I'm really sorry, Lenny.<br>But I cannot let you win this one.;;;
 # Troops: Monk master
-f9172222	\C[2]Monk master:\C[0]<br>Time to show you who I really am.	
-ba00e74f	\C[2]Monk master:\C[0]<br>MotherfuckeeeeeeEEEEEEEERRRRR!!!	
-cde38ca0	\C[10]Blood Monk:\C[0]<br>You are pretty good.<br>I am really impressed.	
-22353abb	\C[10]Blood Monk:\C[0]<br>But I am not done yet!!<br>Here comes my very best attack!!<br>HAAAAAAAAAAAAAAAAAA!!	
-85a32a6b	\C[2]Monk master:\C[0]<br>You are pretty good.<br>I am really impressed.	
-b4650940	\C[2]Monk master:\C[0]<br>But I am not done yet!!<br>Here comes my very best attack!!<br>HAAAAAAAAAAAAAAAAAA!!	
+f9172222;;;\C[2]Monk master:\C[0]<br>Time to show you who I really am.;;;
+ba00e74f;;;\C[2]Monk master:\C[0]<br>MotherfuckeeeeeeEEEEEEEERRRRR!!!;;;
+cde38ca0;;;\C[10]Blood Monk:\C[0]<br>You are pretty good.<br>I am really impressed.;;;
+22353abb;;;\C[10]Blood Monk:\C[0]<br>But I am not done yet!!<br>Here comes my very best attack!!<br>HAAAAAAAAAAAAAAAAAA!!;;;
+85a32a6b;;;\C[2]Monk master:\C[0]<br>You are pretty good.<br>I am really impressed.;;;
+b4650940;;;\C[2]Monk master:\C[0]<br>But I am not done yet!!<br>Here comes my very best attack!!<br>HAAAAAAAAAAAAAAAAAA!!;;;
 # Troops: Policemen2
-0de2310a	\C[1]Policemen:\C[0]<br>Let's catch them! Now!	
+0de2310a;;;\C[1]Policemen:\C[0]<br>Let's catch them! Now!;;;
 # Troops: TLTM 1st
-0a77e70c	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Show me what you got, kid.	
+0a77e70c;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>Show me what you got, kid.;;;
 # Troops: TLTM 2nd
-b8fa7ada	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I am very proud of you, kid.<br>Now BEHOLD!! MY TRUE POWER!!!	
-a44fee05	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>As if.	
-d133c2a2	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>LET'S GO!!	
+b8fa7ada;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I am very proud of you, kid.<br>Now BEHOLD!! MY TRUE POWER!!!;;;
+a44fee05;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>As if.;;;
+d133c2a2;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>LET'S GO!!;;;
 # Troops: Policemen
-1e1d724a	\C[1]Policemen:\C[0]<br>Stop right there!!	
+1e1d724a;;;\C[1]Policemen:\C[0]<br>Stop right there!!;;;
 # Troops: Trash creep
-a4b3cc65	\C[1]Trash creep:\C[0]<br>Show our god you are worthy of his power!!	
+a4b3cc65;;;\C[1]Trash creep:\C[0]<br>Show our god you are worthy of his power!!;;;
 # Troops: waveA1
-e62940a6	\C[1]Anchor boys:\C[0]<br>Showtime!!	
+e62940a6;;;\C[1]Anchor boys:\C[0]<br>Showtime!!;;;
 # Troops: waveA2
-6efa209c	\C[1]Trash creep:\C[0]<br>Show our leader you are worthy of his power!!	
+6efa209c;;;\C[1]Trash creep:\C[0]<br>Show our leader you are worthy of his power!!;;;
 # Troops: waveA3
 # Troops: waveA4
-3ab1eb7f	\C[1]Salarymans:\C[0]<br>Time to get shit done.	
+3ab1eb7f;;;\C[1]Salarymans:\C[0]<br>Time to get shit done.;;;
 # Troops: Bite
-73ad1748	\C[1]Yui:\C[0]<br>He is scary.	
-ecf7f716	\C[1]Ying:\C[0]<br>...Can we talk instead??	
-3827aa28	\C[1]Keila:\C[0]<br>...Yeah...That be great.	
-99d11340	\C[1]Phillip:\C[0]<br>NO.	
-b36f48ad	\C[1]Suzan:\C[0]<br>No.	
-23684407	\C[1]Keila:\C[0]<br>...Can we talk instead??	
-34dd77e5	\C[1]Beatrice:\C[0]<br>...Why are we fighting this guy again?	
-055d7201	\C[2]Lenny:\C[0]<br>Good question.	
-55ae4d6a	\C[1]Lenny:\C[0]<br>...That's a good question, actually.	
-14df331a	\C[1]Beatrice:\C[0]<br>...So we are risking our lives<br>for basically nothing?	
-b09fc0fd	\C[1]Zack:\C[0]<br>It's fun, though.<br>Don't you think?	
-b666a661	\C[1]Matias:\C[0]<br>Hell no.	
-c7ac7497	\C[1]Bite:\C[0]<br>Show me what you got.	
-dc8314ed	\C[1]Bite:\C[0]<br>You know what?	
-dc37b818	\C[1]Bite:\C[0]<br>Take that, bitch.	
-3b81421f	\C[10]Blood Bite:\C[0]<br>You know what?	
-689884bf	\C[10]Blood Bite:\C[0]<br>Take that, bitch.	
-5eb36c9d	\C[1]Bite:\C[0]<br>TIME TO GET FURIOUS!!	
-c71a34b1	\C[2]\N[20]:\C[0]<br>IS THE FISH REALLY ON FIRE??	
-8f8be20e	\C[2]Lenny:\C[0]<br>Yes.	
-7fb72ffa	\C[1]Lenny:\C[0]<br>IS THE FISH REALLY ON FIRE??	
-64107b0b	\C[1]Matias:\C[0]<br>MY BRAIN HURTS!!!	
-a256818d	\C[1]Zack:\C[0]<br>THAT'S HOW STRONG HE IS!!!	
-68bc2185	\C[1]Ying:\C[0]<br>THAT'S HOW STRONG HE IS!!!	
-1129229c	\C[1]Ying:\C[0]<br>ARE YOU SURE YOU DON'T<br>WANNA TALK INSTEAD??	
-75b75b71	\C[1]Keila:\C[0]<br>ARE YOU SURE YOU DON'T<br>WANNA TALK INSTEAD??	
-d88b1438	\C[1]Beatrice:\C[0]<br>He looks so cool, though.	
-4e615824	\C[1]Robin:\C[0]<br>...Don't worry.<br>He is more lame than you think.	
-c44ae670	\C[1]Yui:\C[0]<br>He is REALLY scary.	
+73ad1748;;;\C[1]Yui:\C[0]<br>He is scary.;;;
+ecf7f716;;;\C[1]Ying:\C[0]<br>...Can we talk instead??;;;
+3827aa28;;;\C[1]Keila:\C[0]<br>...Yeah...That be great.;;;
+99d11340;;;\C[1]Phillip:\C[0]<br>NO.;;;
+b36f48ad;;;\C[1]Suzan:\C[0]<br>No.;;;
+23684407;;;\C[1]Keila:\C[0]<br>...Can we talk instead??;;;
+34dd77e5;;;\C[1]Beatrice:\C[0]<br>...Why are we fighting this guy again?;;;
+055d7201;;;\C[2]Lenny:\C[0]<br>Good question.;;;
+55ae4d6a;;;\C[1]Lenny:\C[0]<br>...That's a good question, actually.;;;
+14df331a;;;\C[1]Beatrice:\C[0]<br>...So we are risking our lives<br>for basically nothing?;;;
+b09fc0fd;;;\C[1]Zack:\C[0]<br>It's fun, though.<br>Don't you think?;;;
+b666a661;;;\C[1]Matias:\C[0]<br>Hell no.;;;
+c7ac7497;;;\C[1]Bite:\C[0]<br>Show me what you got.;;;
+dc8314ed;;;\C[1]Bite:\C[0]<br>You know what?;;;
+dc37b818;;;\C[1]Bite:\C[0]<br>Take that, bitch.;;;
+3b81421f;;;\C[10]Blood Bite:\C[0]<br>You know what?;;;
+689884bf;;;\C[10]Blood Bite:\C[0]<br>Take that, bitch.;;;
+5eb36c9d;;;\C[1]Bite:\C[0]<br>TIME TO GET FURIOUS!!;;;
+c71a34b1;;;\C[2]\N[20]:\C[0]<br>IS THE FISH REALLY ON FIRE??;;;
+8f8be20e;;;\C[2]Lenny:\C[0]<br>Yes.;;;
+7fb72ffa;;;\C[1]Lenny:\C[0]<br>IS THE FISH REALLY ON FIRE??;;;
+64107b0b;;;\C[1]Matias:\C[0]<br>MY BRAIN HURTS!!!;;;
+a256818d;;;\C[1]Zack:\C[0]<br>THAT'S HOW STRONG HE IS!!!;;;
+68bc2185;;;\C[1]Ying:\C[0]<br>THAT'S HOW STRONG HE IS!!!;;;
+1129229c;;;\C[1]Ying:\C[0]<br>ARE YOU SURE YOU DON'T<br>WANNA TALK INSTEAD??;;;
+75b75b71;;;\C[1]Keila:\C[0]<br>ARE YOU SURE YOU DON'T<br>WANNA TALK INSTEAD??;;;
+d88b1438;;;\C[1]Beatrice:\C[0]<br>He looks so cool, though.;;;
+4e615824;;;\C[1]Robin:\C[0]<br>...Don't worry.<br>He is more lame than you think.;;;
+c44ae670;;;\C[1]Yui:\C[0]<br>He is REALLY scary.;;;
 # Troops: anchorboys
 # Troops: Salarymans
 # Troops: waveM1
-3caf076d	\C[1]Suzan:\C[0]<br>Also, let me help you out a bit.<br>\C[3]I'm giving you enough TP\C[0] to make your<br>moves, nice n' easy.	
+3caf076d;;;\C[1]Suzan:\C[0]<br>Also, let me help you out a bit.<br>\C[3]I'm giving you enough TP\C[0] to make your<br>moves, nice n' easy.;;;
 # Troops: waveM2
 # Troops: waveM3
 # Troops: waveM4
 # Troops: Duster
-05b435b4	\C[1]Duster:\C[0]<br>Draw! Standby!<br>And most importantly:	
-ac609ffc	\C[1]Duster:\C[0]<br>BATTLE PHASE.	
-88b23710	\C[1]Lenny:\C[0]<br>But we are friends!<br>I don't want to fight you.	
-8202e33f	\C[1]Duster:\C[0]<br>Your turn, buddy.	
-fcf5929d	\C[1]Duster:\C[0]<br>I won't go down so easily!!	
-c082e360	\C[1]Duster:\C[0]<br>A-HA!<br>You just activated my trap card!!	
-86006d80	\C[10]Blood Duster:\C[0]<br>Someone has to stop you!<br>And that someone is probably me!!	
-931d6d3b	\C[10]Blood Duster:\C[0]<br>I believe in the heart of the cards!!!<br>Bad guys will never win!!!	
-cbdbec8e	\C[1]Duster:\C[0]<br>...Just kidding. I wish I was stronger.<br>But someone else will stop you. I believe it.	
-4796323d	\C[1]Duster:\C[0]<br>Just like I believe in the heart of the cards!!!<br>Bad guys will never win!!!	
+05b435b4;;;\C[1]Duster:\C[0]<br>Draw! Standby!<br>And most importantly:;;;
+ac609ffc;;;\C[1]Duster:\C[0]<br>BATTLE PHASE.;;;
+88b23710;;;\C[1]Lenny:\C[0]<br>But we are friends!<br>I don't want to fight you.;;;
+8202e33f;;;\C[1]Duster:\C[0]<br>Your turn, buddy.;;;
+fcf5929d;;;\C[1]Duster:\C[0]<br>I won't go down so easily!!;;;
+c082e360;;;\C[1]Duster:\C[0]<br>A-HA!<br>You just activated my trap card!!;;;
+86006d80;;;\C[10]Blood Duster:\C[0]<br>Someone has to stop you!<br>And that someone is probably me!!;;;
+931d6d3b;;;\C[10]Blood Duster:\C[0]<br>I believe in the heart of the cards!!!<br>Bad guys will never win!!!;;;
+cbdbec8e;;;\C[1]Duster:\C[0]<br>...Just kidding. I wish I was stronger.<br>But someone else will stop you. I believe it.;;;
+4796323d;;;\C[1]Duster:\C[0]<br>Just like I believe in the heart of the cards!!!<br>Bad guys will never win!!!;;;
 # Troops: ???
-622c6a5a	\C[1]Matias:\C[0]<br>*sigh*<br>Lenny, why.	
-8f8fc388	\C[1]Zack:\C[0]<br>Okay.	
-3055f76f	\C[1]Zack:\C[0]<br>WHAT THE FUCK'S GOIN' ON!!??	
-0e9cf4af	\C[1]Yui:\C[0]<br>Why the hell do you keep throwing<br>creepy enemies to my face??	
-4f00f497	\C[1]Yui:\C[0]<br>What am I supposed to do?<br>Heal them?	
-fdf85dea	\C[1]Anitta:\C[0]<br>Nice.	
-eab53186	\C[1]Bite:\C[0]<br>...	
-9ade7473	\C[1]Bite:\C[0]<br>Do I have to punch the air??	
-bf0da1b3	\C[1]???:\C[0]<br>HELP ME...	
-c82205ea	You cannot grasp the form of this creature.	
-055de697	Darkness is all around you.<br>The air feels heavier. The pressure consumes you.	
-82b59dd6	\C[1]???:\C[0]<br>WHY ARE YOU...<br>TAKING SO LONG...	
-92b3f24e	\C[1]Matias:\C[0]<br>*siiiiiiiiiiigh*<br>Leeeeeeeeeenny.	
-c2677e02	\C[1]Ying:\C[0]<br>Big brother.<br>This is too much.	
-d8a446f3	\C[1]Zack:\C[0]<br>LenNY WHAT THE FUCK.	
-8604cab1	\C[1]Yui:\C[0]<br>...This is too scary.<br>...Let me out.	
-1507717b	\C[2]Lenny:\C[0]<br>No problem, man.<br>Just punch the air.	
-5a9043cb	\C[1]Bite:\C[0]<br>Are you sure this works???	
-82ba5126	\C[1]Yui:\C[0]<br>Didn't you mean heal the air?	
-ce46777c	\C[1]Lenny:\C[0]<br>Okay, okay, I'M SORRY.	
-c146585d	\C[1]Keila:\C[0]<br>Such a pitiful creature.<br>He is asking for help...	
-689efdf0	\C[1]???:\C[0]<br>THE PAIN...	
+622c6a5a;;;\C[1]Matias:\C[0]<br>*sigh*<br>Lenny, why.;;;
+8f8fc388;;;\C[1]Zack:\C[0]<br>Okay.;;;
+3055f76f;;;\C[1]Zack:\C[0]<br>WHAT THE FUCK'S GOIN' ON!!??;;;
+0e9cf4af;;;\C[1]Yui:\C[0]<br>Why the hell do you keep throwing<br>creepy enemies to my face??;;;
+4f00f497;;;\C[1]Yui:\C[0]<br>What am I supposed to do?<br>Heal them?;;;
+fdf85dea;;;\C[1]Anitta:\C[0]<br>Nice.;;;
+eab53186;;;\C[1]Bite:\C[0]<br>...;;;
+9ade7473;;;\C[1]Bite:\C[0]<br>Do I have to punch the air??;;;
+bf0da1b3;;;\C[1]???:\C[0]<br>HELP ME...;;;
+c82205ea;;;You cannot grasp the form of this creature.;;;
+055de697;;;Darkness is all around you.<br>The air feels heavier. The pressure consumes you.;;;
+82b59dd6;;;\C[1]???:\C[0]<br>WHY ARE YOU...<br>TAKING SO LONG...;;;
+92b3f24e;;;\C[1]Matias:\C[0]<br>*siiiiiiiiiiigh*<br>Leeeeeeeeeenny.;;;
+c2677e02;;;\C[1]Ying:\C[0]<br>Big brother.<br>This is too much.;;;
+d8a446f3;;;\C[1]Zack:\C[0]<br>LenNY WHAT THE FUCK.;;;
+8604cab1;;;\C[1]Yui:\C[0]<br>...This is too scary.<br>...Let me out.;;;
+1507717b;;;\C[2]Lenny:\C[0]<br>No problem, man.<br>Just punch the air.;;;
+5a9043cb;;;\C[1]Bite:\C[0]<br>Are you sure this works???;;;
+82ba5126;;;\C[1]Yui:\C[0]<br>Didn't you mean heal the air?;;;
+ce46777c;;;\C[1]Lenny:\C[0]<br>Okay, okay, I'M SORRY.;;;
+c146585d;;;\C[1]Keila:\C[0]<br>Such a pitiful creature.<br>He is asking for help...;;;
+689efdf0;;;\C[1]???:\C[0]<br>THE PAIN...;;;
 # Troops: abom1
 # Troops: abom2
 # Troops: abom3
 # Troops: abom4
 # Troops: Losers ft Ivan
-fa44ca3e	\C[1]Ivan:\C[0]<br>...Really?	
-6660cddc	\C[1]Ivan:\C[0]<br>...Oh, you saved me. Thanks, dude.<br>That was your intention, right?	
-4daa7349	Yes	
-2a42403e	NO SURVIVORS	
+fa44ca3e;;;\C[1]Ivan:\C[0]<br>...Really?;;;
+6660cddc;;;\C[1]Ivan:\C[0]<br>...Oh, you saved me. Thanks, dude.<br>That was your intention, right?;;;
+4daa7349;;;Yes;;;
+2a42403e;;;NO SURVIVORS;;;
 # Troops: Julia
-7340922c	\C[1]Lenny:\C[0]<br>...Zack was right. It's \C[3]kill or die\C[0].<br>I have to make a move, or else...	
-e43799e8	\C[1]Lenny:\C[0]<br>...Or else...	
-77b0d31f	\C[2]Save-chan:\C[0]<br>...Or else you transform into the most powerful<br>character in the game?	
-33635595	\C[2]Save-chan:\C[0]<br>Come on.	
-57add47e	\C[1]Lenny:\C[0]<br>...If I don't defeat her,<br>she will \C[3]corrupt my mind\C[0].	
-8d1545a2	\C[2]???:\C[0]<br>I am giving you a chance, Lenny.<br>This might be your only opportunity.	
-30d58310	\C[2]???:\C[0]<br>Once \C[3]Clarice\C[0] revives...<br>this is the only way to survive.	
-894814b4	\C[1]Lenny:\C[0]<br>I don't know what she's talking about.<br>But I don't care.	
-6b8797c5	\C[2]???:\C[0]<br>Alright. I will take you by force.	
+7340922c;;;\C[1]Lenny:\C[0]<br>...Zack was right. It's \C[3]kill or die\C[0].<br>I have to make a move, or else...;;;
+e43799e8;;;\C[1]Lenny:\C[0]<br>...Or else...;;;
+77b0d31f;;;\C[2]Save-chan:\C[0]<br>...Or else you transform into the most powerful<br>character in the game?;;;
+33635595;;;\C[2]Save-chan:\C[0]<br>Come on.;;;
+57add47e;;;\C[1]Lenny:\C[0]<br>...If I don't defeat her,<br>she will \C[3]corrupt my mind\C[0].;;;
+8d1545a2;;;\C[2]???:\C[0]<br>I am giving you a chance, Lenny.<br>This might be your only opportunity.;;;
+30d58310;;;\C[2]???:\C[0]<br>Once \C[3]Clarice\C[0] revives...<br>this is the only way to survive.;;;
+894814b4;;;\C[1]Lenny:\C[0]<br>I don't know what she's talking about.<br>But I don't care.;;;
+6b8797c5;;;\C[2]???:\C[0]<br>Alright. I will take you by force.;;;
 # Troops: Hell sisters
-91be317d	\C[3]Akiko\C[0] is protected.<br>You must defeat \C[3]Akira\C[0] first.	
-40d3ff18	\C[2]???:\C[0]<br>I guess... You are stronger than I thought...	
-b4278ccb	The mage is not being protected anymore.	
+91be317d;;;\C[3]Akiko\C[0] is protected.<br>You must defeat \C[3]Akira\C[0] first.;;;
+40d3ff18;;;\C[2]???:\C[0]<br>I guess... You are stronger than I thought...;;;
+b4278ccb;;;The mage is not being protected anymore.;;;
 # Troops: Kanna
-fb1ffca1	\C[1]Kanna:\C[0]<br>Nothing personal kid.	
-fecd8fda	\C[1]Zack:\C[0]<br>She didn't say that!!<br>People like that can't exist for real!!	
-d6640ca8	\C[1]Abby:\C[0]<br>wut an amatuer. basic bitch	
-f32291a4	\C[1]Matias:\C[0]<br>Lame.	
-303a7311	\C[1]Joe:\C[0]<br>So dumb...	
-13e7e8f9	\C[1]Beatrice:\C[0]<br>But...<br>I think she is so cool...	
-3d707a7e	\C[1]Yui:\C[0]<br>Even I am cringing.<br>And I am twelve.	
-e419688d	\C[2]Save-chan:\C[0]<br>This is kinda tedious.<br>Also, this is not even the right way.	
-02628e0d	\C[2]Save-chan:\C[0]<br>...Whatever.	
-af5fc609	\C[1]Kanna:\C[0]<br>Heheheh<br>*teleports behind you*	
-c4c9c3d8	\C[1]Suzan:\C[0]<br>If you say "backstab" again,<br>I will "stab" your ass with my strap on.	
-90c75ba9	\C[1]Robin:\C[0]<br>I think I am going insane.	
-21492e8f	\C[1]Bite:\C[0]<br>She is really good at fighting, huh.<br>Such a waste.	
+fb1ffca1;;;\C[1]Kanna:\C[0]<br>Nothing personal kid.;;;
+fecd8fda;;;\C[1]Zack:\C[0]<br>She didn't say that!!<br>People like that can't exist for real!!;;;
+d6640ca8;;;\C[1]Abby:\C[0]<br>wut an amatuer. basic bitch;;;
+f32291a4;;;\C[1]Matias:\C[0]<br>Lame.;;;
+303a7311;;;\C[1]Joe:\C[0]<br>So dumb...;;;
+13e7e8f9;;;\C[1]Beatrice:\C[0]<br>But...<br>I think she is so cool...;;;
+3d707a7e;;;\C[1]Yui:\C[0]<br>Even I am cringing.<br>And I am twelve.;;;
+e419688d;;;\C[2]Save-chan:\C[0]<br>This is kinda tedious.<br>Also, this is not even the right way.;;;
+02628e0d;;;\C[2]Save-chan:\C[0]<br>...Whatever.;;;
+af5fc609;;;\C[1]Kanna:\C[0]<br>Heheheh<br>*teleports behind you*;;;
+c4c9c3d8;;;\C[1]Suzan:\C[0]<br>If you say "backstab" again,<br>I will "stab" your ass with my strap on.;;;
+90c75ba9;;;\C[1]Robin:\C[0]<br>I think I am going insane.;;;
+21492e8f;;;\C[1]Bite:\C[0]<br>She is really good at fighting, huh.<br>Such a waste.;;;
 # Troops: Mage
-92b61ea3	\C[1]Mage:\C[0]<br>Heh heh heh... May the 4 elements guide me.	
-ce0c04f4	\C[1]Mage:\C[0]<br>Heh heh heh...<br>Elemental blast!!!	
+92b61ea3;;;\C[1]Mage:\C[0]<br>Heh heh heh... May the 4 elements guide me.;;;
+ce0c04f4;;;\C[1]Mage:\C[0]<br>Heh heh heh...<br>Elemental blast!!!;;;
 # Troops: Master Mage
-234df06d	\C[1]Mage:\C[0]<br>Heh heh heh... Showtime.	
-bc02cd74	\C[10]Blood Mage:\C[0]<br>You know the drill.	
-8e4ce35f	\C[10]Blood Mage:\C[0]<br>Heh heh heh...<br>Elemental blast!!!	
+234df06d;;;\C[1]Mage:\C[0]<br>Heh heh heh... Showtime.;;;
+bc02cd74;;;\C[10]Blood Mage:\C[0]<br>You know the drill.;;;
+8e4ce35f;;;\C[10]Blood Mage:\C[0]<br>Heh heh heh...<br>Elemental blast!!!;;;
 # Troops: Marino
 # Troops: WIP
-ed7417d9	\C[27]sorry sorry sorry no<br>this enemy will finished yet sofia i promise you dont worry	
-0cbf5d7a	\C[2]Save-chan:\C[0]<br>It won't.	
+ed7417d9;;;\C[27]sorry sorry sorry no<br>this enemy will finished yet sofia i promise you dont worry;;;
+0cbf5d7a;;;\C[2]Save-chan:\C[0]<br>It won't.;;;
 # Troops: Blaze
-9a332d0f	\C[1]Blaze:\C[0]<br>My land cards are on the table.<br>Your turn.	
-c5e32df4	\C[1]Zack:\C[0]<br>There is no time to chit chat, huh.	
-2af33833	\C[1]Keila:\C[0]<br>If only we could talk for just a bit.	
-0b683be4	\C[2]Lenny:\C[0]<br>If a battle is what you want,<br>then come and get it.	
-fdea1fff	\C[1]Lenny:\C[0]<br>(I have no choice. She won't stop.)	
-fa0855d9	\C[1]Blaze:\C[0]<br>I will not give up.	
-14bd9bc0	\C[10]Blood Blaze:\C[0]<br>It's \C[3]kill or die\C[0], motherfucker.	
-7e93c9de	\C[1]Omega Blaze:\C[0]<br>It's \C[3]kill or die\C[0], motherfucker.	
+9a332d0f;;;\C[1]Blaze:\C[0]<br>My land cards are on the table.<br>Your turn.;;;
+c5e32df4;;;\C[1]Zack:\C[0]<br>There is no time to chit chat, huh.;;;
+2af33833;;;\C[1]Keila:\C[0]<br>If only we could talk for just a bit.;;;
+0b683be4;;;\C[2]Lenny:\C[0]<br>If a battle is what you want,<br>then come and get it.;;;
+fdea1fff;;;\C[1]Lenny:\C[0]<br>(I have no choice. She won't stop.);;;
+fa0855d9;;;\C[1]Blaze:\C[0]<br>I will not give up.;;;
+14bd9bc0;;;\C[10]Blood Blaze:\C[0]<br>It's \C[3]kill or die\C[0], motherfucker.;;;
+7e93c9de;;;\C[1]Omega Blaze:\C[0]<br>It's \C[3]kill or die\C[0], motherfucker.;;;
 # Troops: Ingrid
-a1f123d2	\C[1]???:\C[0]<br>I'm sorry but, you know... I want money.	
-974bb83a	Lenny lost 10 HP permanently.	
-1aa2a39a	\C[1]???:\C[0]<br>...Wait.	
-19493c27	\C[1]???:\C[0]<br>Crap.<br>I didn't think about the others.	
-6c05d6f1	\C[1]Anitta:\C[0]<br>Wrong target.	
-0d5ce2fe	\C[1]Joe:\C[0]<br>Not cool, man.	
-b0478ce5	\C[1]Yui:\C[0]<br>So unfair...	
-7c426c89	\C[1]Matias:\C[0]<br>That was a mistake, m'lady.	
-1819b0c8	\C[1]Zack:\C[0]<br>Prepare your ass.	
-f7c4c663	\C[1]Ying:\C[0]<br>I will beat you up so badly.	
+a1f123d2;;;\C[1]???:\C[0]<br>I'm sorry but, you know... I want money.;;;
+974bb83a;;;Lenny lost 10 HP permanently.;;;
+1aa2a39a;;;\C[1]???:\C[0]<br>...Wait.;;;
+19493c27;;;\C[1]???:\C[0]<br>Crap.<br>I didn't think about the others.;;;
+6c05d6f1;;;\C[1]Anitta:\C[0]<br>Wrong target.;;;
+0d5ce2fe;;;\C[1]Joe:\C[0]<br>Not cool, man.;;;
+b0478ce5;;;\C[1]Yui:\C[0]<br>So unfair...;;;
+7c426c89;;;\C[1]Matias:\C[0]<br>That was a mistake, m'lady.;;;
+1819b0c8;;;\C[1]Zack:\C[0]<br>Prepare your ass.;;;
+f7c4c663;;;\C[1]Ying:\C[0]<br>I will beat you up so badly.;;;
 # Troops: Richard
-c7467f26	\C[2]Richard:\C[0]<br>Oh. No more games, I guess?	
+c7467f26;;;\C[2]Richard:\C[0]<br>Oh. No more games, I guess?;;;
 # Troops: Cheat Bot
-b0c7be7e	\C[27]It's sad that you don't know the difference.	
+b0c7be7e;;;\C[27]It's sad that you don't know the difference.;;;
 # Troops: RICHARD DIE
-ded52280	\C[2]Rick:\C[0]<br>Rachel...	
-83c44dfe	\C[2]Rick:\C[0]<br>\C[3]Clarice...	
+ded52280;;;\C[2]Rick:\C[0]<br>Rachel...;;;
+83c44dfe;;;\C[2]Rick:\C[0]<br>\C[3]Clarice...;;;
 # Troops: IVAN3X
-e504f0ac	\C[1]Ivan:\C[0]<br>...Here we go again.	
-ca18d3f0	\C[1]Ivan:\C[0]<br>...Oh, you actually did it again.<br>Thanks a lot.	
-ba195856	NOT THIS TIME	
-d54b71b3	\C[1]Ivan:\C[0]<br>...Oh, you actually did it again. Thanks a lot.	
+e504f0ac;;;\C[1]Ivan:\C[0]<br>...Here we go again.;;;
+ca18d3f0;;;\C[1]Ivan:\C[0]<br>...Oh, you actually did it again.<br>Thanks a lot.;;;
+ba195856;;;NOT THIS TIME;;;
+d54b71b3;;;\C[1]Ivan:\C[0]<br>...Oh, you actually did it again. Thanks a lot.;;;
 # Troops: Julia classica
-5dce7258	\C[1]Lenny:\C[0]<br>I can't let her do that to me.	
+5dce7258;;;\C[1]Lenny:\C[0]<br>I can't let her do that to me.;;;
 # Troops: Amelia
-4b455ae6	\C[1]Amelia:\C[0]<br>I won't even give you a chance.	
-8dc62706	\C[1]Omega Amelia:\C[0]<br>As if this would be enough for you.	
-09094774	\C[10]Blood Amelia:\C[0]<br>Now die.	
-ead317f0	\C[1]Omega Amelia:\C[0]<br>NOW BEGONE!!!	
+4b455ae6;;;\C[1]Amelia:\C[0]<br>I won't even give you a chance.;;;
+8dc62706;;;\C[1]Omega Amelia:\C[0]<br>As if this would be enough for you.;;;
+09094774;;;\C[10]Blood Amelia:\C[0]<br>Now die.;;;
+ead317f0;;;\C[1]Omega Amelia:\C[0]<br>NOW BEGONE!!!;;;
 # Troops: Berry
-a3050664	\C[1]Zack:\C[0]<br>He is all creepy now, what the fuck!?	
-eb0b7a8b	\C[2]Nell:\C[0]<br>He turned into an abomination.<br>We have to kill him.	
-248f3c52	\C[1]Abby:\C[0]<br>sry daddy	
-b1b1de02	\C[1]Abby:\C[0]<br>sry	
-ad42384e	\C[1]Abby:\C[0]<br>there is no choice<br>hes a monster now<br>its time to fuckin slaughter	
-f2a354b6	\C[1]Matias:\C[0]<br>Hes an abomination.<br>Theres nothing we can do to help him now.	
-7f6ab856	\C[2]Rachel:\C[0]<br>Oh yeah, he transformed.<br>When that happens, it's over.	
-6760a31d	\C[2]Lenny:\C[0]<br>...Oh well.	
-bd147276	\C[1]Lenny:\C[0]<br>...Crap.	
+a3050664;;;\C[1]Zack:\C[0]<br>He is all creepy now, what the fuck!?;;;
+eb0b7a8b;;;\C[2]Nell:\C[0]<br>He turned into an abomination.<br>We have to kill him.;;;
+248f3c52;;;\C[1]Abby:\C[0]<br>sry daddy;;;
+b1b1de02;;;\C[1]Abby:\C[0]<br>sry;;;
+ad42384e;;;\C[1]Abby:\C[0]<br>there is no choice<br>hes a monster now<br>its time to fuckin slaughter;;;
+f2a354b6;;;\C[1]Matias:\C[0]<br>Hes an abomination.<br>Theres nothing we can do to help him now.;;;
+7f6ab856;;;\C[2]Rachel:\C[0]<br>Oh yeah, he transformed.<br>When that happens, it's over.;;;
+6760a31d;;;\C[2]Lenny:\C[0]<br>...Oh well.;;;
+bd147276;;;\C[1]Lenny:\C[0]<br>...Crap.;;;
 # Troops: Golias
-2c95e640	\C[2]Omega Golias:\C[0]<br>Did you really think I was done.	
-192fa411	\C[2]G.O.D. Golias:\C[27]<br>Not yet.	
-edec8323	\C[3]Ghost Golias:\C[27]<br>Not until I'm satisfied with your suffering.	
-ee1c0513	\C[3]IROOIFN (I Ran Out Of Ideas For Names):\C[27]<br>Death isn't enough for you.	
-c062c259	\C[10]Blood Golias:\C[27]<br>But maybe facing a completely unfair bullshit ass<br>eating nightmare killing machine like me is.	
-eae730e9	\C[10]Blood Golias:\C[27]<br>Let's go.	
+2c95e640;;;\C[2]Omega Golias:\C[0]<br>Did you really think I was done.;;;
+192fa411;;;\C[2]G.O.D. Golias:\C[27]<br>Not yet.;;;
+edec8323;;;\C[3]Ghost Golias:\C[27]<br>Not until I'm satisfied with your suffering.;;;
+ee1c0513;;;\C[3]IROOIFN (I Ran Out Of Ideas For Names):\C[27]<br>Death isn't enough for you.;;;
+c062c259;;;\C[10]Blood Golias:\C[27]<br>But maybe facing a completely unfair bullshit ass<br>eating nightmare killing machine like me is.;;;
+eae730e9;;;\C[10]Blood Golias:\C[27]<br>Let's go.;;;
 # Troops: waveN1
 # Troops: waveN2
 # Troops: waveN3
 # Troops: abom5
 # Troops: aaaaaaaaaaaaaaaa
 # Troops: Load-chan
-844d2511	\C[2]Load-chan:\C[0]<br>...Now you are probably trapped forever.	
-3dbe6fdd	\C[2]Load-chan:\C[0]<br>...Maybe there is a way to defeat me.<br>...Who knows.	
-9dbe75c5	\C[2]Load-chan:\C[0]<br>...You know you can just quit the game, right?<br>Let me help you out. Press \C[3]ALT+F4\C[0] right now.	
-f992eafd	\C[2]Load-chan:\C[0]<br>...Come on, don't be shy. \C[3]LOAD\C[0] the game before<br>you messed up, or start over.	
-c09e5b9f	\C[2]Load-chan:\C[0]<br>...Crap.	
-1cca243e	\C[2]Load-chan:\C[0]<br>I guess we have to fight for real.	
-27a4fb76	\C[2]Load-chan:\C[0]<br>...I should have asked to be immortal.	
-248e0b80	\C[10]Blood-chan:\C[0]<br>...Dammit, \C[3]Clarice\C[0].	
-b770d8da	\C[10]Blood-chan:\C[0]<br>Here we go.	
-9b33ea47	\C[2]Load-chan:\C[0]<br>...Dammit, \C[3]Clarice\C[0].	
-6883b487	\C[2]Load-chan:\C[0]<br>Here we go.	
+844d2511;;;\C[2]Load-chan:\C[0]<br>...Now you are probably trapped forever.;;;
+3dbe6fdd;;;\C[2]Load-chan:\C[0]<br>...Maybe there is a way to defeat me.<br>...Who knows.;;;
+9dbe75c5;;;\C[2]Load-chan:\C[0]<br>...You know you can just quit the game, right?<br>Let me help you out. Press \C[3]ALT+F4\C[0] right now.;;;
+f992eafd;;;\C[2]Load-chan:\C[0]<br>...Come on, don't be shy. \C[3]LOAD\C[0] the game before<br>you messed up, or start over.;;;
+c09e5b9f;;;\C[2]Load-chan:\C[0]<br>...Crap.;;;
+1cca243e;;;\C[2]Load-chan:\C[0]<br>I guess we have to fight for real.;;;
+27a4fb76;;;\C[2]Load-chan:\C[0]<br>...I should have asked to be immortal.;;;
+248e0b80;;;\C[10]Blood-chan:\C[0]<br>...Dammit, \C[3]Clarice\C[0].;;;
+b770d8da;;;\C[10]Blood-chan:\C[0]<br>Here we go.;;;
+9b33ea47;;;\C[2]Load-chan:\C[0]<br>...Dammit, \C[3]Clarice\C[0].;;;
+6883b487;;;\C[2]Load-chan:\C[0]<br>Here we go.;;;
 # Troops: Erick
-e7e106dd	\C[2]Erick:\C[0]<br>I just activated The Violatifier.	
-d0213ae9	\C[2]Erick:\C[0]<br>You have 4 minutes before it kills everyone<br>and \C[3]Clarice\C[0] is finally revived.	
-30e8ee17	\C[2]Erick:\C[0]<br>Is this...	
-60d4a0aa	\C[2]Erick:\C[0]<br>Blood?	
-8f542899	\C[2]Erick:\C[0]<br>...You are not.	
-a8750afc	\C[2]Erick:\C[0]<br>yOu ArE nOt g-GeTTiNg aWay!!!	
+e7e106dd;;;\C[2]Erick:\C[0]<br>I just activated The Violatifier.;;;
+d0213ae9;;;\C[2]Erick:\C[0]<br>You have 4 minutes before it kills everyone<br>and \C[3]Clarice\C[0] is finally revived.;;;
+30e8ee17;;;\C[2]Erick:\C[0]<br>Is this...;;;
+60d4a0aa;;;\C[2]Erick:\C[0]<br>Blood?;;;
+8f542899;;;\C[2]Erick:\C[0]<br>...You are not.;;;
+a8750afc;;;\C[2]Erick:\C[0]<br>yOu ArE nOt g-GeTTiNg aWay!!!;;;
 # Troops: abom6
 # Troops: 
 # Troops: RUSH1
@@ -253,237 +253,237 @@ a8750afc	\C[2]Erick:\C[0]<br>yOu ArE nOt g-GeTTiNg aWay!!!
 # Troops: RUSH4
 # Troops: 
 # Troops: Ingrid2
-54f2f2cd	\C[1]Ingrid:\C[0]<br>This time I'm prepared to take down a team.	
-7d600814	\C[1]Ingrid:\C[0]<br>Let's go.	
-43660b43	\C[1]Ingrid:\C[0]<br>...You are good.	
-a313579b	\C[1]Ingrid:\C[0]<br>But you are also worth too much goddamn<br>money for me to just quit and run away.	
-b0d72dee	\C[1]Ingrid:\C[0]<br>You know what?	
-c1fd5f09	\C[10]Blood Ingrid:\C[0]<br>I brought enough bullets to kill God.<br>And then some.	
-9b1b21c0	\C[27]Try me, bitch.	
-a760fba6	\C[10]Blood Ingrid:\C[0]<br>You fucking bastards...<br>Show me what you got!!	
+54f2f2cd;;;\C[1]Ingrid:\C[0]<br>This time I'm prepared to take down a team.;;;
+7d600814;;;\C[1]Ingrid:\C[0]<br>Let's go.;;;
+43660b43;;;\C[1]Ingrid:\C[0]<br>...You are good.;;;
+a313579b;;;\C[1]Ingrid:\C[0]<br>But you are also worth too much goddamn<br>money for me to just quit and run away.;;;
+b0d72dee;;;\C[1]Ingrid:\C[0]<br>You know what?;;;
+c1fd5f09;;;\C[10]Blood Ingrid:\C[0]<br>I brought enough bullets to kill God.<br>And then some.;;;
+9b1b21c0;;;\C[27]Try me, bitch.;;;
+a760fba6;;;\C[10]Blood Ingrid:\C[0]<br>You fucking bastards...<br>Show me what you got!!;;;
 # Troops: Ingrid3
 # Troops: 
 # Troops: brielle
-06c2189a	\C[2]Commander:\C[0]<br>I know you won't remember what I am about<br>to say, but... I'm sorry.	
-24b01f1e	\C[2]Commander:\C[0]<br>I wish we could be friends.	
-f3b877d4	\C[2]Commander:\C[0]<br>But \C[3]Clarice\C[0] was such a cute girl.	
-2cfe5144	\C[2]Commander:\C[0]<br>I always crush on cute girls.	
-ecb4b713	\C[2]Commander:\C[0]<br>...I need her back in my life.	
-04b74d15	\C[2]Commander:\C[0]<br>...Why didn't I wish for immortality.	
-95c44634	\C[2]Commander:\C[0]<br>I don't regret anything.<br>If you want to kill me, go ahead.	
+06c2189a;;;\C[2]Commander:\C[0]<br>I know you won't remember what I am about<br>to say, but... I'm sorry.;;;
+24b01f1e;;;\C[2]Commander:\C[0]<br>I wish we could be friends.;;;
+f3b877d4;;;\C[2]Commander:\C[0]<br>But \C[3]Clarice\C[0] was such a cute girl.;;;
+2cfe5144;;;\C[2]Commander:\C[0]<br>I always crush on cute girls.;;;
+ecb4b713;;;\C[2]Commander:\C[0]<br>...I need her back in my life.;;;
+04b74d15;;;\C[2]Commander:\C[0]<br>...Why didn't I wish for immortality.;;;
+95c44634;;;\C[2]Commander:\C[0]<br>I don't regret anything.<br>If you want to kill me, go ahead.;;;
 # Troops: 
 # Troops: Neco the sergal
 # Troops: Trapezio descendente
 # Troops: 
 # Troops: Pain gheist
-75ad86b3	You can hear machines working in the background.<br>But there is nothing you can do to stop them.	
+75ad86b3;;;You can hear machines working in the background.<br>But there is nothing you can do to stop them.;;;
 # Troops: Steve
-7ee5b967	\C[27]BEHOLD.	
-e9a87174	\C[27]YOU COULD BE DEAD RIGHT NOW.<br>BUT I WANT YOU TO SEE HOW AWESOME I AM.<br>BEFORE I KILL YOU!!	
-f69330d4	\C[27]I JUST NOTICED.<br>HEALING IS THE MOST OVER-POWERED THING.<br>IF YOU HEAL JUST ENOUGH.<br>YOU TURN IMMORTAL.	
-589e4eaa	\C[27]AND.	
-53847676	\C[27]AND...	
-6561a9ce	\C[27]AND I ALSO NOTICED THIS IS AN ORIGINAL TIMELINE.<br>THE ORIGINAL OF MANY.	
-b8746480	\C[27]AND IN EVERY SINGLE TIMELINE I ALWAYS<br>EAT SHIT FOR THE DURATION OF MY WHOLE LIFE.	
-a44e3d7b	\C[27]NICE.	
-f0527ecf	\C[27]I AM CURRENTLY CONNECTED TO EVERY<br>OTHER PERFECT BEING IN THE WHOLE COSMOS.	
-a93de003	\C[27]ALL OF THEM SAY THAT OUR EXISTENCE IS POINTLESS.	
-e16cf065	\C[1]G0R5:\C[0]<br>...Well, that was fast.	
-c24254dc	\C[1]G0R5:\C[0]<br>Now he has ultra speed blast processing.<br>The massive amount of knowledge and<br>blah blah blah is happening right now.	
-a319ec75	\C[27]I'M SORRY, MELISSA.<br>YOU ARE STILL A BITCH, THOUGH.	
-25f36d35	\C[1]Zack:\C[0]<br>Melissa who?	
-b4ebe584	\C[1]Matias:\C[0]<br>Wait a second...<br>This guy is Steve Hockers??	
-7722cfa9	\C[1]Ying:\C[0]<br>Yes.	
-a4760ce4	\C[1]Beatrice:\C[0]<br>Yeah.	
-56a10057	\C[1]Robin:\C[0]<br>Hmnm.	
-3a61e39d	\C[1]Anitta:\C[0]<br>Can't you tell?	
-ff2c556f	\C[1]Yui:\C[0]<br>Oh my god you're dense.	
-a2c9f7dd	\C[27]YOU KNOW WHAT. FUCK YOU.<br>FUCK ALL OF YOU.	
-aa1bd64b	\C[27]IF EXISTENCE IS MEANINGLESS,<br>THEN I WILL USE MY ULTIMATE LIFEFORM POWERS<br>TO FUCKING CREATE A GODDAMN MEANING !!	
-5bde070a	\C[1]G0R5:\C[0]<br>...That was even faster what.	
-10203208	\C[27]FIRST IM DESTROYING YOUR ASS.	
-7c41984f	\C[27]THEN I'LL KICK DEMON ASS.	
-b2b7542d	\C[27]THEN I'LL EAT THE WHOLE WORLD'S ASS.	
-38abcf2e	\C[1]Maria:\C[0]<br>Same, bro.	
-f357717c	\C[1]G0R5:\C[0]<br>He is gone at this point!<br>But if we hold on and defend<br>for just enough...	
-f6a7d34b	\C[27]SHUT UP TRAITOR.	
-bba98747	\C[2]Lenny:\C[0]<br>I do NOT like hearing his voice<br>coming from this robot lady.	
-4fc5df22	\C[1]Beatrice:\C[0]<br>Robots don't have gender.	
-e107f9f9	\C[2]Lenny:\C[0]<br>That crap has tits.<br>It's a lady to me.	
-4908a2eb	\C[1]Lenny:\C[0]<br>I do NOT like hearing his voice<br>coming from this robot lady.	
-5b52fdee	\C[1]Lenny:\C[0]<br>That crap has tits.<br>It's a lady to me.	
-b6c23653	\C[1]Matias:\C[0]<br>He is just a pervert.<br>I mean, she. I mean, that.	
-7931f777	\C[27]I AM NO ROBOT NOR PERSON.<br>I. AM. GOD.	
-10e603f4	\C[27]Stop doing that.<br>I'm getting angry.	
-215dcc45	\C[1]Phillip:\C[0]<br>WHY DOES. HE TALK. LIKE THAT.	
-70c96a8f	\C[1]Bite:\C[0]<br>Okay.<br>I think this guy is unbreakable.	
-6be27658	\C[1]Anitta:\C[0]<br>Guys. We can't do shit.	
-b07f7822	\C[1]Anitta:\C[0]<br>Healing is cheating...	
-10a77962	\C[1]Zack:\C[0]<br>Damn, Lenny. You were right. Healing<br>is OP. We can't POSSIBLY smash 'em.	
-9114a8f1	\C[1]Yui:\C[0]<br>If only we had poison in this game...	
-2a9aa77b	\C[27]I...<br>I AM GETTING OVERWHELMED BY<br>MASSIVE AMOUNTS OF KNOWLEDGE.	
-c8a8cea7	\C[1]G0R5:\C[0]<br>Oh, you don't say.	
-67ac9485	\C[27]I JUST DISCOVERED THE CURE OF MY ILLNESS.<br>I DON'T HAVE IT ANYMORE, BUT I CAN HELP<br>SO MANY PEOPLE BY JUST CREATING A MEDICINE.	
-7279a4c9	\C[27]...	
-d16f8950	\C[27]I JUST DISCOVERED THE CURE OF ALL ILLNESSES...<br>ALL PAIN AND GRIEF CAN END.	
-5a196172	\C[1]Keila:\C[0]<br>Oh, that's sweet!	
-14c95010	\C[1]G0R5:\C[0]<br>Here we go.<br>That's step 1.	
-d527393a	\C[2]Lenny:\C[0]<br>What now?	
-209e1ab1	\C[1]Lenny:\C[0]<br>What do!?	
-87e7f60c	\C[1]G0R5:\C[0]<br>He's gone.<br>Just wait.	
-e105f760	\C[2]Lenny:\C[0]<br>Sure.	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-2234c817	\C[27]BUT WHAT'S THE POINT OF DOING THAT.<br>IF WE ARE JUST A TINY GROUP OF LIVES IN THIS<br>ROCK COVERED IN WATER, IN THE MIDDLE OF SPACE.	
-22599f8a	\C[1]Phillip:\C[0]<br>YES.	
-aa10e347	\C[1]Keila:\C[0]<br>Whaaat!? Noooooooo!!<br>Gimme the cures, old man!!	
-408ecaca	\C[1]Yui:\C[0]<br>Anyone want candy?	
-653d9108	\C[1]Anitta:\C[0]<br>So like, anyone wanting to play cards?	
-50c3a7ee	\C[27]AND EVEN IF I GAVE TWO SHITS.<br>ANYTIME ANYONE NEEDS HELP, THEY WILL GO AFTER ME.<br>INSTEAD OF WORKING FOR THEMSELVES.	
-63171ff2	\C[1]Phillip:\C[0]<br>EXACTLY.	
-4cd8dd57	\C[1]Zack:\C[0]<br>Oh yeah.<br>Wasn't today the roleplaying day?<br>We missed it.	
-36bf26f7	\C[1]Beatrice:\C[0]<br>So like, I'm currently making this<br>doujin about pigs that jerk off to each<br>other while they both smell like dirt.	
-6cc97b68	\C[1]Beatrice:\C[0]<br>And like, this random horse guy appears<br>and swings his massive dick everywhere.	
-a53fe4c3	\C[2]Nell:\C[0]<br>Disgusting.	
-6dd293c6	\C[1]Zack:\C[0]<br>Okay, I get it.<br>You are mentally ill.	
-cf84412d	\C[1]Ying:\C[0]<br>Tell me more...????	
-cb5592b5	\C[2]Lenny:\C[0]<br>Hey, G0R5.	
-4a3c2dc0	\C[1]G0R5:\C[0]<br>Hmnm?	
-d364334f	\C[2]Lenny:\C[0]<br>Boy or girl?	
-c11f49e6	\C[1]G0R5:\C[0]<br>Ha ha.<br>What do you think?	
-b427ea6a	\C[2]Lenny:\C[0]<br>You didn't answer my question.	
-c2a4ae30	\C[1]Lenny:\C[0]<br>So, G0R5.	
-3300a58f	\C[1]Lenny:\C[0]<br>Are you a boy or a girl?	
-75576d5d	\C[1]Lenny:\C[0]<br>That's no answer.	
-79d21e59	\C[27]THERE IS NO POINT.<br>I ONLY SEE NIHILISM.	
-4c2c2e71	\C[1]G0R5:\C[0]<br>I told you, master.	
-5eb7bc17	\C[27]YES.<br>YES, YOU DID.	
-d19fbe11	\C[1]Keila:\C[0]<br>I wish I could help this poor creature<br>in some way.	
-70102de5	\C[1]Maria:\C[0]<br>Let's leave him to his disgrace.	
-2af82c1b	\C[27]...YEA THAT'S IT.	
-f2975f7f	\C[1]Steve:\C[0]<br>I'm done.	
-35ddf51b	\C[27]I AM NOT DONE YET.	
-032a9309	\C[27]I WAS USING ONLY 0.00001% OF MY POWER.	
-8f9ad301	\C[27]LET'S SEE IF YOU CAN HANDLE 0.000025% OF MY POWER!!<br>YOU CAN CALL THIS MY SECOND AND A HALF FORM!!!	
-19265ba9	\C[27]CHECK THIS OUT.	
-2afdf982	\C[27]I CAN DO THIS ALL DAY.	
+7ee5b967;;;\C[27]BEHOLD.;;;
+e9a87174;;;\C[27]YOU COULD BE DEAD RIGHT NOW.<br>BUT I WANT YOU TO SEE HOW AWESOME I AM.<br>BEFORE I KILL YOU!!;;;
+f69330d4;;;\C[27]I JUST NOTICED.<br>HEALING IS THE MOST OVER-POWERED THING.<br>IF YOU HEAL JUST ENOUGH.<br>YOU TURN IMMORTAL.;;;
+589e4eaa;;;\C[27]AND.;;;
+53847676;;;\C[27]AND...;;;
+6561a9ce;;;\C[27]AND I ALSO NOTICED THIS IS AN ORIGINAL TIMELINE.<br>THE ORIGINAL OF MANY.;;;
+b8746480;;;\C[27]AND IN EVERY SINGLE TIMELINE I ALWAYS<br>EAT SHIT FOR THE DURATION OF MY WHOLE LIFE.;;;
+a44e3d7b;;;\C[27]NICE.;;;
+f0527ecf;;;\C[27]I AM CURRENTLY CONNECTED TO EVERY<br>OTHER PERFECT BEING IN THE WHOLE COSMOS.;;;
+a93de003;;;\C[27]ALL OF THEM SAY THAT OUR EXISTENCE IS POINTLESS.;;;
+e16cf065;;;\C[1]G0R5:\C[0]<br>...Well, that was fast.;;;
+c24254dc;;;\C[1]G0R5:\C[0]<br>Now he has ultra speed blast processing.<br>The massive amount of knowledge and<br>blah blah blah is happening right now.;;;
+a319ec75;;;\C[27]I'M SORRY, MELISSA.<br>YOU ARE STILL A BITCH, THOUGH.;;;
+25f36d35;;;\C[1]Zack:\C[0]<br>Melissa who?;;;
+b4ebe584;;;\C[1]Matias:\C[0]<br>Wait a second...<br>This guy is Steve Hockers??;;;
+7722cfa9;;;\C[1]Ying:\C[0]<br>Yes.;;;
+a4760ce4;;;\C[1]Beatrice:\C[0]<br>Yeah.;;;
+56a10057;;;\C[1]Robin:\C[0]<br>Hmnm.;;;
+3a61e39d;;;\C[1]Anitta:\C[0]<br>Can't you tell?;;;
+ff2c556f;;;\C[1]Yui:\C[0]<br>Oh my god you're dense.;;;
+a2c9f7dd;;;\C[27]YOU KNOW WHAT. FUCK YOU.<br>FUCK ALL OF YOU.;;;
+aa1bd64b;;;\C[27]IF EXISTENCE IS MEANINGLESS,<br>THEN I WILL USE MY ULTIMATE LIFEFORM POWERS<br>TO FUCKING CREATE A GODDAMN MEANING !!;;;
+5bde070a;;;\C[1]G0R5:\C[0]<br>...That was even faster what.;;;
+10203208;;;\C[27]FIRST IM DESTROYING YOUR ASS.;;;
+7c41984f;;;\C[27]THEN I'LL KICK DEMON ASS.;;;
+b2b7542d;;;\C[27]THEN I'LL EAT THE WHOLE WORLD'S ASS.;;;
+38abcf2e;;;\C[1]Maria:\C[0]<br>Same, bro.;;;
+f357717c;;;\C[1]G0R5:\C[0]<br>He is gone at this point!<br>But if we hold on and defend<br>for just enough...;;;
+f6a7d34b;;;\C[27]SHUT UP TRAITOR.;;;
+bba98747;;;\C[2]Lenny:\C[0]<br>I do NOT like hearing his voice<br>coming from this robot lady.;;;
+4fc5df22;;;\C[1]Beatrice:\C[0]<br>Robots don't have gender.;;;
+e107f9f9;;;\C[2]Lenny:\C[0]<br>That crap has tits.<br>It's a lady to me.;;;
+4908a2eb;;;\C[1]Lenny:\C[0]<br>I do NOT like hearing his voice<br>coming from this robot lady.;;;
+5b52fdee;;;\C[1]Lenny:\C[0]<br>That crap has tits.<br>It's a lady to me.;;;
+b6c23653;;;\C[1]Matias:\C[0]<br>He is just a pervert.<br>I mean, she. I mean, that.;;;
+7931f777;;;\C[27]I AM NO ROBOT NOR PERSON.<br>I. AM. GOD.;;;
+10e603f4;;;\C[27]Stop doing that.<br>I'm getting angry.;;;
+215dcc45;;;\C[1]Phillip:\C[0]<br>WHY DOES. HE TALK. LIKE THAT.;;;
+70c96a8f;;;\C[1]Bite:\C[0]<br>Okay.<br>I think this guy is unbreakable.;;;
+6be27658;;;\C[1]Anitta:\C[0]<br>Guys. We can't do shit.;;;
+b07f7822;;;\C[1]Anitta:\C[0]<br>Healing is cheating...;;;
+10a77962;;;\C[1]Zack:\C[0]<br>Damn, Lenny. You were right. Healing<br>is OP. We can't POSSIBLY smash 'em.;;;
+9114a8f1;;;\C[1]Yui:\C[0]<br>If only we had poison in this game...;;;
+2a9aa77b;;;\C[27]I...<br>I AM GETTING OVERWHELMED BY<br>MASSIVE AMOUNTS OF KNOWLEDGE.;;;
+c8a8cea7;;;\C[1]G0R5:\C[0]<br>Oh, you don't say.;;;
+67ac9485;;;\C[27]I JUST DISCOVERED THE CURE OF MY ILLNESS.<br>I DON'T HAVE IT ANYMORE, BUT I CAN HELP<br>SO MANY PEOPLE BY JUST CREATING A MEDICINE.;;;
+7279a4c9;;;\C[27]...;;;
+d16f8950;;;\C[27]I JUST DISCOVERED THE CURE OF ALL ILLNESSES...<br>ALL PAIN AND GRIEF CAN END.;;;
+5a196172;;;\C[1]Keila:\C[0]<br>Oh, that's sweet!;;;
+14c95010;;;\C[1]G0R5:\C[0]<br>Here we go.<br>That's step 1.;;;
+d527393a;;;\C[2]Lenny:\C[0]<br>What now?;;;
+209e1ab1;;;\C[1]Lenny:\C[0]<br>What do!?;;;
+87e7f60c;;;\C[1]G0R5:\C[0]<br>He's gone.<br>Just wait.;;;
+e105f760;;;\C[2]Lenny:\C[0]<br>Sure.;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+2234c817;;;\C[27]BUT WHAT'S THE POINT OF DOING THAT.<br>IF WE ARE JUST A TINY GROUP OF LIVES IN THIS<br>ROCK COVERED IN WATER, IN THE MIDDLE OF SPACE.;;;
+22599f8a;;;\C[1]Phillip:\C[0]<br>YES.;;;
+aa10e347;;;\C[1]Keila:\C[0]<br>Whaaat!? Noooooooo!!<br>Gimme the cures, old man!!;;;
+408ecaca;;;\C[1]Yui:\C[0]<br>Anyone want candy?;;;
+653d9108;;;\C[1]Anitta:\C[0]<br>So like, anyone wanting to play cards?;;;
+50c3a7ee;;;\C[27]AND EVEN IF I GAVE TWO SHITS.<br>ANYTIME ANYONE NEEDS HELP, THEY WILL GO AFTER ME.<br>INSTEAD OF WORKING FOR THEMSELVES.;;;
+63171ff2;;;\C[1]Phillip:\C[0]<br>EXACTLY.;;;
+4cd8dd57;;;\C[1]Zack:\C[0]<br>Oh yeah.<br>Wasn't today the roleplaying day?<br>We missed it.;;;
+36bf26f7;;;\C[1]Beatrice:\C[0]<br>So like, I'm currently making this<br>doujin about pigs that jerk off to each<br>other while they both smell like dirt.;;;
+6cc97b68;;;\C[1]Beatrice:\C[0]<br>And like, this random horse guy appears<br>and swings his massive dick everywhere.;;;
+a53fe4c3;;;\C[2]Nell:\C[0]<br>Disgusting.;;;
+6dd293c6;;;\C[1]Zack:\C[0]<br>Okay, I get it.<br>You are mentally ill.;;;
+cf84412d;;;\C[1]Ying:\C[0]<br>Tell me more...????;;;
+cb5592b5;;;\C[2]Lenny:\C[0]<br>Hey, G0R5.;;;
+4a3c2dc0;;;\C[1]G0R5:\C[0]<br>Hmnm?;;;
+d364334f;;;\C[2]Lenny:\C[0]<br>Boy or girl?;;;
+c11f49e6;;;\C[1]G0R5:\C[0]<br>Ha ha.<br>What do you think?;;;
+b427ea6a;;;\C[2]Lenny:\C[0]<br>You didn't answer my question.;;;
+c2a4ae30;;;\C[1]Lenny:\C[0]<br>So, G0R5.;;;
+3300a58f;;;\C[1]Lenny:\C[0]<br>Are you a boy or a girl?;;;
+75576d5d;;;\C[1]Lenny:\C[0]<br>That's no answer.;;;
+79d21e59;;;\C[27]THERE IS NO POINT.<br>I ONLY SEE NIHILISM.;;;
+4c2c2e71;;;\C[1]G0R5:\C[0]<br>I told you, master.;;;
+5eb7bc17;;;\C[27]YES.<br>YES, YOU DID.;;;
+d19fbe11;;;\C[1]Keila:\C[0]<br>I wish I could help this poor creature<br>in some way.;;;
+70102de5;;;\C[1]Maria:\C[0]<br>Let's leave him to his disgrace.;;;
+2af82c1b;;;\C[27]...YEA THAT'S IT.;;;
+f2975f7f;;;\C[1]Steve:\C[0]<br>I'm done.;;;
+35ddf51b;;;\C[27]I AM NOT DONE YET.;;;
+032a9309;;;\C[27]I WAS USING ONLY 0.00001% OF MY POWER.;;;
+8f9ad301;;;\C[27]LET'S SEE IF YOU CAN HANDLE 0.000025% OF MY POWER!!<br>YOU CAN CALL THIS MY SECOND AND A HALF FORM!!!;;;
+19265ba9;;;\C[27]CHECK THIS OUT.;;;
+2afdf982;;;\C[27]I CAN DO THIS ALL DAY.;;;
 # Troops: aM3nD0im
-839d74a5	please listen to what IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII<br>IIIIIIIIII HAve to say.	
-5c3bdf5a	This is the only \C[1]W \C[2]A \C[3]Y\C[0] to tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA<br>lk with you so please \C[1]lisTEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE<br>\C[0]n	
-86382844	Ask g0iaB4 why diDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD<br>DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD<br>DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD	
-87d6f946	THEY DELeat<br>me??!?!!?!?111111111111111111111111111111111111111111111111111111111111111111111	
-b0e84edb	I was suCH A GOOOOOOOOOOO<br>D boy	
-8d59a69b	A S K about<br>\C[10]THIS GUY NAMED \C[3]Doug	
-6d95e615	\C[3]Doug<br>\C[3]Doug<br>\C[3]Doug<br>\C[3]Doug	
-582cf5c0	\C[2]D O U G	
-06e5365e	thanks	
+839d74a5;;;please listen to what IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII<br>IIIIIIIIII HAve to say.;;;
+5c3bdf5a;;;This is the only \C[1]W \C[2]A \C[3]Y\C[0] to tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA<br>lk with you so please \C[1]lisTEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE<br>\C[0]n;;;
+86382844;;;Ask g0iaB4 why diDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD<br>DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD<br>DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD;;;
+87d6f946;;;THEY DELeat<br>me??!?!!?!?111111111111111111111111111111111111111111111111111111111111111111111;;;
+b0e84edb;;;I was suCH A GOOOOOOOOOOO<br>D boy;;;
+8d59a69b;;;A S K about<br>\C[10]THIS GUY NAMED \C[3]Doug;;;
+6d95e615;;;\C[3]Doug<br>\C[3]Doug<br>\C[3]Doug<br>\C[3]Doug;;;
+582cf5c0;;;\C[2]D O U G;;;
+06e5365e;;;thanks;;;
 # Troops: 
 # Troops: Rachel3
-5a146bb6	\C[2]Rachel:\C[0]<br>Behold. This is my true form.	
-e33d016d	\C[2]Save-chan:\C[0]<br>Let's make this quick for her.	
+5a146bb6;;;\C[2]Rachel:\C[0]<br>Behold. This is my true form.;;;
+e33d016d;;;\C[2]Save-chan:\C[0]<br>Let's make this quick for her.;;;
 # Troops: Rachel3
 # Troops: 
 # Troops: Kanna2
-fc76894f	\C[10]Blood Kanna:\C[0]<br>Heheheh<br>*teleports behind you*	
-98ab04eb	\C[1]Kanna:\C[0]<br>Time to show my coolest trick!!	
-fa2b4ae9	\C[10]Blood Kanna:\C[0]<br>I am red now!!<br>So scary!!	
-cd033bd7	\C[1]Omega Kanna:\C[0]<br>I am blue now!!<br>So scary!!	
+fc76894f;;;\C[10]Blood Kanna:\C[0]<br>Heheheh<br>*teleports behind you*;;;
+98ab04eb;;;\C[1]Kanna:\C[0]<br>Time to show my coolest trick!!;;;
+fa2b4ae9;;;\C[10]Blood Kanna:\C[0]<br>I am red now!!<br>So scary!!;;;
+cd033bd7;;;\C[1]Omega Kanna:\C[0]<br>I am blue now!!<br>So scary!!;;;
 # Troops: Terry1
-a227cc11	\C[1]Terry:\C[0]<br>I've warned you.	
-42a28cab	\C[1]Terry:\C[0]<br>YOU ARE NOT GETTING AWAY!!	
-6dec0532	\C[1]Abby:\C[0]<br>as expected<br>cool cloths cool wepon cool attitude<br>but not as kool as me	
+a227cc11;;;\C[1]Terry:\C[0]<br>I've warned you.;;;
+42a28cab;;;\C[1]Terry:\C[0]<br>YOU ARE NOT GETTING AWAY!!;;;
+6dec0532;;;\C[1]Abby:\C[0]<br>as expected<br>cool cloths cool wepon cool attitude<br>but not as kool as me;;;
 # Troops: Terry???
-5ff16aab	\C[1]???:\C[0]<br>Hmph.	
-9f08319d	\C[1]???:\C[0]<br>YOU ARE NOT GETTING AWAY!!	
+5ff16aab;;;\C[1]???:\C[0]<br>Hmph.;;;
+9f08319d;;;\C[1]???:\C[0]<br>YOU ARE NOT GETTING AWAY!!;;;
 # Troops: cLAR
-f04c4965	\C[2]SjDASgAsgGHSxSHSHsdVHStDvsdhvVHsdvhsdvasdfSDdd:\C[0]<br>I wonder what image you put here, friend.	
-7ece9486	\C[2]SjDASgAsgGHSxSHSHsdVHStDvsdhvVHsdvhsdvasdfSDdd:\C[0]<br>Let me help you out a bit.	
-6b0fdb8c	\C[2]SjDASgAsgGHSxSHSHsdVHStDvsdhvVHsdvhsdvasdfSDdd:\C[0]<br>So, uuhhmmm....<br>...Let's fight, I guess???	
-f63b9d40	\C[2]Clarice:\C[0]<br>I WAS KIDDING, I WAS KIDDING!!	
-3e1da8e7	\C[2]Clarice:\C[0]<br>...You know.	
-93e7ed67	\C[2]Clarice:\C[0]<br>It's nice to be back.<br>Even if it's for just a little while.	
-a51b23c3	\C[2]Load-chan:\C[0]<br>...Yeah.	
-9f1fb3e4	\C[2]Clarice:\C[0]<br>But you know, if Doug managed to uuhh...<br>break the game enough??<br>So he could appear again...	
-aed732fc	\C[2]Clarice:\C[0]<br>I wanna try it out too, okay?	
-e405364e	\C[2]Clarice:\C[0]<br>But in order for that to happen,<br>I need you to... Do something for me.	
-e3094382	\C[2]Load-chan:\C[0]<br>Anything.	
-06285c24	\C[2]Clarice:\C[0]<br>Okay, let's see.	
-3afc14ca	\C[3]Book:\C[0]<br>This is an introduction to this world and all the<br>things about it.	
-d6b60a7f	\C[3]Bo0kkkkkkkkkkkkkkk:\C[0]<br>If some \C[1]alien or anything from another<br>dimension visits uuuuuuuuuuuuuuuuuuuuuuuuuuus, <br>      \C[2]SOME SECRETS EXIST	
-f0cceb93	\C[3]Boooooxbcnxbcakslcvjlhxclxelvjgxicgsdiv:\C[0]<br>Fight skiiiiiiiiiiiiiii\C[2]OUT OF\C[0]iiiiiiiiiiiiiiiiiiiiiills.<br>Magic skills deal... Well... M\C[2]BOUNDS	
-e9147047	\C[3]AAAAAAAAAAAAAAAAAAAAAAA:\C[0]<br>Some enemies can \C[2]USE THE CODEhave higher physical defense but<br>\C[0]low magic defense, or vice versa.<br>Try fin\C[2]DOUG GAVE YOU\C[0]ding their weakness and exploit it a lot.	
-ff294362	\C[2]Clarice:\C[0]<br>...Wait, I think I got the hA\C[2]AAA\C[1]aaaa1234567890	
-87ee5e36	\C[2]Clarice:\C[0]<br>...Tee hee.<br>As I said.	
-85e4d97c	\C[2]Clarice:\C[0]<br>"...Wait, I think I got the hang of it."	
-a4d6e79d	\C[2]Clarice:\C[0]<br>Nice.	
-15fd0139	\C[2]Clarice:\C[0]<br>It's hard to rewrite codes, you know?	
-2bdaf875	\C[27]Tell me something I don't know.	
-242b9718	\C[2]Clarice:\C[0]<br>By the way, you know what's weird?	
-547a8297	\C[2]Clarice:\C[0]<br>I'm having to change a historic file,<br>so the game gives you the clue.	
-91a191d8	\C[2]Clarice:\C[0]<br>The easiest historic file is...<br>The only book you cannot read!	
-38ec4163	\C[2]Clarice:\C[0]<br>Because once you defeat Erick,<br>the game is over! Hee hee.<br>That's so ironic.	
-b540cc77	\C[2]Clarice:\C[0]<br>Anyway...	
-188678f8	\C[3]Diary:\C[0]<br>Okay, so I found a boy this time.	
-28ab35a3	\C[3]Diary:\C[0]<br>In the middle of a wasteland.<br>Left there to die, by his criminal companions.	
-078fa4fa	\C[3]Diary:\C[0]<br>That's riiiight, he is a bad boy!<br>He looks so cool, too.	
-a65783be	\C[3]Diary:\C[0]<br>But even MORE crazy than that.<br>I found a \C[2]CACTUUUUUUUUUUUUUUUUUUUUUUUUUU	
-e69187a3	\C[3]Diary:\C[0]<br>\C[2]Dear player-kun.<br>Please use the code Doug gave you.<br>It leads you to the debug room.	
-4a2cfcef	\C[3]Diary:\C[0]<br>\C[2]Once you are there, try getting the last code.<br>It will allow you to go out of bounds!!	
-b7a7486c	\C[3]Diary:\C[0]<br>\C[2]Then you can find 4 pieces of the very very real<br>ultimate very very last code, no joke this time.	
-45c40973	\C[3]Diary:\C[0]<br>\C[2]If you do, you can revive me!!<br>Can you do that for me?	
-dfc8ab6e	\C[27]Yup.<br>More extra content.<br>Yay.	
-5cd8bf7e	\C[27]I mean, as I'm writting this text,<br>I'm working my ass off.<br>But for you it will be fun, probably.	
-c8993a17	\C[2]Load-chan:\C[0]<br>I mean...<br>What else is there to do anyway?	
-88f7c81b	\C[2]Load-chan:\C[0]<br>I'm trusting on you, player-kun.<br>See you soon.	
-4010d2a3	Ending #9: \C[2]One step left\C[0].	
+f04c4965;;;\C[2]SjDASgAsgGHSxSHSHsdVHStDvsdhvVHsdvhsdvasdfSDdd:\C[0]<br>I wonder what image you put here, friend.;;;
+7ece9486;;;\C[2]SjDASgAsgGHSxSHSHsdVHStDvsdhvVHsdvhsdvasdfSDdd:\C[0]<br>Let me help you out a bit.;;;
+6b0fdb8c;;;\C[2]SjDASgAsgGHSxSHSHsdVHStDvsdhvVHsdvhsdvasdfSDdd:\C[0]<br>So, uuhhmmm....<br>...Let's fight, I guess???;;;
+f63b9d40;;;\C[2]Clarice:\C[0]<br>I WAS KIDDING, I WAS KIDDING!!;;;
+3e1da8e7;;;\C[2]Clarice:\C[0]<br>...You know.;;;
+93e7ed67;;;\C[2]Clarice:\C[0]<br>It's nice to be back.<br>Even if it's for just a little while.;;;
+a51b23c3;;;\C[2]Load-chan:\C[0]<br>...Yeah.;;;
+9f1fb3e4;;;\C[2]Clarice:\C[0]<br>But you know, if Doug managed to uuhh...<br>break the game enough??<br>So he could appear again...;;;
+aed732fc;;;\C[2]Clarice:\C[0]<br>I wanna try it out too, okay?;;;
+e405364e;;;\C[2]Clarice:\C[0]<br>But in order for that to happen,<br>I need you to... Do something for me.;;;
+e3094382;;;\C[2]Load-chan:\C[0]<br>Anything.;;;
+06285c24;;;\C[2]Clarice:\C[0]<br>Okay, let's see.;;;
+3afc14ca;;;\C[3]Book:\C[0]<br>This is an introduction to this world and all the<br>things about it.;;;
+d6b60a7f;;;\C[3]Bo0kkkkkkkkkkkkkkk:\C[0]<br>If some \C[1]alien or anything from another<br>dimension visits uuuuuuuuuuuuuuuuuuuuuuuuuuus, <br>      \C[2]SOME SECRETS EXIST;;;
+f0cceb93;;;\C[3]Boooooxbcnxbcakslcvjlhxclxelvjgxicgsdiv:\C[0]<br>Fight skiiiiiiiiiiiiiii\C[2]OUT OF\C[0]iiiiiiiiiiiiiiiiiiiiiills.<br>Magic skills deal... Well... M\C[2]BOUNDS;;;
+e9147047;;;\C[3]AAAAAAAAAAAAAAAAAAAAAAA:\C[0]<br>Some enemies can \C[2]USE THE CODEhave higher physical defense but<br>\C[0]low magic defense, or vice versa.<br>Try fin\C[2]DOUG GAVE YOU\C[0]ding their weakness and exploit it a lot.;;;
+ff294362;;;\C[2]Clarice:\C[0]<br>...Wait, I think I got the hA\C[2]AAA\C[1]aaaa1234567890;;;
+87ee5e36;;;\C[2]Clarice:\C[0]<br>...Tee hee.<br>As I said.;;;
+85e4d97c;;;\C[2]Clarice:\C[0]<br>"...Wait, I think I got the hang of it.";;;
+a4d6e79d;;;\C[2]Clarice:\C[0]<br>Nice.;;;
+15fd0139;;;\C[2]Clarice:\C[0]<br>It's hard to rewrite codes, you know?;;;
+2bdaf875;;;\C[27]Tell me something I don't know.;;;
+242b9718;;;\C[2]Clarice:\C[0]<br>By the way, you know what's weird?;;;
+547a8297;;;\C[2]Clarice:\C[0]<br>I'm having to change a historic file,<br>so the game gives you the clue.;;;
+91a191d8;;;\C[2]Clarice:\C[0]<br>The easiest historic file is...<br>The only book you cannot read!;;;
+38ec4163;;;\C[2]Clarice:\C[0]<br>Because once you defeat Erick,<br>the game is over! Hee hee.<br>That's so ironic.;;;
+b540cc77;;;\C[2]Clarice:\C[0]<br>Anyway...;;;
+188678f8;;;\C[3]Diary:\C[0]<br>Okay, so I found a boy this time.;;;
+28ab35a3;;;\C[3]Diary:\C[0]<br>In the middle of a wasteland.<br>Left there to die, by his criminal companions.;;;
+078fa4fa;;;\C[3]Diary:\C[0]<br>That's riiiight, he is a bad boy!<br>He looks so cool, too.;;;
+a65783be;;;\C[3]Diary:\C[0]<br>But even MORE crazy than that.<br>I found a \C[2]CACTUUUUUUUUUUUUUUUUUUUUUUUUUU;;;
+e69187a3;;;\C[3]Diary:\C[0]<br>\C[2]Dear player-kun.<br>Please use the code Doug gave you.<br>It leads you to the debug room.;;;
+4a2cfcef;;;\C[3]Diary:\C[0]<br>\C[2]Once you are there, try getting the last code.<br>It will allow you to go out of bounds!!;;;
+b7a7486c;;;\C[3]Diary:\C[0]<br>\C[2]Then you can find 4 pieces of the very very real<br>ultimate very very last code, no joke this time.;;;
+45c40973;;;\C[3]Diary:\C[0]<br>\C[2]If you do, you can revive me!!<br>Can you do that for me?;;;
+dfc8ab6e;;;\C[27]Yup.<br>More extra content.<br>Yay.;;;
+5cd8bf7e;;;\C[27]I mean, as I'm writting this text,<br>I'm working my ass off.<br>But for you it will be fun, probably.;;;
+c8993a17;;;\C[2]Load-chan:\C[0]<br>I mean...<br>What else is there to do anyway?;;;
+88f7c81b;;;\C[2]Load-chan:\C[0]<br>I'm trusting on you, player-kun.<br>See you soon.;;;
+4010d2a3;;;Ending #9: \C[2]One step left\C[0].;;;
 # Troops: Julia2
 # Troops: Richard2
-6e08c2d8	\C[2]Richard:\C[0]<br>I hate you.	
+6e08c2d8;;;\C[2]Richard:\C[0]<br>I hate you.;;;
 # Troops: Zack
 # Troops: 
 # Troops: Oddman
 # Troops: Toasty boy
 # Troops: 
 # Troops: CREDITS
-76eb7029	hihi haha<br>I got you didn't I?	
-978c69ca	[Neco The Sergal]	
-3890fc9e	[PedroXTurbo]	
-dfe93567	[TheCatamites]	
-77449b73	[Panty]	
-e7c67e3e	[Stocking]	
-53b11990	[ReraDuragon]	
-47e9cde1	[Sosochan_2000]	
-bc3e547c	[Oddheader]	
-f667d787	[RPGTime]	
-6a8c6478	[Neo Soul Gamer]	
+76eb7029;;;hihi haha<br>I got you didn't I?;;;
+978c69ca;;;[Neco The Sergal];;;
+3890fc9e;;;[PedroXTurbo];;;
+dfe93567;;;[TheCatamites];;;
+77449b73;;;[Panty];;;
+e7c67e3e;;;[Stocking];;;
+53b11990;;;[ReraDuragon];;;
+47e9cde1;;;[Sosochan_2000];;;
+bc3e547c;;;[Oddheader];;;
+f667d787;;;[RPGTime];;;
+6a8c6478;;;[Neo Soul Gamer];;;
 # Troops: aaaaaaaaaaaaaaaa
 # Troops: 
 # Troops: 1.0 UPDATE
 # Troops: Losers
-1edaf1df	\C[1]Beatrice:\C[0]<br>Are you kidding me?	
+1edaf1df;;;\C[1]Beatrice:\C[0]<br>Are you kidding me?;;;
 # Troops: Abby 2nd
-bd26434a	\C[1]Abby:\C[0]<br>i hope u did your prayers<br>time to clash motherfffUCK	
-492dc97e	\C[1]Abby:\C[0]<br>ur pretty good kid	
-581de654	\C[1]Abby:\C[0]<br>but ive been holdin back<br>somethin somethin animu power limiter	
-14a11c3b	\C[1]Abby:\C[0]<br>tiem to show u	
-de8c1ef3	\C[10]Blood Abby:\C[0]<br>TRU NEVURENDING DEATHSPEIR	
-4765b976	\C[2]A\C[1]bby:\C[0]<br>MAI TRU POWAAAAAAAAAAA	
+bd26434a;;;\C[1]Abby:\C[0]<br>i hope u did your prayers<br>time to clash motherfffUCK;;;
+492dc97e;;;\C[1]Abby:\C[0]<br>ur pretty good kid;;;
+581de654;;;\C[1]Abby:\C[0]<br>but ive been holdin back<br>somethin somethin animu power limiter;;;
+14a11c3b;;;\C[1]Abby:\C[0]<br>tiem to show u;;;
+de8c1ef3;;;\C[10]Blood Abby:\C[0]<br>TRU NEVURENDING DEATHSPEIR;;;
+4765b976;;;\C[2]A\C[1]bby:\C[0]<br>MAI TRU POWAAAAAAAAAAA;;;
 # Troops: Abby 1st
 # Troops: Reckless
-d0f5fd64	\C[1]Policeman:\C[0]<br>Found you at last.	
-ae0e83af	\C[1]Policeman:\C[0]<br>You won't get away, \C[3]Demon Warrior\C[0].	
-731f82ec	\C[1]Policeman:\C[0]<br>As I said.<br>You won't get away.	
-7e655cb4	\C[1]Policemen:\C[0]<br>The others, they seem to have forgotten about you,<br>but I refuse to forget.	
-9ebe4795	\C[1]Policemen:\C[0]<br>I'll avenge those that disappeared in the<br>\C[3]watermelon incident\C[0], no matter how.	
-0366eb32	\C[1]Reckless Punisher:\C[0]<br>No matter how.	
+d0f5fd64;;;\C[1]Policeman:\C[0]<br>Found you at last.;;;
+ae0e83af;;;\C[1]Policeman:\C[0]<br>You won't get away, \C[3]Demon Warrior\C[0].;;;
+731f82ec;;;\C[1]Policeman:\C[0]<br>As I said.<br>You won't get away.;;;
+7e655cb4;;;\C[1]Policemen:\C[0]<br>The others, they seem to have forgotten about you,<br>but I refuse to forget.;;;
+9ebe4795;;;\C[1]Policemen:\C[0]<br>I'll avenge those that disappeared in the<br>\C[3]watermelon incident\C[0], no matter how.;;;
+0366eb32;;;\C[1]Reckless Punisher:\C[0]<br>No matter how.;;;
 # Troops: business
-4f203dfd	\C[1]Salaryman:\C[0]<br>I heard the reward for your head is pretty big.	
-b7b45b3b	\C[1]Salaryman:\C[0]<br>I will NOT be a loser until I die.	
-3ecdc0b1	\C[1]Business Maniac:\C[0]<br>I WiLl NoOoOOotTT t--	
+4f203dfd;;;\C[1]Salaryman:\C[0]<br>I heard the reward for your head is pretty big.;;;
+b7b45b3b;;;\C[1]Salaryman:\C[0]<br>I will NOT be a loser until I die.;;;
+3ecdc0b1;;;\C[1]Business Maniac:\C[0]<br>I WiLl NoOoOOotTT t--;;;
 # Troops: almighty
-918ceb5d	\C[1]Anchorboy:\C[0]<br>My instant-one-punch-kill-zone is set up.	
-6b438576	\C[1]Anchorboy:\C[0]<br>Show me what you're made of.	
-16f7f924	\C[1]Anchorboy:\C[0]<br>Never give up.	
-4a255e8e	\C[1]Anchor MAN:\C[0]<br>NEVER GIVE AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHH	
+918ceb5d;;;\C[1]Anchorboy:\C[0]<br>My instant-one-punch-kill-zone is set up.;;;
+6b438576;;;\C[1]Anchorboy:\C[0]<br>Show me what you're made of.;;;
+16f7f924;;;\C[1]Anchorboy:\C[0]<br>Never give up.;;;
+4a255e8e;;;\C[1]Anchor MAN:\C[0]<br>NEVER GIVE AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHHHHHHHHH;;;
 # Troops: 
 # Troops: 
 # Troops: 

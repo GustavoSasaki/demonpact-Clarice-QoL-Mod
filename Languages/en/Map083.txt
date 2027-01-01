@@ -1,13 +1,8 @@
-# Event: Steve
-4703ec67	\C[1]Steve:\C[0]<br>...	
-f59742d8	\C[1]Steve:\C[0]<br>Fucking stupid ass kids.<br>I'll show them.	
-# Event: EV002
-2c484bb2	\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.	
-# Event: EV003
-# Event: EV004
-14629c8a	\C[2]Lenny:\C[0]<br>There is not even a single battle here.<br>What a bitch.	
-58d1b623	\C[1]Lenny:\C[0]<br>There is not even a single battle here.<br>What a bitch.	
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+4703ec67;;;\C[1]Steve:\C[0]<br>...;;;
+f59742d8;;;\C[1]Steve:\C[0]<br>Fucking stupid ass kids.<br>I'll show them.;;;
+2c484bb2;;;\C[1]G0R5:\C[0]<br>Don't worry,<br>he won't be like that for long.;;;
+14629c8a;;;\C[2]Lenny:\C[0]<br>There is not even a single battle here.<br>What a bitch.;;;
+58d1b623;;;\C[1]Lenny:\C[0]<br>There is not even a single battle here.<br>What a bitch.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;

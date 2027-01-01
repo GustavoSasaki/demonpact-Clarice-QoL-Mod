@@ -1,65 +1,49 @@
-# Event: EV001
-# Event: EV002
-c2408374	\C[1]Robin:\C[0]<br>Yo! I'm \C[3]Robin\C[0]. Leader of the salarymans.	
-f74afd60	\C[2]Save-chan:\C[0]<br>I got you, didn't I?	
-c67917d8	Robin joins your team.	
-8317b153	\C[1]Matias:\C[0]<br>Salarymen.	
-8908266c	\C[1]Robin:\C[0]<br>Shut up, "librarby" owner.	
-ec5f3ae9	\C[2]Lenny:\C[0]<br>Ouch.	
-7ccad01d	\C[1]Matias:\C[0]<br>Wait.<br>Was it really written as "librarby"???	
-8f8be20e	\C[2]Lenny:\C[0]<br>Yes.	
-2a5d54ed	\C[1]Lenny:\C[0]<br>Oof.	
-e9b5b6c7	\C[1]Lenny:\C[0]<br>Yeah, it was.	
-5c099c8b	\C[1]Ying:\C[0]<br>...Yes.	
-6a2347ce	\C[1]Zack:\C[0]<br>Didn't you notice???	
-e670e115	\C[27]LOL	
-5cf34fda	\C[1]Anitta:\C[0]<br>Okay, this is funny.	
-07e35cbb	\C[2]\N[20]:\C[0]<br>Weirdo.	
-4904ecec	\C[1]Robin:\C[0]<br>Anyway...	
-ac4a8d64	\C[1]Robin:\C[0]<br>I want to get out of this city, and I need<br>bodyguards to do that.	
-20a866fc	\C[1]Robin:\C[0]<br>I've heard you are strong. Is that true?	
-994786c2	Of course	
-ac152ae7	Not at all	
-b8cc0459	\C[1]Robin:\C[0]<br>...You can't fool me, little boy.	
-cb61f63c	\C[1]Robin:\C[0]<br>I know you are going there anyway.<br>And I know you need help.	
-2af26a79	\C[1]Robin:\C[0]<br>Let's go, then.	
-b86a60a0	\C[1]Zack:\C[0]<br>Wait, aren't we supposed to fight<br>or something?	
-1b8826fa	\C[1]Matias:\C[0]<br>I was almost sure we were supposed<br>to fight you to get your respect<br>or something like that.	
-423a72bd	\C[2]Lenny:\C[0]<br>I was expecting a battle first.	
-c628b8fd	\C[1]Lenny:\C[0]<br>So you will just join us?<br>Without having to fight first?	
-164bcfba	\C[1]Robin:\C[0]<br>Who do you think I am?	
-766801f5	\C[1]Robin:\C[0]<br>A braindead shark caveman?	
-19b7c240	\C[1]Bite:\C[0]<br>Thanks.	
-c52b8bb5	\C[1]Robin:\C[0]<br>An old cow that is frustrated with life and<br>relieves herself by beating up masochists?	
-9534bb2d	\C[1]Suzan:\C[0]<br>I will kill you while you sleep.	
-e1aa1598	\C[1]Robin:\C[0]<br>I am not here to fight.<br>That's why guys like YOU exist.	
-b963ee60	\C[1]Robin:\C[0]<br>I am here to make money. If I want to,<br>I can pay people so much they end up dying.	
-136d33fe	\C[1]Robin:\C[0]<br>Hear me out, this is the plan I have.<br>Bring me to Winner City!	
-6e620e15	\C[1]Robin:\C[0]<br>I have enough money to live there,<br>but for some reason the police<br>won't let me.	
-221ab6df	\C[1]Robin:\C[0]<br>My guess is because today is \C[3]Wednesday\C[0].	
-254c1eb4	\C[1]Robin:\C[0]<br>I will reward you with some<br>money if we get there.	
-79cdcb98	\C[1]Phillip:\C[0]<br>LET'S BRING THE BIRD TO OBLIVION!!	
-eea17c4d	\C[1]Matias:\C[0]<br>I hope you are not talking about me.	
-d2f85908	\C[2]Lenny:\C[0]<br>By the way, ignore the nihilistic entity.<br>He is dumb.	
-d74a9820	\C[1]Lenny:\C[0]<br>By the way, ignore the nihilistic entity.<br>He is just trying to be funny.	
-a09ab305	\C[1]Phillip:\C[0]<br>I'M NOT!!	
-980c997b	Robin joined your team.	
-d8d3e154	\C[27]You know what really pisses me off?	
-ccb17802	\C[27]Players don't give enough credit<br>to Robin. She is one of my favorite<br>characters to play as.	
-7619ace0	\C[27]I mean, I am a sucker for passive<br>characters in RPGs and fighting games.<br>So that's predictable af.	
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: watermelons2
-421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
-# Event: watermelons2
-# Event: watermelons2
-# Event: EV013
-72cb617b	Stick found.	
-# Event: EV014
-# Event: EV015
-# Event: EV016
+c2408374;;;\C[1]Robin:\C[0]<br>Yo! I'm \C[3]Robin\C[0]. Leader of the salarymans.;;;
+f74afd60;;;\C[2]Save-chan:\C[0]<br>I got you, didn't I?;;;
+c67917d8;;;Robin joins your team.;;;
+8317b153;;;\C[1]Matias:\C[0]<br>Salarymen.;;;
+8908266c;;;\C[1]Robin:\C[0]<br>Shut up, "librarby" owner.;;;
+ec5f3ae9;;;\C[2]Lenny:\C[0]<br>Ouch.;;;
+7ccad01d;;;\C[1]Matias:\C[0]<br>Wait.<br>Was it really written as "librarby"???;;;
+8f8be20e;;;\C[2]Lenny:\C[0]<br>Yes.;;;
+2a5d54ed;;;\C[1]Lenny:\C[0]<br>Oof.;;;
+e9b5b6c7;;;\C[1]Lenny:\C[0]<br>Yeah, it was.;;;
+5c099c8b;;;\C[1]Ying:\C[0]<br>...Yes.;;;
+6a2347ce;;;\C[1]Zack:\C[0]<br>Didn't you notice???;;;
+e670e115;;;\C[27]LOL;;;
+5cf34fda;;;\C[1]Anitta:\C[0]<br>Okay, this is funny.;;;
+07e35cbb;;;\C[2]\N[20]:\C[0]<br>Weirdo.;;;
+4904ecec;;;\C[1]Robin:\C[0]<br>Anyway...;;;
+ac4a8d64;;;\C[1]Robin:\C[0]<br>I want to get out of this city, and I need<br>bodyguards to do that.;;;
+20a866fc;;;\C[1]Robin:\C[0]<br>I've heard you are strong. Is that true?;;;
+994786c2;;;Of course;;;
+ac152ae7;;;Not at all;;;
+b8cc0459;;;\C[1]Robin:\C[0]<br>...You can't fool me, little boy.;;;
+cb61f63c;;;\C[1]Robin:\C[0]<br>I know you are going there anyway.<br>And I know you need help.;;;
+2af26a79;;;\C[1]Robin:\C[0]<br>Let's go, then.;;;
+b86a60a0;;;\C[1]Zack:\C[0]<br>Wait, aren't we supposed to fight<br>or something?;;;
+1b8826fa;;;\C[1]Matias:\C[0]<br>I was almost sure we were supposed<br>to fight you to get your respect<br>or something like that.;;;
+423a72bd;;;\C[2]Lenny:\C[0]<br>I was expecting a battle first.;;;
+c628b8fd;;;\C[1]Lenny:\C[0]<br>So you will just join us?<br>Without having to fight first?;;;
+164bcfba;;;\C[1]Robin:\C[0]<br>Who do you think I am?;;;
+766801f5;;;\C[1]Robin:\C[0]<br>A braindead shark caveman?;;;
+19b7c240;;;\C[1]Bite:\C[0]<br>Thanks.;;;
+c52b8bb5;;;\C[1]Robin:\C[0]<br>An old cow that is frustrated with life and<br>relieves herself by beating up masochists?;;;
+9534bb2d;;;\C[1]Suzan:\C[0]<br>I will kill you while you sleep.;;;
+e1aa1598;;;\C[1]Robin:\C[0]<br>I am not here to fight.<br>That's why guys like YOU exist.;;;
+b963ee60;;;\C[1]Robin:\C[0]<br>I am here to make money. If I want to,<br>I can pay people so much they end up dying.;;;
+136d33fe;;;\C[1]Robin:\C[0]<br>Hear me out, this is the plan I have.<br>Bring me to Winner City!;;;
+6e620e15;;;\C[1]Robin:\C[0]<br>I have enough money to live there,<br>but for some reason the police<br>won't let me.;;;
+221ab6df;;;\C[1]Robin:\C[0]<br>My guess is because today is \C[3]Wednesday\C[0].;;;
+254c1eb4;;;\C[1]Robin:\C[0]<br>I will reward you with some<br>money if we get there.;;;
+79cdcb98;;;\C[1]Phillip:\C[0]<br>LET'S BRING THE BIRD TO OBLIVION!!;;;
+eea17c4d;;;\C[1]Matias:\C[0]<br>I hope you are not talking about me.;;;
+d2f85908;;;\C[2]Lenny:\C[0]<br>By the way, ignore the nihilistic entity.<br>He is dumb.;;;
+d74a9820;;;\C[1]Lenny:\C[0]<br>By the way, ignore the nihilistic entity.<br>He is just trying to be funny.;;;
+a09ab305;;;\C[1]Phillip:\C[0]<br>I'M NOT!!;;;
+980c997b;;;Robin joined your team.;;;
+d8d3e154;;;\C[27]You know what really pisses me off?;;;
+ccb17802;;;\C[27]Players don't give enough credit<br>to Robin. She is one of my favorite<br>characters to play as.;;;
+7619ace0;;;\C[27]I mean, I am a sucker for passive<br>characters in RPGs and fighting games.<br>So that's predictable af.;;;
+421f8897;;;\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.;;;
+72cb617b;;;Stick found.;;;

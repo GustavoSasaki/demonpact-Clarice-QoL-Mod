@@ -1,95 +1,67 @@
-# Event: EV001
-# Event: EV002
-# Event: ponte
-888c24d7	The bridge is not activated.<br>Lenny doesn't want to risk a jump.	
-# Event: ponte
-# Event: EV005
-# Event: EV006
-# Event: ponte
-# Event: ponte
-# Event: sign
-733e014b	\C[3]Sign:\C[0]<br>Do NOT let the bridges be activated.<br>Also do NOT let gates be opened.<br>Monsters may appear on the surface.	
-dfd0b8c7	\C[1]Zack:\C[0]<br>A bit late to warn us, isn't it?	
-a8d76267	\C[2]Lenny:\C[0]<br>Too late now, huh.	
-331bc512	\C[1]Lenny:\C[0]<br>Oh...	
-# Event: EV010
-# Event: sign
-6e43d020	\C[3]Sign:\C[0]<br>This gate keeps the worst monster of all.<br>Do NOT open it under any circunstance.	
-# Event: EV012
-efe20616	20 bucks found.	
-# Event: gateE
-0305de1e	It's locked.<br>Seems like you need a specific key to open it.	
-3f92cb53	You used Sewer Key E.	
-f91f8eb3	It worked.	
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: EV015
-0eca15d4	You are about to unleash the ultimate abomination.	
-effd1816	Maybe not	
-327aac00	Not really	
-1ba2d1a5	Naaaaah	
-f38e20c8	Okay	
-e936333f	You feel creatures running all around you.	
-bc1039c7	\C[1]Zack:\C[0]<br>Yeah, let's visit the very suspicious<br>and dangerous secret place in the<br>fucking sewers, Zack!!	
-60bbcc26	\C[1]Zack:\C[0]<br>What could possibly go wrong!?	
-28e2da4b	\C[1]Matias:\C[0]<br>You are right.<br>Who had the amazing idea of going here,<br>of all possible places??	
-4a7b09ef	\C[1]Zack:\C[0]<br>Did you say...<br>Did you say I'm right??	
-c6a9d95d	\C[1]Matias:\C[0]<br>*grunt*...No.	
-21cb2bcc	\C[1]Matias:\C[0]<br>Who had the amazing idea of going here,<br>of all possible places??	
-bccb5a9a	\C[2]Nell:\C[0]<br>This is fun.	
-bad6ea77	\C[1]Anitta:\C[0]<br>Heh heh heh, agreed.<br>We could die at any moment.	
-45b19b6a	\C[1]Anitta:\C[0]<br>This is fun.	
-0ed2a9ce	\C[1]Joe:\C[0]<br>Here comes another one!!	
-0cb7cec4	\C[1]Yui:\C[0]<br>Here comes another one!!	
-a11cfa81	\C[1]Robin:\C[0]<br>Watch out!!!	
-955e2793	\C[1]Zack:\C[0]<br>Will they ever stop coming??	
-f6dcce8d	\C[1]Keila:\C[0]<br>Don't worry!! We can do this!!	
-b58769be	\C[1]Bite:\C[0]<br>Bring them up!!<br>Let's crash!!!	
-cedad53d	\C[1]Anitta:\C[0]<br>That's right!!<br>Let's KILL and DIE!!!	
-7f1c377e	\C[1]Abby:\C[0]<br>rip and tear rip and tear	
-870d93ac	\C[1]Anitta:\C[0]<br>This is really cool.<br>Bring them up!	
-1d5d8896	\C[1]Zack:\C[0]<br>...What was that all about.	
-306af064	\C[2]Lenny:\C[0]<br>...What was that all about.	
-d32347c6	\C[1]Lenny:\C[0]<br>...What was that all about.	
-df2e6661	You find a big, heavy switch.	
-# Event: scroll of light
-79482c7b	You found a scroll of light.	
-# Event: scroll of darkness
-d5aa2550	You found a scroll of darkness.	
-# Event: EV018
-88ed7b00	80 bucks found.	
-# Event: mage
-5b2669bd	\C[1]Mage:\C[0]<br>Heeeeeeeeh heeeeeeh.....<br>Yeah, yeah, congrats for finding me, yara yara.<br>Wanna learn ice type spells?	
-8a175b48	Sure	
-0be3902e	Nope	
-2b093d6b	You got ice skills, and also<br>the "Ice emblem" as a proof.	
-3ae8a1d5	Leorio can use this skill now!	
-60d6fd32	Beatrice can use this skill now!	
-a22ebac8	Keila can use this skill now!	
-b0229d91	Matias can use this skill now!	
-5d706e91	Ivan can use this skill now!	
-e387b462	Terry can use this skill now!	
-0bfa7057	Abby can use this skill now!	
-067ed7c3	Suzan can use this skill now!	
-832cc42f	Zack can use this skill now!	
-0c66d13b	Ying can use this skill now!	
-94508ca7	Joe can use this skill now!	
-e2ec9288	But nobody in your team<br>can use this skill right now.	
-961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
-5a2ad586	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.<br>You can practice new skills fighting<br>against me whenever you want.	
-9f2f4d69	\C[1]Mage:\C[0]<br>Heh heh. Get out.	
-732d494f	\C[1]Mage:\C[0]<br>Wanna practice a bit, kid?	
-994786c2	Of course	
-37257f8c	Nop	
-a8799ca4	\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.	
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
+888c24d7;;;The bridge is not activated.<br>Lenny doesn't want to risk a jump.;;;
+733e014b;;;\C[3]Sign:\C[0]<br>Do NOT let the bridges be activated.<br>Also do NOT let gates be opened.<br>Monsters may appear on the surface.;;;
+dfd0b8c7;;;\C[1]Zack:\C[0]<br>A bit late to warn us, isn't it?;;;
+a8d76267;;;\C[2]Lenny:\C[0]<br>Too late now, huh.;;;
+331bc512;;;\C[1]Lenny:\C[0]<br>Oh...;;;
+6e43d020;;;\C[3]Sign:\C[0]<br>This gate keeps the worst monster of all.<br>Do NOT open it under any circunstance.;;;
+efe20616;;;20 bucks found.;;;
+0305de1e;;;It's locked.<br>Seems like you need a specific key to open it.;;;
+3f92cb53;;;You used Sewer Key E.;;;
+f91f8eb3;;;It worked.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+0eca15d4;;;You are about to unleash the ultimate abomination.;;;
+effd1816;;;Maybe not;;;
+327aac00;;;Not really;;;
+1ba2d1a5;;;Naaaaah;;;
+f38e20c8;;;Okay;;;
+e936333f;;;You feel creatures running all around you.;;;
+bc1039c7;;;\C[1]Zack:\C[0]<br>Yeah, let's visit the very suspicious<br>and dangerous secret place in the<br>fucking sewers, Zack!!;;;
+60bbcc26;;;\C[1]Zack:\C[0]<br>What could possibly go wrong!?;;;
+28e2da4b;;;\C[1]Matias:\C[0]<br>You are right.<br>Who had the amazing idea of going here,<br>of all possible places??;;;
+4a7b09ef;;;\C[1]Zack:\C[0]<br>Did you say...<br>Did you say I'm right??;;;
+c6a9d95d;;;\C[1]Matias:\C[0]<br>*grunt*...No.;;;
+21cb2bcc;;;\C[1]Matias:\C[0]<br>Who had the amazing idea of going here,<br>of all possible places??;;;
+bccb5a9a;;;\C[2]Nell:\C[0]<br>This is fun.;;;
+bad6ea77;;;\C[1]Anitta:\C[0]<br>Heh heh heh, agreed.<br>We could die at any moment.;;;
+45b19b6a;;;\C[1]Anitta:\C[0]<br>This is fun.;;;
+0ed2a9ce;;;\C[1]Joe:\C[0]<br>Here comes another one!!;;;
+0cb7cec4;;;\C[1]Yui:\C[0]<br>Here comes another one!!;;;
+a11cfa81;;;\C[1]Robin:\C[0]<br>Watch out!!!;;;
+955e2793;;;\C[1]Zack:\C[0]<br>Will they ever stop coming??;;;
+f6dcce8d;;;\C[1]Keila:\C[0]<br>Don't worry!! We can do this!!;;;
+b58769be;;;\C[1]Bite:\C[0]<br>Bring them up!!<br>Let's crash!!!;;;
+cedad53d;;;\C[1]Anitta:\C[0]<br>That's right!!<br>Let's KILL and DIE!!!;;;
+7f1c377e;;;\C[1]Abby:\C[0]<br>rip and tear rip and tear;;;
+870d93ac;;;\C[1]Anitta:\C[0]<br>This is really cool.<br>Bring them up!;;;
+1d5d8896;;;\C[1]Zack:\C[0]<br>...What was that all about.;;;
+306af064;;;\C[2]Lenny:\C[0]<br>...What was that all about.;;;
+d32347c6;;;\C[1]Lenny:\C[0]<br>...What was that all about.;;;
+df2e6661;;;You find a big, heavy switch.;;;
+79482c7b;;;You found a scroll of light.;;;
+d5aa2550;;;You found a scroll of darkness.;;;
+88ed7b00;;;80 bucks found.;;;
+5b2669bd;;;\C[1]Mage:\C[0]<br>Heeeeeeeeh heeeeeeh.....<br>Yeah, yeah, congrats for finding me, yara yara.<br>Wanna learn ice type spells?;;;
+8a175b48;;;Sure;;;
+0be3902e;;;Nope;;;
+2b093d6b;;;You got ice skills, and also<br>the "Ice emblem" as a proof.;;;
+3ae8a1d5;;;Leorio can use this skill now!;;;
+60d6fd32;;;Beatrice can use this skill now!;;;
+a22ebac8;;;Keila can use this skill now!;;;
+b0229d91;;;Matias can use this skill now!;;;
+5d706e91;;;Ivan can use this skill now!;;;
+e387b462;;;Terry can use this skill now!;;;
+0bfa7057;;;Abby can use this skill now!;;;
+067ed7c3;;;Suzan can use this skill now!;;;
+832cc42f;;;Zack can use this skill now!;;;
+0c66d13b;;;Ying can use this skill now!;;;
+94508ca7;;;Joe can use this skill now!;;;
+e2ec9288;;;But nobody in your team<br>can use this skill right now.;;;
+961d3441;;;By the way.<br>If you add a character,<br>they might also have this skill.;;;
+5a2ad586;;;\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.<br>You can practice new skills fighting<br>against me whenever you want.;;;
+9f2f4d69;;;\C[1]Mage:\C[0]<br>Heh heh. Get out.;;;
+732d494f;;;\C[1]Mage:\C[0]<br>Wanna practice a bit, kid?;;;
+994786c2;;;Of course;;;
+37257f8c;;;Nop;;;
+a8799ca4;;;\C[1]Mage:\C[0]<br>Heh heh. That's it. There you go.;;;

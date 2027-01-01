@@ -1,26 +1,19 @@
-# Event: Nell
-026b0825	\C[2]Nell:\C[0]<br>...	
-595599cf	\C[2]???:\C[0]<br>...	
-# Event: Nell
-af1e3795	\C[1]Zack:\C[0]<br>SLAP ME IN THE ASS AND CALL ME DADDY.<br>LET'S GET THE FUCK OUT.	
-fb4fe0db	\C[2]Lenny:\C[0]<br>What.	
-164aad2a	\C[1]Zack:\C[0]<br>Do not, and I repeat,<br>do NOT talk with her.	
-c968c105	\C[1]Zack:\C[0]<br>Just to clarify.<br>\C[3]DO NOT TALK WITH HER.\C[0]<br>I swear, Lenny.	
-cac9c012	\C[2]Lenny:\C[0]<br>Whatever.	
-b479fedd	\C[1]Zack:\C[0]<br>Let's just go away and<br>pretend this never happened.	
-32a94680	\C[1]Lenny:\C[0]<br>What?	
-1d551374	\C[1]Lenny:\C[0]<br>Why?	
-f7d3ce16	\C[2]Lenny:\C[0]<br>Why?	
-0f6e7b97	\C[1]Lenny:\C[0]<br>What? What happened?	
-d64615f5	\C[1]Lenny:\C[0]<br>What's her problem??	
-2fb03c44	You feel like you missed something important.	
-# Event: EV003
-# Event: noite
-# Event: livro random
-02b73bf3	"Gardening for Dummies"	
-# Event: EV006
-efe20616	20 bucks found.	
-d250d5ca	On closer inspection, the bills are tainted<br>with blood. You get sickened by it and<br>decide to leave it there.	
-ce5cf54a	You refuse to pick up the bloody 20 bucks.	
-# Event: livro random
-58863ef0	"Dark Magic: The Deathening"	
+026b0825;;;\C[2]Nell:\C[0]<br>...;;;
+595599cf;;;\C[2]???:\C[0]<br>...;;;
+af1e3795;;;\C[1]Zack:\C[0]<br>SLAP ME IN THE ASS AND CALL ME DADDY.<br>LET'S GET THE FUCK OUT.;;;
+fb4fe0db;;;\C[2]Lenny:\C[0]<br>What.;;;
+164aad2a;;;\C[1]Zack:\C[0]<br>Do not, and I repeat,<br>do NOT talk with her.;;;
+c968c105;;;\C[1]Zack:\C[0]<br>Just to clarify.<br>\C[3]DO NOT TALK WITH HER.\C[0]<br>I swear, Lenny.;;;
+cac9c012;;;\C[2]Lenny:\C[0]<br>Whatever.;;;
+b479fedd;;;\C[1]Zack:\C[0]<br>Let's just go away and<br>pretend this never happened.;;;
+32a94680;;;\C[1]Lenny:\C[0]<br>What?;;;
+1d551374;;;\C[1]Lenny:\C[0]<br>Why?;;;
+f7d3ce16;;;\C[2]Lenny:\C[0]<br>Why?;;;
+0f6e7b97;;;\C[1]Lenny:\C[0]<br>What? What happened?;;;
+d64615f5;;;\C[1]Lenny:\C[0]<br>What's her problem??;;;
+2fb03c44;;;You feel like you missed something important.;;;
+02b73bf3;;;"Gardening for Dummies";;;
+efe20616;;;20 bucks found.;;;
+d250d5ca;;;On closer inspection, the bills are tainted<br>with blood. You get sickened by it and<br>decide to leave it there.;;;
+ce5cf54a;;;You refuse to pick up the bloody 20 bucks.;;;
+58863ef0;;;"Dark Magic: The Deathening";;;

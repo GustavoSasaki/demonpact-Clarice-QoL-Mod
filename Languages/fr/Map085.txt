@@ -1,20 +1,14 @@
-# Event: EV001
-ca2882c8	Rachel is in the other way, dummy.	
-# Event: EV002
-# Event: EV003
-684bdcd6	You can hear screaming in the next room.	
-4583bbf6	\C[1]???:\C[0]<br>No!! Please no!!	
-a69f9f06	\C[1]???:\C[0]<br>My leg!!<br>My leg!!	
-98a73165	\C[1]???:\C[0]<br>I will give you all my money!!<br>Just let me go, PLEASE!!	
-f76076fb	\C[1]???:\C[0]<br>RACHEL PLEASE!!!	
-d9bd730b	\C[2]Lenny:\C[0]<br>(Well, fuck.)	
-d9859afa	\C[1]Lenny:\C[0]<br>(Well, shit.)	
-6a11b739	\C[2]Lenny:\C[0]<br>(Well, shit.)	
-fb24f818	\C[1]Lenny:\C[0]<br>(Oh no.)	
-031a18b0	\C[2]Save-chan:\C[0]<br>That's my girl.	
-# Event: EV004
-# Event: EV005
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+ca2882c8;;;Rachel is in the other way, dummy.;;;
+684bdcd6;;;You can hear screaming in the next room.;;;
+4583bbf6;;;\C[1]???:\C[0]<br>No!! Please no!!;;;
+a69f9f06;;;\C[1]???:\C[0]<br>My leg!!<br>My leg!!;;;
+98a73165;;;\C[1]???:\C[0]<br>I will give you all my money!!<br>Just let me go, PLEASE!!;;;
+f76076fb;;;\C[1]???:\C[0]<br>RACHEL PLEASE!!!;;;
+d9bd730b;;;\C[2]Lenny:\C[0]<br>(Well, fuck.);;;
+d9859afa;;;\C[1]Lenny:\C[0]<br>(Well, shit.);;;
+6a11b739;;;\C[2]Lenny:\C[0]<br>(Well, shit.);;;
+fb24f818;;;\C[1]Lenny:\C[0]<br>(Oh no.);;;
+031a18b0;;;\C[2]Save-chan:\C[0]<br>That's my girl.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;

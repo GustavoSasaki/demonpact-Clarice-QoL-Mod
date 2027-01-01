@@ -1,114 +1,33 @@
-# Event: loser2
-b60cc39d	Here lies a loser.<br>19XX - 19XX<br>Rest in peace.	
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: loser2
-# Event: EV019
-# Event: EV020
-# Event: EV021
-# Event: EV022
-# Event: EV023
-# Event: EV024
-# Event: EV025
-# Event: EV026
-# Event: EV027
-# Event: EV028
-# Event: EV029
-# Event: EV030
-# Event: noite
-# Event: EV032
-826631e4	A desert lies ahead.	
-f5089b8e	\C[2]Lenny:\C[0]<br>...A desert. Of course.	
-9746e5fc	\C[1]Lenny:\C[0]<br>...A desert.	
-66cd6207	\C[1]Lenny:\C[0]<br>...Winner City, huh?	
-5ce62a21	\C[1]Zack:\C[0]<br>Winner City?? More like... Wiener City?	
-32aab264	\C[1]Matias:\C[0]<br>...	
-ac61bec3	\C[1]Yui:\C[0]<br>...	
-6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
-fb19ad51	\C[1]Keila:\C[0]<br>...	
-4999e38d	\C[1]Joe:\C[0]<br>...	
-9b4db3ac	\C[1]Phillip:\C[0]<br>BAD TIMING.	
-c3107f58	\C[1]Suzan:\C[0]<br>...Did you hit your head?	
-c7e22795	\C[1]Maria:\C[0]<br>...Can I eat the dumb cat?	
-85df7776	\C[2]Nell:\C[0]<br>...You know.<br>You are a complete dumbass sometimes.	
-ea7ff3a2	\C[1]Anitta:\C[0]<br>...How do you imagine a<br>city full of winners anyway?	
-83f88712	\C[2]Lenny:\C[0]<br>Not like this.	
-42fa0510	\C[1]Lenny:\C[0]<br>...Not like this.	
-8d481523	\C[1]Bite:\C[0]<br>...Isn't this place supposed<br>to be the best?	
-997d0776	\C[1]Robin:\C[0]<br>...This is not what I imagined. At all.	
-903aac37	\C[1]Suzan:\C[0]<br>See?<br>That's what you get for<br>saving all that money.	
-847eb4c2	\C[1]Robin:\C[0]<br>Better than being a<br>broke ass hag like you.	
-68f7b879	\C[1]Suzan:\C[0]<br>I'd rather be a hag that had fun in my<br>days instead of a 26-year-old-virgin<br>like you.	
-06391033	\C[1]Robin:\C[0]<br>...I'm NOT a virgin.	
-ef1e4d2d	\C[1]Bite:\C[0]<br>Shut the fuck up.<br>We got things to do.	
-a303eb2f	\C[1]Suzan:\C[0]<br>Lucky.	
-f7acc39f	\C[1]Robin:\C[0]<br>...	
-# Event: EV033
-# Event: EV034
-# Event: EV035
-# Event: EV036
-# Event: EV037
-# Event: EV038
-# Event: EV039
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: sign
-db5f800a	Unless you are a winner,<br>you are \C[3]NOT\C[0] welcome here.	
-# Event: Mido
-5f9aa3b0	\C[1]???:\C[0]<br>Good luck, big boy.	
-3b37aec6	\C[27]By the way, can you please notice how<br>she looks at your direction no matter<br>where your location is?	
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: SOPH
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Mido Move
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
+b60cc39d;;;Here lies a loser.<br>19XX - 19XX<br>Rest in peace.;;;
+826631e4;;;A desert lies ahead.;;;
+f5089b8e;;;\C[2]Lenny:\C[0]<br>...A desert. Of course.;;;
+9746e5fc;;;\C[1]Lenny:\C[0]<br>...A desert.;;;
+66cd6207;;;\C[1]Lenny:\C[0]<br>...Winner City, huh?;;;
+5ce62a21;;;\C[1]Zack:\C[0]<br>Winner City?? More like... Wiener City?;;;
+32aab264;;;\C[1]Matias:\C[0]<br>...;;;
+ac61bec3;;;\C[1]Yui:\C[0]<br>...;;;
+6e1cfff9;;;\C[1]Beatrice:\C[0]<br>...;;;
+fb19ad51;;;\C[1]Keila:\C[0]<br>...;;;
+4999e38d;;;\C[1]Joe:\C[0]<br>...;;;
+9b4db3ac;;;\C[1]Phillip:\C[0]<br>BAD TIMING.;;;
+c3107f58;;;\C[1]Suzan:\C[0]<br>...Did you hit your head?;;;
+c7e22795;;;\C[1]Maria:\C[0]<br>...Can I eat the dumb cat?;;;
+85df7776;;;\C[2]Nell:\C[0]<br>...You know.<br>You are a complete dumbass sometimes.;;;
+ea7ff3a2;;;\C[1]Anitta:\C[0]<br>...How do you imagine a<br>city full of winners anyway?;;;
+83f88712;;;\C[2]Lenny:\C[0]<br>Not like this.;;;
+42fa0510;;;\C[1]Lenny:\C[0]<br>...Not like this.;;;
+8d481523;;;\C[1]Bite:\C[0]<br>...Isn't this place supposed<br>to be the best?;;;
+997d0776;;;\C[1]Robin:\C[0]<br>...This is not what I imagined. At all.;;;
+903aac37;;;\C[1]Suzan:\C[0]<br>See?<br>That's what you get for<br>saving all that money.;;;
+847eb4c2;;;\C[1]Robin:\C[0]<br>Better than being a<br>broke ass hag like you.;;;
+68f7b879;;;\C[1]Suzan:\C[0]<br>I'd rather be a hag that had fun in my<br>days instead of a 26-year-old-virgin<br>like you.;;;
+06391033;;;\C[1]Robin:\C[0]<br>...I'm NOT a virgin.;;;
+ef1e4d2d;;;\C[1]Bite:\C[0]<br>Shut the fuck up.<br>We got things to do.;;;
+a303eb2f;;;\C[1]Suzan:\C[0]<br>Lucky.;;;
+f7acc39f;;;\C[1]Robin:\C[0]<br>...;;;
+db5f800a;;;Unless you are a winner,<br>you are \C[3]NOT\C[0] welcome here.;;;
+5f9aa3b0;;;\C[1]???:\C[0]<br>Good luck, big boy.;;;
+3b37aec6;;;\C[27]By the way, can you please notice how<br>she looks at your direction no matter<br>where your location is?;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;

@@ -1,1276 +1,1276 @@
 # Actors
-b826c623	Complete dumbass. Curses more than he should.<br>His life depends on getting a new girlfriend.	
-651efe8d	Nobody	
-2f65c0d6	Very sweet pacifist guy. Knows everyone.<br>His friends will have to fight for him.	
-434547ec	Nerd	
-a87b2690	Depressed artist. Very calm and intelligent.<br>Didn't want to leave her home.	
-06f593b1	Artist	
-946902f1	He's THE MAN, or at least used to be.<br>Doesn't talk much.	
-0b5a6538	Winner	
-9f18c2cc	Righteous demon. Very strong for no reason.<br>Hates injustice and cowards.	
-48d999f3	Justice	
-7844345d	The cringy self insert.<br>You shouldn't be able to read this.	
-8cc49414	GOD	
-e3c36c1a	Pretty nice angel that helps those in need.<br>Kinda refreshing to see one in this world.	
-695e69e0	Angel	
-bdac275a	Likes to help/cheer friends. Hentai enthusiast.	
-b006144b	Crossdresser	
-b3d9de2f	Garbage goth girl. Likes gambling.<br>Kinda suicidal sometimes.	
-0f68cb62	Goth GF	
-f00b62d6	You shouldn't be able to read this.	
-1df6734c	Small grumpy douchebag.<br>Acts like an asshole, but cares about his friends.	
-3e8a68ad	Librarbian	
-2cbcd73b	Has a painful, unforgettable past.<br>It's too late for him.	
-e0772b94	Lost	
-f7d6201a	Very sadistic but nice? Enjoys flirting.<br>Can't get motivated.	
-bc8108b1	Mommy	
-06062750	Likes making calls and signing paper.<br>Doesn't feel like fighting.	
-3bedaf78	Moneymaker	
-4a099f00	THE MAN's right arm. Very strong.<br>Likes anarchy and breaking things.	
-2c8d31c5	Right Arm	
-7a5e1890	Conscious robot. Also a maid.<br>Cares about its master, but not much.	
-ffcf8b44	Maid	
-f3320536	She talks about weird subjects all the time.<br>Can manipulate life and death for no reason.	
-3c5cb70c	Weirdo	
-92420fcc	Hates walking. Talks slowly and has a shy voice.<br>Always looks sad and a behaves bit awkwardly.	
-e7aaf540	12 Year Old	
-a6493ffc	Likes eating scrolls and ass.	
-7aee6472	Disgraced	
-87bf0a49	Your wife. Will NOT leave. Never grows up.<br>You shouldn't be able to read this.	
-d3172d44	Haunt	
-61968e05	Everybody hates him but nobody has the<br>guts to tell him.	
-4ba2f6e6	Best One	
-5aaf1fc2	Your husband. Actually smells nice???	
-7e27440d	TRASH MAN	
-fa9674fb	Reminds you to save the game often.<br>You shouldn't be able to read this.	
-38cda4ee	Chan	
-a81b6445	THE MAN in his days of glory.<br>You shouldn't be able to read this.	
-ff05d552	MAN	
-68c1e02b	Your trophy for reaching the end of the sewers.<br>Congrats.	
-bc570373	Meat blob	
-3c6a9c84	She is the the reason everything is happening.<br>You shouldn't be able to read this.	
-97694adf	Original Demon	
-1a78753a	She is trying her best,<br>but everything keeps bringing her down.	
-7da766d1	37 inches of pure edge.<br>Also talks like a Twitch user.	
-d6c3bb3d	Killer	
-7304353b	Hates honey. Hates battling. Hates a lot of stuff.<br>But certainly doesn't hate his friends.	
-c3596535	Avenger	
-0c1d4ff5	The sickest music producer of Straight Down City.	
-43c53070	DJ	
-0665b4c5	Straight from Demonpact: Willow!!<br>You shouldn't be able to read this.	
-6ac22276	Plant	
-ea2e6246	She's playable because shes cute. That's it.<br>You shouldn't be able to read this.	
-e56c5267	Bounty Hunter	
-4cbdb659	Garbage goth boy. Loves his sister.<br>You shouldn't be able to read this.	
-721f3f27	Goth BF	
+b826c623;;;Complete dumbass. Curses more than he should.<br>His life depends on getting a new girlfriend.;;;
+651efe8d;;;Nobody;;;
+2f65c0d6;;;Very sweet pacifist guy. Knows everyone.<br>His friends will have to fight for him.;;;
+434547ec;;;Nerd;;;
+a87b2690;;;Depressed artist. Very calm and intelligent.<br>Didn't want to leave her home.;;;
+06f593b1;;;Artist;;;
+946902f1;;;He's THE MAN, or at least used to be.<br>Doesn't talk much.;;;
+0b5a6538;;;Winner;;;
+9f18c2cc;;;Righteous demon. Very strong for no reason.<br>Hates injustice and cowards.;;;
+48d999f3;;;Justice;;;
+7844345d;;;The cringy self insert.<br>You shouldn't be able to read this.;;;
+8cc49414;;;GOD;;;
+e3c36c1a;;;Pretty nice angel that helps those in need.<br>Kinda refreshing to see one in this world.;;;
+695e69e0;;;Angel;;;
+bdac275a;;;Likes to help/cheer friends. Hentai enthusiast.;;;
+b006144b;;;Crossdresser;;;
+b3d9de2f;;;Garbage goth girl. Likes gambling.<br>Kinda suicidal sometimes.;;;
+0f68cb62;;;Goth GF;;;
+f00b62d6;;;You shouldn't be able to read this.;;;
+1df6734c;;;Small grumpy douchebag.<br>Acts like an asshole, but cares about his friends.;;;
+3e8a68ad;;;Librarbian;;;
+2cbcd73b;;;Has a painful, unforgettable past.<br>It's too late for him.;;;
+e0772b94;;;Lost;;;
+f7d6201a;;;Very sadistic but nice? Enjoys flirting.<br>Can't get motivated.;;;
+bc8108b1;;;Mommy;;;
+06062750;;;Likes making calls and signing paper.<br>Doesn't feel like fighting.;;;
+3bedaf78;;;Moneymaker;;;
+4a099f00;;;THE MAN's right arm. Very strong.<br>Likes anarchy and breaking things.;;;
+2c8d31c5;;;Right Arm;;;
+7a5e1890;;;Conscious robot. Also a maid.<br>Cares about its master, but not much.;;;
+ffcf8b44;;;Maid;;;
+f3320536;;;She talks about weird subjects all the time.<br>Can manipulate life and death for no reason.;;;
+3c5cb70c;;;Weirdo;;;
+92420fcc;;;Hates walking. Talks slowly and has a shy voice.<br>Always looks sad and a behaves bit awkwardly.;;;
+e7aaf540;;;12 Year Old;;;
+a6493ffc;;;Likes eating scrolls and ass.;;;
+7aee6472;;;Disgraced;;;
+87bf0a49;;;Your wife. Will NOT leave. Never grows up.<br>You shouldn't be able to read this.;;;
+d3172d44;;;Haunt;;;
+61968e05;;;Everybody hates him but nobody has the<br>guts to tell him.;;;
+4ba2f6e6;;;Best One;;;
+5aaf1fc2;;;Your husband. Actually smells nice???;;;
+7e27440d;;;TRASH MAN;;;
+fa9674fb;;;Reminds you to save the game often.<br>You shouldn't be able to read this.;;;
+38cda4ee;;;Chan;;;
+a81b6445;;;THE MAN in his days of glory.<br>You shouldn't be able to read this.;;;
+ff05d552;;;MAN;;;
+68c1e02b;;;Your trophy for reaching the end of the sewers.<br>Congrats.;;;
+bc570373;;;Meat blob;;;
+3c6a9c84;;;She is the the reason everything is happening.<br>You shouldn't be able to read this.;;;
+97694adf;;;Original Demon;;;
+1a78753a;;;She is trying her best,<br>but everything keeps bringing her down.;;;
+7da766d1;;;37 inches of pure edge.<br>Also talks like a Twitch user.;;;
+d6c3bb3d;;;Killer;;;
+7304353b;;;Hates honey. Hates battling. Hates a lot of stuff.<br>But certainly doesn't hate his friends.;;;
+c3596535;;;Avenger;;;
+0c1d4ff5;;;The sickest music producer of Straight Down City.;;;
+43c53070;;;DJ;;;
+0665b4c5;;;Straight from Demonpact: Willow!!<br>You shouldn't be able to read this.;;;
+6ac22276;;;Plant;;;
+ea2e6246;;;She's playable because shes cute. That's it.<br>You shouldn't be able to read this.;;;
+e56c5267;;;Bounty Hunter;;;
+4cbdb659;;;Garbage goth boy. Loves his sister.<br>You shouldn't be able to read this.;;;
+721f3f27;;;Goth BF;;;
 # Classes
-11e64e5d	Vagrant	
-6fc96de1	Demon	
-8c54ab51	Cute	
-6c36661d	Goth	
-2c49f8b8	Downer	
-bf467ed7	Librarian	
-ebe3ff68	Monster	
-b5d6e736	Anarchist	
-3fb28aec	Sadist	
-19ea51e0	Robot	
-09c36373	Necromancer	
-a782b65c	Sad	
-529ef535	Summoner	
-b72d418f	Schoolgirl	
-9d3e0203	Guardian	
-bf0b0b0c	Bebis lady	
-9998ee9c	THE MAN	
-2da8b9f4	Meat	
-cab6ed90	Savior	
-596d509d	Destroyed	
-49345d37	Recovering	
-38297841	Feeling better	
-8d665f7d	Sweet girl	
-467c23be	NeoSoul	
-c9402c75	NO	
-8d7a4924	Specialist	
-4d7b8953	Hunter	
-ab2144ed	Sadboy	
-e6cd8270	Gunslinger	
+11e64e5d;;;Vagrant;;;
+6fc96de1;;;Demon;;;
+8c54ab51;;;Cute;;;
+6c36661d;;;Goth;;;
+2c49f8b8;;;Downer;;;
+bf467ed7;;;Librarian;;;
+ebe3ff68;;;Monster;;;
+b5d6e736;;;Anarchist;;;
+3fb28aec;;;Sadist;;;
+19ea51e0;;;Robot;;;
+09c36373;;;Necromancer;;;
+a782b65c;;;Sad;;;
+529ef535;;;Summoner;;;
+b72d418f;;;Schoolgirl;;;
+9d3e0203;;;Guardian;;;
+bf0b0b0c;;;Bebis lady;;;
+9998ee9c;;;THE MAN;;;
+2da8b9f4;;;Meat;;;
+cab6ed90;;;Savior;;;
+596d509d;;;Destroyed;;;
+49345d37;;;Recovering;;;
+38297841;;;Feeling better;;;
+8d665f7d;;;Sweet girl;;;
+467c23be;;;NeoSoul;;;
+c9402c75;;;NO;;;
+8d7a4924;;;Specialist;;;
+4d7b8953;;;Hunter;;;
+ab2144ed;;;Sadboy;;;
+e6cd8270;;;Gunslinger;;;
 # Skills
-95d266ce	Slap	
-66f696c1	You clearly don't know how to fight.<br>Does 1 damage. Cannot be resisted.	
-6035e8ef	 is giving a bitch slap!	
-406c280d	Attack	
-a66b763c	A real move, used by real fighters.	
-7e6c525f	 attacks normally.	
-71a4a7c5	Heavy slam	
-3f11c4b4	That's a lot of damage.<br>Triple the amount to be exact.	
-6b67b6ac	 makes a big move!	
-ce8dbf62	Struggle	
-535f3c01	Try hitting them, I guess??	
-64ae84ec	 is trying to fight.	
-9671ba1c	Big Struggle	
-765d2983	Make a mess. Hits every enemy on screen.	
-9bdfa1f9	 is making a mess!	
-52c7a102	Charge	
-cda8a262	Sprint, knocking everyone down!<br>Deals a buncha damage.	
-6cf93e94	 is running over everyone!	
-4ec25a73	Mega charge	
-2b4b1a47	A LOTTA DAMAGE.<br>LET THE BODIES HIT THE FLOOR.	
-a8b5f392	Help	
-d6311a78	Those bandages aren't just for show!<br>Heals just a little.	
-8ade8968	 helps!	
-4deeb881	Low blow	
-95547e36	Big damage on men, normal on anything else.	
-6d3bac6c	 does something nasty.	
-8e210933	Justice blow	
-e128ce76	Pretty fair and square! ...Or is it?	
-0a7eaefc	 does something respectful.	
-95295398	Defend	
-f31abc94	Defend yourself, like a miserable person.	
-2a4b8b42	 defends.	
-50c8c9de	Protect	
-619dbb71	Defend everyone, like a good friend.	
-31a253ef	Blaze kick	
-8c5630a4	Hit them with the fire within your hea...feet.<br>Deals fire damage.	
-c7092992	 is doing a blaze kick!!	
-54ae4d12	Freezing punch	
-c07a2b48	Chilly and deadly.<br>Deals ice damage.	
-ff1c5af5	 is doing a freezing punch!!	
-e9cd0f34	Jolt jab	
-e8431d7e	Very fast punch in very high speed!!<br>Deals thunder damage.	
-c443bea5	 is doing a jolt jab!!	
-82671435	Hard Uppercut	
-65057f3a	Launch like a rocket right in their face.<br>Deals earth damage.	
-07455536	 is doing a hard uppercut!!	
-da0e0cd7	Cure	
-b81a5fec	Restores health of someone you care about.	
-96212d9e	Wholesome hug	
-fcfcffa5	Restores health of someone you REALLY care about.	
-f01e6e9b	 does something very nice.	
-14381a7f	SOS	
-f164e0f2	Restores health of the whole team.<br>(Including you)	
-2bf42c2c	 REALLY helps!	
-9a103ba3	Lovespread	
-bc47fa64	Restores big health of the whole team.<br>(Including you)	
-cf7e8c51	Cheer	
-c85183c7	Go! Go! Go! Gives 10 TP for everyone<br>(including you).	
-279b973a	 is cheering!	
-a6d9c231	Pressure	
-026bbd6e	FUCKING GO.<br>Gives 20 TP for everyone (including yourself).	
-dff35af4	 is creating pressure!!	
-1a4347c1	Survive	
-065a447d	Keep it up! You can do it.<br>Restores third your own HP.	
-25e73955	 is meditating.	
-70545f72	Money shot	
-36566c57	Here comes the moneeeeeeey!!<br>Deals 2X intelectual damage, and steals money.	
-57582e54	 deals the money shot.	
-c55976a3	Payback	
-42950780	Make them pay, big time.<br>Big damage too.	
-84a78124	 is returning the favor.	
-a079bc1a	BIG OL' PUNCH	
-848bc4f6	MESS UP one enemy,<br>until they are PRETTY MUCH DEAD.	
-8616fdd8	 is hitting REALLY hard!	
-32e17269	Void force	
-4c165561	A power that comes from the absence of your soul.<br>Deals dark type damage.	
-788d012e	 is using their soul force!	
-ebc654cd	Void blast	
-67922cbe	Sounds like a video game name, to be honest.<br>Deals a bigger dark type damage.	
-cc33d32e	Soul force	
-0c17579b	A power that comes from within your heart.<br>Deal sacred type damage.	
-1514f58a	Soul blast	
-edae5fc8	Sounds like a video game name, to be honest.<br>Deals a bigger sacred type damage.	
-d6b0de85	Fireball	
-63c4f431	Burn to the ground!<br>Deals fire damage.	
-f4172be3	 throws a fireball!!	
-fa67216d	Ice lance	
-da9633d3	Freeze to death!<br>Deals ice damage.	
-21101251	 throws an ice lance!	
-f6d30876	Thunderbolt	
-5e3ea95a	Cowabunga!<br>Deals thunder damage.	
-696dfbaf	 throws a thunderbolt!	
-b78ed35b	Rock missle	
-46b9a34f	In the face!<br>Deals earth damage.	
-b433742e	 throws a sturdy rock!	
-c6caf344	Hail	
-75ab6ab0	Freeze.<br>Deals ice damage on all enemies.	
-6848adba	 makes it hail!	
-a863c1ea	Earthquake	
-60eecae7	In the face.<br>Deals earth damage on all enemies.	
-8a147ef9	 creates an earthquake!	
-e803fffe	Pray	
-bf823565	Pray for the best!<br>Everyone restores a bit health.	
-4a20a15e	 prays!	
-2e88cff2	Hope	
-bdd9c9d4	Hope for the best!<br>Everyone restores a reasonable bit health.	
-c04c1875	 hopes!	
-39911fe2	Math power	
-f1674c81	Deals intelectshual damage!<br>Effective against dumb enemies.	
-510b58fc	 is showing the power of math!	
-ef25bef2	Math burst	
-69716981	It deals big intelectshual damage!<br>KILL THEM WITH FACTS!!	
-567e3209	 is showing complex fisics!!!	
-cd9bc0f2	Show "that"	
-e595629a	Can I unsee this??<br>Deals dark damage. Inflict filthiness.	
-fdb79538	 is showing "that".	
-bb425346	Show THAT	
-a81cde44	Not suitable for people under 36 years old.<br>Deals big dark damage. Inflict filthiness.	
-bb9ce72a	 is showing THAT.	
-0c747d90	EAT	
-3fdaa52f	Show them your hunger.<br>Deals draining dark type damage in one enemy.	
-14c8db79	 is eating.	
-71424466	Gamble	
-2d6763f0	Cast a random magic spell.<br>Effects unknown.	
-b6f9c2b2	 is... gambling???	
-07bb9f87	Recycle	
-857489d5	Random events may happen.<br>Consumes trash.	
-c037a42c	 is... recycling???	
-2e5d01a9	Make a call	
-6614c473	Make some calls to debtors to get more money.<br>Random events may happen.	
-fd2affec	 is calling someone??	
-a53c0ade	Throw water	
-01709188	Makes one enemy wet.<br>Please don't take this out of context.	
-42126146	 is throwing water!	
-109c2136	Throw oil	
-30787bbc	Makes one enemy covered in oil.	
-fe3f21e5	 is throwing oil!	
-3fc471bc	Big wave	
-33b53ff6	Makes all enemies wet.<br>Please don't take this out of context.	
-f2dad31b	 is throwing water everywhere!	
-5993905f	Big oil	
-7dae2af9	Makes all enemies covered in oil.	
-f618aeee	 is throwing oil everywhere!	
-c6a46769	Distract	
-7543d26d	Distract one enemy.<br>Distracted characters deal less damage.	
-c43face9	 exists.	
-6e0f7007	Flash	
-8ad2c709	Distract all enemies.<br>Display yourself to the world!	
-c93c7c77	 is very sexy and you know it.	
-0928e64a	SUFFER	
-9607a99b	Hate everything.<br>Gets stronger every time you use it.	
-307fe6d2	 is suffering.	
-5ae4c590	Encourage	
-29e3d8c7	Deals damage to an ally, but motivates them.	
-17415c58	 is motivating her friend!	
-e4b657dd	Sad story	
-6fbb75e6	Oh no, that's depressing.<br>Inflicts sadness.	
-85bbf1e4	 is telling a really sad story.	
-9b4609d0	Achlys's Song	
-6b6dd1d6	Oh no, that's depressing.<br>Inflicts sadness to every enemy.	
-9aed1f9e	 is chanting a really sad song.	
-df1f19c0	Motivate	
-dc5e7f69	Deals damage to all allies, but motivates them.	
-7341589f	 is motivating her friends!	
-27beb84d	Study	
-fb7c388d	Increase your intelligence and gives you more<br>skills. Only works once per battle.	
-eba292c4	 is studying.	
-4f064d07	Recharge	
-5ea34014	Fills completely your TP bar.<br>AKA win the fucking battle.	
-18285010	 is recovering like a god.	
-d78ec7d3	Concentrate	
-56c10a2a	Build it like a monk from the mountains.<br>Gain 30 TP.	
-4a7a88fb	 is concentrating.	
-c811603c	Procrastinate	
-edabb2be	Distract yourself.<br>This move is dumb.	
-e44b3d98	 is doing absolutely nothing.	
-b94d3867	Cry	
-b903a2e4	Try not to cry. Fail.	
-69693556	 is... crying??	
-187275c2	Infuriate	
-cba8ff50	Feel all the frustrations in your heart.<br>Burn in rage. Destroy everything.	
-bf3352e8	 is feeling rage in their heart.	
-4d2ccead	ANNIHILATION	
-76e43e4c	Show them what a demon is capable of.<br>Deals HUGE dark damage to all enemies.	
-bd9b2c1b	 is annihilating.	
-62113daa	DEVOUR	
-5982b488	Show them your hunger.<br>Deals draining dark damage in one enemy.	
-b3384851	 is devouring.	
-f20cf470	Freeze out	
-feb50aa8	Feel all the frustrations in your heart and chill in pain.	
-76a4bb02	DEEP RAGE	
-518d03c1	Make them feel what you feel. Pain.<br>Deals HUGE fire damage in one enemy.	
-0ed1bd47	 is exploding his inner self.	
-6ef21c64	TOTAL DETONATION	
-9379a7f8	Destroy them inside and outside.<br>Deals HUGE fire damage in all enemies.	
-21bf5776	HOMERUN	
-669c7169	It's time to hit them with all you got!!<br>Deals HUGE thunder damage in one enemy.	
-05be490b	 hitting really hard!!	
-07f193ed	WIPE OUT	
-66d0eaeb	Destroy them inside and outside.<br>Deals HUGE thunder damage in all enemies.	
-9730a39d	Necrofy	
-365ac504	Deals 666 damage to a friend.<br>...Wait, are you serious?	
-7ad361df	 is doing her bullshit again.	
-658b2427	PSYCHIC BLAST	
-f94e6e0d	Use the power of math and science!<br>Deal HUGE intelectshual dAMAGE.	
-a618f9ef	 is blowing someone's mind!!	
-aadf9413	PSYCHIC WAVE	
-e5e83290	Use the power of math and science!<br>Deal HUGE intelectshual damage to all enemies.	
-95298dc9	 is mindblowing everyone!!	
-c05230f1	ZETTA SOUL	
-11623c6a	Show them the light. Then kill them with it.<br>Deals HUGE sacred damage in all enemies.	
-0b2160f5	 is exploding their inner self.	
-0a5b0246	THE FORGOTTEN	
-fd814018	I think this is illegal.<br>Deals HUGE dark type damage.	
-d760a41c	 is doing something illegal!!	
-20535715	THE UNDERGROUND	
-bb9913f6	I think this is illegal. Deals HUGE dark type<br>damage on multiple targets.	
-f4ce37e1	Mana cannon	
-013fd15f	Deals 333 damage to an enemy.<br>Cannot be resisted.	
-59e474a6	 is casting a very strong spell!!	
-1e0819bb	MEGA BLAZE	
-79d01e7b	Hit them with the fire within your hea... feet.<br>Uses attack and intelligence together.	
-991a2efe	MEGA FREEZE	
-2d2ce8b7	Chilly and deadly.<br>Uses attack and intelligence together.	
-9365660d	MEGA JOLT	
-93f49c4f	Very fast punch in very high speed!!<br>Uses attack and intelligence together.	
-fa04ac37	MEGA HARD	
-8458c510	Launch like a rocket right in their face.<br>Uses attack and intelligence together.	
-9e112d4b	BALL CRUSHER	
-f04991e6	Deals MASSIVE damage against men.<br>Inflict filthiness.	
-d6f8a205	TIDDY SMASHER	
-dde9ed50	Deals MASSIVE damage against women.<br>Inflict filthiness.	
-7ca0b2f2	HYPER GUARD	
-a306170f	Gives everyone double defense<br>for the entire battle.	
-0d6292c2	 is protecting their friends!!	
-a9af3f97	SALVATION	
-cc72c094	Heals everyone to basically full health.<br>It's never too late to try again!	
-ca818a34	 is saving their friends!!	
-74b6f6c3	SHRED	
-605c4960	Into pieces.<br>Deals HUGE damage to one enemy.	
-80054428	 is shredding their enemies!	
-b7931f21	THRASH	
-0d9caded	Until there's nothing left.<br>Deals HUGE damage to all enemies.	
-42af6a35	 is thrashing their enemies!	
-4c38ddc2	ULTIMATE OMEGA PUNCH	
-f39ee706	COMPLETELY MESS UP one enemy,<br>until they are FUCKING DEAD FOREVER.	
-e0630323	Magic attack	
-09b6a773	Is there any difference between<br>these elements, though?	
-d7490076	 used a magic attack!!	
-e3dcea02	Charge FOR FREE	
-8953b53a	Sprint, knocking down everyone!<br>Deals double damage.	
-0688fbf1	Sinta a fúria dentro do seu coração! Ganhe 30 TP.<br>(modificado para inimigos usarem)	
-dac5956a	 is concentrating!	
-a654c082	Phisical hit	
-7cd8aa5a	Try hitting them, I guess??<br>Deals normal damage.	
-3612d897	 is hitting you!	
-8a47dc68	Magic blast	
-34569ceb	Show them what a demon's capable of.<br>Deals triple dark damage.	
-d47c71f0	 is annihilating you.	
-2ab37a96	ONE HIT KILL	
-fa25ef65	ATAAAAAAAAAAAAAAAHH	
-b4efa860	 is hitting you REALLY hard!	
-d9603c6b	Phisical crusher	
-5c4ba056	 is crushing you!	
-fd4b55b9	Charge (for free)	
-e7608e8c	Fireball (for free)	
-7fa4bbf2	Burn.<br>Deals fire type damage.	
-456e4093	Ice lance (for free)	
-6d445437	Freeze.<br>Deals ice type damage.	
-39d6afd8	Thunderbolt (for free)	
-30e256ac	Flash.<br>Deals thunder type damage.	
-b5057de4	Rock missle (for free)	
-25557225	In the face.<br>Deals earth type damage.	
-69304484	Pressure (for free)	
-97331d65	asdasdasdasdad	
-d57ebc72	 is preparing everyone!	
-e2b8f1aa	SUICIDE	
-4fb789f8	FUCKING DIE.	
-a3f95226	 is fucking dead.	
-a75f8896	WATCH	
-b24c5209	Just observe.	
-d2493bcf	 is watching carefully.	
-22d48e01	SECOND CHANCE	
-57fc3b4c	Wake up a knocked out ally.<br>(hopefully without side effects)	
-0102d0f5	 is making a miracle!!	
-03194faf	RAISE THE DEAD	
-fa7d21b1	Wake up all knocked out allies.<br>(hopefully without side effects)	
-d92eb61b	 is truly making a miracle!!	
-1013179e	DEATH	
-caa5ae7b	Deals exactly 666 damage to one target.	
-c1cfc611	OMEGA DEATH	
-8b948d54	Deals exactly 666 damage to all targets.	
-91ca6522	Watch	
-80017b34	 is watching over.	
-b3f7bfe7	Destroy	
-501dd817	Erase, delete.	
-d0ff9c69	 is destroying.	
-486a1663	Restore	
-84932042	Cure, heal.	
-16fc5e53	 is restoring.	
-af35260c	Disgusting touch	
-28d0e40f	Inflict disgust on one enemy.<br>So digusting.	
-1e473d28	 is making voodoo magic!!	
-afe528da	LULLABY	
-b9f43295	Inflict sleep to a single enemy.<br>Doesn't work every time, so good luck??	
-57325e78	prep2	
-ea3244f5	Disgusting wave	
-86c0fa75	Inflict disgust on every enemy.<br>So digusting.	
-87103e0e	SHOOT	
-40e71170	pew pew	
-a5e352cc	 is shooting you.	
-0102ad0a	CORRUPTING WAVE	
-7d0fc74d	Inflict every single bad effect<br>except sleep on every enemy.	
-3247ccba	ENERGIZE	
-b6bd38ed	ARE YOU READY????<br>Gives 40 TP for everyone (including yourself).	
-1d7cfea9	 is energizing!!	
-4e80fae1	SUFFER (1)	
-2264e70c	Hate everything.	
-65ada922	SUFFER (2)	
-7cb69863	SUFFER (3)	
-8107b3b9	TRASH OVERDRIVE	
-caaae0d6	Cast "Recycle" 3 times.<br>Still consumes trash.	
-887a1739	not really.	
-9e92dc35	 is giving a wholesome hug.	
-3e95f43e	 is doing a lovespread.	
-e65e7719	JUNKYARD CLEANER	
-07498ffe	Cast "Recycle" 6 times.<br>Still consumes trash.	
-391acd91	 is... recycling??? A lot???	
-b6f1f36c	Backstab	
-59989edc	Nothing personal kid.	
-7a4a2584	 backstabs you!	
-8f861573	MONEY BANG	
-a1ff7dcd	Here comes the moneeeeeeey!!<br>Deals BIG intellectual damage to all enemies.	
-e3e163b6	 is getting CRAZY MONEEEYYY !!!	
-ccb0d27e	PAY2WIN	
-0b7603d8	You need to pay 420 bucks to use this move.<br>If you do, you deal DEADLY damage.	
-6441e745	 is paying to win...	
-0e340db7	PAY2WINpt2	
-d79ab414	You need to pay 420 bucks to use this move.<br>If you do, you literally win the fight.	
-18598ca4	QUAD 9	
-0fe51bb1	You need to have 9999 bucks to use this move.<br>Your enemies take DEADLY by looking at it.	
-2bc0d27d	 is rich, bitch!	
-cef2eda8	Sleep	
-be0f4c52	Heal yourself to full health, but also sleep<br>during next turn, doing nothing.	
-6329f6da	 is falling asleep.	
-a047d689	CROSS	
-23bad5f7	FRIGGIN SAVES YOU	
-88bb287a	's cross is shinning bright!!	
-e4961d3d	BOT1	
-9b5ac650	 demands justice.	
-7d9f4c87	BOT2	
-9ff2777d	Bulk up	
-594c5e44	Motivate yourself and get<br>a bit of defense for this turn.	
-bcb2e9e3	 is bulking up!!	
-444262df	Restores health of the whole team.<br>(Not including you, gladly)	
-0e4eb14c	Remedy	
-408ccb72	Removes most bad status effects from any ally.	
-1f8731b4	 is using a remedy!	
-7cebe83b	Pill shower	
-46d69778	Removes most bad status effects from all allies.	
-6d8bfede	 is throwing pills everywhere!!	
-1eb40ac1	TELEPORT	
-bc0ff5b4	Get anywhere, anytime.<br>Cannot be used inside battles.	
-3178b46c	DOOM	
-00584dfa	Go down, bringing somebody down with you.<br>Very very very risky move.	
-c12a6f14	 is bringing forth DOOM.	
-5766baf2	VIOLATE	
-5e33e9fa	Show them your hunger.<br>Deals 4X draining dark type damage in one enemy.	
-e6aa67ef	 is hungry.	
-d9c43ade	VIOLATE PT2	
-431e39a7	FREZING RAGE	
-5017198b	Make them feel what you feel. Numbness.<br>Deals 3X ice damage in one enemy.	
-c27d2727	 is freezing their inner self.	
-8d02419e	TRUE ZERO	
-19cda3cb	Chill them inside and outside.<br>Deals 3X ice damage in all enemies.	
-78b13411	GROUND BREAKER	
-0b392a5e	Straight from the underground!!<br>Deals 3X earth damage in one enemy.	
-eca1df05	EARTHQUAKE	
-84ae9921	Shake the whole ground, literally.<br>Deals 3X earth damage in all enemies.	
-a693bd37	 is crystalizing their inner self.	
-e06ccd3b	BLANK OUT	
-3c85d287	The power of nothing.	
-7c61c4d0	 is blanking out.	
-d4ea50b6	blank out SPECIAL	
-faea8261	DRINK	
-c6ec8c68	Feels good. Also heals a bunch of health.<br>Also removes "crushed" and "distracted" effect.	
-1a36eb5c	 is drinking Bebis!	
-ced1aaec	DRINK pt2	
-5bb1e5ee	LET THE BODIES HIT THE FLOOR.	
-68040021	Erick wave	
-51f41d96	's attack is making a wave.	
-79888dc5	Erick Attack 1	
-105224ca	a big swipe all over the place	
-525ea87b	 is looking down on you.	
-24feb83c	Erick Attack 1 pt2	
-ddb9f17e	 already attacked.	
-e081dc7f	Erick Attack 2	
-635ec2ec	Erick Attack 2 pt2	
-e5e6dd5f	Rabbit kick	
-35d1e3ce	How can such cute pie deal so much damage?<br>Inflict distraction.	
-75d7ff2e	 gives a mighty rabbit kick!!	
-fb318bf5	Rabbit charge	
-b847aa9e	How can such cute pie deal so much damage?<br>Inflict distraction to multiple targets.	
-3b6ce230	 gives a mighty rabbit charge!!	
-d2b08c9e	Meditate	
-289d0379	Build it like a... Bunny?<br>Gain 30 MP.	
-12137b18	Poke	
-04738967	What? how?	
-692b14a2	 is poking!	
-8f6e4eca	RABBIT RAGE	
-48312007	Don't mess with the little bunbun.<br>Inflict distraction and crush to multiple targets.	
-61fdb24f	BARRAGE	
-2338dd1a	SHOOT N SHOOT	
-c1f1d77c	Mark dead	
-abacaca7	 is marking you for dead.	
-d26105cc	brielle forget	
-84cdd0db	 is wiping your mind.	
-74cbe167	Scithe down	
-9faae4bf	JUDGEMENT	
-c5d72042	Deals HUGE sacred damage to one enemy,<br>while also crusing them.	
-7865f5d6	 is judging their enemies!	
-a2a64c02	GOD'S WRATH	
-1d11e799	Deals HUGE sacred damage to all enemies,<br>while also crusing them.	
-9f66c35c	duster	
-f53d3e37	blaze	
-d0777af5	amelia	
-3c4dbca9	golias	
-dd81c125	golias wave	
-46d2642d	's earthquake continues.	
-6dadc98a	Trash punch	
-5021e06c	A trash move, used by trashy people.<br>Attacks and recycles at the same time.	
-94462b46	 does a trash punch!!	
-9bed9e42	Trash grind	
-626a4417	 does a trash grind!!	
-609a9e6a	ENERGY REFILL	
-32e90302	Completely fills up the MP bar of a friend.	
-acdfe0ce	 is casting refilling energy!!	
-04034e66	ENERGY OVERFLOW	
-e93c5ba7	Completely fills up the MP bar of all friends<br>(Includes you).	
-e33a17da	Golden poke	
-76b7b314	...Poke them using your golden stick??<br>Why? How?	
-7685c0d2	 is poking with the golden stick.	
-b4a02cb0	JUDGEMENT FREE	
-51623fb5	 is judging YOU.	
-47d63395	CONDEMN	
-f2a3c5f7	 is condemning.	
-eace928b	ASCEND	
-9c514895	 is ascending.	
-808f29ce	rShoot	
-690fb5ac	 pulled the trigger.	
-6780f24b	Julia combo	
-b884bd0b	 is approaching...	
-8c48fea9	erickkkkk1	
-7a2ed7a6	 is losing his patience.	
-1541af13	erickkkkk2	
-9313c9c7	 is mad.	
-f9c83fa0	Kamikaze dash	
-8e633dba	Pretty big, dark attack blow.<br>Deals a chunk of damage back to you.	
-6edd7981	 is not careful anymore!	
-f31d5956	Kamikaze dash pt2	
-b831ed99	's attack backfires!	
-7fd22c86	GUN SHOT	
-591c8c0d	Do you have any bullets, though?	
-c47e33c6	 is taking aim.	
-9c60e32b	GUN SHOTpt2	
-f9b0a83d	 pulled the trigger!	
-c388991e	Swear	
-f8acb184	Curse that motherfucker. Inflicts disgust.<br>Disgusted enemies have weaker defense.	
-c65bf447	 is swearing a lot!	
-99f59979	Cursalott	
-6a706132	Curse all those sonabitches!!<br>Inflicts disgust to all enemies.	
-49cc1162	DISGUST NITROMAX	
-116f9b7e	Does nothing, unless the target is disgusted.<br>Can deal MASSIVE amounts of damage.	
-d5eea687	 is the embodiment of disgust.	
-f894c942	NAUGHTY SUICIDE	
-b4c1e948	Inflict filthyness to all allies, then die.<br>This skill is dumb, do NOT use it.	
-aca05b5b	 is fucking dumb.	
-1e785243	Perverse touch	
-2d73d49d	Inflict filthyness to one ally.	
-83fe2a6d	 is sharing her perversion.	
-57a0d6b9	Perverse wind	
-0aba8232	Inflict filthyness to all allies.	
-aa9ed149	STICK MASTER	
-f5f6fb30	YUI + GOLDEN STICK	
-81098692	 is exploding with stick power!	
-b096d3d9	fodase	
-b7d5f7da	 already attacked you.	
-4fb9d239	Support	
-4bc31274	Gives motivation to an ally.<br>Motivated characters deal more damage.	
-e3164f31	 is supporting his friend!	
-266f8bce	aaaaaaaaaaaaaaaaaaaa	
-dd9a295c	War Cry	
-f9105684	 is supporting everyone!	
-4f1697f5	ZETTA WIPE	
-ff4afd92	That's so much damage, it's not even funny.	
-310fa668	YOTTA WIPE	
-71bf080f	There's no way this is possible.	
-6770e2ca	VAPORIZATOR DANK 4	
-6c132b00	What.	
-59fcb2dc	NEO SOUL SPARK	
-5e243b3d	veri powerfol atacc	
-030ffeab	 is veri stronge	
-24b19e82	Holy touch	
-ad64072c	Good against demons.<br>Deals sacred damage.	
-87631633	 does a holy touch!	
-52962826	Holy smite	
-84d0706d	Awesome against demons.<br>Deals big sacred damage.	
-4716d845	 brings the holy smite!	
-024bbdee	Monster beater	
-96aa02ed	Good against monsters.	
-ae30b615	 does the monster beater!	
-00eb2b32	Monster killer	
-a3761949	Awesome against monsters.	
-cc1f604f	 brings the monster killer!	
-2b63175b	ROLLERCOASTER PUNCHER	
-36615835	Deals fire damage, then ice, then whatever,<br>until all types are covered (and everyone dies)	
-f13dee54	 will wreck everything.	
-aa210a3b	---	
-30c06381	roller1	
-b74357a0	 will end you.	
-a9c9323b	roller2	
-dece02ad	roller3	
-40aa970e	roller4	
-37ada798	roller5	
-aea4f622	roller6	
-d9a3c6b4	roller7	
-491cdb25	roller8	
-3e1bebb3	roller9	
-6fb10b21	BEAR HUG	
-d7526479	Revives one party member.<br>Then restores big health of the whole team.	
-b1e8c118	BEAR SPREAD	
-1bdbb099	Revives all party members.<br>Then restores big health of the whole team.	
-c4e32de4	BEAR LEFTOVERS	
-a700deb2	Restores big health of the whole team.	
-1cad20a9	Sound bump	
-be897c4c	Deals normal magic damage to all enemies.<br>Amp it up!	
-5cbe25df	 is amping it up!	
-a4aea3d9	Sound wave	
-86b4a0fb	Deals stronger magic damage to all enemies.<br>Slam it!	
-dc896b9f	 is slamming it!	
-0830c093	DROP IT	
-5ace9223	Throw 3 sound waves in one single turn!	
-c52bd904	EAR RAPER 9000	
-ece1f009	Throw 5 sound waves in one single turn!	
-d6830f75	Sound wave (free)	
-3060e58f	Bossanova	
-834badf1	Makes your whole team depressed.<br>Removes crushing and happiness.	
-4a99c22d	 is playing doomer song nooooo...	
-a64a8ef8	Speedcore	
-e49ccb6e	Makes your whole team happy.<br>Removes sadness and disgust.	
-13dcbc28	 is playing DDR!!!	
-ef28b53c	Brazilian funk	
-fd5da19c	Makes your whole team disgusted and filthy.<br>Everyone gains 10 TP (including you).	
-22f60062	 is playing penis music.	
-c439a2db	Rock and roll	
-06183529	Makes your whole team motivated and crushed.	
-85dc0081	 is rock 'n 'rolling!!	
-969820e9	Vaporwave	
-a3c619b8	Makes your whole team distracted.<br>Raises everyone's defense this turn (including you).	
-4a799dc9	 is dead. Just like vaporwave.	
-f7c8176b	Dubstep	
-dd17a3cf	Makes your whole team enraged and apathetic.<br>Deals damage to your team (including you).	
-7e437eec	 will fuck you up!!	
-b2614d3d	Build it like a... Penguin?<br>Gain 50 MP.	
-524009d3	RELOAD	
-9d106050	Ingrid heals a bit and gains 100 TP.	
-93abab23	 is reloading!	
-39d5336b	Doesn't require bullets.<br>Ingrid has her own stock.	
-ff3f5efd	DADDYBEAT 420 SUPERDEATH	
-1090865c	Deals 420 normal damage.<br>Inflicts filthyness and distraction.	
-9b45bf58	 is beating her kids like the good daddy she is.	
-a8a157ea	GAMMA KANCHÕ RESORT 69	
-43d30fe4	Super effective against big asses.<br>Inflicts crush, distracted and filthy.	
-21cdc239	 is destroying someone's ass!!	
-83a2d675	MAGNA SOCIETY ENDER	
-7a654408	Super effective against<br>anyone that lives in a society.	
-32d8c070	 is finally ending society!!	
-31bcbbdd	KILL	
-b2a35a06	You just want them dead.	
-4c395142	 kills.	
-d7fabac4	abby attack	
-70db9570	 wants your blood.	
-1ec2c0f4	MAD SPREAD	
-ddf29ff0	Makes everyone in your team enraged,<br>filthy, and motivated.	
-66c05bc4	 is spreading madness!!	
-448626bb	MYSTERY	
-06a30bf2	What?	
-015cdc9a	 is doing... something?	
-047fe0e7	miystery dead	
-f94485c5	 is doing BULLSHIT	
-1931861a	Trick	
-aa6fc27c	Random effect that's bad for them.	
-ea86ee8c	 is doing a trick!	
-af151009	Treat	
-b533f3c5	Random effect that's good for you.	
-a6e901c3	 is giving a treat!	
-57870d34	nasty	
-1faab808	 is spreading filthyness!	
-a7c2bf3f	blood heavy loser	
-f3fcd4ad	blood duster	
-0afcc4da	blood bite	
-9a7de81c	monk master	
-99aaa719	blood trash	
-69bf2263	blood blaze	
-bced6d04	blood amelia	
-8f4928ac	blood steve 1	
-16407916	blood steve 2	
-b45accbe	blood kanna	
-a3bbad09	blood bot 3	
-5b3d9ba3	reckless punisher	
-4a3f040d	's judgement is upon you.	
-08d36e38	business	
-8c6ad3da	 wants your money.	
-91ad7bb2	sewer monsters	
-fdb5e513	debug attack	
-ea34f42d	DIRTY BANG	
-62310f06	A dirty combination attack.<br>Requires Robin to also use it, or it won't work.	
-48229bab	 is ready.	
-2031b03c	A dirty combination attack.<br>Requires Suzan to also use it, or it won't work.	
-49c55965	DIRTY BANGpt2	
-7282b2c8	 pull a DIRTY BANG!!	
-2c2ce552	mark dead single target	
-c9c9a9e0	Healing words	
-8d15a359	 is saying soothing things!	
-b1efe94f	Happy vibes	
-456ad8c8	's good vibes are infectious!	
-96fe29f2	DEPRESSO EXPRESSO	
-5305e2d5	Does nothing, unless the target is depressed.<br>Can deal MASSIVE amounts of damage.	
-9ce441d8	 is the embodiment of sadness.	
-69cf5c68	poisonous pizza	
-085417fb	EAT PANT	
+95d266ce;;;Slap;;;
+66f696c1;;;You clearly don't know how to fight.<br>Does 1 damage. Cannot be resisted.;;;
+6035e8ef;;; is giving a bitch slap!;;;
+406c280d;;;Attack;;;
+a66b763c;;;A real move, used by real fighters.;;;
+7e6c525f;;; attacks normally.;;;
+71a4a7c5;;;Heavy slam;;;
+3f11c4b4;;;That's a lot of damage.<br>Triple the amount to be exact.;;;
+6b67b6ac;;; makes a big move!;;;
+ce8dbf62;;;Struggle;;;
+535f3c01;;;Try hitting them, I guess??;;;
+64ae84ec;;; is trying to fight.;;;
+9671ba1c;;;Big Struggle;;;
+765d2983;;;Make a mess. Hits every enemy on screen.;;;
+9bdfa1f9;;; is making a mess!;;;
+52c7a102;;;Charge;;;
+cda8a262;;;Sprint, knocking everyone down!<br>Deals a buncha damage.;;;
+6cf93e94;;; is running over everyone!;;;
+4ec25a73;;;Mega charge;;;
+2b4b1a47;;;A LOTTA DAMAGE.<br>LET THE BODIES HIT THE FLOOR.;;;
+a8b5f392;;;Help;;;
+d6311a78;;;Those bandages aren't just for show!<br>Heals just a little.;;;
+8ade8968;;; helps!;;;
+4deeb881;;;Low blow;;;
+95547e36;;;Big damage on men, normal on anything else.;;;
+6d3bac6c;;; does something nasty.;;;
+8e210933;;;Justice blow;;;
+e128ce76;;;Pretty fair and square! ...Or is it?;;;
+0a7eaefc;;; does something respectful.;;;
+95295398;;;Defend;;;
+f31abc94;;;Defend yourself, like a miserable person.;;;
+2a4b8b42;;; defends.;;;
+50c8c9de;;;Protect;;;
+619dbb71;;;Defend everyone, like a good friend.;;;
+31a253ef;;;Blaze kick;;;
+8c5630a4;;;Hit them with the fire within your hea...feet.<br>Deals fire damage.;;;
+c7092992;;; is doing a blaze kick!!;;;
+54ae4d12;;;Freezing punch;;;
+c07a2b48;;;Chilly and deadly.<br>Deals ice damage.;;;
+ff1c5af5;;; is doing a freezing punch!!;;;
+e9cd0f34;;;Jolt jab;;;
+e8431d7e;;;Very fast punch in very high speed!!<br>Deals thunder damage.;;;
+c443bea5;;; is doing a jolt jab!!;;;
+82671435;;;Hard Uppercut;;;
+65057f3a;;;Launch like a rocket right in their face.<br>Deals earth damage.;;;
+07455536;;; is doing a hard uppercut!!;;;
+da0e0cd7;;;Cure;;;
+b81a5fec;;;Restores health of someone you care about.;;;
+96212d9e;;;Wholesome hug;;;
+fcfcffa5;;;Restores health of someone you REALLY care about.;;;
+f01e6e9b;;; does something very nice.;;;
+14381a7f;;;SOS;;;
+f164e0f2;;;Restores health of the whole team.<br>(Including you);;;
+2bf42c2c;;; REALLY helps!;;;
+9a103ba3;;;Lovespread;;;
+bc47fa64;;;Restores big health of the whole team.<br>(Including you);;;
+cf7e8c51;;;Cheer;;;
+c85183c7;;;Go! Go! Go! Gives 10 TP for everyone<br>(including you).;;;
+279b973a;;; is cheering!;;;
+a6d9c231;;;Pressure;;;
+026bbd6e;;;FUCKING GO.<br>Gives 20 TP for everyone (including yourself).;;;
+dff35af4;;; is creating pressure!!;;;
+1a4347c1;;;Survive;;;
+065a447d;;;Keep it up! You can do it.<br>Restores third your own HP.;;;
+25e73955;;; is meditating.;;;
+70545f72;;;Money shot;;;
+36566c57;;;Here comes the moneeeeeeey!!<br>Deals 2X intelectual damage, and steals money.;;;
+57582e54;;; deals the money shot.;;;
+c55976a3;;;Payback;;;
+42950780;;;Make them pay, big time.<br>Big damage too.;;;
+84a78124;;; is returning the favor.;;;
+a079bc1a;;;BIG OL' PUNCH;;;
+848bc4f6;;;MESS UP one enemy,<br>until they are PRETTY MUCH DEAD.;;;
+8616fdd8;;; is hitting REALLY hard!;;;
+32e17269;;;Void force;;;
+4c165561;;;A power that comes from the absence of your soul.<br>Deals dark type damage.;;;
+788d012e;;; is using their soul force!;;;
+ebc654cd;;;Void blast;;;
+67922cbe;;;Sounds like a video game name, to be honest.<br>Deals a bigger dark type damage.;;;
+cc33d32e;;;Soul force;;;
+0c17579b;;;A power that comes from within your heart.<br>Deal sacred type damage.;;;
+1514f58a;;;Soul blast;;;
+edae5fc8;;;Sounds like a video game name, to be honest.<br>Deals a bigger sacred type damage.;;;
+d6b0de85;;;Fireball;;;
+63c4f431;;;Burn to the ground!<br>Deals fire damage.;;;
+f4172be3;;; throws a fireball!!;;;
+fa67216d;;;Ice lance;;;
+da9633d3;;;Freeze to death!<br>Deals ice damage.;;;
+21101251;;; throws an ice lance!;;;
+f6d30876;;;Thunderbolt;;;
+5e3ea95a;;;Cowabunga!<br>Deals thunder damage.;;;
+696dfbaf;;; throws a thunderbolt!;;;
+b78ed35b;;;Rock missle;;;
+46b9a34f;;;In the face!<br>Deals earth damage.;;;
+b433742e;;; throws a sturdy rock!;;;
+c6caf344;;;Hail;;;
+75ab6ab0;;;Freeze.<br>Deals ice damage on all enemies.;;;
+6848adba;;; makes it hail!;;;
+a863c1ea;;;Earthquake;;;
+60eecae7;;;In the face.<br>Deals earth damage on all enemies.;;;
+8a147ef9;;; creates an earthquake!;;;
+e803fffe;;;Pray;;;
+bf823565;;;Pray for the best!<br>Everyone restores a bit health.;;;
+4a20a15e;;; prays!;;;
+2e88cff2;;;Hope;;;
+bdd9c9d4;;;Hope for the best!<br>Everyone restores a reasonable bit health.;;;
+c04c1875;;; hopes!;;;
+39911fe2;;;Math power;;;
+f1674c81;;;Deals intelectshual damage!<br>Effective against dumb enemies.;;;
+510b58fc;;; is showing the power of math!;;;
+ef25bef2;;;Math burst;;;
+69716981;;;It deals big intelectshual damage!<br>KILL THEM WITH FACTS!!;;;
+567e3209;;; is showing complex fisics!!!;;;
+cd9bc0f2;;;Show "that";;;
+e595629a;;;Can I unsee this??<br>Deals dark damage. Inflict filthiness.;;;
+fdb79538;;; is showing "that".;;;
+bb425346;;;Show THAT;;;
+a81cde44;;;Not suitable for people under 36 years old.<br>Deals big dark damage. Inflict filthiness.;;;
+bb9ce72a;;; is showing THAT.;;;
+0c747d90;;;EAT;;;
+3fdaa52f;;;Show them your hunger.<br>Deals draining dark type damage in one enemy.;;;
+14c8db79;;; is eating.;;;
+71424466;;;Gamble;;;
+2d6763f0;;;Cast a random magic spell.<br>Effects unknown.;;;
+b6f9c2b2;;; is... gambling???;;;
+07bb9f87;;;Recycle;;;
+857489d5;;;Random events may happen.<br>Consumes trash.;;;
+c037a42c;;; is... recycling???;;;
+2e5d01a9;;;Make a call;;;
+6614c473;;;Make some calls to debtors to get more money.<br>Random events may happen.;;;
+fd2affec;;; is calling someone??;;;
+a53c0ade;;;Throw water;;;
+01709188;;;Makes one enemy wet.<br>Please don't take this out of context.;;;
+42126146;;; is throwing water!;;;
+109c2136;;;Throw oil;;;
+30787bbc;;;Makes one enemy covered in oil.;;;
+fe3f21e5;;; is throwing oil!;;;
+3fc471bc;;;Big wave;;;
+33b53ff6;;;Makes all enemies wet.<br>Please don't take this out of context.;;;
+f2dad31b;;; is throwing water everywhere!;;;
+5993905f;;;Big oil;;;
+7dae2af9;;;Makes all enemies covered in oil.;;;
+f618aeee;;; is throwing oil everywhere!;;;
+c6a46769;;;Distract;;;
+7543d26d;;;Distract one enemy.<br>Distracted characters deal less damage.;;;
+c43face9;;; exists.;;;
+6e0f7007;;;Flash;;;
+8ad2c709;;;Distract all enemies.<br>Display yourself to the world!;;;
+c93c7c77;;; is very sexy and you know it.;;;
+0928e64a;;;SUFFER;;;
+9607a99b;;;Hate everything.<br>Gets stronger every time you use it.;;;
+307fe6d2;;; is suffering.;;;
+5ae4c590;;;Encourage;;;
+29e3d8c7;;;Deals damage to an ally, but motivates them.;;;
+17415c58;;; is motivating her friend!;;;
+e4b657dd;;;Sad story;;;
+6fbb75e6;;;Oh no, that's depressing.<br>Inflicts sadness.;;;
+85bbf1e4;;; is telling a really sad story.;;;
+9b4609d0;;;Achlys's Song;;;
+6b6dd1d6;;;Oh no, that's depressing.<br>Inflicts sadness to every enemy.;;;
+9aed1f9e;;; is chanting a really sad song.;;;
+df1f19c0;;;Motivate;;;
+dc5e7f69;;;Deals damage to all allies, but motivates them.;;;
+7341589f;;; is motivating her friends!;;;
+27beb84d;;;Study;;;
+fb7c388d;;;Increase your intelligence and gives you more<br>skills. Only works once per battle.;;;
+eba292c4;;; is studying.;;;
+4f064d07;;;Recharge;;;
+5ea34014;;;Fills completely your TP bar.<br>AKA win the fucking battle.;;;
+18285010;;; is recovering like a god.;;;
+d78ec7d3;;;Concentrate;;;
+56c10a2a;;;Build it like a monk from the mountains.<br>Gain 30 TP.;;;
+4a7a88fb;;; is concentrating.;;;
+c811603c;;;Procrastinate;;;
+edabb2be;;;Distract yourself.<br>This move is dumb.;;;
+e44b3d98;;; is doing absolutely nothing.;;;
+b94d3867;;;Cry;;;
+b903a2e4;;;Try not to cry. Fail.;;;
+69693556;;; is... crying??;;;
+187275c2;;;Infuriate;;;
+cba8ff50;;;Feel all the frustrations in your heart.<br>Burn in rage. Destroy everything.;;;
+bf3352e8;;; is feeling rage in their heart.;;;
+4d2ccead;;;ANNIHILATION;;;
+76e43e4c;;;Show them what a demon is capable of.<br>Deals HUGE dark damage to all enemies.;;;
+bd9b2c1b;;; is annihilating.;;;
+62113daa;;;DEVOUR;;;
+5982b488;;;Show them your hunger.<br>Deals draining dark damage in one enemy.;;;
+b3384851;;; is devouring.;;;
+f20cf470;;;Freeze out;;;
+feb50aa8;;;Feel all the frustrations in your heart and chill in pain.;;;
+76a4bb02;;;DEEP RAGE;;;
+518d03c1;;;Make them feel what you feel. Pain.<br>Deals HUGE fire damage in one enemy.;;;
+0ed1bd47;;; is exploding his inner self.;;;
+6ef21c64;;;TOTAL DETONATION;;;
+9379a7f8;;;Destroy them inside and outside.<br>Deals HUGE fire damage in all enemies.;;;
+21bf5776;;;HOMERUN;;;
+669c7169;;;It's time to hit them with all you got!!<br>Deals HUGE thunder damage in one enemy.;;;
+05be490b;;; hitting really hard!!;;;
+07f193ed;;;WIPE OUT;;;
+66d0eaeb;;;Destroy them inside and outside.<br>Deals HUGE thunder damage in all enemies.;;;
+9730a39d;;;Necrofy;;;
+365ac504;;;Deals 666 damage to a friend.<br>...Wait, are you serious?;;;
+7ad361df;;; is doing her bullshit again.;;;
+658b2427;;;PSYCHIC BLAST;;;
+f94e6e0d;;;Use the power of math and science!<br>Deal HUGE intelectshual dAMAGE.;;;
+a618f9ef;;; is blowing someone's mind!!;;;
+aadf9413;;;PSYCHIC WAVE;;;
+e5e83290;;;Use the power of math and science!<br>Deal HUGE intelectshual damage to all enemies.;;;
+95298dc9;;; is mindblowing everyone!!;;;
+c05230f1;;;ZETTA SOUL;;;
+11623c6a;;;Show them the light. Then kill them with it.<br>Deals HUGE sacred damage in all enemies.;;;
+0b2160f5;;; is exploding their inner self.;;;
+0a5b0246;;;THE FORGOTTEN;;;
+fd814018;;;I think this is illegal.<br>Deals HUGE dark type damage.;;;
+d760a41c;;; is doing something illegal!!;;;
+20535715;;;THE UNDERGROUND;;;
+bb9913f6;;;I think this is illegal. Deals HUGE dark type<br>damage on multiple targets.;;;
+f4ce37e1;;;Mana cannon;;;
+013fd15f;;;Deals 333 damage to an enemy.<br>Cannot be resisted.;;;
+59e474a6;;; is casting a very strong spell!!;;;
+1e0819bb;;;MEGA BLAZE;;;
+79d01e7b;;;Hit them with the fire within your hea... feet.<br>Uses attack and intelligence together.;;;
+991a2efe;;;MEGA FREEZE;;;
+2d2ce8b7;;;Chilly and deadly.<br>Uses attack and intelligence together.;;;
+9365660d;;;MEGA JOLT;;;
+93f49c4f;;;Very fast punch in very high speed!!<br>Uses attack and intelligence together.;;;
+fa04ac37;;;MEGA HARD;;;
+8458c510;;;Launch like a rocket right in their face.<br>Uses attack and intelligence together.;;;
+9e112d4b;;;BALL CRUSHER;;;
+f04991e6;;;Deals MASSIVE damage against men.<br>Inflict filthiness.;;;
+d6f8a205;;;TIDDY SMASHER;;;
+dde9ed50;;;Deals MASSIVE damage against women.<br>Inflict filthiness.;;;
+7ca0b2f2;;;HYPER GUARD;;;
+a306170f;;;Gives everyone double defense<br>for the entire battle.;;;
+0d6292c2;;; is protecting their friends!!;;;
+a9af3f97;;;SALVATION;;;
+cc72c094;;;Heals everyone to basically full health.<br>It's never too late to try again!;;;
+ca818a34;;; is saving their friends!!;;;
+74b6f6c3;;;SHRED;;;
+605c4960;;;Into pieces.<br>Deals HUGE damage to one enemy.;;;
+80054428;;; is shredding their enemies!;;;
+b7931f21;;;THRASH;;;
+0d9caded;;;Until there's nothing left.<br>Deals HUGE damage to all enemies.;;;
+42af6a35;;; is thrashing their enemies!;;;
+4c38ddc2;;;ULTIMATE OMEGA PUNCH;;;
+f39ee706;;;COMPLETELY MESS UP one enemy,<br>until they are FUCKING DEAD FOREVER.;;;
+e0630323;;;Magic attack;;;
+09b6a773;;;Is there any difference between<br>these elements, though?;;;
+d7490076;;; used a magic attack!!;;;
+e3dcea02;;;Charge FOR FREE;;;
+8953b53a;;;Sprint, knocking down everyone!<br>Deals double damage.;;;
+0688fbf1;;;Sinta a fúria dentro do seu coração! Ganhe 30 TP.<br>(modificado para inimigos usarem);;;
+dac5956a;;; is concentrating!;;;
+a654c082;;;Phisical hit;;;
+7cd8aa5a;;;Try hitting them, I guess??<br>Deals normal damage.;;;
+3612d897;;; is hitting you!;;;
+8a47dc68;;;Magic blast;;;
+34569ceb;;;Show them what a demon's capable of.<br>Deals triple dark damage.;;;
+d47c71f0;;; is annihilating you.;;;
+2ab37a96;;;ONE HIT KILL;;;
+fa25ef65;;;ATAAAAAAAAAAAAAAAHH;;;
+b4efa860;;; is hitting you REALLY hard!;;;
+d9603c6b;;;Phisical crusher;;;
+5c4ba056;;; is crushing you!;;;
+fd4b55b9;;;Charge (for free);;;
+e7608e8c;;;Fireball (for free);;;
+7fa4bbf2;;;Burn.<br>Deals fire type damage.;;;
+456e4093;;;Ice lance (for free);;;
+6d445437;;;Freeze.<br>Deals ice type damage.;;;
+39d6afd8;;;Thunderbolt (for free);;;
+30e256ac;;;Flash.<br>Deals thunder type damage.;;;
+b5057de4;;;Rock missle (for free);;;
+25557225;;;In the face.<br>Deals earth type damage.;;;
+69304484;;;Pressure (for free);;;
+97331d65;;;asdasdasdasdad;;;
+d57ebc72;;; is preparing everyone!;;;
+e2b8f1aa;;;SUICIDE;;;
+4fb789f8;;;FUCKING DIE.;;;
+a3f95226;;; is fucking dead.;;;
+a75f8896;;;WATCH;;;
+b24c5209;;;Just observe.;;;
+d2493bcf;;; is watching carefully.;;;
+22d48e01;;;SECOND CHANCE;;;
+57fc3b4c;;;Wake up a knocked out ally.<br>(hopefully without side effects);;;
+0102d0f5;;; is making a miracle!!;;;
+03194faf;;;RAISE THE DEAD;;;
+fa7d21b1;;;Wake up all knocked out allies.<br>(hopefully without side effects);;;
+d92eb61b;;; is truly making a miracle!!;;;
+1013179e;;;DEATH;;;
+caa5ae7b;;;Deals exactly 666 damage to one target.;;;
+c1cfc611;;;OMEGA DEATH;;;
+8b948d54;;;Deals exactly 666 damage to all targets.;;;
+91ca6522;;;Watch;;;
+80017b34;;; is watching over.;;;
+b3f7bfe7;;;Destroy;;;
+501dd817;;;Erase, delete.;;;
+d0ff9c69;;; is destroying.;;;
+486a1663;;;Restore;;;
+84932042;;;Cure, heal.;;;
+16fc5e53;;; is restoring.;;;
+af35260c;;;Disgusting touch;;;
+28d0e40f;;;Inflict disgust on one enemy.<br>So digusting.;;;
+1e473d28;;; is making voodoo magic!!;;;
+afe528da;;;LULLABY;;;
+b9f43295;;;Inflict sleep to a single enemy.<br>Doesn't work every time, so good luck??;;;
+57325e78;;;prep2;;;
+ea3244f5;;;Disgusting wave;;;
+86c0fa75;;;Inflict disgust on every enemy.<br>So digusting.;;;
+87103e0e;;;SHOOT;;;
+40e71170;;;pew pew;;;
+a5e352cc;;; is shooting you.;;;
+0102ad0a;;;CORRUPTING WAVE;;;
+7d0fc74d;;;Inflict every single bad effect<br>except sleep on every enemy.;;;
+3247ccba;;;ENERGIZE;;;
+b6bd38ed;;;ARE YOU READY????<br>Gives 40 TP for everyone (including yourself).;;;
+1d7cfea9;;; is energizing!!;;;
+4e80fae1;;;SUFFER (1);;;
+2264e70c;;;Hate everything.;;;
+65ada922;;;SUFFER (2);;;
+7cb69863;;;SUFFER (3);;;
+8107b3b9;;;TRASH OVERDRIVE;;;
+caaae0d6;;;Cast "Recycle" 3 times.<br>Still consumes trash.;;;
+887a1739;;;not really.;;;
+9e92dc35;;; is giving a wholesome hug.;;;
+3e95f43e;;; is doing a lovespread.;;;
+e65e7719;;;JUNKYARD CLEANER;;;
+07498ffe;;;Cast "Recycle" 6 times.<br>Still consumes trash.;;;
+391acd91;;; is... recycling??? A lot???;;;
+b6f1f36c;;;Backstab;;;
+59989edc;;;Nothing personal kid.;;;
+7a4a2584;;; backstabs you!;;;
+8f861573;;;MONEY BANG;;;
+a1ff7dcd;;;Here comes the moneeeeeeey!!<br>Deals BIG intellectual damage to all enemies.;;;
+e3e163b6;;; is getting CRAZY MONEEEYYY !!!;;;
+ccb0d27e;;;PAY2WIN;;;
+0b7603d8;;;You need to pay 420 bucks to use this move.<br>If you do, you deal DEADLY damage.;;;
+6441e745;;; is paying to win...;;;
+0e340db7;;;PAY2WINpt2;;;
+d79ab414;;;You need to pay 420 bucks to use this move.<br>If you do, you literally win the fight.;;;
+18598ca4;;;QUAD 9;;;
+0fe51bb1;;;You need to have 9999 bucks to use this move.<br>Your enemies take DEADLY by looking at it.;;;
+2bc0d27d;;; is rich, bitch!;;;
+cef2eda8;;;Sleep;;;
+be0f4c52;;;Heal yourself to full health, but also sleep<br>during next turn, doing nothing.;;;
+6329f6da;;; is falling asleep.;;;
+a047d689;;;CROSS;;;
+23bad5f7;;;FRIGGIN SAVES YOU;;;
+88bb287a;;;'s cross is shinning bright!!;;;
+e4961d3d;;;BOT1;;;
+9b5ac650;;; demands justice.;;;
+7d9f4c87;;;BOT2;;;
+9ff2777d;;;Bulk up;;;
+594c5e44;;;Motivate yourself and get<br>a bit of defense for this turn.;;;
+bcb2e9e3;;; is bulking up!!;;;
+444262df;;;Restores health of the whole team.<br>(Not including you, gladly);;;
+0e4eb14c;;;Remedy;;;
+408ccb72;;;Removes most bad status effects from any ally.;;;
+1f8731b4;;; is using a remedy!;;;
+7cebe83b;;;Pill shower;;;
+46d69778;;;Removes most bad status effects from all allies.;;;
+6d8bfede;;; is throwing pills everywhere!!;;;
+1eb40ac1;;;TELEPORT;;;
+bc0ff5b4;;;Get anywhere, anytime.<br>Cannot be used inside battles.;;;
+3178b46c;;;DOOM;;;
+00584dfa;;;Go down, bringing somebody down with you.<br>Very very very risky move.;;;
+c12a6f14;;; is bringing forth DOOM.;;;
+5766baf2;;;VIOLATE;;;
+5e33e9fa;;;Show them your hunger.<br>Deals 4X draining dark type damage in one enemy.;;;
+e6aa67ef;;; is hungry.;;;
+d9c43ade;;;VIOLATE PT2;;;
+431e39a7;;;FREZING RAGE;;;
+5017198b;;;Make them feel what you feel. Numbness.<br>Deals 3X ice damage in one enemy.;;;
+c27d2727;;; is freezing their inner self.;;;
+8d02419e;;;TRUE ZERO;;;
+19cda3cb;;;Chill them inside and outside.<br>Deals 3X ice damage in all enemies.;;;
+78b13411;;;GROUND BREAKER;;;
+0b392a5e;;;Straight from the underground!!<br>Deals 3X earth damage in one enemy.;;;
+eca1df05;;;EARTHQUAKE;;;
+84ae9921;;;Shake the whole ground, literally.<br>Deals 3X earth damage in all enemies.;;;
+a693bd37;;; is crystalizing their inner self.;;;
+e06ccd3b;;;BLANK OUT;;;
+3c85d287;;;The power of nothing.;;;
+7c61c4d0;;; is blanking out.;;;
+d4ea50b6;;;blank out SPECIAL;;;
+faea8261;;;DRINK;;;
+c6ec8c68;;;Feels good. Also heals a bunch of health.<br>Also removes "crushed" and "distracted" effect.;;;
+1a36eb5c;;; is drinking Bebis!;;;
+ced1aaec;;;DRINK pt2;;;
+5bb1e5ee;;;LET THE BODIES HIT THE FLOOR.;;;
+68040021;;;Erick wave;;;
+51f41d96;;;'s attack is making a wave.;;;
+79888dc5;;;Erick Attack 1;;;
+105224ca;;;a big swipe all over the place;;;
+525ea87b;;; is looking down on you.;;;
+24feb83c;;;Erick Attack 1 pt2;;;
+ddb9f17e;;; already attacked.;;;
+e081dc7f;;;Erick Attack 2;;;
+635ec2ec;;;Erick Attack 2 pt2;;;
+e5e6dd5f;;;Rabbit kick;;;
+35d1e3ce;;;How can such cute pie deal so much damage?<br>Inflict distraction.;;;
+75d7ff2e;;; gives a mighty rabbit kick!!;;;
+fb318bf5;;;Rabbit charge;;;
+b847aa9e;;;How can such cute pie deal so much damage?<br>Inflict distraction to multiple targets.;;;
+3b6ce230;;; gives a mighty rabbit charge!!;;;
+d2b08c9e;;;Meditate;;;
+289d0379;;;Build it like a... Bunny?<br>Gain 30 MP.;;;
+12137b18;;;Poke;;;
+04738967;;;What? how?;;;
+692b14a2;;; is poking!;;;
+8f6e4eca;;;RABBIT RAGE;;;
+48312007;;;Don't mess with the little bunbun.<br>Inflict distraction and crush to multiple targets.;;;
+61fdb24f;;;BARRAGE;;;
+2338dd1a;;;SHOOT N SHOOT;;;
+c1f1d77c;;;Mark dead;;;
+abacaca7;;; is marking you for dead.;;;
+d26105cc;;;brielle forget;;;
+84cdd0db;;; is wiping your mind.;;;
+74cbe167;;;Scithe down;;;
+9faae4bf;;;JUDGEMENT;;;
+c5d72042;;;Deals HUGE sacred damage to one enemy,<br>while also crusing them.;;;
+7865f5d6;;; is judging their enemies!;;;
+a2a64c02;;;GOD'S WRATH;;;
+1d11e799;;;Deals HUGE sacred damage to all enemies,<br>while also crusing them.;;;
+9f66c35c;;;duster;;;
+f53d3e37;;;blaze;;;
+d0777af5;;;amelia;;;
+3c4dbca9;;;golias;;;
+dd81c125;;;golias wave;;;
+46d2642d;;;'s earthquake continues.;;;
+6dadc98a;;;Trash punch;;;
+5021e06c;;;A trash move, used by trashy people.<br>Attacks and recycles at the same time.;;;
+94462b46;;; does a trash punch!!;;;
+9bed9e42;;;Trash grind;;;
+626a4417;;; does a trash grind!!;;;
+609a9e6a;;;ENERGY REFILL;;;
+32e90302;;;Completely fills up the MP bar of a friend.;;;
+acdfe0ce;;; is casting refilling energy!!;;;
+04034e66;;;ENERGY OVERFLOW;;;
+e93c5ba7;;;Completely fills up the MP bar of all friends<br>(Includes you).;;;
+e33a17da;;;Golden poke;;;
+76b7b314;;;...Poke them using your golden stick??<br>Why? How?;;;
+7685c0d2;;; is poking with the golden stick.;;;
+b4a02cb0;;;JUDGEMENT FREE;;;
+51623fb5;;; is judging YOU.;;;
+47d63395;;;CONDEMN;;;
+f2a3c5f7;;; is condemning.;;;
+eace928b;;;ASCEND;;;
+9c514895;;; is ascending.;;;
+808f29ce;;;rShoot;;;
+690fb5ac;;; pulled the trigger.;;;
+6780f24b;;;Julia combo;;;
+b884bd0b;;; is approaching...;;;
+8c48fea9;;;erickkkkk1;;;
+7a2ed7a6;;; is losing his patience.;;;
+1541af13;;;erickkkkk2;;;
+9313c9c7;;; is mad.;;;
+f9c83fa0;;;Kamikaze dash;;;
+8e633dba;;;Pretty big, dark attack blow.<br>Deals a chunk of damage back to you.;;;
+6edd7981;;; is not careful anymore!;;;
+f31d5956;;;Kamikaze dash pt2;;;
+b831ed99;;;'s attack backfires!;;;
+7fd22c86;;;GUN SHOT;;;
+591c8c0d;;;Do you have any bullets, though?;;;
+c47e33c6;;; is taking aim.;;;
+9c60e32b;;;GUN SHOTpt2;;;
+f9b0a83d;;; pulled the trigger!;;;
+c388991e;;;Swear;;;
+f8acb184;;;Curse that motherfucker. Inflicts disgust.<br>Disgusted enemies have weaker defense.;;;
+c65bf447;;; is swearing a lot!;;;
+99f59979;;;Cursalott;;;
+6a706132;;;Curse all those sonabitches!!<br>Inflicts disgust to all enemies.;;;
+49cc1162;;;DISGUST NITROMAX;;;
+116f9b7e;;;Does nothing, unless the target is disgusted.<br>Can deal MASSIVE amounts of damage.;;;
+d5eea687;;; is the embodiment of disgust.;;;
+f894c942;;;NAUGHTY SUICIDE;;;
+b4c1e948;;;Inflict filthyness to all allies, then die.<br>This skill is dumb, do NOT use it.;;;
+aca05b5b;;; is fucking dumb.;;;
+1e785243;;;Perverse touch;;;
+2d73d49d;;;Inflict filthyness to one ally.;;;
+83fe2a6d;;; is sharing her perversion.;;;
+57a0d6b9;;;Perverse wind;;;
+0aba8232;;;Inflict filthyness to all allies.;;;
+aa9ed149;;;STICK MASTER;;;
+f5f6fb30;;;YUI + GOLDEN STICK;;;
+81098692;;; is exploding with stick power!;;;
+b096d3d9;;;fodase;;;
+b7d5f7da;;; already attacked you.;;;
+4fb9d239;;;Support;;;
+4bc31274;;;Gives motivation to an ally.<br>Motivated characters deal more damage.;;;
+e3164f31;;; is supporting his friend!;;;
+266f8bce;;;aaaaaaaaaaaaaaaaaaaa;;;
+dd9a295c;;;War Cry;;;
+f9105684;;; is supporting everyone!;;;
+4f1697f5;;;ZETTA WIPE;;;
+ff4afd92;;;That's so much damage, it's not even funny.;;;
+310fa668;;;YOTTA WIPE;;;
+71bf080f;;;There's no way this is possible.;;;
+6770e2ca;;;VAPORIZATOR DANK 4;;;
+6c132b00;;;What.;;;
+59fcb2dc;;;NEO SOUL SPARK;;;
+5e243b3d;;;veri powerfol atacc;;;
+030ffeab;;; is veri stronge;;;
+24b19e82;;;Holy touch;;;
+ad64072c;;;Good against demons.<br>Deals sacred damage.;;;
+87631633;;; does a holy touch!;;;
+52962826;;;Holy smite;;;
+84d0706d;;;Awesome against demons.<br>Deals big sacred damage.;;;
+4716d845;;; brings the holy smite!;;;
+024bbdee;;;Monster beater;;;
+96aa02ed;;;Good against monsters.;;;
+ae30b615;;; does the monster beater!;;;
+00eb2b32;;;Monster killer;;;
+a3761949;;;Awesome against monsters.;;;
+cc1f604f;;; brings the monster killer!;;;
+2b63175b;;;ROLLERCOASTER PUNCHER;;;
+36615835;;;Deals fire damage, then ice, then whatever,<br>until all types are covered (and everyone dies);;;
+f13dee54;;; will wreck everything.;;;
+aa210a3b;;;---;;;
+30c06381;;;roller1;;;
+b74357a0;;; will end you.;;;
+a9c9323b;;;roller2;;;
+dece02ad;;;roller3;;;
+40aa970e;;;roller4;;;
+37ada798;;;roller5;;;
+aea4f622;;;roller6;;;
+d9a3c6b4;;;roller7;;;
+491cdb25;;;roller8;;;
+3e1bebb3;;;roller9;;;
+6fb10b21;;;BEAR HUG;;;
+d7526479;;;Revives one party member.<br>Then restores big health of the whole team.;;;
+b1e8c118;;;BEAR SPREAD;;;
+1bdbb099;;;Revives all party members.<br>Then restores big health of the whole team.;;;
+c4e32de4;;;BEAR LEFTOVERS;;;
+a700deb2;;;Restores big health of the whole team.;;;
+1cad20a9;;;Sound bump;;;
+be897c4c;;;Deals normal magic damage to all enemies.<br>Amp it up!;;;
+5cbe25df;;; is amping it up!;;;
+a4aea3d9;;;Sound wave;;;
+86b4a0fb;;;Deals stronger magic damage to all enemies.<br>Slam it!;;;
+dc896b9f;;; is slamming it!;;;
+0830c093;;;DROP IT;;;
+5ace9223;;;Throw 3 sound waves in one single turn!;;;
+c52bd904;;;EAR RAPER 9000;;;
+ece1f009;;;Throw 5 sound waves in one single turn!;;;
+d6830f75;;;Sound wave (free);;;
+3060e58f;;;Bossanova;;;
+834badf1;;;Makes your whole team depressed.<br>Removes crushing and happiness.;;;
+4a99c22d;;; is playing doomer song nooooo...;;;
+a64a8ef8;;;Speedcore;;;
+e49ccb6e;;;Makes your whole team happy.<br>Removes sadness and disgust.;;;
+13dcbc28;;; is playing DDR!!!;;;
+ef28b53c;;;Brazilian funk;;;
+fd5da19c;;;Makes your whole team disgusted and filthy.<br>Everyone gains 10 TP (including you).;;;
+22f60062;;; is playing penis music.;;;
+c439a2db;;;Rock and roll;;;
+06183529;;;Makes your whole team motivated and crushed.;;;
+85dc0081;;; is rock 'n 'rolling!!;;;
+969820e9;;;Vaporwave;;;
+a3c619b8;;;Makes your whole team distracted.<br>Raises everyone's defense this turn (including you).;;;
+4a799dc9;;; is dead. Just like vaporwave.;;;
+f7c8176b;;;Dubstep;;;
+dd17a3cf;;;Makes your whole team enraged and apathetic.<br>Deals damage to your team (including you).;;;
+7e437eec;;; will fuck you up!!;;;
+b2614d3d;;;Build it like a... Penguin?<br>Gain 50 MP.;;;
+524009d3;;;RELOAD;;;
+9d106050;;;Ingrid heals a bit and gains 100 TP.;;;
+93abab23;;; is reloading!;;;
+39d5336b;;;Doesn't require bullets.<br>Ingrid has her own stock.;;;
+ff3f5efd;;;DADDYBEAT 420 SUPERDEATH;;;
+1090865c;;;Deals 420 normal damage.<br>Inflicts filthyness and distraction.;;;
+9b45bf58;;; is beating her kids like the good daddy she is.;;;
+a8a157ea;;;GAMMA KANCHÕ RESORT 69;;;
+43d30fe4;;;Super effective against big asses.<br>Inflicts crush, distracted and filthy.;;;
+21cdc239;;; is destroying someone's ass!!;;;
+83a2d675;;;MAGNA SOCIETY ENDER;;;
+7a654408;;;Super effective against<br>anyone that lives in a society.;;;
+32d8c070;;; is finally ending society!!;;;
+31bcbbdd;;;KILL;;;
+b2a35a06;;;You just want them dead.;;;
+4c395142;;; kills.;;;
+d7fabac4;;;abby attack;;;
+70db9570;;; wants your blood.;;;
+1ec2c0f4;;;MAD SPREAD;;;
+ddf29ff0;;;Makes everyone in your team enraged,<br>filthy, and motivated.;;;
+66c05bc4;;; is spreading madness!!;;;
+448626bb;;;MYSTERY;;;
+06a30bf2;;;What?;;;
+015cdc9a;;; is doing... something?;;;
+047fe0e7;;;miystery dead;;;
+f94485c5;;; is doing BULLSHIT;;;
+1931861a;;;Trick;;;
+aa6fc27c;;;Random effect that's bad for them.;;;
+ea86ee8c;;; is doing a trick!;;;
+af151009;;;Treat;;;
+b533f3c5;;;Random effect that's good for you.;;;
+a6e901c3;;; is giving a treat!;;;
+57870d34;;;nasty;;;
+1faab808;;; is spreading filthyness!;;;
+a7c2bf3f;;;blood heavy loser;;;
+f3fcd4ad;;;blood duster;;;
+0afcc4da;;;blood bite;;;
+9a7de81c;;;monk master;;;
+99aaa719;;;blood trash;;;
+69bf2263;;;blood blaze;;;
+bced6d04;;;blood amelia;;;
+8f4928ac;;;blood steve 1;;;
+16407916;;;blood steve 2;;;
+b45accbe;;;blood kanna;;;
+a3bbad09;;;blood bot 3;;;
+5b3d9ba3;;;reckless punisher;;;
+4a3f040d;;;'s judgement is upon you.;;;
+08d36e38;;;business;;;
+8c6ad3da;;; wants your money.;;;
+91ad7bb2;;;sewer monsters;;;
+fdb5e513;;;debug attack;;;
+ea34f42d;;;DIRTY BANG;;;
+62310f06;;;A dirty combination attack.<br>Requires Robin to also use it, or it won't work.;;;
+48229bab;;; is ready.;;;
+2031b03c;;;A dirty combination attack.<br>Requires Suzan to also use it, or it won't work.;;;
+49c55965;;;DIRTY BANGpt2;;;
+7282b2c8;;; pull a DIRTY BANG!!;;;
+2c2ce552;;;mark dead single target;;;
+c9c9a9e0;;;Healing words;;;
+8d15a359;;; is saying soothing things!;;;
+b1efe94f;;;Happy vibes;;;
+456ad8c8;;;'s good vibes are infectious!;;;
+96fe29f2;;;DEPRESSO EXPRESSO;;;
+5305e2d5;;;Does nothing, unless the target is depressed.<br>Can deal MASSIVE amounts of damage.;;;
+9ce441d8;;; is the embodiment of sadness.;;;
+69cf5c68;;;poisonous pizza;;;
+085417fb;;;EAT PANT;;;
 # Items
-c4e99449	Trash	
-d79545dd	Why are you even carrying this??	
-629310a8	Bandages	
-10242b77	Completely heals everyone.<br>Can be used 3 times.	
-8ca5aca8	Used Socks	
-db9e385a	How did you even get those?<br>These smell pretty nice, though.	
-271693c2	Concentrate Medal	
-8afab26c	"It also gives you 30TP, so this skill is<br>fucking broken as shit"	
-46de28bb	Soul Medal	
-f6265d63	Wait, are souls even real, though??	
-f216608a	Recycle Medal	
-deb3efda	Why???	
-d6708705	Low blow Medal	
-016b65a6	You KNOW what skill of these two you <br>are going to use the most, don't you?	
-a811c13d	Ultimate Medal	
-57bf9179	Gives you an option for an alternate version<br>of your ultimate attacks! Isn't that awesome?	
-9b391e61	Goiaba's picture	
-b8ff9b0d	It's a very rare picture of god itself.<br>	
-42e8c7a8	Goiaba's book	
-fc6e2877	"Fighting 101"	
-2c6b70bf	Infinite trash	
-4ac8f08e	Given by the almighty LEGENDARY TRASH MAN.	
-2577e8b5	Naughty Suicide	
-fdb80f8d	This game is awful and shitty.<br>It did SO poorly in internet reviews.	
-e156aa7d	Vodka	
-8e975559	It tastes better while you listen to hardbass.	
-729a7120	Empty bottle	
-02679dd4	What's going to be inside is up to you.<br>This item is useless for now.	
-54477c5f	Gamer girl piss	
-025ef7d5	It's my own <3<br>Worth a shit ton of money.	
-752ae10f	Cheating license	
-1e529878	Proof that you are a prick.	
-981a8d61	Discount coupon	
-51334818	Just hold this and the prices<br>will be lower on certain shops.	
-77706e41	Anchor Key	
-8ebf1d95	Unlocks the Anchor guild front door.	
-4c07416b	Salarymans Key	
-c9aef671	Unlocks the Salarymans guild front door.	
-a514989e	Hedgehogs Key	
-05a0a570	Unlocks the Hedgehogs guild front door.	
-0bad0d54	Book 1	
-30b72268	"Introduction and plants"	
-92a45cee	Book 2	
-bd5abc42	"Winners and losers"	
-e5a36c78	Book 3	
-5ea633da	"Monsters"	
-7bc7f9db	Book 4	
-a7d0ac93	"Demons"	
-0cc0c94d	Book 5	
-75da541b	"Basics to survive"	
-95c998f7	Book 6	
-751b47a5	"Weak spots"	
-e2cea861	Book 7	
-a0db6c4d	"Status effects"	
-7271b5f0	Book 8	
-a6e3b47b	"Improving yourself"	
-f8cd912b	Diary 1	
-dba720d6	"Rachel"	
-61c4c091	Diary 2	
-641fc161	"Richard"	
-16c3f007	Diary 3	
-c5cf1268	"Julia"	
-88a765a4	Diary 4	
-461fe1c3	"Erick"	
-ffa05532	Diary 5	
-d9bfb84f	"Brielle"	
-66a90488	Diary 6	
-28d9b448	"My name doesn't matter"	
-a1f9355a	Scroll of Light	
-e2919f7c	Apparently, you can do something if<br>you have enough scrolls.	
-b02df272	Scroll of Darkness	
-989c0ca5	Love nectar	
-44fa54b6	Suspicious looking.<br>Will increase your HP permanently.	
-21236918	Sewer Key A	
-60a5c0f7	Use it to open a door in the sewers.	
-b82a38a2	Sewer Key B	
-cf2d0834	Sewer Key C	
-51499d97	Sewer Key D	
-264ead01	Sewer Key E	
-bf47fcbb	Sewer Key F	
-bdbf3543	Bullet	
-7bc816ee	Useless without A GUN.	
-34379602	Fire Emblem	
-69fa1068	I swear this name was not intentional.<br>Proof that you are the fire master.	
-7621c9d6	Ice Emblem	
-1ccbfa9c	Proof that you are the ice master.	
-1453ad71	Earth Emblem	
-bffc95e0	Proof that you are the rock master.	
-2fcb17d0	Thunder Emblem	
-2ca1d6d3	Proof that you are the shock master.	
-999311d2	Ultimate Emblem	
-16c4e059	Proof that you are the ultimate master.	
-b1721eb9	Golden trash	
-8b1a5c6d	Whenever you use any recycle skill,<br>it will trigger one extra time for free.	
-4a674ff7	THE STUFF	
-7cae7c7a	You know what this is.	
-0432d72d	Downstairs Ticket	
-68aae09e	"The legends say..."	
-37eda606	Fox	
-12b848d2	Too depressed to be a party member.	
-b58adda3	Emily's secret brew	
-e2f75d34	It's white, gooey, and it doesn't smell very good.	
-cddf0fe0	Very Rare Hentai	
-0374ae02	"The Misadventures Of My Butthole vol.69"	
-f84dd4b4	Pacifier	
-3a461625	Oh no.	
-c9730220	Skin Moisturizer	
-e503f412	From reptilians, to reptilians.	
-a9e28c2e	Old VHS Porn	
-1c74fc9b	"Ultimate Cake Farting, Fox Edition Plus Ultra"	
-177c1978	Crystal Ball	
-3ddd808e	It says "No, you won't be a winner in the end".	
-ada6ed41	Bug Spray	
-db2b5941	"Ultra Bug Genocider 666 Definitive Edition"	
-f893317e	THE BOX	
-40bbc4a7	THE DEMONIC EYE	
-2fb03c44	You feel like you missed something important.	
-ba845876	Beak polish	
-a55e49b0	It's past the expiration date.	
-b550c6cc	Sick beats	
-a05ba83d	It's that beat that is sampled to death.<br>You know? That one.	
-c842bfaf	Debug Warp	
-ce0358e5	This should make testing much easier.	
+c4e99449;;;Trash;;;
+d79545dd;;;Why are you even carrying this??;;;
+629310a8;;;Bandages;;;
+10242b77;;;Completely heals everyone.<br>Can be used 3 times.;;;
+8ca5aca8;;;Used Socks;;;
+db9e385a;;;How did you even get those?<br>These smell pretty nice, though.;;;
+271693c2;;;Concentrate Medal;;;
+8afab26c;;;"It also gives you 30TP, so this skill is<br>fucking broken as shit";;;
+46de28bb;;;Soul Medal;;;
+f6265d63;;;Wait, are souls even real, though??;;;
+f216608a;;;Recycle Medal;;;
+deb3efda;;;Why???;;;
+d6708705;;;Low blow Medal;;;
+016b65a6;;;You KNOW what skill of these two you <br>are going to use the most, don't you?;;;
+a811c13d;;;Ultimate Medal;;;
+57bf9179;;;Gives you an option for an alternate version<br>of your ultimate attacks! Isn't that awesome?;;;
+9b391e61;;;Goiaba's picture;;;
+b8ff9b0d;;;It's a very rare picture of god itself.<br>;;;
+42e8c7a8;;;Goiaba's book;;;
+fc6e2877;;;"Fighting 101";;;
+2c6b70bf;;;Infinite trash;;;
+4ac8f08e;;;Given by the almighty LEGENDARY TRASH MAN.;;;
+2577e8b5;;;Naughty Suicide;;;
+fdb80f8d;;;This game is awful and shitty.<br>It did SO poorly in internet reviews.;;;
+e156aa7d;;;Vodka;;;
+8e975559;;;It tastes better while you listen to hardbass.;;;
+729a7120;;;Empty bottle;;;
+02679dd4;;;What's going to be inside is up to you.<br>This item is useless for now.;;;
+54477c5f;;;Gamer girl piss;;;
+025ef7d5;;;It's my own <3<br>Worth a shit ton of money.;;;
+752ae10f;;;Cheating license;;;
+1e529878;;;Proof that you are a prick.;;;
+981a8d61;;;Discount coupon;;;
+51334818;;;Just hold this and the prices<br>will be lower on certain shops.;;;
+77706e41;;;Anchor Key;;;
+8ebf1d95;;;Unlocks the Anchor guild front door.;;;
+4c07416b;;;Salarymans Key;;;
+c9aef671;;;Unlocks the Salarymans guild front door.;;;
+a514989e;;;Hedgehogs Key;;;
+05a0a570;;;Unlocks the Hedgehogs guild front door.;;;
+0bad0d54;;;Book 1;;;
+30b72268;;;"Introduction and plants";;;
+92a45cee;;;Book 2;;;
+bd5abc42;;;"Winners and losers";;;
+e5a36c78;;;Book 3;;;
+5ea633da;;;"Monsters";;;
+7bc7f9db;;;Book 4;;;
+a7d0ac93;;;"Demons";;;
+0cc0c94d;;;Book 5;;;
+75da541b;;;"Basics to survive";;;
+95c998f7;;;Book 6;;;
+751b47a5;;;"Weak spots";;;
+e2cea861;;;Book 7;;;
+a0db6c4d;;;"Status effects";;;
+7271b5f0;;;Book 8;;;
+a6e3b47b;;;"Improving yourself";;;
+f8cd912b;;;Diary 1;;;
+dba720d6;;;"Rachel";;;
+61c4c091;;;Diary 2;;;
+641fc161;;;"Richard";;;
+16c3f007;;;Diary 3;;;
+c5cf1268;;;"Julia";;;
+88a765a4;;;Diary 4;;;
+461fe1c3;;;"Erick";;;
+ffa05532;;;Diary 5;;;
+d9bfb84f;;;"Brielle";;;
+66a90488;;;Diary 6;;;
+28d9b448;;;"My name doesn't matter";;;
+a1f9355a;;;Scroll of Light;;;
+e2919f7c;;;Apparently, you can do something if<br>you have enough scrolls.;;;
+b02df272;;;Scroll of Darkness;;;
+989c0ca5;;;Love nectar;;;
+44fa54b6;;;Suspicious looking.<br>Will increase your HP permanently.;;;
+21236918;;;Sewer Key A;;;
+60a5c0f7;;;Use it to open a door in the sewers.;;;
+b82a38a2;;;Sewer Key B;;;
+cf2d0834;;;Sewer Key C;;;
+51499d97;;;Sewer Key D;;;
+264ead01;;;Sewer Key E;;;
+bf47fcbb;;;Sewer Key F;;;
+bdbf3543;;;Bullet;;;
+7bc816ee;;;Useless without A GUN.;;;
+34379602;;;Fire Emblem;;;
+69fa1068;;;I swear this name was not intentional.<br>Proof that you are the fire master.;;;
+7621c9d6;;;Ice Emblem;;;
+1ccbfa9c;;;Proof that you are the ice master.;;;
+1453ad71;;;Earth Emblem;;;
+bffc95e0;;;Proof that you are the rock master.;;;
+2fcb17d0;;;Thunder Emblem;;;
+2ca1d6d3;;;Proof that you are the shock master.;;;
+999311d2;;;Ultimate Emblem;;;
+16c4e059;;;Proof that you are the ultimate master.;;;
+b1721eb9;;;Golden trash;;;
+8b1a5c6d;;;Whenever you use any recycle skill,<br>it will trigger one extra time for free.;;;
+4a674ff7;;;THE STUFF;;;
+7cae7c7a;;;You know what this is.;;;
+0432d72d;;;Downstairs Ticket;;;
+68aae09e;;;"The legends say...";;;
+37eda606;;;Fox;;;
+12b848d2;;;Too depressed to be a party member.;;;
+b58adda3;;;Emily's secret brew;;;
+e2f75d34;;;It's white, gooey, and it doesn't smell very good.;;;
+cddf0fe0;;;Very Rare Hentai;;;
+0374ae02;;;"The Misadventures Of My Butthole vol.69";;;
+f84dd4b4;;;Pacifier;;;
+3a461625;;;Oh no.;;;
+c9730220;;;Skin Moisturizer;;;
+e503f412;;;From reptilians, to reptilians.;;;
+a9e28c2e;;;Old VHS Porn;;;
+1c74fc9b;;;"Ultimate Cake Farting, Fox Edition Plus Ultra";;;
+177c1978;;;Crystal Ball;;;
+3ddd808e;;;It says "No, you won't be a winner in the end".;;;
+ada6ed41;;;Bug Spray;;;
+db2b5941;;;"Ultra Bug Genocider 666 Definitive Edition";;;
+f893317e;;;THE BOX;;;
+40bbc4a7;;;THE DEMONIC EYE;;;
+2fb03c44;;;You feel like you missed something important.;;;
+ba845876;;;Beak polish;;;
+a55e49b0;;;It's past the expiration date.;;;
+b550c6cc;;;Sick beats;;;
+a05ba83d;;;It's that beat that is sampled to death.<br>You know? That one.;;;
+c842bfaf;;;Debug Warp;;;
+ce0358e5;;;This should make testing much easier.;;;
 # Weapons
-4743ab4d	>>> TRANQUEIRA	
-8e7a05d6	Stick	
-483a4c2a	How does this even increase attack?	
-47dbf54c	GOLDEN Stick	
-038e7f26	What? Why??	
-d560d34d	Whip	
-16029db7	Useful inside AND outside battles.	
-6149b6c1	Baseball bat	
-d132d005	Cool main characters always have one.	
-1bc8a481	Metal pipe	
-72fbde87	This will probably hurt a lot.	
-cbce2e62	Boxing gloves	
-e764fe9d	Cool secondary characters always have one.	
-f37b25b0	Spiked bat	
-dc2917cf	Cool main villains always have one.	
-af27dbf4	Bear hands	
-dec4fb4c	Get it? Bare hands pun. Ha ha. So funny.	
-25209bc9	Depression	
-40252851	The sadness is so concentrated<br>that it gets physical form.	
-a9bdc844	>>> HENTAI	
-22302df6	Sketchbook	
-04c4a213	It's more dangerous if you know what's inside.	
-c3921239	Hentai	
-b9b9d744	Leaf arms	
-4c044994	How do you play video games without fingers?	
-9e5f115a	>>>TESOURAS	
-7b580124	Scissors	
-9463db12	Nice haircut, friend.<br>Would be a shame if I messed it up.	
-dad2660c	Big scissors	
-051db065	>>> LIVROS	
-db31048b	D&D book	
-745495a9	This actually makes for a pretty nice shield, though.	
-afb6793f	Contact List	
-c1c9f2bb	Help yourself and call a psychologist.	
-c9023290	Necrominicon	
-a5a6e5be	Damn. How did you even FIND one of these??	
-761e3ce0	Money	
-042ec36e	The strongest weapon.	
-bee5dfe8	Lockpick	
-2ad2c9b6	Only for weird and untrustable people.	
-0cd09352	>>> CLASSICO	
-5b24e80b	Sword	
-e6b4191f	...Is that from a katana collection??	
-83afdc96	Staff	
-29b7dc97	...C-Can I touch it??<br>You shouldn't be able to read this.	
-ad885238	Magic bow	
-01c8d3ac	The arrows are made of magic?! WHOA	
-292a483d	Candles	
-ec6fb1dc	...Suddenly everything looks eerier now.	
-0091401f	MATHEMATICS	
-2d8a0671	Empowered by his 483 IQ.	
-053e1c54	>>> SECRETO	
-3e1dd763	THE BALL	
-b75123b9	Death Scythe	
-78be985b	Looks as edgy as it sounds.	
-b975497c	Demonic Blade	
-4c63263e	veri kool sorde	
-9b80f6d0	Legendary Vinyl	
+4743ab4d;;;>>> TRANQUEIRA;;;
+8e7a05d6;;;Stick;;;
+483a4c2a;;;How does this even increase attack?;;;
+47dbf54c;;;GOLDEN Stick;;;
+038e7f26;;;What? Why??;;;
+d560d34d;;;Whip;;;
+16029db7;;;Useful inside AND outside battles.;;;
+6149b6c1;;;Baseball bat;;;
+d132d005;;;Cool main characters always have one.;;;
+1bc8a481;;;Metal pipe;;;
+72fbde87;;;This will probably hurt a lot.;;;
+cbce2e62;;;Boxing gloves;;;
+e764fe9d;;;Cool secondary characters always have one.;;;
+f37b25b0;;;Spiked bat;;;
+dc2917cf;;;Cool main villains always have one.;;;
+af27dbf4;;;Bear hands;;;
+dec4fb4c;;;Get it? Bare hands pun. Ha ha. So funny.;;;
+25209bc9;;;Depression;;;
+40252851;;;The sadness is so concentrated<br>that it gets physical form.;;;
+a9bdc844;;;>>> HENTAI;;;
+22302df6;;;Sketchbook;;;
+04c4a213;;;It's more dangerous if you know what's inside.;;;
+c3921239;;;Hentai;;;
+b9b9d744;;;Leaf arms;;;
+4c044994;;;How do you play video games without fingers?;;;
+9e5f115a;;;>>>TESOURAS;;;
+7b580124;;;Scissors;;;
+9463db12;;;Nice haircut, friend.<br>Would be a shame if I messed it up.;;;
+dad2660c;;;Big scissors;;;
+051db065;;;>>> LIVROS;;;
+db31048b;;;D&D book;;;
+745495a9;;;This actually makes for a pretty nice shield, though.;;;
+afb6793f;;;Contact List;;;
+c1c9f2bb;;;Help yourself and call a psychologist.;;;
+c9023290;;;Necrominicon;;;
+a5a6e5be;;;Damn. How did you even FIND one of these??;;;
+761e3ce0;;;Money;;;
+042ec36e;;;The strongest weapon.;;;
+bee5dfe8;;;Lockpick;;;
+2ad2c9b6;;;Only for weird and untrustable people.;;;
+0cd09352;;;>>> CLASSICO;;;
+5b24e80b;;;Sword;;;
+e6b4191f;;;...Is that from a katana collection??;;;
+83afdc96;;;Staff;;;
+29b7dc97;;;...C-Can I touch it??<br>You shouldn't be able to read this.;;;
+ad885238;;;Magic bow;;;
+01c8d3ac;;;The arrows are made of magic?! WHOA;;;
+292a483d;;;Candles;;;
+ec6fb1dc;;;...Suddenly everything looks eerier now.;;;
+0091401f;;;MATHEMATICS;;;
+2d8a0671;;;Empowered by his 483 IQ.;;;
+053e1c54;;;>>> SECRETO;;;
+3e1dd763;;;THE BALL;;;
+b75123b9;;;Death Scythe;;;
+78be985b;;;Looks as edgy as it sounds.;;;
+b975497c;;;Demonic Blade;;;
+4c63263e;;;veri kool sorde;;;
+9b80f6d0;;;Legendary Vinyl;;;
 # Armors
-33b611d9	Casual clothes	
-d576f640	Looking really good!	
-a8bd849a	Loser clothes	
-89893aea	Please clean this.	
-3c5dcf3f	Maid clothes	
-3a109e2b	Specially made for robots.	
-11fae885	Swimsuit	
-cdb97276	Found in the trash, just like everything else.	
-aba36151	Bunny clothes	
-de891423	Bebis	
-56f94af3	DRINK DRINK DRINK DRINK DRINK<br>[+1 ULTIMATE SKILL]	
-a14048db	Medicine	
-e85635b8	Remove bad status effects during battle.<br>[+2 SPECIAL SKILLS]	
-c2d780e3	Makes you immune to sadness. Eeeey!!!<br>[-distracted, -depressed]	
-a7c2df10	Emily's booze	
-6d2aacc1	Tastes better when you listen to hardbass!!!<br>[-crushed -distracted -depressed -disgusted]	
-ce46757f	Power bracelets	
-a712e1ba	Hit HARDER mommy.<br>[+5HP]	
-f17859c9	Cool Shades	
-0352aa42	It's lame, actually.	
-cade76c6	Old shoes	
-2be5a02b	From 5 years ago, probably.	
-a949f6ac	Lucky amulet	
-8f67e3ae	Is that blood??? Hell yeah.	
-f10fa6fb	Ultra Bracelets	
-f14cbff2	FIST ME MORE MOM<br>[+20HP]	
-1f87f40e	Girly clothes	
-d4aa09cf	Lenny. Don't.	
-0e68b573	Cute clothes	
-e7aad514	It looks cute.	
-e112bc8b	Sad clothes	
-8f004ea2	It screams for help.	
-08408016	Edgy clothes	
-a4cb2874	You can feel the pain crawling in your skin.	
-1b4b7a79	Slutty clothes	
-9ed9a9d4	That's too much, isn't it?	
-ed9e35ab	Shrine dress	
-fbe35a30	Theres something written in Japanese here.	
-86a630a1	Schoolgirl uniform	
-0cc95615	Looks cute. And kinda cursed.<br>[+5HP]	
-0e61249e	Looks cute... When you're not 24 years old. Weirdo.<br>[+5HP]	
-37bd3474	...C-Can I touch it??<br>[+60MP]	
-f6b50692	Ribbon	
-92777c2f	Given by god herself. It looks very cute.<br>[+60HP]	
-2336cd32	Tiara	
-d2d99027	Ooown, there is a cute little bow on it...	
-5bee3093	Feminine pendant	
-c435d611	Could be more pink.<br>[+10MP]	
-474dc893	Pink pendant	
-8e1d2120	Now we talkin'.<br>[+20MP]	
-b9683769	Lame clothes	
-7eab01f3	I mean, it literally has a big G on it.<br>Who would even dare to wear that?	
-85fa4fb0	Mediocre clothes	
-24f789d9	NOT ugly.	
-298d1065	Oversized sweater	
-d1c38df6	Can't you pick something else?	
-b83dc7e5	Gangsta clothes	
-f0068b9b	Swag.	
-48141dc9	Nerdy glasses	
-24e85a72	Increases your geek power by 120%<br>[+5MP]	
-536ee5a4	Ultra glasses	
-c313bdee	THE ULTIMATE NERD POWER<br>[+20MP]	
-3aa3fe8f	Holy dress	
-141a2558	Only for the purest of pure.<br>[+5HP]	
-77dd4ccb	Colorful dress	
-b39da2af	Only for the coolest of cool.<br>[+5HP]	
-4991b020	Suit	
-2844072a	How do you fight using this?	
-4941ac4c	Headphones	
-7878f284	If you wanna make calls on the go.	
-d1bc09f4	Collar	
-74b0de03	It says "Good dog".<br>Also has Beatrice's address on it.	
-24541452	Nerd clothes	
-832fe62e	This should have a picture of a sick big dragon on it.<br>Yes.	
-7ee6d1f8	Armor	
-a58755be	It shines!	
-193fd7de	Shield	
-55855c7a	It's bulletproof, apparently.	
-7d06eb90	Helmet	
-0a59407a	This is real!	
-20fe7719	A GUN	
-7c622a00	Useless without bullets.	
-e99bcb8d	Cardboard box	
-5499f297	What is...	
-6f5a3af4	...going on...	
-88ded94f	...with this guy???	
-e4f51867	Muscles	
-29ce5b1a	Panties	
-3820a45b	I can't believe you did that.<br>[+10HP +10MP]	
-2c2712a4	CPU	
-3ece7cbe	???	
-a40f5d8a	The Ribbon	
-9a6ea4fc	The prettiest.<br>[+20HP +50MP]	
-446b158e	The Cross	
-25d39e6b	Exclusive to Lenny. Good against evil enemies.<br>[+30MP, +1 PASSIVE SKILL]	
-f7b0ff23	Love	
-4b08f622	The love is so strong, it gets physical form.<br>[+20MP]	
-714e18f8	GOLDEN STICK	
-59aabefb	How does it even add a secret attack?<br>[+1 FIGHT SKILL]	
-6c50ce2b	FACTS	
-a282f7a2	You can't hurt what you don't understand.<br>[+20MP]	
-590303df	Mana ball	
-bd669c4a	Increases your magic power by a bunch.<br>[+20MP]	
-6c172142	Big mana ball	
-7afc9655	Increases your magic power by A LOT.<br>[+45MP]	
-35e30058	Life ball	
-1748de2f	Increases your life by a bunch.<br>[+20HP]	
-00f722c5	Big life ball	
-b6c468c2	Increases your life by A LOT.<br>[+45HP]	
-0f68cf27	Demonic ball	
-871c9474	Might as well use it.<br>[+40HP +40MP]	
-97940574	The sadness is so concentrated that<br>it gets physical form.	
-2c2a0602	>>>UNIVERSAIS	
-ed47c6fb	Fire chip	
-28903e29	Equip to get fire type moves.<br>[+3 FIRE SKILLS]	
-fb3b829d	Ice chip	
-87febc14	Equip to get ice type moves.<br>[+3 ICE SKILLS]	
-ab17e9e1	Thunder chip	
-fa74c0e8	Equip to get thunder type moves.<br>[+3 THUNDER SKILLS]	
-88589234	Earth chip	
-6e650de3	Equip to get earth type moves.<br>[+3 EARTH SKILLS]	
-7e091e40	Omega chip	
-8e09481f	Equip to get every elemental move.<br>[+12 ELEMENTAL SKILLS]	
-ea017a10	Golias Gauntlet	
-f86c6f59	GG for short.<br>[+50HP +50MP]	
-6ee6f4f0	Bear Hands	
-72915782	Neo Soul Spear	
-e00b2ee3	veri powerfol weapen	
-1220f50a	INGRID'S GUN	
-151f3286	Ingrid's personal gun.<br>She uses her own bullets.	
-6f6a769d	SOPHIE'S GUN	
-973377ff	Sophie's personal gun.<br>She uses her own bullets.	
-c25ccc48	Good taste	
-dcd06308	That's honestly all you need.	
-5a745c8c	Pumpkin Head	
-e7b69c57	Very cursed.<br>[+2 SPECIAL SKILLS]	
-78b46678	Demonic blade	
-08413bf7	veri kool sorde<br>[+2 FIGHT SKILLS]	
-e0fe39ed	Modest clothes	
-9b55ab34	With a very meaningful and thoughtful stamp.	
-3e7e711e	...Not clothes? What?	
-3b42f7e7	Goth vest	
-43433b01	Cool as fuck.	
-9ba83ec2	Antihero dress	
-c621ad57	When you wanna use skirts but look tough.	
-48ed5e0d	Cursed wearings	
-7c1f555e	You can feel the hex from far away.	
-224714f4	Flaming hoodie	
-e15427ff	For people with good aesthetic choices.<br>And 13 year olds.	
-74f67fc3	STOOPID DEBUG ITEM	
-1e3fa42d	MADE TO WIN	
+33b611d9;;;Casual clothes;;;
+d576f640;;;Looking really good!;;;
+a8bd849a;;;Loser clothes;;;
+89893aea;;;Please clean this.;;;
+3c5dcf3f;;;Maid clothes;;;
+3a109e2b;;;Specially made for robots.;;;
+11fae885;;;Swimsuit;;;
+cdb97276;;;Found in the trash, just like everything else.;;;
+aba36151;;;Bunny clothes;;;
+de891423;;;Bebis;;;
+56f94af3;;;DRINK DRINK DRINK DRINK DRINK<br>[+1 ULTIMATE SKILL];;;
+a14048db;;;Medicine;;;
+e85635b8;;;Remove bad status effects during battle.<br>[+2 SPECIAL SKILLS];;;
+c2d780e3;;;Makes you immune to sadness. Eeeey!!!<br>[-distracted, -depressed];;;
+a7c2df10;;;Emily's booze;;;
+6d2aacc1;;;Tastes better when you listen to hardbass!!!<br>[-crushed -distracted -depressed -disgusted];;;
+ce46757f;;;Power bracelets;;;
+a712e1ba;;;Hit HARDER mommy.<br>[+5HP];;;
+f17859c9;;;Cool Shades;;;
+0352aa42;;;It's lame, actually.;;;
+cade76c6;;;Old shoes;;;
+2be5a02b;;;From 5 years ago, probably.;;;
+a949f6ac;;;Lucky amulet;;;
+8f67e3ae;;;Is that blood??? Hell yeah.;;;
+f10fa6fb;;;Ultra Bracelets;;;
+f14cbff2;;;FIST ME MORE MOM<br>[+20HP];;;
+1f87f40e;;;Girly clothes;;;
+d4aa09cf;;;Lenny. Don't.;;;
+0e68b573;;;Cute clothes;;;
+e7aad514;;;It looks cute.;;;
+e112bc8b;;;Sad clothes;;;
+8f004ea2;;;It screams for help.;;;
+08408016;;;Edgy clothes;;;
+a4cb2874;;;You can feel the pain crawling in your skin.;;;
+1b4b7a79;;;Slutty clothes;;;
+9ed9a9d4;;;That's too much, isn't it?;;;
+ed9e35ab;;;Shrine dress;;;
+fbe35a30;;;Theres something written in Japanese here.;;;
+86a630a1;;;Schoolgirl uniform;;;
+0cc95615;;;Looks cute. And kinda cursed.<br>[+5HP];;;
+0e61249e;;;Looks cute... When you're not 24 years old. Weirdo.<br>[+5HP];;;
+37bd3474;;;...C-Can I touch it??<br>[+60MP];;;
+f6b50692;;;Ribbon;;;
+92777c2f;;;Given by god herself. It looks very cute.<br>[+60HP];;;
+2336cd32;;;Tiara;;;
+d2d99027;;;Ooown, there is a cute little bow on it...;;;
+5bee3093;;;Feminine pendant;;;
+c435d611;;;Could be more pink.<br>[+10MP];;;
+474dc893;;;Pink pendant;;;
+8e1d2120;;;Now we talkin'.<br>[+20MP];;;
+b9683769;;;Lame clothes;;;
+7eab01f3;;;I mean, it literally has a big G on it.<br>Who would even dare to wear that?;;;
+85fa4fb0;;;Mediocre clothes;;;
+24f789d9;;;NOT ugly.;;;
+298d1065;;;Oversized sweater;;;
+d1c38df6;;;Can't you pick something else?;;;
+b83dc7e5;;;Gangsta clothes;;;
+f0068b9b;;;Swag.;;;
+48141dc9;;;Nerdy glasses;;;
+24e85a72;;;Increases your geek power by 120%<br>[+5MP];;;
+536ee5a4;;;Ultra glasses;;;
+c313bdee;;;THE ULTIMATE NERD POWER<br>[+20MP];;;
+3aa3fe8f;;;Holy dress;;;
+141a2558;;;Only for the purest of pure.<br>[+5HP];;;
+77dd4ccb;;;Colorful dress;;;
+b39da2af;;;Only for the coolest of cool.<br>[+5HP];;;
+4991b020;;;Suit;;;
+2844072a;;;How do you fight using this?;;;
+4941ac4c;;;Headphones;;;
+7878f284;;;If you wanna make calls on the go.;;;
+d1bc09f4;;;Collar;;;
+74b0de03;;;It says "Good dog".<br>Also has Beatrice's address on it.;;;
+24541452;;;Nerd clothes;;;
+832fe62e;;;This should have a picture of a sick big dragon on it.<br>Yes.;;;
+7ee6d1f8;;;Armor;;;
+a58755be;;;It shines!;;;
+193fd7de;;;Shield;;;
+55855c7a;;;It's bulletproof, apparently.;;;
+7d06eb90;;;Helmet;;;
+0a59407a;;;This is real!;;;
+20fe7719;;;A GUN;;;
+7c622a00;;;Useless without bullets.;;;
+e99bcb8d;;;Cardboard box;;;
+5499f297;;;What is...;;;
+6f5a3af4;;;...going on...;;;
+88ded94f;;;...with this guy???;;;
+e4f51867;;;Muscles;;;
+29ce5b1a;;;Panties;;;
+3820a45b;;;I can't believe you did that.<br>[+10HP +10MP];;;
+2c2712a4;;;CPU;;;
+3ece7cbe;;;???;;;
+a40f5d8a;;;The Ribbon;;;
+9a6ea4fc;;;The prettiest.<br>[+20HP +50MP];;;
+446b158e;;;The Cross;;;
+25d39e6b;;;Exclusive to Lenny. Good against evil enemies.<br>[+30MP, +1 PASSIVE SKILL];;;
+f7b0ff23;;;Love;;;
+4b08f622;;;The love is so strong, it gets physical form.<br>[+20MP];;;
+714e18f8;;;GOLDEN STICK;;;
+59aabefb;;;How does it even add a secret attack?<br>[+1 FIGHT SKILL];;;
+6c50ce2b;;;FACTS;;;
+a282f7a2;;;You can't hurt what you don't understand.<br>[+20MP];;;
+590303df;;;Mana ball;;;
+bd669c4a;;;Increases your magic power by a bunch.<br>[+20MP];;;
+6c172142;;;Big mana ball;;;
+7afc9655;;;Increases your magic power by A LOT.<br>[+45MP];;;
+35e30058;;;Life ball;;;
+1748de2f;;;Increases your life by a bunch.<br>[+20HP];;;
+00f722c5;;;Big life ball;;;
+b6c468c2;;;Increases your life by A LOT.<br>[+45HP];;;
+0f68cf27;;;Demonic ball;;;
+871c9474;;;Might as well use it.<br>[+40HP +40MP];;;
+97940574;;;The sadness is so concentrated that<br>it gets physical form.;;;
+2c2a0602;;;>>>UNIVERSAIS;;;
+ed47c6fb;;;Fire chip;;;
+28903e29;;;Equip to get fire type moves.<br>[+3 FIRE SKILLS];;;
+fb3b829d;;;Ice chip;;;
+87febc14;;;Equip to get ice type moves.<br>[+3 ICE SKILLS];;;
+ab17e9e1;;;Thunder chip;;;
+fa74c0e8;;;Equip to get thunder type moves.<br>[+3 THUNDER SKILLS];;;
+88589234;;;Earth chip;;;
+6e650de3;;;Equip to get earth type moves.<br>[+3 EARTH SKILLS];;;
+7e091e40;;;Omega chip;;;
+8e09481f;;;Equip to get every elemental move.<br>[+12 ELEMENTAL SKILLS];;;
+ea017a10;;;Golias Gauntlet;;;
+f86c6f59;;;GG for short.<br>[+50HP +50MP];;;
+6ee6f4f0;;;Bear Hands;;;
+72915782;;;Neo Soul Spear;;;
+e00b2ee3;;;veri powerfol weapen;;;
+1220f50a;;;INGRID'S GUN;;;
+151f3286;;;Ingrid's personal gun.<br>She uses her own bullets.;;;
+6f6a769d;;;SOPHIE'S GUN;;;
+973377ff;;;Sophie's personal gun.<br>She uses her own bullets.;;;
+c25ccc48;;;Good taste;;;
+dcd06308;;;That's honestly all you need.;;;
+5a745c8c;;;Pumpkin Head;;;
+e7b69c57;;;Very cursed.<br>[+2 SPECIAL SKILLS];;;
+78b46678;;;Demonic blade;;;
+08413bf7;;;veri kool sorde<br>[+2 FIGHT SKILLS];;;
+e0fe39ed;;;Modest clothes;;;
+9b55ab34;;;With a very meaningful and thoughtful stamp.;;;
+3e7e711e;;;...Not clothes? What?;;;
+3b42f7e7;;;Goth vest;;;
+43433b01;;;Cool as fuck.;;;
+9ba83ec2;;;Antihero dress;;;
+c621ad57;;;When you wanna use skirts but look tough.;;;
+48ed5e0d;;;Cursed wearings;;;
+7c1f555e;;;You can feel the hex from far away.;;;
+224714f4;;;Flaming hoodie;;;
+e15427ff;;;For people with good aesthetic choices.<br>And 13 year olds.;;;
+74f67fc3;;;STOOPID DEBUG ITEM;;;
+1e3fa42d;;;MADE TO WIN;;;
 # Enemies
-89398009	Nick	
-4657f8bf	David	
-670f2646	Rachel	
-2aaf2d18	Monk	
-a0083fae	Heavy loser	
-1ce167cb	Monk master	
-de981eae	Policemen	
-1b0b3179	LEGENDARY TRASH MAN	
-9e59cc50	Trash creep	
-7cce6f75	Omega heavy loser	
-ba03fba4	Anchor boy	
-3def2125	Salaryman	
-21d49620	Bite	
-d2fe1c58	Furious Bite	
-2b93283e	Masochist GOD	
-83c297a5	Masochist fire	
-6c183824	Masochist ice	
-e699e238	Masochist earth	
-dcfb1006	Masochist thunder	
-c6a6c82f	Masochist light	
-c0602391	Masochist dark	
-35dfc48b	Masochist low	
-2a197a3f	Masochist high	
-98cac66a	Duster	
-50f6edce	Omega duster	
-c3c2abe8	Amalgamation	
-02d19d23	Abomination	
-196710a8	Meatpile	
-728787d9	Homunculus	
-41c8caf0	Ivan	
-2f2c4cf3	Akira	
-5394c8ec	Akiko	
-e919ffee	Kanna	
-bcadf627	Mage Master	
-164b965c	Mage	
-061544b4	Marino	
-6b28eaa4	Work In Progress	
-34fc1133	Blaze	
-1e471a05	Omega Blaze	
-381eb421	Richard	
-724d5d0d	Cheat Bot	
-d7db7fc3	Amelia	
-184b5151	Omega Amelia	
-26d0d667	Omega Richard	
-f471970d	Omega Golias	
-8c9863ed	Omega Golias DED	
-c3a2f4d8	Omega Kanna	
-e92a63ce	Load-chan	
-44b13828	Erick	
-5855f62e	Sickill	
-28365300	Spawn of hell	
-5f302583	Ingrid dead	
-b0f33500	Ingrid	
-c0229a19	Commander	
-42a47c47	Kitchen maniac	
-b6d0fb3c	The bodybuilder	
-c5bd6c20	Omega Commander	
-7337d48c	Pain gheist	
-576d37a1	Steve	
-a89f08d4	Omega Rachel	
-64ecf7f5	Terry	
-d0ef17c1	Vengeful monster	
-4f72302b	aM3nD0im	
-e116d3b1	Meatslicer	
-58511179	Zack	
-362bd3cb	CLARICE	
-18541634	CLar1c333333	
-c6d3144d	Clarice	
-01d9e609	Oddman	
-55c2a94b	Toasty boy	
-5bfc1c6d	HALLOWEEN UPDATE	
-37ad3fb7	Abby	
-4974d841	Demonic Monster	
-a4283175	Blood-chan	
-13a4ea4f	Blood Rachel	
-d24c6f78	Blood Loser	
-ec610a63	Blood Duster	
-e5936834	Blood Bite	
-eee8d30c	Blood Monk	
-b70afad6	BLOOD TRASH MAN	
-2ee282b0	Blood Blaze	
-a370b3ca	Blood Amelia	
-4d73a422	Blood Steve	
-ab9980cf	Omega G.O.D.	
-d20c6848	Blood Mage	
-c458f909	Blood Ingrid	
-f3076c6d	Blood Kanna	
-1fe6ee08	Blood Bot	
-6dd42829	Blood Demonster	
-baf4dbaa	Policeman	
-8ce8cb0f	Reckless Punisher	
-5bb12dd1	Business Maniac	
-eec34319	Anchorboy	
-4801cea2	Almighty Possession	
-00b20412	G.O.D. Golias	
-517ff14a	Ghost Golias	
-5c61f380	IROOIFN	
-4f4a7596	Blood Golias	
-a0dac689	Bloodslicer	
+89398009;;;Nick;;;
+4657f8bf;;;David;;;
+670f2646;;;Rachel;;;
+2aaf2d18;;;Monk;;;
+a0083fae;;;Heavy loser;;;
+1ce167cb;;;Monk master;;;
+de981eae;;;Policemen;;;
+1b0b3179;;;LEGENDARY TRASH MAN;;;
+9e59cc50;;;Trash creep;;;
+7cce6f75;;;Omega heavy loser;;;
+ba03fba4;;;Anchor boy;;;
+3def2125;;;Salaryman;;;
+21d49620;;;Bite;;;
+d2fe1c58;;;Furious Bite;;;
+2b93283e;;;Masochist GOD;;;
+83c297a5;;;Masochist fire;;;
+6c183824;;;Masochist ice;;;
+e699e238;;;Masochist earth;;;
+dcfb1006;;;Masochist thunder;;;
+c6a6c82f;;;Masochist light;;;
+c0602391;;;Masochist dark;;;
+35dfc48b;;;Masochist low;;;
+2a197a3f;;;Masochist high;;;
+98cac66a;;;Duster;;;
+50f6edce;;;Omega duster;;;
+c3c2abe8;;;Amalgamation;;;
+02d19d23;;;Abomination;;;
+196710a8;;;Meatpile;;;
+728787d9;;;Homunculus;;;
+41c8caf0;;;Ivan;;;
+2f2c4cf3;;;Akira;;;
+5394c8ec;;;Akiko;;;
+e919ffee;;;Kanna;;;
+bcadf627;;;Mage Master;;;
+164b965c;;;Mage;;;
+061544b4;;;Marino;;;
+6b28eaa4;;;Work In Progress;;;
+34fc1133;;;Blaze;;;
+1e471a05;;;Omega Blaze;;;
+381eb421;;;Richard;;;
+724d5d0d;;;Cheat Bot;;;
+d7db7fc3;;;Amelia;;;
+184b5151;;;Omega Amelia;;;
+26d0d667;;;Omega Richard;;;
+f471970d;;;Omega Golias;;;
+8c9863ed;;;Omega Golias DED;;;
+c3a2f4d8;;;Omega Kanna;;;
+e92a63ce;;;Load-chan;;;
+44b13828;;;Erick;;;
+5855f62e;;;Sickill;;;
+28365300;;;Spawn of hell;;;
+5f302583;;;Ingrid dead;;;
+b0f33500;;;Ingrid;;;
+c0229a19;;;Commander;;;
+42a47c47;;;Kitchen maniac;;;
+b6d0fb3c;;;The bodybuilder;;;
+c5bd6c20;;;Omega Commander;;;
+7337d48c;;;Pain gheist;;;
+576d37a1;;;Steve;;;
+a89f08d4;;;Omega Rachel;;;
+64ecf7f5;;;Terry;;;
+d0ef17c1;;;Vengeful monster;;;
+4f72302b;;;aM3nD0im;;;
+e116d3b1;;;Meatslicer;;;
+58511179;;;Zack;;;
+362bd3cb;;;CLARICE;;;
+18541634;;;CLar1c333333;;;
+c6d3144d;;;Clarice;;;
+01d9e609;;;Oddman;;;
+55c2a94b;;;Toasty boy;;;
+5bfc1c6d;;;HALLOWEEN UPDATE;;;
+37ad3fb7;;;Abby;;;
+4974d841;;;Demonic Monster;;;
+a4283175;;;Blood-chan;;;
+13a4ea4f;;;Blood Rachel;;;
+d24c6f78;;;Blood Loser;;;
+ec610a63;;;Blood Duster;;;
+e5936834;;;Blood Bite;;;
+eee8d30c;;;Blood Monk;;;
+b70afad6;;;BLOOD TRASH MAN;;;
+2ee282b0;;;Blood Blaze;;;
+a370b3ca;;;Blood Amelia;;;
+4d73a422;;;Blood Steve;;;
+ab9980cf;;;Omega G.O.D.;;;
+d20c6848;;;Blood Mage;;;
+c458f909;;;Blood Ingrid;;;
+f3076c6d;;;Blood Kanna;;;
+1fe6ee08;;;Blood Bot;;;
+6dd42829;;;Blood Demonster;;;
+baf4dbaa;;;Policeman;;;
+8ce8cb0f;;;Reckless Punisher;;;
+5bb12dd1;;;Business Maniac;;;
+eec34319;;;Anchorboy;;;
+4801cea2;;;Almighty Possession;;;
+00b20412;;;G.O.D. Golias;;;
+517ff14a;;;Ghost Golias;;;
+5c61f380;;;IROOIFN;;;
+4f4a7596;;;Blood Golias;;;
+a0dac689;;;Bloodslicer;;;
 # States
-d7ddbe67	Knocked out	
-55413188	 can't take it anymore.	
-40f08d67	 is back for more.	
-b0cbe449	Defending	
-ed42b64e	 is defending.	
-a2881d89	 defenses went down to normal.	
-d950cbe0	Wet	
-753f421f	 is soaking wet.	
-3184ad89	 is dry again.	
-74bcee72	Oil	
-550acd36	 is covered in oil.	
-5a14fdee	Filthy	
-ab4574ba	 is feeling filthy.	
-2e92a3e4	 is feeling less guilty.	
-f24cdca6	Crushed	
-284a3d3c	 defense is crushed.	
-88f730e4	 defense returned to normal.	
-7b448f7e	Depressed	
-616473eb	 is feeling like shit.	
-00e648d6	 is feeling like shit	
-04b4beac	 feels better, but not much.	
-ee8fea11	Protected	
-a6666e10	 is being protected.	
-73a9629e	Smart	
-440084db	 is wondering.	
-13df2657	 feels dumber!	
-7465caed	Distracted	
-cf2dbc45	 is distracted!	
-1ca36729	 is dreaming awake.	
-8f1854d9	 finally gets it.	
-a6e42f45	Enraged	
-d3dd1ace	 is enraged!	
-b6ca5368	's rage is over.	
-fa6268cd	Chilled	
-18e48565	 is chilling!	
-008cd5e8	is back.	
-03669765	Motivated	
-4f966a4f	 is motivated!	
-ecc6c273	 feels normal.	
-2bb79283	Disgusted	
-4f2692fe	 is feeling disgusted.	
-ffe789e8	Sleeping	
-e56e9540	 is sleeping.	
-327d6321	 is awake again.	
-a80481c1	Apathetic	
-5f050f82	 is feeling nothing.	
-26296dd2	Normal	
-bc8784c9	 feeling normal.	
-7f2caccd	Happy	
-2a491e2a	 is feeling happy.	
-96dd1675	looking down	
-cca6a006	wondering	
-af439df1	 wonders how are you surviving.	
-caf44719	Skeptical	
-c4607b44	 is doubting everything.	
-7d3e114b	blanked out	
+d7ddbe67;;;Knocked out;;;
+55413188;;; can't take it anymore.;;;
+40f08d67;;; is back for more.;;;
+b0cbe449;;;Defending;;;
+ed42b64e;;; is defending.;;;
+a2881d89;;; defenses went down to normal.;;;
+d950cbe0;;;Wet;;;
+753f421f;;; is soaking wet.;;;
+3184ad89;;; is dry again.;;;
+74bcee72;;;Oil;;;
+550acd36;;; is covered in oil.;;;
+5a14fdee;;;Filthy;;;
+ab4574ba;;; is feeling filthy.;;;
+2e92a3e4;;; is feeling less guilty.;;;
+f24cdca6;;;Crushed;;;
+284a3d3c;;; defense is crushed.;;;
+88f730e4;;; defense returned to normal.;;;
+7b448f7e;;;Depressed;;;
+616473eb;;; is feeling like shit.;;;
+00e648d6;;; is feeling like shit;;;
+04b4beac;;; feels better, but not much.;;;
+ee8fea11;;;Protected;;;
+a6666e10;;; is being protected.;;;
+73a9629e;;;Smart;;;
+440084db;;; is wondering.;;;
+13df2657;;; feels dumber!;;;
+7465caed;;;Distracted;;;
+cf2dbc45;;; is distracted!;;;
+1ca36729;;; is dreaming awake.;;;
+8f1854d9;;; finally gets it.;;;
+a6e42f45;;;Enraged;;;
+d3dd1ace;;; is enraged!;;;
+b6ca5368;;;'s rage is over.;;;
+fa6268cd;;;Chilled;;;
+18e48565;;; is chilling!;;;
+008cd5e8;;;is back.;;;
+03669765;;;Motivated;;;
+4f966a4f;;; is motivated!;;;
+ecc6c273;;; feels normal.;;;
+2bb79283;;;Disgusted;;;
+4f2692fe;;; is feeling disgusted.;;;
+ffe789e8;;;Sleeping;;;
+e56e9540;;; is sleeping.;;;
+327d6321;;; is awake again.;;;
+a80481c1;;;Apathetic;;;
+5f050f82;;; is feeling nothing.;;;
+26296dd2;;;Normal;;;
+bc8784c9;;; feeling normal.;;;
+7f2caccd;;;Happy;;;
+2a491e2a;;; is feeling happy.;;;
+96dd1675;;;looking down;;;
+cca6a006;;;wondering;;;
+af439df1;;; wonders how are you surviving.;;;
+caf44719;;;Skeptical;;;
+c4607b44;;; is doubting everything.;;;
+7d3e114b;;;blanked out;;;
 # System
-aac53e41	Low	Bajo
-f8eca6f1	Fire	Fuego
-f302c2ee	Ice	Hielo
-adc59c6c	Thunder	Trueno
-8ae459e4	Earth	Tierra
-b3395b77	Sacred	Sagrado
-bb4e12c5	Dark	Oscuridad
-51374b6b	High	Alto
-5c6f0423	SUZAN	
-b9d3716e	disgust killer	mata asco
-cbc0e14d	neo spark	neochispa
-0a9f9ddf	A S S	
-06ac4d99	Sad Killer	Mata Penas
-7c7cfdea	pants	pantalones
-e06b6b52	Fight	Luchar
-c8c7c62a	Magic	Magia
-83d6067f	Special	Especial
-c6b1f95d	Ultimate	Definitivo
-b4d5006d	dumb	tonto
-06f603fb	lenny	
-a43cf967	not lenny	no lenny
-ecf25692	MaxHP	HP máx
-9185a2d7	MaxMP	MP máx
-b1c03ead	ATK	ATQ
-9a63a3eb	DEF	DEF
-02672c28	MAT	ATM
-8ca9a925	MDF	DFM
-3e211e13	AGI	AGI
-a0039cbf	LUK	SUE
-6e9fa2d0	Weapon	Arma
-07c159a2	Head	Cabeza
-7b9aa48c	Body	Cuerpo
-48a7251a	Trinket	Amuleto
-b5e9ddaa	Confront	Enfrentar
-8fcecb7e	Wimp out	Huir
-a6c93307	Junk	Cosas
-d29d1346	Skills	Habilidades
-33b2ecb4	Equip	Equipar
-7cac602a	Status	Estado
-c2b1a31c	Formation	Formación
-f55495e0	Save	Guardar
-e39878ab	Quit	Salir
-9db3827d	Weapons	Armas
-d7310a72	Equips	Equipo
-4850af43	Important	Importante
-c6888ac4	Auto	Auto
-6f2c1806	Remove	Quitar
-5eb87a8b	Start	Empezar
-85344b23	Load	Cargar
-13fc0f23	Title screen	Menú principal
-032a96aa	Nevermind	Olvídalo
-997d5652	Age	Edad
-12128606	HP	HP
-6f657243	MP	MP
-f465db5b	TP	TP
-ee010b5c	$	
+aac53e41;;;Low;;;Bajo
+f8eca6f1;;;Fire;;;Fuego
+f302c2ee;;;Ice;;;Hielo
+adc59c6c;;;Thunder;;;Trueno
+8ae459e4;;;Earth;;;Tierra
+b3395b77;;;Sacred;;;Sagrado
+bb4e12c5;;;Dark;;;Oscuridad
+51374b6b;;;High;;;Alto
+5c6f0423;;;SUZAN;;;
+b9d3716e;;;disgust killer;;;mata asco
+cbc0e14d;;;neo spark;;;neochispa
+0a9f9ddf;;;A S S;;;
+06ac4d99;;;Sad Killer;;;Mata Penas
+7c7cfdea;;;pants;;;pantalones
+e06b6b52;;;Fight;;;Luchar
+c8c7c62a;;;Magic;;;Magia
+83d6067f;;;Special;;;Especial
+c6b1f95d;;;Ultimate;;;Definitivo
+b4d5006d;;;dumb;;;tonto
+06f603fb;;;lenny;;;
+a43cf967;;;not lenny;;;no lenny
+ecf25692;;;MaxHP;;;HP máx
+9185a2d7;;;MaxMP;;;MP máx
+b1c03ead;;;ATK;;;ATQ
+9a63a3eb;;;DEF;;;DEF
+02672c28;;;MAT;;;ATM
+8ca9a925;;;MDF;;;DFM
+3e211e13;;;AGI;;;AGI
+a0039cbf;;;LUK;;;SUE
+6e9fa2d0;;;Weapon;;;Arma
+07c159a2;;;Head;;;Cabeza
+7b9aa48c;;;Body;;;Cuerpo
+48a7251a;;;Trinket;;;Amuleto
+b5e9ddaa;;;Confront;;;Enfrentar
+8fcecb7e;;;Wimp out;;;Huir
+a6c93307;;;Junk;;;Cosas
+d29d1346;;;Skills;;;Habilidades
+33b2ecb4;;;Equip;;;Equipar
+7cac602a;;;Status;;;Estado
+c2b1a31c;;;Formation;;;Formación
+f55495e0;;;Save;;;Guardar
+e39878ab;;;Quit;;;Salir
+9db3827d;;;Weapons;;;Armas
+d7310a72;;;Equips;;;Equipo
+4850af43;;;Important;;;Importante
+c6888ac4;;;Auto;;;Auto
+6f2c1806;;;Remove;;;Quitar
+5eb87a8b;;;Start;;;Empezar
+85344b23;;;Load;;;Cargar
+13fc0f23;;;Title screen;;;Menú principal
+032a96aa;;;Nevermind;;;Olvídalo
+997d5652;;;Age;;;Edad
+12128606;;;HP;;;HP
+6f657243;;;MP;;;MP
+f465db5b;;;TP;;;TP
+ee010b5c;;;$;;;

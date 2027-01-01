@@ -1,78 +1,21 @@
-# Event: lixeira
-# Event: lixeira
-# Event: EV003
-# Event: EV004
-# Event: EV005
-# Event: EV006
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: EV013
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: lixeira
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: EV022
-# Event: EV023
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: EV030
-72cb617b	Stick found.	
-# Event: EV031
-# Event: noite
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: evento losers
-abbe7847	\C[1]David:\C[0]<br>...Hey, assface.	
-c90d0962	\C[1]Zack:\C[0]<br>Come on, you guys again!?	
-56c3f53a	\C[1]David:\C[0]<br>Don't worry about it. We are here to help you.<br>Please hear me out. If you try to leave, our<br>boss is going to straight up kill you.	
-0b0cf494	\C[1]David:\C[0]<br>And since he is our boss, we must<br>help him and do what he says.	
-2625c6f5	\C[1]Lenny:\C[0]<br>We still have to go anyway.	
-cf0821a2	\C[1]David:\C[0]<br>...Alright. Next time we meet, we will<br>be real enemies. But until then...	
-94734b9d	You got a baseball bat.	
-e4bd9ac5	\C[1]David:\C[0]<br>You know, we are too afraid to fight back.<br>But if you really wanna break the system...	
-b40904b9	Zack equips the baseball bat.<br>Lenny won't use it anyway.	
-227c22d2	Zack learned "Homerun".	
-c47427f6	Zack learned "Wipe Out" as an alternative ultimate.	
-97a56319	\C[1]David:\C[0]<br>I wish you the best.	
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: EV038
-# Event: lixeira
-# Event: EV040
-# Event: loser
-# Event: EV042
-# Event: lixeira
-# Event: Pumpkin
-# Event: lixeira
-# Event: EV047
-272933bb	(There's something written on the wall...)	
-34c46ba1	"If you read this, you've got the big gay!"	
-e2e51074	\C[1]Lenny:\C[0]<br>Rude...	
-# Event: lixeira
-# Event: loser
-# Event: bloqueio
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: sign
-b4fdc2ab	Welcome to \C[3]Nerd City\C[0]!!<br>East: \C[3]Crossroads\C[0].	
-# Event: EV068
-# Event: lixeira
-# Event: lixeira
-# Event: EV073
-92865a59	Has seen better days.	
-# Event: Pumpkin
+72cb617b;;;Stick found.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+abbe7847;;;\C[1]David:\C[0]<br>...Hey, assface.;;;
+c90d0962;;;\C[1]Zack:\C[0]<br>Come on, you guys again!?;;;
+56c3f53a;;;\C[1]David:\C[0]<br>Don't worry about it. We are here to help you.<br>Please hear me out. If you try to leave, our<br>boss is going to straight up kill you.;;;
+0b0cf494;;;\C[1]David:\C[0]<br>And since he is our boss, we must<br>help him and do what he says.;;;
+2625c6f5;;;\C[1]Lenny:\C[0]<br>We still have to go anyway.;;;
+cf0821a2;;;\C[1]David:\C[0]<br>...Alright. Next time we meet, we will<br>be real enemies. But until then...;;;
+94734b9d;;;You got a baseball bat.;;;
+e4bd9ac5;;;\C[1]David:\C[0]<br>You know, we are too afraid to fight back.<br>But if you really wanna break the system...;;;
+b40904b9;;;Zack equips the baseball bat.<br>Lenny won't use it anyway.;;;
+227c22d2;;;Zack learned "Homerun".;;;
+c47427f6;;;Zack learned "Wipe Out" as an alternative ultimate.;;;
+97a56319;;;\C[1]David:\C[0]<br>I wish you the best.;;;
+272933bb;;;(There's something written on the wall...);;;
+34c46ba1;;;"If you read this, you've got the big gay!";;;
+e2e51074;;;\C[1]Lenny:\C[0]<br>Rude...;;;
+b4fdc2ab;;;Welcome to \C[3]Nerd City\C[0]!!<br>East: \C[3]Crossroads\C[0].;;;
+92865a59;;;Has seen better days.;;;

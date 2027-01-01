@@ -35,9 +35,9 @@ module LangCheck
 
     def line_problem(line)
       return if line.empty? || line.start_with?('#')
-      id, english, translation, *rest = line.split("\t", -1)
+      id, english, translation, *rest = line.split(Pack::SPLIT, -1)
       unless translation && rest.empty?
-        return 'needs an ID, the English and the translation, separated by Tabs'
+        return 'needs an ID, the English and the translation, separated by ;;;'
       end
       unless id == Pack.id(Pack.unescape(english))
         return 'the ID does not match the English; do not edit either'

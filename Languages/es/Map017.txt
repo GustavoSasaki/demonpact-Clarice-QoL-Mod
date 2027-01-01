@@ -1,314 +1,234 @@
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: EV004
-72cb617b	Stick found.	
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: EV014
-# Event: EV015
-c005a756	Lenny refuses to do this bullshit.	
-768fdc2d	Whatever is done is done.	
-# Event: EV016
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: EV020
-# Event: EV021
-# Event: EV022
-# Event: EV023
-# Event: EV024
-# Event: hentai
-fe79754c	\C[1]Lenny:\C[0]<br>Oh, I believe she is around here.	
-296cdd8b	\C[1]Zack:\C[0]<br>How do you know??<br>You never went out of our city before.	
-2517c27a	\C[1]Matias:\C[0]<br>How do you know?<br>Did you ever visit her before?	
-8d3180d0	\C[1]Ying:\C[0]<br>Wait, how did you know that?<br>You did never visit her before.	
-9232ce7a	\C[1]Lenny:\C[0]<br>This house has a different color,<br>so of course there is something<br>important here, right?	
-18d0e0b0	\C[1]Zack:\C[0]<br>oh.	
-c914541a	\C[1]Ying:\C[0]<br>Of course.	
-5893147e	\C[1]Matias:\C[0]<br>Brilliant.	
-8c954431	\C[1]Lenny:\C[0]<br>It's kinda weird, though.<br>This house is so small.<br>Isn't she a famous artist or something?	
-3791d5a8	\C[1]Lenny:\C[0]<br>Aight, let's see if she is here.	
-9722a5ba	But nobody came.	
-0ba878c1	\C[1]Lenny:\C[0]<br>But she never leaves her house.<br>Maybe she didn't listen?	
-ee1f4295	\C[1]Zack:\C[0]<br>Dude, fuck this.	
-ce3254a0	\C[1]Matias:\C[0]<br>Maybe that's not her house.	
-9dc948ff	The door opens just enough to see her face.	
-dac2a886	\C[1]???:\C[0]<br>No, I don't want to accept jesus as my savior.<br>Go away.	
-a33bcbd3	\C[1]Zack:\C[0]<br>Wait, was that a girl's voice???	
-0aa8fdf7	\C[1]Lenny:\C[0]<br>She IS a girl you dumbass.<br>I have been telling you this whole time.	
-519f6f91	\C[1]Zack:\C[0]<br>...okay.	
-663a49d6	\C[1]Lenny:\C[0]<br>And NO, she won't be your girlfriend.<br>Can you please behave as a normal person?	
-81423097	\C[1]Zack:\C[0]<br>Are you angry!?	
-9ce23bba	\C[1]Lenny:\C[0]<br>I AM NOT ANGRY.	
-1d8a725f	\C[1]Ying:\C[0]<br>She didn't even look at us,<br>what the hell.	
-f007b7ae	\C[1]Matias:\C[0]<br>Just try again.	
-483f18ff	\C[1]Ying:\C[0]<br>Try again.	
-e1be2db3	\C[1]???:\C[0]<br>If there is any bills you want me to pay,<br>just insert them below the door.	
-5c50fa7d	\C[1]Lenny:\C[0]<br>Beatrice! It's me, Lenny----\^	
-1bbb5614	\C[1]Beatrice:\C[0]<br>Please don't disturb me again. Goodbye.	
-c7ac3a8a	\C[1]Zack:\C[0]<br>Dude. She is cute, but...<br>She is pissing me off so much.	
-a2f9e653	\C[1]Lenny:\C[0]<br>Shut up.	
-3429bcb3	\C[1]Ying:\C[0]<br>Is she okay? She looks so angry and<br>tired at the same time.	
-d45cdcbe	\C[1]Lenny:\C[0]<br>She always push herself too hard with<br>her art. I bet she is not even eating<br>or sleeping correctly.	
-d4fbccfc	\C[1]Matias:\C[0]<br>Damn. We came to ask for her help, but<br>isn't she the one in need, actually?	
-09236256	\C[1]Ying:\C[0]<br>We came to ask for her help, but<br>isn't she the one in need, actually?	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-ba8a8118	\C[1]Beatrice:\C[0]<br>What do you want?	
-95275b82	Lenny puts his own feet inside, preventing<br>the door of closing again.	
-520b7047	\C[1]Lenny:\C[0]<br>It's me, Lenny.	
-b615357c	\C[1]Beatrice:\C[0]<br>...How did you get here??	
-e529a8f7	Everyone else is in silence.	
-215d5835	\C[1]Lenny:\C[0]<br>We are on an adventure! isn't that cool?	
-e1ff2e3e	\C[1]Beatrice:\C[0]<br>Just like in the RPG's?	
-61ec5f03	\C[1]Lenny:\C[0]<br>Yeah, come with us! I KNOW you are<br>stuck here for at least one week<br>without seeing the daylight.	
-78cb85f2	\C[1]Beatrice:\C[0]<br>I have a lot of hentai commissions to do.<br>And I need to pay my bills.	
-52e7b3c2	\C[1]Lenny:\C[0]<br>I bet they pay you less than 5 bucks<br>for a finished piece or something.	
-7aa1d248	\C[1]Beatrice:\C[0]<br>But if I keep doing it, I will get better.<br>And as more people come, I will be able<br>to charge more.	
-c4654cc5	\C[1]Beatrice:\C[0]<br>The only path to go from here is up.	
-44ae85cf	\C[1]Lenny:\C[0]<br>Of course the only path is up. Do you<br>know why? Because you are at the bottom<br>of the barrel.	
-7f7fc983	\C[1]Lenny:\C[0]<br>And you started this 5 years ago.<br>Come on.	
-76d641f8	Beatrice tries to close the door, but Lenny's<br>feet is in the way.	
-ac0627eb	\C[1]Beatrice:\C[0]<br>So you want me to just give up?<br>After all this work I've done?	
-365074bd	\C[1]Lenny:\C[0]<br>Not really. You can go back anytime.<br>Maybe when you actually have a way to<br>pay for bills and food.	
-5ada2ed3	\C[1]Beatrice:\C[0]<br>How am I supposed to go out and work,<br>if I can't get along with people?	
-7b112473	\C[1]Beatrice:\C[0]<br>Also, even if I suck at art, it's the only thing<br>I want to do.	
-b6c52917	\C[1]Lenny:\C[0]<br>But your art is good and----\^	
-8475abb9	\C[1]Beatrice:\C[0]<br>Okay, I give up.<br>Can you PLEASE let me close this door?	
-fa3a21bf	\C[1]Beatrice:\C[0]<br>I will take a shower or something.<br>Give me 20 minutes to prepare myself.	
-e14dfb94	\C[1]Matias:\C[0]<br>(I didn't expect this at all.)	
-d30ee5c2	\C[1]Ying:\C[0]<br>(...)	
-a5365908	\C[1]Ying:\C[0]<br>(This was awkward.)	
-14d66eb6	\C[1]Zack:\C[0]<br>(What was that all about???)	
-66a260b1	\C[1]Zack:\C[0]<br>(She doesn't behave like I expected.<br>Not at all. This is so awkward.)	
-849d4d7f	\C[1]Lenny:\C[0]<br>She didn't change a bit.<br>You know, something happened with her.	
-125874c8	\C[1]Lenny:\C[0]<br>And ever since, she hates people.	
-bfd161b9	\C[1]Zack:\C[0]<br>...Do we really want her in our party?	
-6d6b00f0	\C[1]Lenny:\C[0]<br>She is my friend, god dammit.	
-46ff73e6	10 minutes later.	
-ab4ab246	Beatrice joins your team.	
-86bd01c2	\C[1]Beatrice:\C[0]<br>So, what's the adventure about?	
-aada3d0b	\C[1]Lenny:\C[0]<br>A demon is killing everybody.<br>We want to end this. That's it.	
-96b717d1	\C[1]Beatrice:\C[0]<br>And how are we going to defeat her?	
-86c3ac9a	Lenny has a hentai in his inventory.<br>Lanny gives the item to Beatrice.	
-14eb5182	\C[1]Beatrice:\C[0]<br>Oh. I get it.	
-cf716936	Beatrice has hentai equipped.	
-464389f3	\C[1]Lenny:\C[0]<br>Well, I dunno. Do wathever we can?	
-0bd9fbe6	\C[1]Ying:\C[0]<br>Alright, let's go!	
-ee590cd8	\C[27]Now, I know what you're thinking.<br>"Is Beatrice a commentary about how<br>blah blah blah artists suffer a lot and<br>something something?"	
-92beb2f2	\C[27]Nope.	
-2b14488d	\C[27]She is just a stupid self-insert.	
-# Event: party
-# Event: lixeira
-# Event: EV028
-# Event: hentai
-297c927d	\C[1]Ying:\C[0]<br>Wait, how do you know that?<br>You've never visited her before.	
-44ae25c4	\C[1]Yui:\C[0]<br>No way.	
-209da650	\C[1]Zack:\C[0]<br>Oh.	
-c053bbe8	\C[1]Phill:\C[0]<br>OBVIOUSLY.	
-37d0df79	\C[1]Robin:\C[0]<br>Yeah, sure.	
-89554680	\C[1]Keila:\C[0]<br>God bless.	
-18a3c122	\C[1]Anitta:\C[0]<br>Genius.	
-6051651e	\C[1]Joe:\C[0]<br>Fantastic.	
-8003a133	\C[1]Yui:\C[0]<br>...Wow.	
-b71e76a2	\C[27]Really impressive.	
-b643682b	\C[1]Ying:\C[0]<br>Oh, is she??	
-5f1328d9	\C[1]Zack:\C[0]<br>Dude, enough already.	
-b1fcb18d	\C[1]Robin:\C[0]<br>What if she is making investments?	
-347d754e	\C[1]Suzan:\C[0]<br>What if she is watching porn.	
-958b1512	\C[1]Abby:\C[0]<br>daddy maybe shes gone mental<br>and become a monster long ago	
-54176cdc	\C[1]Abby:\C[0]<br>maybe shes gone mental<br>and become a monster long ago	
-be5b8ad4	\C[1]Matias:\C[0]<br>Maybe that's not her house at all.	
-fb845e30	\C[1]Joe:\C[0]<br>...What if she went for groceries?	
-07a3bc58	\C[1]Phillip:\C[0]<br>DID SHE SUCCUMB TO THE DARKNESS?	
-1b5251d4	\C[1]Yui:\C[0]<br>...What if she died.	
-4bec2f66	\C[1]Lenny:\C[0]<br>Just wait a little more...	
-ec7d0b26	\C[1]???:\C[0]<br>No, I don't want to accept Jesus as my savior.<br>Go away.	
-aaf303e4	\C[1]Lenny:\C[0]<br>She IS a girl, you dumbass.<br>I have been telling you this whole time.	
-d79bd568	\C[1]Lenny:\C[0]<br>And NO, she won't be your girlfriend.	
-834c9760	\C[1]Lenny:\C[0]<br>She didn't even look,<br>what the hell.	
-8bd1fe28	\C[1]???:\C[0]<br>If there are any bills you want me to pay,<br>just insert them below the door.	
-739ee7d7	\C[1]Lenny:\C[0]<br>\C[3]Beatrice\C[0]! It's me, Lenny----\^	
-59b794dc	\C[1]Joe:\C[0]<br>...Are you REALLY sure<br>this is the right house??	
-646fcc19	\C[1]Lenny:\C[0]<br>She never leaves her room. I bet she<br>is not even eating or sleeping properly.	
-5fdbdcf0	Lenny puts a foot in the doorway, preventing<br>the door from closing again.	
-fe367292	\C[1]Beatrice:\C[0]<br>...Lenny??<br>...How did you get here??	
-9082329d	\C[1]Lenny:\C[0]<br>We are on a quest! Isn't that cool?	
-d19a04cc	\C[1]Beatrice:\C[0]<br>Come on, you know I don't like<br>to roleplay these weird things.	
-8352621c	\C[1]Lenny:\C[0]<br>But what if we----\^	
-567f5b2e	Beatrice tries to close the door, but Lenny's<br>foot is in the way.	
-66347b59	\C[1]Keila:\C[0]<br>That's gotta hurt.	
-35109b18	\C[1]Beatrice:\C[0]<br>Go away.<br>I hate going outside and you know it.	
-f4a07c23	\C[1]Lenny:\C[0]<br>I honestly just wanted to hang out----\^	
-4776a73a	\C[1]Keila:\C[0]<br>Ow. Stop.	
-bedbd8a4	\C[1]Lenny:\C[0]<br>It's MY foot.	
-d3bebdf0	\C[1]Keila:\C[0]<br>Sorry for having empathy.	
-bddb1cfa	\C[1]Beatrice:\C[0]<br>How am I supposed to stop my work to go outside?	
-4775a573	\C[1]Beatrice:\C[0]<br>Art requires time and investment.<br>I can't waste these hanging out with you.	
-886cc2ea	\C[1]Ying:\C[0]<br>Oh, are you an artist?<br>That's so cool.	
-e2be2d2b	\C[1]Zack:\C[0]<br>Ying, can't you recognize her name?	
-a5149983	\C[1]Ying:\C[0]<br>Nope. Not at all.	
-23f3fdb8	\C[1]Zack:\C[0]<br>Uuuuhh...	
-1670c753	\C[1]Lenny:\C[0]<br>But we can probably figure----\^	
-b6928a70	\C[1]Zack:\C[0]<br>Well that was easy.	
-3c4652fa	\C[1]Zack:\C[0]<br>Just kidding. It was terrible.	
-b3b483af	\C[1]Ying:\C[0]<br>...She wasn't lying, was she??	
-90674d68	Less than 10 minutes later.	
-223e63a4	\C[1]Beatrice:\C[0]<br>So, what is this... adventure about?	
-6624aa1e	\C[1]Lenny:\C[0]<br>Demons are killing everybody, people<br>in charge aren't explaining anything,<br>and they are probably hiding stuff.	
-f65240a1	\C[1]Lenny:\C[0]<br>We want to end all this.<br>That's it.	
-53b8bf98	\C[1]Beatrice:\C[0]<br>And how are we going to defeat them?	
-d528dff2	Lenny gives the hentai to Beatrice.	
-7f0900a4	\C[1]Beatrice:\C[0]<br>Oh. I get it.<br>I will show them drawings so bad they get hurt.	
-755fe4a0	\C[1]Lenny:\C[0]<br>They aren't bad, but oh my god they are<br>so filthy. I bet most enemies won't be<br>prepared to see this stuff.	
-089b8710	Beatrice equipped the hentai.	
-5dda2269	\C[1]Ying:\C[0]<br>Waaaait a second! So you are a<br>hentai enthusiast just like me!	
-216298b9	\C[1]Ying:\C[0]<br>Dude! I love "The Misadventures<br>of My Butthole"!!	
-1a665a00	\C[1]Ying:\C[0]<br>We should talk about that later!<br>Maybe.	
-9a947533	\C[1]Beatrice:\C[0]<br>I am the author this comic, actually.	
-65df0062	\C[1]Ying:\C[0]<br>No, you are not.<br>This would be too good to be true.	
-f8d03ae5	\C[1]Beatrice:\C[0]<br>Okay.	
-fc9dd3bc	\C[1]Lenny:\C[0]<br>Well, I dunno. Do whatever we can?	
-7a80bc3e	\C[1]Zack:\C[0]<br>But before we go,<br>here goes my super hyper mega plan!!	
-252460c4	\C[1]Zack:\C[0]<br>Can I have the soul of one of your fans?	
-cfa94a9d	\C[1]Beatrice:\C[0]<br>No.	
-9b7b6f0f	\C[1]Zack:\C[0]<br>Damn.	
-9d6d73a8	\C[1]Lenny:\C[0]<br>But before we go,<br>I have to honor Zack's plan!	
-c4bc5733	\C[1]Lenny:\C[0]<br>Can I have the soul of one of your fans?	
-4bce3ae6	\C[1]Lenny:\C[0]<br>That's what I thought.	
-b21d504f	\C[1]Yui:\C[0]<br>Thank god she's alive.	
-fdff5434	\C[1]Suzan:\C[0]<br>Pretty sure it was porn.	
-c3c4715b	\C[1]Beatrice:\C[0]<br>Anyway.<br>Where are those guys?	
-d45e68e8	\C[1]Anitta:\C[0]<br>Good question.	
-8365671b	\C[1]Lenny:\C[0]<br>I have no idea.	
-e44c81a4	\C[1]Zack:\C[0]<br>Now that I think about it... Yeah.<br>We have nowhere to go, heh heh.	
-8a4f044e	\C[1]Lenny:\C[0]<br>...Okay, maybe we are actually lost.	
-40de17bb	\C[1]Beatrice:\C[0]<br>...Actually lost??	
-d5476ba1	<br>\C[3]Objective:\C[0]<br>Find an objective, I guess??	
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: Leorio
-91c5fdda	\C[1]???:\C[0]<br>Oh no, you are the \C[3]Demon Warrior\C[0]!! That's so cool!!	
-d660fb3f	\C[1]Zack:\C[0]<br>Damn right, I am.	
-f9c7dba7	\C[1]???:\C[0]<br>Not you, dummy!<br>The doggo boy.	
-ee9b6dbb	\C[2]Lenny:\C[0]<br>What a surprise.	
-73bc31cb	\C[1]Lenny:\C[0]<br>...What.	
-9622880c	\C[1]Leorio:\C[0]<br>You can call me \C[3]Leorio\C[0]. I run a very, very, VERY<br>secret shop with a friend.	
-86ce49b0	\C[1]Leorio:\C[0]<br>Follow the clues around!!<br>Maybe you will find it.	
-957d864f	\C[1]Beatrice:\C[0]<br>So YOU are the guy that vandalized<br>the whole city with arrows?	
-60adc840	\C[1]Leorio:\C[0]<br>It's only a crime if you get caught.	
-8f698bad	\C[1]Beatrice:\C[0]<br>Cool.	
-33c83d02	\C[1]Anitta:\C[0]<br>Very cool indeed.	
-adcb58ce	\C[1]Zack:\C[0]<br>By the way, just so you know...	
-3b4a3637	\C[1]Zack:\C[0]<br>It can't be hidden if literally<br>everywhere points to it.	
-90ea0904	\C[1]Matias:\C[0]<br>You won't believe how<br>people can be stupid, Zack.	
-d0af91c6	\C[1]Zack:\C[0]<br>Really?	
-c15c2754	\C[1]Matias:\C[0]<br>I mean, just look in the mirror.	
-88a548f2	\C[1]Zack:\C[0]<br>That was a good one.	
-8c920437	\C[1]Matias:\C[0]<br>I'm dead serious.	
-2d5ffb75	\C[1]Leorio:\C[0]<br>You know what would be cool though?<br>If I found \C[3]The Legendary Sample Beat\C[0].	
-006d639f	\C[1]Leorio:\C[0]<br>That crap is so rare, though.<br>I doubt I'll ever find it.	
-9b18e09c	\C[1]Leorio:\C[0]<br>If you ever find it, though...<br>\C[3]Please bring it to me\C[0]. I would owe you my life.	
-bec3523d	\C[1]Leorio:\C[0]<br>Wait a second.<br>WAIT A SECOND.	
-321bbc44	You give him the sick beats.	
-9515e368	\C[1]Leorio:\C[0]<br>Bro. I owe you my life.<br>This sample is the best thing anyone ever gave me.	
-4054b6e9	\C[1]Leorio:\C[0]<br>Let's go.	
-3d92af85	Leorio joined your team.	
-# Event: SOPH
-# Event: SOPH
-# Event: EV041
-# Event: watermelons2
-7cdae6e6	\C[2]Lenny:\C[0]<br>This is just blood.	
-2447e1f7	\C[1]Lenny:\C[0]<br>...Watermelons.	
-63a47f9c	\C[2]Lenny:\C[0]<br>Watermelons, huh.	
-421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
-# Event: SOPH
-# Event: EV044
-# Event: SOPH
-# Event: lixeira
-# Event: lixeira
-# Event: EV048
-# Event: EV049
-# Event: monk
-eed9f34c	\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.<br>As a reward, I want to show you the path<br>to your inner self.	
-ea8e4194	\C[1]Monk:\C[0]<br>When using this skill, you will use the power<br>of your soul to deal sacred damage.	
-7dd98a5d	\C[1]Monk:\C[0]<br>You can also use a more powerful version,<br>which consumes TP.	
-5f34f0e0	\C[1]Anitta:\C[0]<br>What if my soul is rotten or something?	
-d36ea401	\C[1]Monk:\C[0]<br>Then something else may come out instead.	
-417ae350	\C[2]Rachel:\C[0]<br>I assume the same happens if you<br>don't even have a soul at all.	
-b8bf89b1	\C[1]Monk:\C[0]<br>That's probably correct as well.	
-7c4e22c3	\C[2]Rachel:\C[0]<br>What if I don't have a soul?	
-2b02fbaf	\C[1]Joe:\C[0]<br>What if I can't use magic at all?	
-629fdbed	\C[1]Monk:\C[0]<br>Then you get nothing.	
-b2e47a6e	\C[1]Joe:\C[0]<br>...Cool.	
-1678ce80	\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.	
-9e6130a2	Yup	
-0be3902e	Nope	
-ba3b8e6f	You got the "Soul force" skill, and also<br>one item as a proof.	
-3ae8a1d5	Leorio can use this skill now!	
-d773fe70	Maria can use this skill now!	
-b0229d91	Matias can use this skill now!	
-40f969d8	Sophie can use this skill now!	
-60d6fd32	Beatrice can use this skill now!	
-ac98f1c7	Rachel can use this skill now!	
-e2ec9288	But nobody in your team<br>can use this skill right now.	
-961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
-7165b112	\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.	
-7ce0fe94	\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.	
-f29cac11	\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.	
-1a55857e	\C[1]Monk:\C[0]<br>You have a lot to learn, kid.	
-ebf8d015	\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?	
-8a175b48	Sure	
-37257f8c	Nop	
-18187d21	\C[1]Monk:\C[0]<br>I will always be here.	
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: porco
-1745ce4a	\C[1]???:\C[0]<br>Listen to what \C[2]Save-chan\C[0] has to say.	
-1569dc49	\C[1]???:\C[0]<br>She is doing this for a reason.	
-# Event: lixeira
-# Event: lixeira
-# Event: noite
-# Event: SOPH
-# Event: EV059
-8d545024	I hope this is just paint.	
-# Event: EV060
-# Event: EV061
-7e694fb8	Someone did a very bad job painting the streets.	
-# Event: EV062
-# Event: EV063
-# Event: EV064
-9bc180c4	You found one bullet.	
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: party
-# Event: watermelons2
-# Event: watermelons2
+72cb617b;;;Stick found.;;;
+c005a756;;;Lenny refuses to do this bullshit.;;;
+768fdc2d;;;Whatever is done is done.;;;
+fe79754c;;;\C[1]Lenny:\C[0]<br>Oh, I believe she is around here.;;;
+296cdd8b;;;\C[1]Zack:\C[0]<br>How do you know??<br>You never went out of our city before.;;;
+2517c27a;;;\C[1]Matias:\C[0]<br>How do you know?<br>Did you ever visit her before?;;;
+8d3180d0;;;\C[1]Ying:\C[0]<br>Wait, how did you know that?<br>You did never visit her before.;;;
+9232ce7a;;;\C[1]Lenny:\C[0]<br>This house has a different color,<br>so of course there is something<br>important here, right?;;;
+18d0e0b0;;;\C[1]Zack:\C[0]<br>oh.;;;
+c914541a;;;\C[1]Ying:\C[0]<br>Of course.;;;
+5893147e;;;\C[1]Matias:\C[0]<br>Brilliant.;;;
+8c954431;;;\C[1]Lenny:\C[0]<br>It's kinda weird, though.<br>This house is so small.<br>Isn't she a famous artist or something?;;;
+3791d5a8;;;\C[1]Lenny:\C[0]<br>Aight, let's see if she is here.;;;
+9722a5ba;;;But nobody came.;;;
+0ba878c1;;;\C[1]Lenny:\C[0]<br>But she never leaves her house.<br>Maybe she didn't listen?;;;
+ee1f4295;;;\C[1]Zack:\C[0]<br>Dude, fuck this.;;;
+ce3254a0;;;\C[1]Matias:\C[0]<br>Maybe that's not her house.;;;
+9dc948ff;;;The door opens just enough to see her face.;;;
+dac2a886;;;\C[1]???:\C[0]<br>No, I don't want to accept jesus as my savior.<br>Go away.;;;
+a33bcbd3;;;\C[1]Zack:\C[0]<br>Wait, was that a girl's voice???;;;
+0aa8fdf7;;;\C[1]Lenny:\C[0]<br>She IS a girl you dumbass.<br>I have been telling you this whole time.;;;
+519f6f91;;;\C[1]Zack:\C[0]<br>...okay.;;;
+663a49d6;;;\C[1]Lenny:\C[0]<br>And NO, she won't be your girlfriend.<br>Can you please behave as a normal person?;;;
+81423097;;;\C[1]Zack:\C[0]<br>Are you angry!?;;;
+9ce23bba;;;\C[1]Lenny:\C[0]<br>I AM NOT ANGRY.;;;
+1d8a725f;;;\C[1]Ying:\C[0]<br>She didn't even look at us,<br>what the hell.;;;
+f007b7ae;;;\C[1]Matias:\C[0]<br>Just try again.;;;
+483f18ff;;;\C[1]Ying:\C[0]<br>Try again.;;;
+e1be2db3;;;\C[1]???:\C[0]<br>If there is any bills you want me to pay,<br>just insert them below the door.;;;
+5c50fa7d;;;\C[1]Lenny:\C[0]<br>Beatrice! It's me, Lenny----\^;;;
+1bbb5614;;;\C[1]Beatrice:\C[0]<br>Please don't disturb me again. Goodbye.;;;
+c7ac3a8a;;;\C[1]Zack:\C[0]<br>Dude. She is cute, but...<br>She is pissing me off so much.;;;
+a2f9e653;;;\C[1]Lenny:\C[0]<br>Shut up.;;;
+3429bcb3;;;\C[1]Ying:\C[0]<br>Is she okay? She looks so angry and<br>tired at the same time.;;;
+d45cdcbe;;;\C[1]Lenny:\C[0]<br>She always push herself too hard with<br>her art. I bet she is not even eating<br>or sleeping correctly.;;;
+d4fbccfc;;;\C[1]Matias:\C[0]<br>Damn. We came to ask for her help, but<br>isn't she the one in need, actually?;;;
+09236256;;;\C[1]Ying:\C[0]<br>We came to ask for her help, but<br>isn't she the one in need, actually?;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+ba8a8118;;;\C[1]Beatrice:\C[0]<br>What do you want?;;;
+95275b82;;;Lenny puts his own feet inside, preventing<br>the door of closing again.;;;
+520b7047;;;\C[1]Lenny:\C[0]<br>It's me, Lenny.;;;
+b615357c;;;\C[1]Beatrice:\C[0]<br>...How did you get here??;;;
+e529a8f7;;;Everyone else is in silence.;;;
+215d5835;;;\C[1]Lenny:\C[0]<br>We are on an adventure! isn't that cool?;;;
+e1ff2e3e;;;\C[1]Beatrice:\C[0]<br>Just like in the RPG's?;;;
+61ec5f03;;;\C[1]Lenny:\C[0]<br>Yeah, come with us! I KNOW you are<br>stuck here for at least one week<br>without seeing the daylight.;;;
+78cb85f2;;;\C[1]Beatrice:\C[0]<br>I have a lot of hentai commissions to do.<br>And I need to pay my bills.;;;
+52e7b3c2;;;\C[1]Lenny:\C[0]<br>I bet they pay you less than 5 bucks<br>for a finished piece or something.;;;
+7aa1d248;;;\C[1]Beatrice:\C[0]<br>But if I keep doing it, I will get better.<br>And as more people come, I will be able<br>to charge more.;;;
+c4654cc5;;;\C[1]Beatrice:\C[0]<br>The only path to go from here is up.;;;
+44ae85cf;;;\C[1]Lenny:\C[0]<br>Of course the only path is up. Do you<br>know why? Because you are at the bottom<br>of the barrel.;;;
+7f7fc983;;;\C[1]Lenny:\C[0]<br>And you started this 5 years ago.<br>Come on.;;;
+76d641f8;;;Beatrice tries to close the door, but Lenny's<br>feet is in the way.;;;
+ac0627eb;;;\C[1]Beatrice:\C[0]<br>So you want me to just give up?<br>After all this work I've done?;;;
+365074bd;;;\C[1]Lenny:\C[0]<br>Not really. You can go back anytime.<br>Maybe when you actually have a way to<br>pay for bills and food.;;;
+5ada2ed3;;;\C[1]Beatrice:\C[0]<br>How am I supposed to go out and work,<br>if I can't get along with people?;;;
+7b112473;;;\C[1]Beatrice:\C[0]<br>Also, even if I suck at art, it's the only thing<br>I want to do.;;;
+b6c52917;;;\C[1]Lenny:\C[0]<br>But your art is good and----\^;;;
+8475abb9;;;\C[1]Beatrice:\C[0]<br>Okay, I give up.<br>Can you PLEASE let me close this door?;;;
+fa3a21bf;;;\C[1]Beatrice:\C[0]<br>I will take a shower or something.<br>Give me 20 minutes to prepare myself.;;;
+e14dfb94;;;\C[1]Matias:\C[0]<br>(I didn't expect this at all.);;;
+d30ee5c2;;;\C[1]Ying:\C[0]<br>(...);;;
+a5365908;;;\C[1]Ying:\C[0]<br>(This was awkward.);;;
+14d66eb6;;;\C[1]Zack:\C[0]<br>(What was that all about???);;;
+66a260b1;;;\C[1]Zack:\C[0]<br>(She doesn't behave like I expected.<br>Not at all. This is so awkward.);;;
+849d4d7f;;;\C[1]Lenny:\C[0]<br>She didn't change a bit.<br>You know, something happened with her.;;;
+125874c8;;;\C[1]Lenny:\C[0]<br>And ever since, she hates people.;;;
+bfd161b9;;;\C[1]Zack:\C[0]<br>...Do we really want her in our party?;;;
+6d6b00f0;;;\C[1]Lenny:\C[0]<br>She is my friend, god dammit.;;;
+46ff73e6;;;10 minutes later.;;;
+ab4ab246;;;Beatrice joins your team.;;;
+86bd01c2;;;\C[1]Beatrice:\C[0]<br>So, what's the adventure about?;;;
+aada3d0b;;;\C[1]Lenny:\C[0]<br>A demon is killing everybody.<br>We want to end this. That's it.;;;
+96b717d1;;;\C[1]Beatrice:\C[0]<br>And how are we going to defeat her?;;;
+86c3ac9a;;;Lenny has a hentai in his inventory.<br>Lanny gives the item to Beatrice.;;;
+14eb5182;;;\C[1]Beatrice:\C[0]<br>Oh. I get it.;;;
+cf716936;;;Beatrice has hentai equipped.;;;
+464389f3;;;\C[1]Lenny:\C[0]<br>Well, I dunno. Do wathever we can?;;;
+0bd9fbe6;;;\C[1]Ying:\C[0]<br>Alright, let's go!;;;
+ee590cd8;;;\C[27]Now, I know what you're thinking.<br>"Is Beatrice a commentary about how<br>blah blah blah artists suffer a lot and<br>something something?";;;
+92beb2f2;;;\C[27]Nope.;;;
+2b14488d;;;\C[27]She is just a stupid self-insert.;;;
+297c927d;;;\C[1]Ying:\C[0]<br>Wait, how do you know that?<br>You've never visited her before.;;;
+44ae25c4;;;\C[1]Yui:\C[0]<br>No way.;;;
+209da650;;;\C[1]Zack:\C[0]<br>Oh.;;;
+c053bbe8;;;\C[1]Phill:\C[0]<br>OBVIOUSLY.;;;
+37d0df79;;;\C[1]Robin:\C[0]<br>Yeah, sure.;;;
+89554680;;;\C[1]Keila:\C[0]<br>God bless.;;;
+18a3c122;;;\C[1]Anitta:\C[0]<br>Genius.;;;
+6051651e;;;\C[1]Joe:\C[0]<br>Fantastic.;;;
+8003a133;;;\C[1]Yui:\C[0]<br>...Wow.;;;
+b71e76a2;;;\C[27]Really impressive.;;;
+b643682b;;;\C[1]Ying:\C[0]<br>Oh, is she??;;;
+5f1328d9;;;\C[1]Zack:\C[0]<br>Dude, enough already.;;;
+b1fcb18d;;;\C[1]Robin:\C[0]<br>What if she is making investments?;;;
+347d754e;;;\C[1]Suzan:\C[0]<br>What if she is watching porn.;;;
+958b1512;;;\C[1]Abby:\C[0]<br>daddy maybe shes gone mental<br>and become a monster long ago;;;
+54176cdc;;;\C[1]Abby:\C[0]<br>maybe shes gone mental<br>and become a monster long ago;;;
+be5b8ad4;;;\C[1]Matias:\C[0]<br>Maybe that's not her house at all.;;;
+fb845e30;;;\C[1]Joe:\C[0]<br>...What if she went for groceries?;;;
+07a3bc58;;;\C[1]Phillip:\C[0]<br>DID SHE SUCCUMB TO THE DARKNESS?;;;
+1b5251d4;;;\C[1]Yui:\C[0]<br>...What if she died.;;;
+4bec2f66;;;\C[1]Lenny:\C[0]<br>Just wait a little more...;;;
+ec7d0b26;;;\C[1]???:\C[0]<br>No, I don't want to accept Jesus as my savior.<br>Go away.;;;
+aaf303e4;;;\C[1]Lenny:\C[0]<br>She IS a girl, you dumbass.<br>I have been telling you this whole time.;;;
+d79bd568;;;\C[1]Lenny:\C[0]<br>And NO, she won't be your girlfriend.;;;
+834c9760;;;\C[1]Lenny:\C[0]<br>She didn't even look,<br>what the hell.;;;
+8bd1fe28;;;\C[1]???:\C[0]<br>If there are any bills you want me to pay,<br>just insert them below the door.;;;
+739ee7d7;;;\C[1]Lenny:\C[0]<br>\C[3]Beatrice\C[0]! It's me, Lenny----\^;;;
+59b794dc;;;\C[1]Joe:\C[0]<br>...Are you REALLY sure<br>this is the right house??;;;
+646fcc19;;;\C[1]Lenny:\C[0]<br>She never leaves her room. I bet she<br>is not even eating or sleeping properly.;;;
+5fdbdcf0;;;Lenny puts a foot in the doorway, preventing<br>the door from closing again.;;;
+fe367292;;;\C[1]Beatrice:\C[0]<br>...Lenny??<br>...How did you get here??;;;
+9082329d;;;\C[1]Lenny:\C[0]<br>We are on a quest! Isn't that cool?;;;
+d19a04cc;;;\C[1]Beatrice:\C[0]<br>Come on, you know I don't like<br>to roleplay these weird things.;;;
+8352621c;;;\C[1]Lenny:\C[0]<br>But what if we----\^;;;
+567f5b2e;;;Beatrice tries to close the door, but Lenny's<br>foot is in the way.;;;
+66347b59;;;\C[1]Keila:\C[0]<br>That's gotta hurt.;;;
+35109b18;;;\C[1]Beatrice:\C[0]<br>Go away.<br>I hate going outside and you know it.;;;
+f4a07c23;;;\C[1]Lenny:\C[0]<br>I honestly just wanted to hang out----\^;;;
+4776a73a;;;\C[1]Keila:\C[0]<br>Ow. Stop.;;;
+bedbd8a4;;;\C[1]Lenny:\C[0]<br>It's MY foot.;;;
+d3bebdf0;;;\C[1]Keila:\C[0]<br>Sorry for having empathy.;;;
+bddb1cfa;;;\C[1]Beatrice:\C[0]<br>How am I supposed to stop my work to go outside?;;;
+4775a573;;;\C[1]Beatrice:\C[0]<br>Art requires time and investment.<br>I can't waste these hanging out with you.;;;
+886cc2ea;;;\C[1]Ying:\C[0]<br>Oh, are you an artist?<br>That's so cool.;;;
+e2be2d2b;;;\C[1]Zack:\C[0]<br>Ying, can't you recognize her name?;;;
+a5149983;;;\C[1]Ying:\C[0]<br>Nope. Not at all.;;;
+23f3fdb8;;;\C[1]Zack:\C[0]<br>Uuuuhh...;;;
+1670c753;;;\C[1]Lenny:\C[0]<br>But we can probably figure----\^;;;
+b6928a70;;;\C[1]Zack:\C[0]<br>Well that was easy.;;;
+3c4652fa;;;\C[1]Zack:\C[0]<br>Just kidding. It was terrible.;;;
+b3b483af;;;\C[1]Ying:\C[0]<br>...She wasn't lying, was she??;;;
+90674d68;;;Less than 10 minutes later.;;;
+223e63a4;;;\C[1]Beatrice:\C[0]<br>So, what is this... adventure about?;;;
+6624aa1e;;;\C[1]Lenny:\C[0]<br>Demons are killing everybody, people<br>in charge aren't explaining anything,<br>and they are probably hiding stuff.;;;
+f65240a1;;;\C[1]Lenny:\C[0]<br>We want to end all this.<br>That's it.;;;
+53b8bf98;;;\C[1]Beatrice:\C[0]<br>And how are we going to defeat them?;;;
+d528dff2;;;Lenny gives the hentai to Beatrice.;;;
+7f0900a4;;;\C[1]Beatrice:\C[0]<br>Oh. I get it.<br>I will show them drawings so bad they get hurt.;;;
+755fe4a0;;;\C[1]Lenny:\C[0]<br>They aren't bad, but oh my god they are<br>so filthy. I bet most enemies won't be<br>prepared to see this stuff.;;;
+089b8710;;;Beatrice equipped the hentai.;;;
+5dda2269;;;\C[1]Ying:\C[0]<br>Waaaait a second! So you are a<br>hentai enthusiast just like me!;;;
+216298b9;;;\C[1]Ying:\C[0]<br>Dude! I love "The Misadventures<br>of My Butthole"!!;;;
+1a665a00;;;\C[1]Ying:\C[0]<br>We should talk about that later!<br>Maybe.;;;
+9a947533;;;\C[1]Beatrice:\C[0]<br>I am the author this comic, actually.;;;
+65df0062;;;\C[1]Ying:\C[0]<br>No, you are not.<br>This would be too good to be true.;;;
+f8d03ae5;;;\C[1]Beatrice:\C[0]<br>Okay.;;;
+fc9dd3bc;;;\C[1]Lenny:\C[0]<br>Well, I dunno. Do whatever we can?;;;
+7a80bc3e;;;\C[1]Zack:\C[0]<br>But before we go,<br>here goes my super hyper mega plan!!;;;
+252460c4;;;\C[1]Zack:\C[0]<br>Can I have the soul of one of your fans?;;;
+cfa94a9d;;;\C[1]Beatrice:\C[0]<br>No.;;;
+9b7b6f0f;;;\C[1]Zack:\C[0]<br>Damn.;;;
+9d6d73a8;;;\C[1]Lenny:\C[0]<br>But before we go,<br>I have to honor Zack's plan!;;;
+c4bc5733;;;\C[1]Lenny:\C[0]<br>Can I have the soul of one of your fans?;;;
+4bce3ae6;;;\C[1]Lenny:\C[0]<br>That's what I thought.;;;
+b21d504f;;;\C[1]Yui:\C[0]<br>Thank god she's alive.;;;
+fdff5434;;;\C[1]Suzan:\C[0]<br>Pretty sure it was porn.;;;
+c3c4715b;;;\C[1]Beatrice:\C[0]<br>Anyway.<br>Where are those guys?;;;
+d45e68e8;;;\C[1]Anitta:\C[0]<br>Good question.;;;
+8365671b;;;\C[1]Lenny:\C[0]<br>I have no idea.;;;
+e44c81a4;;;\C[1]Zack:\C[0]<br>Now that I think about it... Yeah.<br>We have nowhere to go, heh heh.;;;
+8a4f044e;;;\C[1]Lenny:\C[0]<br>...Okay, maybe we are actually lost.;;;
+40de17bb;;;\C[1]Beatrice:\C[0]<br>...Actually lost??;;;
+d5476ba1;;;<br>\C[3]Objective:\C[0]<br>Find an objective, I guess??;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+91c5fdda;;;\C[1]???:\C[0]<br>Oh no, you are the \C[3]Demon Warrior\C[0]!! That's so cool!!;;;
+d660fb3f;;;\C[1]Zack:\C[0]<br>Damn right, I am.;;;
+f9c7dba7;;;\C[1]???:\C[0]<br>Not you, dummy!<br>The doggo boy.;;;
+ee9b6dbb;;;\C[2]Lenny:\C[0]<br>What a surprise.;;;
+73bc31cb;;;\C[1]Lenny:\C[0]<br>...What.;;;
+9622880c;;;\C[1]Leorio:\C[0]<br>You can call me \C[3]Leorio\C[0]. I run a very, very, VERY<br>secret shop with a friend.;;;
+86ce49b0;;;\C[1]Leorio:\C[0]<br>Follow the clues around!!<br>Maybe you will find it.;;;
+957d864f;;;\C[1]Beatrice:\C[0]<br>So YOU are the guy that vandalized<br>the whole city with arrows?;;;
+60adc840;;;\C[1]Leorio:\C[0]<br>It's only a crime if you get caught.;;;
+8f698bad;;;\C[1]Beatrice:\C[0]<br>Cool.;;;
+33c83d02;;;\C[1]Anitta:\C[0]<br>Very cool indeed.;;;
+adcb58ce;;;\C[1]Zack:\C[0]<br>By the way, just so you know...;;;
+3b4a3637;;;\C[1]Zack:\C[0]<br>It can't be hidden if literally<br>everywhere points to it.;;;
+90ea0904;;;\C[1]Matias:\C[0]<br>You won't believe how<br>people can be stupid, Zack.;;;
+d0af91c6;;;\C[1]Zack:\C[0]<br>Really?;;;
+c15c2754;;;\C[1]Matias:\C[0]<br>I mean, just look in the mirror.;;;
+88a548f2;;;\C[1]Zack:\C[0]<br>That was a good one.;;;
+8c920437;;;\C[1]Matias:\C[0]<br>I'm dead serious.;;;
+2d5ffb75;;;\C[1]Leorio:\C[0]<br>You know what would be cool though?<br>If I found \C[3]The Legendary Sample Beat\C[0].;;;
+006d639f;;;\C[1]Leorio:\C[0]<br>That crap is so rare, though.<br>I doubt I'll ever find it.;;;
+9b18e09c;;;\C[1]Leorio:\C[0]<br>If you ever find it, though...<br>\C[3]Please bring it to me\C[0]. I would owe you my life.;;;
+bec3523d;;;\C[1]Leorio:\C[0]<br>Wait a second.<br>WAIT A SECOND.;;;
+321bbc44;;;You give him the sick beats.;;;
+9515e368;;;\C[1]Leorio:\C[0]<br>Bro. I owe you my life.<br>This sample is the best thing anyone ever gave me.;;;
+4054b6e9;;;\C[1]Leorio:\C[0]<br>Let's go.;;;
+3d92af85;;;Leorio joined your team.;;;
+7cdae6e6;;;\C[2]Lenny:\C[0]<br>This is just blood.;;;
+2447e1f7;;;\C[1]Lenny:\C[0]<br>...Watermelons.;;;
+63a47f9c;;;\C[2]Lenny:\C[0]<br>Watermelons, huh.;;;
+421f8897;;;\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.;;;
+eed9f34c;;;\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.<br>As a reward, I want to show you the path<br>to your inner self.;;;
+ea8e4194;;;\C[1]Monk:\C[0]<br>When using this skill, you will use the power<br>of your soul to deal sacred damage.;;;
+7dd98a5d;;;\C[1]Monk:\C[0]<br>You can also use a more powerful version,<br>which consumes TP.;;;
+5f34f0e0;;;\C[1]Anitta:\C[0]<br>What if my soul is rotten or something?;;;
+d36ea401;;;\C[1]Monk:\C[0]<br>Then something else may come out instead.;;;
+417ae350;;;\C[2]Rachel:\C[0]<br>I assume the same happens if you<br>don't even have a soul at all.;;;
+b8bf89b1;;;\C[1]Monk:\C[0]<br>That's probably correct as well.;;;
+7c4e22c3;;;\C[2]Rachel:\C[0]<br>What if I don't have a soul?;;;
+2b02fbaf;;;\C[1]Joe:\C[0]<br>What if I can't use magic at all?;;;
+629fdbed;;;\C[1]Monk:\C[0]<br>Then you get nothing.;;;
+b2e47a6e;;;\C[1]Joe:\C[0]<br>...Cool.;;;
+1678ce80;;;\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.;;;
+9e6130a2;;;Yup;;;
+0be3902e;;;Nope;;;
+ba3b8e6f;;;You got the "Soul force" skill, and also<br>one item as a proof.;;;
+3ae8a1d5;;;Leorio can use this skill now!;;;
+d773fe70;;;Maria can use this skill now!;;;
+b0229d91;;;Matias can use this skill now!;;;
+40f969d8;;;Sophie can use this skill now!;;;
+60d6fd32;;;Beatrice can use this skill now!;;;
+ac98f1c7;;;Rachel can use this skill now!;;;
+e2ec9288;;;But nobody in your team<br>can use this skill right now.;;;
+961d3441;;;By the way.<br>If you add a character,<br>they might also have this skill.;;;
+7165b112;;;\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.;;;
+7ce0fe94;;;\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.;;;
+f29cac11;;;\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.;;;
+1a55857e;;;\C[1]Monk:\C[0]<br>You have a lot to learn, kid.;;;
+ebf8d015;;;\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?;;;
+8a175b48;;;Sure;;;
+37257f8c;;;Nop;;;
+18187d21;;;\C[1]Monk:\C[0]<br>I will always be here.;;;
+1745ce4a;;;\C[1]???:\C[0]<br>Listen to what \C[2]Save-chan\C[0] has to say.;;;
+1569dc49;;;\C[1]???:\C[0]<br>She is doing this for a reason.;;;
+8d545024;;;I hope this is just paint.;;;
+7e694fb8;;;Someone did a very bad job painting the streets.;;;
+9bc180c4;;;You found one bullet.;;;

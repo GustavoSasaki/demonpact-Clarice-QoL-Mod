@@ -1,59 +1,55 @@
-# Event: EV001
-# Event: EV002
-8c9c3f90	\C[2]Commander:\C[0]<br>Oh.	
-d7257760	\C[2]Commander:\C[0]<br>You.	
-b663d05b	\C[2]???:\C[0]<br>Oh.	
-78fc5d6a	\C[2]???:\C[0]<br>You guys don't stop showing up.	
-d9415fd2	\C[1]Zack:\C[0]<br>W-what happened to Ruan?	
-b4ecbbc5	\C[1]Beatrice:\C[0]<br>W-what happened to Ruan?	
-47617827	\C[2]Lenny:\C[0]<br>What happened to Ruan?	
-238103d9	\C[1]Lenny:\C[0]<br>What happened to Ruan?	
-885e7661	\C[2]Commander:\C[0]<br>He was the only honest cop.<br>He had it coming.	
-a5714bc5	\C[2]Commander:\C[0]<br>Now our plan cannot go wrong.	
-32d2da51	\C[2]???:\C[0]<br>He was the only honest cop.<br>He had it coming.	
-37173066	\C[2]???:\C[0]<br>Now our plan cannot go wrong.	
-d1dffc34	\C[2]Commander:\C[0]<br>As the \C[3]commander\C[0] of all troops,<br>I made sure not even the police can stop us.	
-3244b0fb	\C[1]Anitta:\C[0]<br>Cold.	
-051bbcb0	\C[1]Matias:\C[0]<br>I hate this woman.	
-e7670f65	\C[2]Commander:\C[0]<br>...So.	
-590cb22d	\C[2]Commander:\C[0]<br>Aren't you the guy trying to stop us?	
-8e797650	\C[2]???:\C[0]<br>...So.	
-e6ca4ea4	\C[2]???:\C[0]<br>Aren't you the guy trying to stop us?	
-b6ff4486	\C[2]Lenny:\C[0]<br>...	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-f97a20ec	\C[2]Commander:\C[0]<br>Let me get this straight.	
-e69dd7a3	\C[2]Commander:\C[0]<br>You can't.	
-fcf118e8	\C[2]Commander:\C[0]<br>\C[3]The Violatifier\C[0] is already done.<br>And I bet you don't even know what that is.	
-82912cc3	\C[2]Nell:\C[0]<br>When \C[3]The Violatifier\C[0] activates,<br>everyone's souls will be sucked out<br>and they'll all die.	
-7faffed9	\C[2]Lenny:\C[0]<br>What?<br>How did you know that?	
-e3547ce3	\C[1]Lenny:\C[0]<br>What?<br>How do you know that?	
-6f2d1356	\C[2]Nell:\C[0]<br>They wanted me to help, but I refused.	
-2f3e9b8a	\C[2]Nell:\C[0]<br>Can't you tell? I am one of them.<br>But I refused to help.	
-12aeb7de	\C[2]Nell:\C[0]<br>I didn't want Zack to die so horribly.	
-6834deb5	\C[2]Commander:\C[0]<br>Nell. You disappoint us immensely.	
-eca04364	\C[2]???:\C[0]<br>Nell. You disappoint us immensely.	
-5a6a93f3	\C[2]Commander:\C[0]<br>We are a thousand steps ahead of you.	
-71128e5f	\C[2]???:\C[0]<br>Let me get this straight.	
-9a676acc	\C[2]???:\C[0]<br>You can't.	
-207e087c	\C[2]???:\C[0]<br>\C[3]The Violatifier\C[0] is already done.<br>And I bet you don't even know what that is.	
-e5ac6f7a	\C[2]???:\C[0]<br>We are a thousand steps ahead of you.	
-a4dfd868	\C[1]Bite:\C[0]<br>You won't be a single step<br>ahead if you're dead.	
-c5d24c66	\C[1]Keila:\C[0]<br>...I am still here.<br>And your evil deeds are still evil.	
-edb6284e	\C[1]Suzan:\C[0]<br>It's not like I will be sitting here.	
-0723dc0c	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>This girl looks worse than<br>the garbage I throw away.	
-aaf145b2	\C[1]Ying:\C[0]<br>Well, I'm fighting.	
-be1aeb6c	\C[1]Ivan:\C[0]<br>You are the commander, correct?<br>I have one question for you.	
-ae3f247a	\C[1]Ivan:\C[0]<br>Since you are behind everything,<br>tell me. I need to know.	
-3a2d9ec7	\C[2]Commander:\C[0]<br>What.	
-d606e7a2	\C[1]Ivan:\C[0]<br>One of the victims of the<br>watermelon incident is my brother.	
-5b1843c0	\C[1]Ivan:\C[0]<br>His name is \C[3]Bill\C[0]--	
-a5c5b919	\C[2]Commander:\C[0]<br>Dead.	
-b629eb7b	\C[1]Ivan:\C[0]<br>...What.	
-de805f6b	\C[2]Commander:\C[0]<br>Dead and gone.	
-034b2c5e	\C[1]Ivan:\C[0]<br>...Where can I find his corps--	
-8744dc56	\C[2]Commander:\C[0]<br>You can't. It's all vanished.	
-8304fddf	\C[2]Commander:\C[0]<br>Let's go, then.	
-# Event: loser2
-e6af1c8c	Here lies a winner.<br>19XX - 20XX<br>Rest in peace.	
-# Event: loser2
-968eb398	Here lies a loser.<br>20XX - 20XX<br>Rest in peace.	
+8c9c3f90;;;\C[2]Commander:\C[0]<br>Oh.;;;
+d7257760;;;\C[2]Commander:\C[0]<br>You.;;;
+b663d05b;;;\C[2]???:\C[0]<br>Oh.;;;
+78fc5d6a;;;\C[2]???:\C[0]<br>You guys don't stop showing up.;;;
+d9415fd2;;;\C[1]Zack:\C[0]<br>W-what happened to Ruan?;;;
+b4ecbbc5;;;\C[1]Beatrice:\C[0]<br>W-what happened to Ruan?;;;
+47617827;;;\C[2]Lenny:\C[0]<br>What happened to Ruan?;;;
+238103d9;;;\C[1]Lenny:\C[0]<br>What happened to Ruan?;;;
+885e7661;;;\C[2]Commander:\C[0]<br>He was the only honest cop.<br>He had it coming.;;;
+a5714bc5;;;\C[2]Commander:\C[0]<br>Now our plan cannot go wrong.;;;
+32d2da51;;;\C[2]???:\C[0]<br>He was the only honest cop.<br>He had it coming.;;;
+37173066;;;\C[2]???:\C[0]<br>Now our plan cannot go wrong.;;;
+d1dffc34;;;\C[2]Commander:\C[0]<br>As the \C[3]commander\C[0] of all troops,<br>I made sure not even the police can stop us.;;;
+3244b0fb;;;\C[1]Anitta:\C[0]<br>Cold.;;;
+051bbcb0;;;\C[1]Matias:\C[0]<br>I hate this woman.;;;
+e7670f65;;;\C[2]Commander:\C[0]<br>...So.;;;
+590cb22d;;;\C[2]Commander:\C[0]<br>Aren't you the guy trying to stop us?;;;
+8e797650;;;\C[2]???:\C[0]<br>...So.;;;
+e6ca4ea4;;;\C[2]???:\C[0]<br>Aren't you the guy trying to stop us?;;;
+b6ff4486;;;\C[2]Lenny:\C[0]<br>...;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+f97a20ec;;;\C[2]Commander:\C[0]<br>Let me get this straight.;;;
+e69dd7a3;;;\C[2]Commander:\C[0]<br>You can't.;;;
+fcf118e8;;;\C[2]Commander:\C[0]<br>\C[3]The Violatifier\C[0] is already done.<br>And I bet you don't even know what that is.;;;
+82912cc3;;;\C[2]Nell:\C[0]<br>When \C[3]The Violatifier\C[0] activates,<br>everyone's souls will be sucked out<br>and they'll all die.;;;
+7faffed9;;;\C[2]Lenny:\C[0]<br>What?<br>How did you know that?;;;
+e3547ce3;;;\C[1]Lenny:\C[0]<br>What?<br>How do you know that?;;;
+6f2d1356;;;\C[2]Nell:\C[0]<br>They wanted me to help, but I refused.;;;
+2f3e9b8a;;;\C[2]Nell:\C[0]<br>Can't you tell? I am one of them.<br>But I refused to help.;;;
+12aeb7de;;;\C[2]Nell:\C[0]<br>I didn't want Zack to die so horribly.;;;
+6834deb5;;;\C[2]Commander:\C[0]<br>Nell. You disappoint us immensely.;;;
+eca04364;;;\C[2]???:\C[0]<br>Nell. You disappoint us immensely.;;;
+5a6a93f3;;;\C[2]Commander:\C[0]<br>We are a thousand steps ahead of you.;;;
+71128e5f;;;\C[2]???:\C[0]<br>Let me get this straight.;;;
+9a676acc;;;\C[2]???:\C[0]<br>You can't.;;;
+207e087c;;;\C[2]???:\C[0]<br>\C[3]The Violatifier\C[0] is already done.<br>And I bet you don't even know what that is.;;;
+e5ac6f7a;;;\C[2]???:\C[0]<br>We are a thousand steps ahead of you.;;;
+a4dfd868;;;\C[1]Bite:\C[0]<br>You won't be a single step<br>ahead if you're dead.;;;
+c5d24c66;;;\C[1]Keila:\C[0]<br>...I am still here.<br>And your evil deeds are still evil.;;;
+edb6284e;;;\C[1]Suzan:\C[0]<br>It's not like I will be sitting here.;;;
+0723dc0c;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>This girl looks worse than<br>the garbage I throw away.;;;
+aaf145b2;;;\C[1]Ying:\C[0]<br>Well, I'm fighting.;;;
+be1aeb6c;;;\C[1]Ivan:\C[0]<br>You are the commander, correct?<br>I have one question for you.;;;
+ae3f247a;;;\C[1]Ivan:\C[0]<br>Since you are behind everything,<br>tell me. I need to know.;;;
+3a2d9ec7;;;\C[2]Commander:\C[0]<br>What.;;;
+d606e7a2;;;\C[1]Ivan:\C[0]<br>One of the victims of the<br>watermelon incident is my brother.;;;
+5b1843c0;;;\C[1]Ivan:\C[0]<br>His name is \C[3]Bill\C[0]--;;;
+a5c5b919;;;\C[2]Commander:\C[0]<br>Dead.;;;
+b629eb7b;;;\C[1]Ivan:\C[0]<br>...What.;;;
+de805f6b;;;\C[2]Commander:\C[0]<br>Dead and gone.;;;
+034b2c5e;;;\C[1]Ivan:\C[0]<br>...Where can I find his corps--;;;
+8744dc56;;;\C[2]Commander:\C[0]<br>You can't. It's all vanished.;;;
+8304fddf;;;\C[2]Commander:\C[0]<br>Let's go, then.;;;
+e6af1c8c;;;Here lies a winner.<br>19XX - 20XX<br>Rest in peace.;;;
+968eb398;;;Here lies a loser.<br>20XX - 20XX<br>Rest in peace.;;;

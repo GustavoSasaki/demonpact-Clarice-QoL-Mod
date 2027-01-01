@@ -47,14 +47,14 @@ class ExtractTest < Minitest::Test
   end
 
   def entry(english, translation = '')
-    "#{'%08x' % Zlib.crc32(english.gsub('<br>', "\n"))}\t#{english}\t#{translation}"
+    "#{'%08x' % Zlib.crc32(english.gsub('<br>', "\n"))};;;#{english};;;#{translation}"
   end
 
   def test_a_map_lists_each_text_once_with_an_empty_translation
     extract
     entries = lines('Map001.txt').reject { |l| l.start_with?('#') }
     assert_equal [entry('Old Town'), entry('Hello.<br>Bye.'), entry('Yes'), entry('No')], entries
-    assert_includes lines('Map001.txt'), '# Event: Guide'
+    assert_equal [], lines('Map001.txt').grep(/^# Event/)
   end
 
   def test_database_and_menu_words_are_listed

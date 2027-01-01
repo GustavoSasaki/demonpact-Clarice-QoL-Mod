@@ -1,116 +1,89 @@
-# Event: EV001
-ca2882c8	Rachel is in the other way, dummy.	
-# Event: dead
-f0b833f6	Very dead.<br>Clearly cut by \C[3]Rachel's sword\C[0].	
-# Event: dead
-# Event: EV004
-# Event: EV005
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: rac
-# Event: rac
-# Event: rac
-fe931279	\C[1]Criminal:\C[0]<br>Come on, girl.<br>You don't have to be like that.	
-500072f9	\C[2]Rachel:\C[0]<br>...	
-d2d0f0eb	\C[2]Rachel:\C[0]<br>...I just noticed you back there.	
-d4a3dd92	\C[2]Rachel:\C[0]<br>...Hey.	
-ef7cf97c	\C[2]Rachel:\C[0]<br>...What's up.	
-44c2846f	\C[2]Lenny:\C[0]<br>Still killing people.<br>Just like I thought.	
-2ea779d3	\C[1]Lenny:\C[0]<br>Still killing people, huh.	
-58c0b5f2	\C[1]Lenny:\C[0]<br>...Still killing people.	
-90cd76ec	\C[1]Robin:\C[0]<br>So this is the demon<br>you were talking about?	
-70d20909	\C[1]Ying:\C[0]<br>Oh!<br>Is she the girl that knocked you out?	
-3e43e21c	\C[1]Keila:\C[0]<br>...I have no words.	
-55d9eb50	\C[1]Beatrice:\C[0]<br>What a barbaric monster.	
-6e13e5b8	\C[2]Rachel:\C[0]<br>...Not monster.<br>Demon.	
-52695717	\C[1]Beatrice:\C[0]<br>Oh yeah, that's right.<br>Demons are worse.	
-53d54e28	\C[1]Zack:\C[0]<br>...I know they were criminals, but...<br>Did you really have to kill them all?	
-d9eb25e1	\C[2]Rachel:\C[0]<br>I didn't kill them all.<br>I forgot the guy outside.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
-0705ba4f	\C[1]Ivan:\C[0]<br>I have one question for you, Rachel.	
-bacffab9	\C[1]Ivan:\C[0]<br>Do you know anything about<br>this little bear kid, named \C[3]Billy\C[0]?	
-9b8c1ce2	\C[1]Ivan:\C[0]<br>Disappeared in the \C[3]watermelon incident\C[0].	
-02eed3d8	\C[2]Rachel:\C[0]<br>I investigated the watermelon incident myself.<br>It's all \C[3]THE VIOLATIFIER\C[0]'s fault.	
-ad652041	\C[2]Rachel:\C[0]<br>I remember seeing \C[3]Erick\C[0] and \C[3]Richard\C[0] testing<br>\C[3]THE VIOLATIFIER\C[0] on innocent people.	
-cf4c0c11	\C[2]Rachel:\C[0]<br>That's why I sealed myself.<br>I can't stand seeing violence like that.	
-843b153b	\C[2]Rachel:\C[0]<br>If Billy was one of the targets, then...<br>I'm really sorry. But he's probably dead.	
-3018328a	\C[2]Save-chan:\C[0]<br>It pains me to know there's no way for her<br>to join you permanently.	
-24ad8f48	\C[2]Save-chan:\C[0]<br>It doesn't matter what you pick here.<br>The outcome is always the same.<br>Just listen to her carefully.	
-ca4a658a	\C[2]Rachel:\C[0]<br>Do you wanna know why, or...<br>Can we skip to our inevitable last fight?	
-84994378	Shut up	
-ea3b9819	Tell me	
-76ad9459	\C[2]Rachel:\C[0]<br>...I see.	
-2bcdc249	\C[2]Rachel:\C[0]<br>But still, there is something you have to know.	
-5109c2d2	\C[2]Rachel:\C[0]<br>When you make your wish, it consumes you.<br>My wish was to make justice in this world.	
-219197a6	\C[2]Rachel:\C[0]<br>So, I...<br>Lose control whenever I see unfairness...<br>Any kind of unfairness, to any innocent.	
-8afba2c2	\C[2]Rachel:\C[0]<br>...My hands itch for their blood.<br>I crave for their demise.	
-943bf03f	\C[2]Rachel:\C[0]<br>...50 years ago, they killed the person I love.<br>After that, I lost control completely.	
-6b71e755	\C[2]Rachel:\C[0]<br>Most demons get some kind of psychic power.	
-c8df598c	\C[2]Rachel:\C[0]<br>But I?<br>I kill people.	
-e7212d85	\C[2]Rachel:\C[0]<br>...That's why I sealed myself.<br>I don't want this power anymore.	
-1633d079	\C[2]Rachel:\C[0]<br>...I see no reason to keep existing.	
-701946da	\C[2]Rachel:\C[0]<br>...I lost my soul to a wish<br>that isn't important anymore.	
-7ba43290	\C[2]Rachel:\C[0]<br>...I'm just a machine.<br>Doing the work without even noticing it.	
-c9343c07	\C[2]Rachel:\C[0]<br>Lenny.	
-f6d0b832	\C[2]Rachel:\C[0]<br>Demons will only die \C[3]if they want to\C[0].	
-b0f1c0ea	\C[2]Rachel:\C[0]<br>They have to lose their willpower.<br>It doesn't work, otherwise.	
-d6847015	\C[2]Rachel:\C[0]<br>But \C[3]Erick\C[0]...\C[3] He cannot die\C[0].<br>His wish was to never lose his determination.	
-7db25407	\C[2]Rachel:\C[0]<br>I bet he's been building the \C[3]The Violatifier\C[0]<br>all throughout these past 50 years.<br>He will get what he wants, no matter what it takes.	
-e984c400	\C[2]Rachel:\C[0]<br>Don't forget that.	
-f941e1e4	\C[2]Rachel:\C[0]<br>Oh yeah...	
-be62449d	\C[2]Rachel:\C[0]<br>I see that you have no soul anymore, \C[3]Lenny\C[0].	
-abe732e1	\C[2]Rachel:\C[0]<br>...If ...by any chance...<br>...You see \C[3]Clarice\C[0]...	
-63ff1072	\C[2]Rachel:\C[0]<br>...Tell her I love her...	
-69c5a1e8	\C[2]Rachel:\C[0]<br>When we met, the soul thing...	
-d9fd425d	\C[2]Rachel:\C[0]<br>...The reason I lied.	
-dcd3cff9	\C[2]Rachel:\C[0]<br>...There was no pact.	
-b78732b3	\C[2]Rachel:\C[0]<br>You never owed me anything.	
-13b55c16	\C[2]Rachel:\C[0]<br>...I just wanted to hang out with someone.	
-d083069d	\C[2]Rachel:\C[0]<br>...I'm sorry.	
-0307bb41	\C[2]Rachel:\C[0]<br>...Goodbye.	
-f440688d	Rachel is dead.	
-24663fb3	You found "Diary 1".	
-280b2c69	\C[1]Zack:\C[0]<br>...She isn't here anymore.<br>Maybe we came here too late?	
-a71dd08d	\C[2]Lenny:\C[0]<br>We came too late.	
-44988d31	\C[1]Lenny:\C[0]<br>...She isn't here anymore.<br>We came here too late.	
-0abf4978	\C[1]Beatrice:\C[0]<br>Thank god.	
-22147008	\C[1]Ying:\C[0]<br>I'm not sure if I really<br>want to meet her at all.	
-e315ad65	\C[1]Zack:\C[0]<br>(She can't be this evil.)	
-# Event: EV017
-c7656394	\C[1]Beatrice:\C[0]<br>What the fuck.	
-c152e339	\C[1]Zack:\C[0]<br>...Did Rachel do this?	
-8c330b82	\C[2]Lenny:\C[0]<br>I believe \C[3]Rachel\C[0] did this.<br>What a mad beast, huh.	
-4f16e9d1	\C[1]Lenny:\C[0]<br>I believe \C[3]Rachel\C[0] did this.<br>What a mad beast, huh.	
-ae5ea545	\C[2]Lenny:\C[0]<br>So Rachel did this.	
-cd6c2a9c	\C[1]Lenny:\C[0]<br>...So Rachel did this...	
-40c3f000	\C[1]Anitta:\C[0]<br>...She did it again.	
-62d8b5b4	\C[1]Keila:\C[0]<br>Oh no.<br>This is... Terrible.	
-0737b29d	\C[1]Ying:\C[0]<br>Are you sure we are talking<br>about the same person?<br>This is... Barbaric.	
-351453e5	\C[1]Beatrice:\C[0]<br>Are we really doing this?<br>Is there any good reason to go here?	
-582c0297	\C[1]Zack:\C[0]<br>She isn't like that.<br>We gotta help her.	
-334c2c47	\C[2]Lenny:\C[0]<br>\C[3]Zack\C[0] would<br>totally try to help her.	
-3d8b4a71	\C[2]Lenny:\C[0]<br>Let's go.	
-2ab69192	\C[1]Lenny:\C[0]<br>If \C[3]Zack\C[0] were here, he would<br>totally try to help her.	
-7cee56ed	\C[1]Lenny:\C[0]<br>That's why.	
-63004491	\C[2]Lenny:\C[0]<br>If \C[3]Zack\C[0] were here, he would<br>totally try to help her.	
-fcf1b458	\C[1]Lenny:\C[0]<br>...Here's the thing.<br>If \C[3]Zack\C[0] were here, he would<br>totally try to help her.	
-85b547bd	\C[1]Lenny:\C[0]<br>...That's why.	
-5a877253	\C[1]Matias:\C[0]<br>This better help our plan in some way.	
-f6e5a6ce	\C[1]Yui:\C[0]<br>...I wanna go home.	
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: dead
-# Event: EV027
-30157e6d	Big life ball was found.	
+ca2882c8;;;Rachel is in the other way, dummy.;;;
+f0b833f6;;;Very dead.<br>Clearly cut by \C[3]Rachel's sword\C[0].;;;
+fe931279;;;\C[1]Criminal:\C[0]<br>Come on, girl.<br>You don't have to be like that.;;;
+500072f9;;;\C[2]Rachel:\C[0]<br>...;;;
+d2d0f0eb;;;\C[2]Rachel:\C[0]<br>...I just noticed you back there.;;;
+d4a3dd92;;;\C[2]Rachel:\C[0]<br>...Hey.;;;
+ef7cf97c;;;\C[2]Rachel:\C[0]<br>...What's up.;;;
+44c2846f;;;\C[2]Lenny:\C[0]<br>Still killing people.<br>Just like I thought.;;;
+2ea779d3;;;\C[1]Lenny:\C[0]<br>Still killing people, huh.;;;
+58c0b5f2;;;\C[1]Lenny:\C[0]<br>...Still killing people.;;;
+90cd76ec;;;\C[1]Robin:\C[0]<br>So this is the demon<br>you were talking about?;;;
+70d20909;;;\C[1]Ying:\C[0]<br>Oh!<br>Is she the girl that knocked you out?;;;
+3e43e21c;;;\C[1]Keila:\C[0]<br>...I have no words.;;;
+55d9eb50;;;\C[1]Beatrice:\C[0]<br>What a barbaric monster.;;;
+6e13e5b8;;;\C[2]Rachel:\C[0]<br>...Not monster.<br>Demon.;;;
+52695717;;;\C[1]Beatrice:\C[0]<br>Oh yeah, that's right.<br>Demons are worse.;;;
+53d54e28;;;\C[1]Zack:\C[0]<br>...I know they were criminals, but...<br>Did you really have to kill them all?;;;
+d9eb25e1;;;\C[2]Rachel:\C[0]<br>I didn't kill them all.<br>I forgot the guy outside.;;;
+cfabefc4;;;\C[1]Zack:\C[0]<br>...;;;
+0705ba4f;;;\C[1]Ivan:\C[0]<br>I have one question for you, Rachel.;;;
+bacffab9;;;\C[1]Ivan:\C[0]<br>Do you know anything about<br>this little bear kid, named \C[3]Billy\C[0]?;;;
+9b8c1ce2;;;\C[1]Ivan:\C[0]<br>Disappeared in the \C[3]watermelon incident\C[0].;;;
+02eed3d8;;;\C[2]Rachel:\C[0]<br>I investigated the watermelon incident myself.<br>It's all \C[3]THE VIOLATIFIER\C[0]'s fault.;;;
+ad652041;;;\C[2]Rachel:\C[0]<br>I remember seeing \C[3]Erick\C[0] and \C[3]Richard\C[0] testing<br>\C[3]THE VIOLATIFIER\C[0] on innocent people.;;;
+cf4c0c11;;;\C[2]Rachel:\C[0]<br>That's why I sealed myself.<br>I can't stand seeing violence like that.;;;
+843b153b;;;\C[2]Rachel:\C[0]<br>If Billy was one of the targets, then...<br>I'm really sorry. But he's probably dead.;;;
+3018328a;;;\C[2]Save-chan:\C[0]<br>It pains me to know there's no way for her<br>to join you permanently.;;;
+24ad8f48;;;\C[2]Save-chan:\C[0]<br>It doesn't matter what you pick here.<br>The outcome is always the same.<br>Just listen to her carefully.;;;
+ca4a658a;;;\C[2]Rachel:\C[0]<br>Do you wanna know why, or...<br>Can we skip to our inevitable last fight?;;;
+84994378;;;Shut up;;;
+ea3b9819;;;Tell me;;;
+76ad9459;;;\C[2]Rachel:\C[0]<br>...I see.;;;
+2bcdc249;;;\C[2]Rachel:\C[0]<br>But still, there is something you have to know.;;;
+5109c2d2;;;\C[2]Rachel:\C[0]<br>When you make your wish, it consumes you.<br>My wish was to make justice in this world.;;;
+219197a6;;;\C[2]Rachel:\C[0]<br>So, I...<br>Lose control whenever I see unfairness...<br>Any kind of unfairness, to any innocent.;;;
+8afba2c2;;;\C[2]Rachel:\C[0]<br>...My hands itch for their blood.<br>I crave for their demise.;;;
+943bf03f;;;\C[2]Rachel:\C[0]<br>...50 years ago, they killed the person I love.<br>After that, I lost control completely.;;;
+6b71e755;;;\C[2]Rachel:\C[0]<br>Most demons get some kind of psychic power.;;;
+c8df598c;;;\C[2]Rachel:\C[0]<br>But I?<br>I kill people.;;;
+e7212d85;;;\C[2]Rachel:\C[0]<br>...That's why I sealed myself.<br>I don't want this power anymore.;;;
+1633d079;;;\C[2]Rachel:\C[0]<br>...I see no reason to keep existing.;;;
+701946da;;;\C[2]Rachel:\C[0]<br>...I lost my soul to a wish<br>that isn't important anymore.;;;
+7ba43290;;;\C[2]Rachel:\C[0]<br>...I'm just a machine.<br>Doing the work without even noticing it.;;;
+c9343c07;;;\C[2]Rachel:\C[0]<br>Lenny.;;;
+f6d0b832;;;\C[2]Rachel:\C[0]<br>Demons will only die \C[3]if they want to\C[0].;;;
+b0f1c0ea;;;\C[2]Rachel:\C[0]<br>They have to lose their willpower.<br>It doesn't work, otherwise.;;;
+d6847015;;;\C[2]Rachel:\C[0]<br>But \C[3]Erick\C[0]...\C[3] He cannot die\C[0].<br>His wish was to never lose his determination.;;;
+7db25407;;;\C[2]Rachel:\C[0]<br>I bet he's been building the \C[3]The Violatifier\C[0]<br>all throughout these past 50 years.<br>He will get what he wants, no matter what it takes.;;;
+e984c400;;;\C[2]Rachel:\C[0]<br>Don't forget that.;;;
+f941e1e4;;;\C[2]Rachel:\C[0]<br>Oh yeah...;;;
+be62449d;;;\C[2]Rachel:\C[0]<br>I see that you have no soul anymore, \C[3]Lenny\C[0].;;;
+abe732e1;;;\C[2]Rachel:\C[0]<br>...If ...by any chance...<br>...You see \C[3]Clarice\C[0]...;;;
+63ff1072;;;\C[2]Rachel:\C[0]<br>...Tell her I love her...;;;
+69c5a1e8;;;\C[2]Rachel:\C[0]<br>When we met, the soul thing...;;;
+d9fd425d;;;\C[2]Rachel:\C[0]<br>...The reason I lied.;;;
+dcd3cff9;;;\C[2]Rachel:\C[0]<br>...There was no pact.;;;
+b78732b3;;;\C[2]Rachel:\C[0]<br>You never owed me anything.;;;
+13b55c16;;;\C[2]Rachel:\C[0]<br>...I just wanted to hang out with someone.;;;
+d083069d;;;\C[2]Rachel:\C[0]<br>...I'm sorry.;;;
+0307bb41;;;\C[2]Rachel:\C[0]<br>...Goodbye.;;;
+f440688d;;;Rachel is dead.;;;
+24663fb3;;;You found "Diary 1".;;;
+280b2c69;;;\C[1]Zack:\C[0]<br>...She isn't here anymore.<br>Maybe we came here too late?;;;
+a71dd08d;;;\C[2]Lenny:\C[0]<br>We came too late.;;;
+44988d31;;;\C[1]Lenny:\C[0]<br>...She isn't here anymore.<br>We came here too late.;;;
+0abf4978;;;\C[1]Beatrice:\C[0]<br>Thank god.;;;
+22147008;;;\C[1]Ying:\C[0]<br>I'm not sure if I really<br>want to meet her at all.;;;
+e315ad65;;;\C[1]Zack:\C[0]<br>(She can't be this evil.);;;
+c7656394;;;\C[1]Beatrice:\C[0]<br>What the fuck.;;;
+c152e339;;;\C[1]Zack:\C[0]<br>...Did Rachel do this?;;;
+8c330b82;;;\C[2]Lenny:\C[0]<br>I believe \C[3]Rachel\C[0] did this.<br>What a mad beast, huh.;;;
+4f16e9d1;;;\C[1]Lenny:\C[0]<br>I believe \C[3]Rachel\C[0] did this.<br>What a mad beast, huh.;;;
+ae5ea545;;;\C[2]Lenny:\C[0]<br>So Rachel did this.;;;
+cd6c2a9c;;;\C[1]Lenny:\C[0]<br>...So Rachel did this...;;;
+40c3f000;;;\C[1]Anitta:\C[0]<br>...She did it again.;;;
+62d8b5b4;;;\C[1]Keila:\C[0]<br>Oh no.<br>This is... Terrible.;;;
+0737b29d;;;\C[1]Ying:\C[0]<br>Are you sure we are talking<br>about the same person?<br>This is... Barbaric.;;;
+351453e5;;;\C[1]Beatrice:\C[0]<br>Are we really doing this?<br>Is there any good reason to go here?;;;
+582c0297;;;\C[1]Zack:\C[0]<br>She isn't like that.<br>We gotta help her.;;;
+334c2c47;;;\C[2]Lenny:\C[0]<br>\C[3]Zack\C[0] would<br>totally try to help her.;;;
+3d8b4a71;;;\C[2]Lenny:\C[0]<br>Let's go.;;;
+2ab69192;;;\C[1]Lenny:\C[0]<br>If \C[3]Zack\C[0] were here, he would<br>totally try to help her.;;;
+7cee56ed;;;\C[1]Lenny:\C[0]<br>That's why.;;;
+63004491;;;\C[2]Lenny:\C[0]<br>If \C[3]Zack\C[0] were here, he would<br>totally try to help her.;;;
+fcf1b458;;;\C[1]Lenny:\C[0]<br>...Here's the thing.<br>If \C[3]Zack\C[0] were here, he would<br>totally try to help her.;;;
+85b547bd;;;\C[1]Lenny:\C[0]<br>...That's why.;;;
+5a877253;;;\C[1]Matias:\C[0]<br>This better help our plan in some way.;;;
+f6e5a6ce;;;\C[1]Yui:\C[0]<br>...I wanna go home.;;;
+30157e6d;;;Big life ball was found.;;;

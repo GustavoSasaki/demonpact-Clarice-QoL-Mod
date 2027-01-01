@@ -1,152 +1,76 @@
-# Event: EV001
-# Event: EV002
-# Event: EV003
-# Event: EV004
-# Event: EV005
-# Event: EV006
-# Event: EV007
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: pete
-fd8aadd8	You got Sewer Key A.	
-26a75d2b	\C[2]Lenny:\C[0]<br>Yo, \C[3]Pete\C[0].	
-79827379	\C[1]Pete:\C[0]<br>Greetings. Someone told me you left the <br>city already. Is that true?	
-5062db3a	\C[2]Lenny:\C[0]<br>Yeah.	
-e1acc3c8	\C[1]Pete:\C[0]<br>Then let me help you out with some advice.<br>The stairs back there lead to the sewers.<br>It's a shortcut to other places.	
-9adc1627	\C[1]Pete:\C[0]<br>But the monsters down there are no joke.<br>And now that I think about it, maybe some of the<br>gates are locked. You will need keys.	
-c5c864b5	\C[1]Pete:\C[0]<br>I got one of those, though.<br>Here, take it.	
-c66afe59	\C[1]Abby:\C[0]<br>im surprised you did all that<br>sewers shit without this key<br>impressive daddy	
-b51b40ff	\C[1]Abby:\C[0]<br>im surprised you did all that<br>sewers shit without this key<br>impressive	
-11f5a9a4	\C[1]Pete:\C[0]<br>Don't tell anyone I helped you, though.<br>I heard the cops kill rebels.	
-181affbf	\C[2]Lenny:\C[0]<br>No prob.	
-85939f77	\C[1]Lenny:\C[0]<br>Hey \C[3]Pete\C[0]!	
-71db66ff	\C[1]Pete:\C[0]<br>Greetings. Someone told me you want to<br>leave the city. Is that true?	
-28e8942a	\C[1]Lenny:\C[0]<br>Yeah, I have things to do.	
-c1d248ba	\C[1]Pete:\C[0]<br>Then let me help you out with some advice.<br>The stairs right there lead to the sewers.<br>It's a shortcut to the Straight Down City.	
-3b015bca	\C[1]Lenny:\C[0]<br>Thanks a lot, dude!	
-785aa6bf	\C[1]Lenny:\C[0]<br>Wait, what?	
-f9ec9c17	\C[1]Pete:\C[0]<br>Good luck, dude.	
-f7d370bc	\C[1]Pete:\C[0]<br>...	
-cb3ac34f	\C[1]Pete:\C[0]<br>Gimme.	
-2a6ea742	You gave the bug spray to Pete.	
-be2b54dc	\C[1]Pete:\C[0]<br>No kink shame.	
-f36f2a28	\C[1]Pete:\C[0]<br>Also, give this to \C[3]Hugo\C[0].	
-9f973ec8	You got... THE BOX.	
-a01ceaea	\C[1]Pete:\C[0]<br>You have a reputation of never damaging these<br>things or asking anything about them.	
-183c6167	\C[1]Pete:\C[0]<br>So there you go.<br>Needless to say.<br>Do NOT open this.	
-# Event: EV014
-# Event: comm
-413bc4ea	\C[2]Commander:\C[0]<br>I am commanding the operation.<br>We are almost there.	
-06a1e5c6	\C[2]Commander:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.	
-9fd0c395	\C[2]???:\C[0]<br>I am commanding the operation.<br>We are almost there.	
-9a6a34b6	\C[2]???:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.	
-eb89ec30	\C[2]Commander:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.	
-b3d685a0	\C[2]Commander:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.	
-cfd14b21	\C[2]???:\C[0]<br>I am commanding the operation.	
-45efd54c	\C[2]???:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.	
-6d3d82df	\C[2]???:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.	
-f75dbd1a	\C[2]Commander:\C[0]<br>...<br>Who the fuck gave you this.	
-b5a068e2	\C[2]???:\C[0]<br>...<br>Who the fuck gave you this.	
-ddce0023	VHS porn dissapeared from your inventory.<br>Lenny's friends also forgot what a VHS tape is.	
-171bd4e8	But he didn't.	
-02fd70ef	VHS porn dissapeared from your inventory.<br>You also forgot what a VHS tape is.	
-3b325c6b	You also forgot why you<br>came here in the first place.	
-b3d7808c	You suddenly have a \C[3]crystal ball\C[0] in your inventory.	
-efcb5554	\C[2]Commander:\C[0]<br>Hey kid. I have a job for you.<br>Give this to the \C[3]Garfiord\C[0] boy.	
-63b707cf	\C[2]Commander:\C[0]<br>I heard you got permission to leave Nerd City,<br>but I don't care how. Just go.	
-1360674e	\C[2]???:\C[0]<br>Hey kid. I have a job for you.<br>Give this to the \C[3]Garfiord\C[0] boy.	
-3cafd964	\C[2]???:\C[0]<br>I heard you got permission to leave Nerd City,<br>but I don't care how. Just go.	
-# Event: EV016
-# Event: watermelons
-9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
-# Event: watermelons
-# Event: porco
-2daba5c3	\C[1]Policeman:\C[0]<br>I'm not really sure what I'm supposed to do,<br>so I just stand here all day.<br>Nobody else on the force seems to mind.	
-# Event: scroll of darkness
-d5aa2550	You found a scroll of darkness.	
-# Event: evento losers
-58765307	\C[1]Nick:\C[0]<br>Hey, trashboy! Look what we got here this time!!<br>A freaking bear!! Scared yet?	
-51985e17	\C[1]Lenny:\C[0]<br>Hey \C[3]Ivan\C[0]! How are things going?	
-df2ab959	\C[1]Ivan:\C[0]<br>Not well. These guys think I know how to fight<br>just because I am a big bear.	
-49f6db57	\C[2]Save-chan:\C[0]<br>Why even let you fight, to be honest.	
-ad35772a	\C[1]Ivan:\C[0]<br>You actually did it, huh.	
-40853ff1	\C[1]Ivan:\C[0]<br>Anyway, I am on my way.<br>Goodbye.	
-8abadb1e	Nick and David are down but they will survive.	
-efdd0620	\C[1]Ivan:\C[0]<br>They offered me honey as payment too.<br>Is this a joke?	
-8391bc69	\C[1]Nick:\C[0]<br>Wait, you don't like honey??<br>What the hell, dude.	
-58d9f78d	\C[1]Zack:\C[0]<br>Well, crap.<br>I guess we have to fight you, Ivan.	
-dc99cb89	\C[1]Ivan:\C[0]<br>...What?	
-ffffc1fb	\C[1]Lenny:\C[0]<br>No way, dude.<br>At least leave the bear alone.	
-14031930	\C[1]Zack:\C[0]<br>I can try, I guess.	
-5ede2c9a	\C[1]Ivan:\C[0]<br>Here's something for ya.<br>It's not much, but it might help you out.	
-33bea327	You received "Bear hands".<br>You can EQUIP it to whoever you want.	
-80a1b608	\C[1]Ivan:\C[0]<br>At least I don't have to deal with you guys<br>while I'm knocked out. Thanks.	
-dc0728ad	Nick, David, and Ivan are down but they will survive.	
-b1cff2df	\C[1]Ivan:\C[0]<br>...Now I am even more confused.<br>How the hell did you manage to lose?	
-eba96c14	\C[1]Zack:\C[0]<br>Dammit.	
-# Event: loser
-# Event: EV023
-# Event: loser
-# Event: evento losers
-16cadc01	\C[1]Lenny:\C[0]<br>Hey Ivan! How are things going?	
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: watermelons
-# Event: watermelons
-# Event: watermelons
-# Event: bebis lady
-303bd7f0	A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.	
-3a9f1300	Very cool.	
-# Event: watermelons
-# Event: watermelons
-# Event: watermelons
-# Event: sign
-09f99aba	\C[3]Sign:\C[0]<br>Don't go to the sewers!!<br>Big scary monsters are there!!	
-# Event: lixeira
-# Event: lixeira
-# Event: anchor MAN
-032093ac	\C[1]Anchorboy:\C[0]<br>So YOU are the \C[3]Demon Warrior\C[0], huh?	
-# Event: anchor MAN
-# Event: EV041
-# Event: EV042
-72cb617b	Stick found.	
-# Event: noite
-# Event: lixeira
-# Event: lixeira
-# Event: BUG
-64b38ac5	\C[1]???:\C[0]<br>Keep playing.	
-8a7028e8	\C[1]???:\C[0]<br>It makes me alive.	
-# Event: anchor MAN
-# Event: lixeira
-# Event: EV049
-# Event: lixeira
-# Event: lixeira
-# Event: EV052
-# Event: EV053
-# Event: lixeira
-# Event: EV055
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
-# Event: anchor MAN
+fd8aadd8;;;You got Sewer Key A.;;;
+26a75d2b;;;\C[2]Lenny:\C[0]<br>Yo, \C[3]Pete\C[0].;;;
+79827379;;;\C[1]Pete:\C[0]<br>Greetings. Someone told me you left the <br>city already. Is that true?;;;
+5062db3a;;;\C[2]Lenny:\C[0]<br>Yeah.;;;
+e1acc3c8;;;\C[1]Pete:\C[0]<br>Then let me help you out with some advice.<br>The stairs back there lead to the sewers.<br>It's a shortcut to other places.;;;
+9adc1627;;;\C[1]Pete:\C[0]<br>But the monsters down there are no joke.<br>And now that I think about it, maybe some of the<br>gates are locked. You will need keys.;;;
+c5c864b5;;;\C[1]Pete:\C[0]<br>I got one of those, though.<br>Here, take it.;;;
+c66afe59;;;\C[1]Abby:\C[0]<br>im surprised you did all that<br>sewers shit without this key<br>impressive daddy;;;
+b51b40ff;;;\C[1]Abby:\C[0]<br>im surprised you did all that<br>sewers shit without this key<br>impressive;;;
+11f5a9a4;;;\C[1]Pete:\C[0]<br>Don't tell anyone I helped you, though.<br>I heard the cops kill rebels.;;;
+181affbf;;;\C[2]Lenny:\C[0]<br>No prob.;;;
+85939f77;;;\C[1]Lenny:\C[0]<br>Hey \C[3]Pete\C[0]!;;;
+71db66ff;;;\C[1]Pete:\C[0]<br>Greetings. Someone told me you want to<br>leave the city. Is that true?;;;
+28e8942a;;;\C[1]Lenny:\C[0]<br>Yeah, I have things to do.;;;
+c1d248ba;;;\C[1]Pete:\C[0]<br>Then let me help you out with some advice.<br>The stairs right there lead to the sewers.<br>It's a shortcut to the Straight Down City.;;;
+3b015bca;;;\C[1]Lenny:\C[0]<br>Thanks a lot, dude!;;;
+785aa6bf;;;\C[1]Lenny:\C[0]<br>Wait, what?;;;
+f9ec9c17;;;\C[1]Pete:\C[0]<br>Good luck, dude.;;;
+f7d370bc;;;\C[1]Pete:\C[0]<br>...;;;
+cb3ac34f;;;\C[1]Pete:\C[0]<br>Gimme.;;;
+2a6ea742;;;You gave the bug spray to Pete.;;;
+be2b54dc;;;\C[1]Pete:\C[0]<br>No kink shame.;;;
+f36f2a28;;;\C[1]Pete:\C[0]<br>Also, give this to \C[3]Hugo\C[0].;;;
+9f973ec8;;;You got... THE BOX.;;;
+a01ceaea;;;\C[1]Pete:\C[0]<br>You have a reputation of never damaging these<br>things or asking anything about them.;;;
+183c6167;;;\C[1]Pete:\C[0]<br>So there you go.<br>Needless to say.<br>Do NOT open this.;;;
+413bc4ea;;;\C[2]Commander:\C[0]<br>I am commanding the operation.<br>We are almost there.;;;
+06a1e5c6;;;\C[2]Commander:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.;;;
+9fd0c395;;;\C[2]???:\C[0]<br>I am commanding the operation.<br>We are almost there.;;;
+9a6a34b6;;;\C[2]???:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.;;;
+eb89ec30;;;\C[2]Commander:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.;;;
+b3d685a0;;;\C[2]Commander:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.;;;
+cfd14b21;;;\C[2]???:\C[0]<br>I am commanding the operation.;;;
+45efd54c;;;\C[2]???:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.;;;
+6d3d82df;;;\C[2]???:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.;;;
+f75dbd1a;;;\C[2]Commander:\C[0]<br>...<br>Who the fuck gave you this.;;;
+b5a068e2;;;\C[2]???:\C[0]<br>...<br>Who the fuck gave you this.;;;
+ddce0023;;;VHS porn dissapeared from your inventory.<br>Lenny's friends also forgot what a VHS tape is.;;;
+171bd4e8;;;But he didn't.;;;
+02fd70ef;;;VHS porn dissapeared from your inventory.<br>You also forgot what a VHS tape is.;;;
+3b325c6b;;;You also forgot why you<br>came here in the first place.;;;
+b3d7808c;;;You suddenly have a \C[3]crystal ball\C[0] in your inventory.;;;
+efcb5554;;;\C[2]Commander:\C[0]<br>Hey kid. I have a job for you.<br>Give this to the \C[3]Garfiord\C[0] boy.;;;
+63b707cf;;;\C[2]Commander:\C[0]<br>I heard you got permission to leave Nerd City,<br>but I don't care how. Just go.;;;
+1360674e;;;\C[2]???:\C[0]<br>Hey kid. I have a job for you.<br>Give this to the \C[3]Garfiord\C[0] boy.;;;
+3cafd964;;;\C[2]???:\C[0]<br>I heard you got permission to leave Nerd City,<br>but I don't care how. Just go.;;;
+9e871026;;;\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.;;;
+2daba5c3;;;\C[1]Policeman:\C[0]<br>I'm not really sure what I'm supposed to do,<br>so I just stand here all day.<br>Nobody else on the force seems to mind.;;;
+d5aa2550;;;You found a scroll of darkness.;;;
+58765307;;;\C[1]Nick:\C[0]<br>Hey, trashboy! Look what we got here this time!!<br>A freaking bear!! Scared yet?;;;
+51985e17;;;\C[1]Lenny:\C[0]<br>Hey \C[3]Ivan\C[0]! How are things going?;;;
+df2ab959;;;\C[1]Ivan:\C[0]<br>Not well. These guys think I know how to fight<br>just because I am a big bear.;;;
+49f6db57;;;\C[2]Save-chan:\C[0]<br>Why even let you fight, to be honest.;;;
+ad35772a;;;\C[1]Ivan:\C[0]<br>You actually did it, huh.;;;
+40853ff1;;;\C[1]Ivan:\C[0]<br>Anyway, I am on my way.<br>Goodbye.;;;
+8abadb1e;;;Nick and David are down but they will survive.;;;
+efdd0620;;;\C[1]Ivan:\C[0]<br>They offered me honey as payment too.<br>Is this a joke?;;;
+8391bc69;;;\C[1]Nick:\C[0]<br>Wait, you don't like honey??<br>What the hell, dude.;;;
+58d9f78d;;;\C[1]Zack:\C[0]<br>Well, crap.<br>I guess we have to fight you, Ivan.;;;
+dc99cb89;;;\C[1]Ivan:\C[0]<br>...What?;;;
+ffffc1fb;;;\C[1]Lenny:\C[0]<br>No way, dude.<br>At least leave the bear alone.;;;
+14031930;;;\C[1]Zack:\C[0]<br>I can try, I guess.;;;
+5ede2c9a;;;\C[1]Ivan:\C[0]<br>Here's something for ya.<br>It's not much, but it might help you out.;;;
+33bea327;;;You received "Bear hands".<br>You can EQUIP it to whoever you want.;;;
+80a1b608;;;\C[1]Ivan:\C[0]<br>At least I don't have to deal with you guys<br>while I'm knocked out. Thanks.;;;
+dc0728ad;;;Nick, David, and Ivan are down but they will survive.;;;
+b1cff2df;;;\C[1]Ivan:\C[0]<br>...Now I am even more confused.<br>How the hell did you manage to lose?;;;
+eba96c14;;;\C[1]Zack:\C[0]<br>Dammit.;;;
+16cadc01;;;\C[1]Lenny:\C[0]<br>Hey Ivan! How are things going?;;;
+303bd7f0;;;A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.;;;
+3a9f1300;;;Very cool.;;;
+09f99aba;;;\C[3]Sign:\C[0]<br>Don't go to the sewers!!<br>Big scary monsters are there!!;;;
+032093ac;;;\C[1]Anchorboy:\C[0]<br>So YOU are the \C[3]Demon Warrior\C[0], huh?;;;
+72cb617b;;;Stick found.;;;
+64b38ac5;;;\C[1]???:\C[0]<br>Keep playing.;;;
+8a7028e8;;;\C[1]???:\C[0]<br>It makes me alive.;;;

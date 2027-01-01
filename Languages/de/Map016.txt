@@ -1,295 +1,115 @@
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: EV013
-# Event: EV014
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: SOPH
-# Event: SOPH
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: maso
-# Event: cone
-# Event: lixeira
-# Event: lixeira
-# Event: cone
-# Event: EV030
-# Event: EV031
-# Event: ASCEND
-8103aaee	\C[2]RI       D<br>                     L <br>                           E<br>                                     Y	
-# Event: maso
-# Event: EV034
-# Event: maso
-# Event: maso
-# Event: maso
-# Event: noite
-# Event: Nell
-1644d600	...Nah, nevermind.	
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: EV043
-# Event: maso
-# Event: EV045
-# Event: maso
-# Event: lixeira
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
-# Event: EV058
-# Event: bloqueio
-# Event: maso
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: porco
-29f25a73	\C[1]Policeman:\C[0]<br>Once I saw someone commit a crime.<br>It was pretty scary, so I pretended it wasn’t<br>happening and hoped they would go away.	
-04d265c6	\C[1]Policeman:\C[0]<br>That’s my advice to you kids if<br>you ever see a crime in progress!	
-# Event: cone
-# Event: lixeira
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: emily
-797fbf89	\C[1]???:\C[0]<br>The fuck you want, punk??<br>Some punches in the face? Huh!?	
-de1091c4	\C[1]Zack:\C[0]<br>Dude, let's make the first move<br>before she does.	
-b8ddf77b	\C[1]Lenny:\C[0]<br>Hello there! I'm Lenny.<br>What's your name?	
-659a5bfe	\C[1]Emily:\C[0]<br>Uuh... \C[3]Emily\C[0].	
-d65cee86	\C[1]Lenny:\C[0]<br>Nice to meet you, Emily!	
-9144b52d	\C[1]Emily:\C[0]<br>Hmmm... Nice to meet you too. Nerd.	
-4c9d900c	\C[1]Emily:\C[0]<br>'Sup, Lenny! The fuck 'ya want, eyy?	
-bb42ecca	\C[1]Lenny:\C[0]<br>Did you know?<br>I have vodka!!	
-c2e8cb90	You lost one vodka.	
-b0d126b0	\C[1]Emily:\C[0]<br>Holy shit. HOLY SHIT.<br>I love you Lenny, you filthy motherfucker.	
-1621cf4e	\C[1]Emily:\C[0]<br>Time to get waaaaaaasteeeeed!!!	
-65ab7f76	\C[1]Emily:\C[0]<br>Also, here.	
-54391b93	Emily gives you her special booze.	
-76410275	\C[1]Emily:\C[0]<br>That's some good shit, mate.<br>My special drink! Just created yesterday.	
-fdd40e50	\C[1]Emily:\C[0]<br>By the way, comrade.<br>Can I ask you something?	
-0989f2ec	\C[1]Emily:\C[0]<br>I need you to deliver this to a friend in<br>Aquarium City. It's this \C[3]jellyfish girl\C[0] that never<br>shuts her mouth and only says garbage.	
-d571876d	\C[1]Emily:\C[0]<br>I can't leave Straight Down City<br>on \C[3]Wednesdays\C[0], but it seems like you can.	
-9eb4da05	You got Emily's secret brew.	
-826a5d54	\C[1]Lenny:\C[0]<br>What does that mean?	
-5d83c0b3	\C[1]Emily:\C[0]<br>Heeeeey, nevermind, comrade.	
-b5b9bb16	\C[1]Emily:\C[0]<br>I wanna drink today!!<br>But I just drank all the vodka I had.<br>Cyka blin.	
-1e812c3b	\C[1]Emily:\C[0]<br>Eeeeeey!!<br>Nice to see yer again, sonovah blin!!	
-f7206327	\C[1]Emily:\C[0]<br>Did you deliver my thing to the \C[3]jellyfish\C[0] girl yet?	
-# Event: lixeira
-# Event: gatekeeper anchor
-82fa6288	\C[1]Gatekeepers:\C[0]<br>GREETINGS BOSS.<br>KEEP. BEING. AWESOME.	
-9b2c20aa	\C[1]Gatekeepers:\C[0]<br>WE.<br>\C[3]GATEKEEPERS\C[0].	
-bdf578f3	\C[1]Gatekeepers:\C[0]<br>WANNA PASS?<br>GIVE KEY.	
-9768c454	You have the Anchor Key.<br>This building is optional, though.<br>There is no reason to enter it.	
-df72550c	Hell, pain and suffering are inside.<br>Do you want to enter anyway?	
-8a175b48	Sure	
-327aac00	Not really	
-e2906528	\C[1]Gatekeepers:\C[0]<br>SKETCHY THINGS HAPPENING.<br>GUILD CLOSED. FOR NOW.	
-# Event: gatekeeper anchor
-1615427f	\C[1]Gatekeepers:\C[0]<br>YOU. ALREADY. WIN THE GAME.<br>GOODBYE.	
-dfdf8e90	\C[1]Gatekeepers:\C[0]<br>HEDGEHOGS. DON'T. CARE.<br>JUST GO.	
-ea809aba	This building is optional, though.<br>There is no reason to enter it.	
-# Event: gatekeeper anchor
-4a2f99d6	\C[1]Gatekeepers:\C[0]<br>YOU. ARE. BANISHED.<br>FOREVER.	
-59671c20	\C[1]Gatekeepers:\C[0]<br>GREETINGS BIRB.<br>KEEP. MAKING. MONEY.	
-b53f9234	\C[1]Robin:\C[0]<br>I will!	
-58396473	You have the Salarymans Key.<br>This building is optional, though.<br>There is no reason to enter it.	
-# Event: garford
-b86e2589	\C[2]Lenny:\C[0]<br>Yo, \C[3]Marvin\C[0].	
-7f9d1410	\C[1]Lenny:\C[0]<br>Hey \C[3]Marvin\C[0]! What's up?	
-a7633e2a	\C[1]Marvin:\C[0]<br>Yo. I hate \C[3]Wednesdays\C[0], but not as much as<br>\C[3]Mondays\C[0], am I right?? Heh heh.	
-07083cd4	\C[1]Zack:\C[0]<br>Marvin MY ASS.<br>You are LITERALLY Garfiord.	
-cfb6e74f	\C[1]Marvin:\C[0]<br>Yeah. That's what everybody says all the time.<br>But I'm so over it, even I make jokes about it.	
-6b39a57a	\C[1]Marvin:\C[0]<br>Fuck you, by the way.	
-209da650	\C[1]Zack:\C[0]<br>Oh.	
-e997c20f	\C[1]Marvin:\C[0]<br>Anyway, aren't you NOT supposed to ever<br>leave \C[3]Nerd City\C[0] on a \C[3]Wednesday\C[0]?	
-364caa3b	\C[2]Lenny:\C[0]<br>I don't give a shit.	
-35627eb9	\C[1]Lenny:\C[0]<br>Weeeell.......	
-9d3bd9c7	\C[1]Marvin:\C[0]<br>Oof. Good luck.<br>I heard they straight up murder who leaves.	
-9c0963f9	\C[1]Marvin:\C[0]<br>Did you give the bug spray to \C[3]Pete\C[0], yet?<br>Thank you if you did.	
-7e7080c3	\C[1]Marvin:\C[0]<br>My crystal ball!!<br>How did you get it?	
-335c01aa	\C[1]Marvin:\C[0]<br>I was using it to predict whats gonna happen on<br>the next \C[3]Monday\C[0] when suddenly it just wasn't there<br>anymore. I also I forgot where to find it.	
-2acf7814	You gave the crystal ball to Marvin.	
-d119a59c	\C[1]Marvin:\C[0]<br>Anyway, I heard you are using your power of leaving<br>the city on \C[3]Wednesdays\C[0] to deliver kinky stuff to<br>people that can't!	
-d12793b0	\C[1]Marvin:\C[0]<br>Can you send this to \C[3]Pete\C[0]?	
-0a74c643	You got a bug spray.	
-93e52e09	\C[1]Marvin:\C[0]<br>... I know what you are thinking.	
-a02bed0d	\C[1]Marvin:\C[0]<br>All I'll tell you is that he's a masochist.<br>He left the Hedgehog gang, but I guess old habits<br>die hard.	
-dbce5f04	\C[1]Marvin:\C[0]<br>Good luck.<br>I heard they straight up murder who leaves.	
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: watermelons2
-7cdae6e6	\C[2]Lenny:\C[0]<br>This is just blood.	
-2447e1f7	\C[1]Lenny:\C[0]<br>...Watermelons.	
-63a47f9c	\C[2]Lenny:\C[0]<br>Watermelons, huh.	
-421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
-# Event: SOPH
-# Event: watermelons2
-# Event: watermelons2
-# Event: watermelons2
-# Event: watermelons2
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: porco
-7b49ee37	\C[1]???:\C[0]<br>Did you expect me to say anything clever?	
-37550b2e	\C[1]???:\C[0]<br>I'm sorry.	
-# Event: EV105
-8d545024	I hope this is just paint.	
-# Event: watermelons2
-# Event: watermelons2
-# Event: EV108
-# Event: watermelons2
-# Event: watermelons2
-# Event: EV111
-# Event: watermelons2
-# Event: porco
-4b12f646	\C[1]Policeman:\C[0]<br>At least Nerd City had something to save.<br>Straight Down City is completely fucked.	
-3eab0a72	\C[1]Policeman:\C[0]<br>At this point I am just pretending to do something.<br>I just want my salary to keep being alive, you know?	
-# Event: EV114
-# Event: porco
-34a34b97	\C[1]Policeman:\C[0]<br>I get paid to stop crime, not to care about it.	
-# Event: lixeira
-# Event: EV117
-7e694fb8	Someone did a very bad job painting the streets.	
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: EV122
-# Event: EV123
-# Event: EV124
-# Event: EV125
-# Event: EV126
-# Event: EV127
-# Event: lixeira
-# Event: SOPH
-# Event: murhynok
-53750807	\C[1]???:\C[0]<br>We have cars but nobody knows how to drive.<br>Isn't that weird?	
-# Event: EV131
-f97ff119	\C[2]???:\C[0]<br>Yo.<br>Up here.	
-1094c8d1	\C[1]Lenny:\C[0]<br>Hello there!	
-e914f727	\C[2]???:\C[0]<br>You know where Rachel is, right?	
-7b516c5b	\C[2]???:\C[0]<br>You summoned her, right?<br>Where is she?	
-347cc8e9	\C[1]Zack:\C[0]<br>...How does he even know??	
-bb5924ff	\C[2]???:\C[0]<br>I know because you have her smell.<br>She smells like...	
-38d3248f	\C[2]???:\C[0]<br>Purity.	
-ecddd28c	\C[1]Zack:\C[0]<br>DID HE FUCKING READ MY MIND??	
-89bb6eb5	\C[2]???:\C[0]<br>Yeah.	
-2b57079e	\C[1]Lenny:\C[0]<br>...How does he even know??	
-9985ab0b	\C[1]Lenny:\C[0]<br>DID HE REALLY READ MY MIND??	
-d4715571	\C[2]???:\C[0]<br>Okay, I get it, you don't know.<br>This will be harder than I thought.	
-544d572c	\C[2]???:\C[0]<br>She never eats. She must be hungry and weak by now.<br>If you find her somehow, give her blood.	
-ee2784f7	\C[2]???:\C[0]<br>Also, before I go.	
-eca04364	\C[2]???:\C[0]<br>Nell. You disappoint us immensely.	
-95f4a3e9	He walks away.	
-ac3a7a0d	\C[1]Lenny:\C[0]<br>...Blood?? What does that even mean?	
-ef09a8fe	\C[1]Beatrice:\C[0]<br>Weird.<br>Is she a demon or a vampire?	
-b661197c	\C[1]Lenny:\C[0]<br>Anyway, let's keep moving.	
-8207e66a	\C[2]Save-chan:\C[0]<br>This is the guy, isn't he?	
-# Event: EV132
-# Event: gatekeeper anchor
-# Event: EV134
-# Event: maso
-6257580d	\C[1]???:\C[0]<br>So... you managed to find this very very VERY<br>secret shop, huh? Good job.	
-090755a3	\C[1]???:\C[0]<br>I've got a lot of pirated movies, but I bet<br>you're only here for equipment, right?	
-8c587889	\C[1]Zack:\C[0]<br>THIS is a secret shop?<br>There are arrows all around the city<br>leading to here!	
-e8591dfe	\C[1]???:\C[0]<br>So... what will it be?	
-f7cec497	Buy	
-3bac7f43	Sell	
-ed94b74b	Nothing	
-051f1f9e	\C[1]???:\C[0]<br>So... you didn't get it, did you?<br>I am here to sell, not buy things. Hehe.	
-982cf36b	\C[1]???:\C[0]<br>So... come back anytime,<br>as long as you have money. Hehe.	
-# Event: EV136
-# Event: gatekeeper anchor
-# Event: EV138
-# Event: gatekeeper anchor
-# Event: EV140
-# Event: this fucking dude
-# Event: EV142
-161f13c4	Are you sure you want to move on?	
-7ed87803	Not sure	
-89ff3bc3	HELL YEAH	
-8bc7636c	<br>\C[3]Objective:\C[0]<br>Stop "The Violatifier" at all costs!!	
-# Event: EV143
-# Event: EV144
-# Event: EV145
-# Event: EV146
-# Event: EV147
-# Event: EV148
-# Event: EV149
-# Event: EV150
-# Event: PSG
-b750a3bd	\C[2]???:\C[0]<br>Out of our sight!<br>...Unless you wanna go to hell.	
-# Event: PSG
-# Event: lixeira
-# Event: paper
-3b7c9b78	There is something written on this piece of paper.<br>It's written \C[3]"GOLDDD"\C[0]. Whatever that means.	
-# Event: gH0STT
-ae244e44	Out of bounds.	
-# Event: gH0STT
-# Event: gH0STT
-# Event: gH0STT
-# Event: gH0STT
-# Event: gH0STT
-# Event: gH0STT
-# Event: gH0STT
-# Event: gH0STT
-# Event: business
-3b4f5603	\C[1]Salaryman:\C[0]<br>I was waiting for you.	
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
-# Event: business
+8103aaee;;;\C[2]RI       D<br>                     L <br>                           E<br>                                     Y;;;
+1644d600;;;...Nah, nevermind.;;;
+29f25a73;;;\C[1]Policeman:\C[0]<br>Once I saw someone commit a crime.<br>It was pretty scary, so I pretended it wasn’t<br>happening and hoped they would go away.;;;
+04d265c6;;;\C[1]Policeman:\C[0]<br>That’s my advice to you kids if<br>you ever see a crime in progress!;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+797fbf89;;;\C[1]???:\C[0]<br>The fuck you want, punk??<br>Some punches in the face? Huh!?;;;
+de1091c4;;;\C[1]Zack:\C[0]<br>Dude, let's make the first move<br>before she does.;;;
+b8ddf77b;;;\C[1]Lenny:\C[0]<br>Hello there! I'm Lenny.<br>What's your name?;;;
+659a5bfe;;;\C[1]Emily:\C[0]<br>Uuh... \C[3]Emily\C[0].;;;
+d65cee86;;;\C[1]Lenny:\C[0]<br>Nice to meet you, Emily!;;;
+9144b52d;;;\C[1]Emily:\C[0]<br>Hmmm... Nice to meet you too. Nerd.;;;
+4c9d900c;;;\C[1]Emily:\C[0]<br>'Sup, Lenny! The fuck 'ya want, eyy?;;;
+bb42ecca;;;\C[1]Lenny:\C[0]<br>Did you know?<br>I have vodka!!;;;
+c2e8cb90;;;You lost one vodka.;;;
+b0d126b0;;;\C[1]Emily:\C[0]<br>Holy shit. HOLY SHIT.<br>I love you Lenny, you filthy motherfucker.;;;
+1621cf4e;;;\C[1]Emily:\C[0]<br>Time to get waaaaaaasteeeeed!!!;;;
+65ab7f76;;;\C[1]Emily:\C[0]<br>Also, here.;;;
+54391b93;;;Emily gives you her special booze.;;;
+76410275;;;\C[1]Emily:\C[0]<br>That's some good shit, mate.<br>My special drink! Just created yesterday.;;;
+fdd40e50;;;\C[1]Emily:\C[0]<br>By the way, comrade.<br>Can I ask you something?;;;
+0989f2ec;;;\C[1]Emily:\C[0]<br>I need you to deliver this to a friend in<br>Aquarium City. It's this \C[3]jellyfish girl\C[0] that never<br>shuts her mouth and only says garbage.;;;
+d571876d;;;\C[1]Emily:\C[0]<br>I can't leave Straight Down City<br>on \C[3]Wednesdays\C[0], but it seems like you can.;;;
+9eb4da05;;;You got Emily's secret brew.;;;
+826a5d54;;;\C[1]Lenny:\C[0]<br>What does that mean?;;;
+5d83c0b3;;;\C[1]Emily:\C[0]<br>Heeeeey, nevermind, comrade.;;;
+b5b9bb16;;;\C[1]Emily:\C[0]<br>I wanna drink today!!<br>But I just drank all the vodka I had.<br>Cyka blin.;;;
+1e812c3b;;;\C[1]Emily:\C[0]<br>Eeeeeey!!<br>Nice to see yer again, sonovah blin!!;;;
+f7206327;;;\C[1]Emily:\C[0]<br>Did you deliver my thing to the \C[3]jellyfish\C[0] girl yet?;;;
+82fa6288;;;\C[1]Gatekeepers:\C[0]<br>GREETINGS BOSS.<br>KEEP. BEING. AWESOME.;;;
+9b2c20aa;;;\C[1]Gatekeepers:\C[0]<br>WE.<br>\C[3]GATEKEEPERS\C[0].;;;
+bdf578f3;;;\C[1]Gatekeepers:\C[0]<br>WANNA PASS?<br>GIVE KEY.;;;
+9768c454;;;You have the Anchor Key.<br>This building is optional, though.<br>There is no reason to enter it.;;;
+df72550c;;;Hell, pain and suffering are inside.<br>Do you want to enter anyway?;;;
+8a175b48;;;Sure;;;
+327aac00;;;Not really;;;
+e2906528;;;\C[1]Gatekeepers:\C[0]<br>SKETCHY THINGS HAPPENING.<br>GUILD CLOSED. FOR NOW.;;;
+1615427f;;;\C[1]Gatekeepers:\C[0]<br>YOU. ALREADY. WIN THE GAME.<br>GOODBYE.;;;
+dfdf8e90;;;\C[1]Gatekeepers:\C[0]<br>HEDGEHOGS. DON'T. CARE.<br>JUST GO.;;;
+ea809aba;;;This building is optional, though.<br>There is no reason to enter it.;;;
+4a2f99d6;;;\C[1]Gatekeepers:\C[0]<br>YOU. ARE. BANISHED.<br>FOREVER.;;;
+59671c20;;;\C[1]Gatekeepers:\C[0]<br>GREETINGS BIRB.<br>KEEP. MAKING. MONEY.;;;
+b53f9234;;;\C[1]Robin:\C[0]<br>I will!;;;
+58396473;;;You have the Salarymans Key.<br>This building is optional, though.<br>There is no reason to enter it.;;;
+b86e2589;;;\C[2]Lenny:\C[0]<br>Yo, \C[3]Marvin\C[0].;;;
+7f9d1410;;;\C[1]Lenny:\C[0]<br>Hey \C[3]Marvin\C[0]! What's up?;;;
+a7633e2a;;;\C[1]Marvin:\C[0]<br>Yo. I hate \C[3]Wednesdays\C[0], but not as much as<br>\C[3]Mondays\C[0], am I right?? Heh heh.;;;
+07083cd4;;;\C[1]Zack:\C[0]<br>Marvin MY ASS.<br>You are LITERALLY Garfiord.;;;
+cfb6e74f;;;\C[1]Marvin:\C[0]<br>Yeah. That's what everybody says all the time.<br>But I'm so over it, even I make jokes about it.;;;
+6b39a57a;;;\C[1]Marvin:\C[0]<br>Fuck you, by the way.;;;
+209da650;;;\C[1]Zack:\C[0]<br>Oh.;;;
+e997c20f;;;\C[1]Marvin:\C[0]<br>Anyway, aren't you NOT supposed to ever<br>leave \C[3]Nerd City\C[0] on a \C[3]Wednesday\C[0]?;;;
+364caa3b;;;\C[2]Lenny:\C[0]<br>I don't give a shit.;;;
+35627eb9;;;\C[1]Lenny:\C[0]<br>Weeeell.......;;;
+9d3bd9c7;;;\C[1]Marvin:\C[0]<br>Oof. Good luck.<br>I heard they straight up murder who leaves.;;;
+9c0963f9;;;\C[1]Marvin:\C[0]<br>Did you give the bug spray to \C[3]Pete\C[0], yet?<br>Thank you if you did.;;;
+7e7080c3;;;\C[1]Marvin:\C[0]<br>My crystal ball!!<br>How did you get it?;;;
+335c01aa;;;\C[1]Marvin:\C[0]<br>I was using it to predict whats gonna happen on<br>the next \C[3]Monday\C[0] when suddenly it just wasn't there<br>anymore. I also I forgot where to find it.;;;
+2acf7814;;;You gave the crystal ball to Marvin.;;;
+d119a59c;;;\C[1]Marvin:\C[0]<br>Anyway, I heard you are using your power of leaving<br>the city on \C[3]Wednesdays\C[0] to deliver kinky stuff to<br>people that can't!;;;
+d12793b0;;;\C[1]Marvin:\C[0]<br>Can you send this to \C[3]Pete\C[0]?;;;
+0a74c643;;;You got a bug spray.;;;
+93e52e09;;;\C[1]Marvin:\C[0]<br>... I know what you are thinking.;;;
+a02bed0d;;;\C[1]Marvin:\C[0]<br>All I'll tell you is that he's a masochist.<br>He left the Hedgehog gang, but I guess old habits<br>die hard.;;;
+dbce5f04;;;\C[1]Marvin:\C[0]<br>Good luck.<br>I heard they straight up murder who leaves.;;;
+7cdae6e6;;;\C[2]Lenny:\C[0]<br>This is just blood.;;;
+2447e1f7;;;\C[1]Lenny:\C[0]<br>...Watermelons.;;;
+63a47f9c;;;\C[2]Lenny:\C[0]<br>Watermelons, huh.;;;
+421f8897;;;\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.;;;
+7b49ee37;;;\C[1]???:\C[0]<br>Did you expect me to say anything clever?;;;
+37550b2e;;;\C[1]???:\C[0]<br>I'm sorry.;;;
+8d545024;;;I hope this is just paint.;;;
+4b12f646;;;\C[1]Policeman:\C[0]<br>At least Nerd City had something to save.<br>Straight Down City is completely fucked.;;;
+3eab0a72;;;\C[1]Policeman:\C[0]<br>At this point I am just pretending to do something.<br>I just want my salary to keep being alive, you know?;;;
+34a34b97;;;\C[1]Policeman:\C[0]<br>I get paid to stop crime, not to care about it.;;;
+7e694fb8;;;Someone did a very bad job painting the streets.;;;
+53750807;;;\C[1]???:\C[0]<br>We have cars but nobody knows how to drive.<br>Isn't that weird?;;;
+f97ff119;;;\C[2]???:\C[0]<br>Yo.<br>Up here.;;;
+1094c8d1;;;\C[1]Lenny:\C[0]<br>Hello there!;;;
+e914f727;;;\C[2]???:\C[0]<br>You know where Rachel is, right?;;;
+7b516c5b;;;\C[2]???:\C[0]<br>You summoned her, right?<br>Where is she?;;;
+347cc8e9;;;\C[1]Zack:\C[0]<br>...How does he even know??;;;
+bb5924ff;;;\C[2]???:\C[0]<br>I know because you have her smell.<br>She smells like...;;;
+38d3248f;;;\C[2]???:\C[0]<br>Purity.;;;
+ecddd28c;;;\C[1]Zack:\C[0]<br>DID HE FUCKING READ MY MIND??;;;
+89bb6eb5;;;\C[2]???:\C[0]<br>Yeah.;;;
+2b57079e;;;\C[1]Lenny:\C[0]<br>...How does he even know??;;;
+9985ab0b;;;\C[1]Lenny:\C[0]<br>DID HE REALLY READ MY MIND??;;;
+d4715571;;;\C[2]???:\C[0]<br>Okay, I get it, you don't know.<br>This will be harder than I thought.;;;
+544d572c;;;\C[2]???:\C[0]<br>She never eats. She must be hungry and weak by now.<br>If you find her somehow, give her blood.;;;
+ee2784f7;;;\C[2]???:\C[0]<br>Also, before I go.;;;
+eca04364;;;\C[2]???:\C[0]<br>Nell. You disappoint us immensely.;;;
+95f4a3e9;;;He walks away.;;;
+ac3a7a0d;;;\C[1]Lenny:\C[0]<br>...Blood?? What does that even mean?;;;
+ef09a8fe;;;\C[1]Beatrice:\C[0]<br>Weird.<br>Is she a demon or a vampire?;;;
+b661197c;;;\C[1]Lenny:\C[0]<br>Anyway, let's keep moving.;;;
+8207e66a;;;\C[2]Save-chan:\C[0]<br>This is the guy, isn't he?;;;
+6257580d;;;\C[1]???:\C[0]<br>So... you managed to find this very very VERY<br>secret shop, huh? Good job.;;;
+090755a3;;;\C[1]???:\C[0]<br>I've got a lot of pirated movies, but I bet<br>you're only here for equipment, right?;;;
+8c587889;;;\C[1]Zack:\C[0]<br>THIS is a secret shop?<br>There are arrows all around the city<br>leading to here!;;;
+e8591dfe;;;\C[1]???:\C[0]<br>So... what will it be?;;;
+f7cec497;;;Buy;;;
+3bac7f43;;;Sell;;;
+ed94b74b;;;Nothing;;;
+051f1f9e;;;\C[1]???:\C[0]<br>So... you didn't get it, did you?<br>I am here to sell, not buy things. Hehe.;;;
+982cf36b;;;\C[1]???:\C[0]<br>So... come back anytime,<br>as long as you have money. Hehe.;;;
+161f13c4;;;Are you sure you want to move on?;;;
+7ed87803;;;Not sure;;;
+89ff3bc3;;;HELL YEAH;;;
+8bc7636c;;;<br>\C[3]Objective:\C[0]<br>Stop "The Violatifier" at all costs!!;;;
+b750a3bd;;;\C[2]???:\C[0]<br>Out of our sight!<br>...Unless you wanna go to hell.;;;
+3b7c9b78;;;There is something written on this piece of paper.<br>It's written \C[3]"GOLDDD"\C[0]. Whatever that means.;;;
+ae244e44;;;Out of bounds.;;;
+3b4f5603;;;\C[1]Salaryman:\C[0]<br>I was waiting for you.;;;

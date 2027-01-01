@@ -1,89 +1,69 @@
-# Event: EV001
-# Event: Zack
-8519711e	\C[1]Zack:\C[0]<br>Sorry, Lenny.<br>I have to work things out with Nell.	
-9a0102d9	\C[1]Zack:\C[0]<br>What's up, buddy.	
-2dc29d4d	Later	
-5b56ae16	Let's chat	
-6f851c43	\C[1]Zack:\C[0]<br>You know, I actually miss Nell.<br>She was the only person that understood me.	
-65c7e15c	\C[1]Zack:\C[0]<br>I still regret leaving her,<br>even though she was a mad freak.	
-7e3051f4	\C[2]Lenny:\C[0]<br>So I don't understand you, huh.	
-8c2b01d7	\C[1]Zack:\C[0]<br>...There are some things only she knows.<br>And I am not telling you.	
-e93b38d3	\C[1]Zack:\C[0]<br>Just like you are not telling anyone about \C[3]\N[20]\C[0].<br>That's how you named her, right?	
-3462de60	\C[2]Lenny:\C[0]<br>How did you...	
-f69dd07e	\C[1]Zack:\C[0]<br>Come on. She can't be invisible forever.<br>I bet she's here too, somewhere.	
-e89ce173	Zack learned "Infuriate".	
-2a3096fa	\C[1]Lenny:\C[0]<br>So... does that mean...<br>I don't understand you?	
-9cb6075b	\C[1]Zack:\C[0]<br>...You don't have to take it that way.	
-7ad8835e	\C[1]Zack:\C[0]<br>Sometimes I just don't want to talk about<br>my problems. You already have yours, anyway.	
-c80232e0	Zack learned "Wholesome Hug" and "Lovespread".	
-e019ee27	\C[1]Zack:\C[0]<br>I just want this to end, you know.<br>I wonder how I'm even alive.	
-9c076f6f	\C[1]Zack:\C[0]<br>I feel like...<br>I should be dead at least 3 times by now.	
-9fbf944a	\C[1]Zack:\C[0]<br>It's a miracle that I am standing here.	
-b6ff4486	\C[2]Lenny:\C[0]<br>...	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-e583ce88	\C[1]Zack:\C[0]<br>I don't know, I just...<br>We are doing dangerous things.	
-61ab51ef	\C[1]Zack:\C[0]<br>I don't think I want to smash anyone anymore.<br>I just want to be in my own safe bubble.	
-9b38fb62	\C[1]Zack:\C[0]<br>I am scared.<br>I am scared to hell.	
-923ffdba	Zack learned "Bulk up".	
-4c3bacd8	\C[1]Zack:\C[0]<br>I am sorry you had to change your ways.<br>I noticed you started to fight for real.	
-f950d882	\C[1]Zack:\C[0]<br>Which is a shame, because...<br>You are such a better fighter to be honest.	
-92efc949	\C[1]Zack:\C[0]<br>I just hope we have a good ending after all this.	
-# Event: Nell
-026b0825	\C[2]Nell:\C[0]<br>...	
-# Event: EV004
-db33aed9	\C[2]Nell:\C[0]<br>Sorry, Lenny. I really missed Zack.<br>I want to spend this time with him.	
-e10c2fd8	\C[2]Nell:\C[0]<br>This place is disgusting.	
-a1ef8907	Let's talk	
-1cae24c9	\C[2]Nell:\C[0]<br>I will revive Zack.<br>I promise you.	
-7f401759	Be positive	
-1a366042	Be negative	
-8ccbe9d0	\C[2]Lenny:\C[0]<br>That's what I wanted to hear.	
-e602d603	\C[1]Lenny:\C[0]<br>I am counting on you, Nell.	
-18a184f0	\C[2]Nell:\C[0]<br>I'm glad you are with me.<br>I might need your help later.	
-4b0fe2d7	\C[2]Lenny:\C[0]<br>You won't succeed.	
-3ea0a58c	\C[1]Lenny:\C[0]<br>...I don't think you will succeed.	
-a686b1b3	\C[2]Nell:\C[0]<br>I'm not asking your permission.	
-a82e612d	\C[2]Nell:\C[0]<br>I need him and I'll do it even if it kills me.	
-e37fa653	\C[2]Nell:\C[0]<br>You know...	
-e603aa04	\C[2]Nell:\C[0]<br>I met Zack 5 years ago.<br>I still remember it as if it was yesterday.	
-289cb10d	\C[2]Nell:\C[0]<br>I was engulfed in fear and despair<br>because everything around me was terrible.	
-86536506	\C[2]Nell:\C[0]<br>Meat and bones used to weird me out.<br>The way people address things weirded me out.	
-bfd09745	\C[2]Nell:\C[0]<br>I felt like I didn't fit.<br>Like I shouldn't exist.	
-f15a448f	\C[2]Nell:\C[0]<br>Then I went outside to have one last walk<br>before killing myself.	
-9f926465	\C[2]Nell:\C[0]<br>He was right there.<br>Laying on the grass.	
-371592dc	\C[2]Nell:\C[0]<br>How the fuck is anyone supposed to lay down<br>on a bunch of cut down, bleeding out meat??	
-a55e595d	\C[2]Nell:\C[0]<br>That's pretty much how I see cut grass.<br>...So.	
-931af2b2	\C[2]Nell:\C[0]<br>Since I was going to die anyway,<br>I joined him and laid myself down, too.	
-c5a3499a	\C[2]Nell:\C[0]<br>And, like...	
-cfb8309b	\C[2]Nell:\C[0]<br>...It felt good.	
-e2ed7d27	\C[2]Nell:\C[0]<br>...Even though I was committing such a crime.	
-95d68397	\C[2]Nell:\C[0]<br>...Zack is teaching me how to live.<br>And his teaching isn't done yet.	
-bb6d4a1a	\C[2]Nell:\C[0]<br>I am still gettin' weirded out.	
-e995921f	\C[2]Nell:\C[0]<br>I am still gettin' afraid and hopeless.	
-c3412cb6	\C[2]Nell:\C[0]<br>...I need him.	
-1e1ee3bf	\C[2]Nell:\C[0]<br>...That's why...	
-500a7dd8	\C[2]Lenny:\C[0]<br>...That's why we became demons.	
-119499a9	\C[1]Lenny:\C[0]<br>...That's why you became a demon.	
-c3f75e6b	\C[2]Nell:\C[0]<br>...That's why I became a demon.	
-13323112	Nell's HP increased by 30 points permanently.	
-08f61a35	Nell learned "Mana cannon".	
-d6f00c03	Nell learned "OMEGA DEATH".	
-8dfe54a9	\C[2]Nell:\C[0]<br>I will revive Zack.<br>Just you wait.	
-# Event: EV005
-ba6a3f1d	What's the point of having a balcony if<br>everything you see outside looks like shit?	
-# Event: EV006
-# Event: EV007
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: EV013
-# Event: EV014
-# Event: EV015
-# Event: plant
-87ce21e3	You feel like you already saw this same plant<br>a thousand times at this point.	
-# Event: plant
-# Event: plant
-# Event: plant
-# Event: plant
+8519711e;;;\C[1]Zack:\C[0]<br>Sorry, Lenny.<br>I have to work things out with Nell.;;;
+9a0102d9;;;\C[1]Zack:\C[0]<br>What's up, buddy.;;;
+2dc29d4d;;;Later;;;
+5b56ae16;;;Let's chat;;;
+6f851c43;;;\C[1]Zack:\C[0]<br>You know, I actually miss Nell.<br>She was the only person that understood me.;;;
+65c7e15c;;;\C[1]Zack:\C[0]<br>I still regret leaving her,<br>even though she was a mad freak.;;;
+7e3051f4;;;\C[2]Lenny:\C[0]<br>So I don't understand you, huh.;;;
+8c2b01d7;;;\C[1]Zack:\C[0]<br>...There are some things only she knows.<br>And I am not telling you.;;;
+e93b38d3;;;\C[1]Zack:\C[0]<br>Just like you are not telling anyone about \C[3]\N[20]\C[0].<br>That's how you named her, right?;;;
+3462de60;;;\C[2]Lenny:\C[0]<br>How did you...;;;
+f69dd07e;;;\C[1]Zack:\C[0]<br>Come on. She can't be invisible forever.<br>I bet she's here too, somewhere.;;;
+e89ce173;;;Zack learned "Infuriate".;;;
+2a3096fa;;;\C[1]Lenny:\C[0]<br>So... does that mean...<br>I don't understand you?;;;
+9cb6075b;;;\C[1]Zack:\C[0]<br>...You don't have to take it that way.;;;
+7ad8835e;;;\C[1]Zack:\C[0]<br>Sometimes I just don't want to talk about<br>my problems. You already have yours, anyway.;;;
+c80232e0;;;Zack learned "Wholesome Hug" and "Lovespread".;;;
+e019ee27;;;\C[1]Zack:\C[0]<br>I just want this to end, you know.<br>I wonder how I'm even alive.;;;
+9c076f6f;;;\C[1]Zack:\C[0]<br>I feel like...<br>I should be dead at least 3 times by now.;;;
+9fbf944a;;;\C[1]Zack:\C[0]<br>It's a miracle that I am standing here.;;;
+b6ff4486;;;\C[2]Lenny:\C[0]<br>...;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+e583ce88;;;\C[1]Zack:\C[0]<br>I don't know, I just...<br>We are doing dangerous things.;;;
+61ab51ef;;;\C[1]Zack:\C[0]<br>I don't think I want to smash anyone anymore.<br>I just want to be in my own safe bubble.;;;
+9b38fb62;;;\C[1]Zack:\C[0]<br>I am scared.<br>I am scared to hell.;;;
+923ffdba;;;Zack learned "Bulk up".;;;
+4c3bacd8;;;\C[1]Zack:\C[0]<br>I am sorry you had to change your ways.<br>I noticed you started to fight for real.;;;
+f950d882;;;\C[1]Zack:\C[0]<br>Which is a shame, because...<br>You are such a better fighter to be honest.;;;
+92efc949;;;\C[1]Zack:\C[0]<br>I just hope we have a good ending after all this.;;;
+026b0825;;;\C[2]Nell:\C[0]<br>...;;;
+db33aed9;;;\C[2]Nell:\C[0]<br>Sorry, Lenny. I really missed Zack.<br>I want to spend this time with him.;;;
+e10c2fd8;;;\C[2]Nell:\C[0]<br>This place is disgusting.;;;
+a1ef8907;;;Let's talk;;;
+1cae24c9;;;\C[2]Nell:\C[0]<br>I will revive Zack.<br>I promise you.;;;
+7f401759;;;Be positive;;;
+1a366042;;;Be negative;;;
+8ccbe9d0;;;\C[2]Lenny:\C[0]<br>That's what I wanted to hear.;;;
+e602d603;;;\C[1]Lenny:\C[0]<br>I am counting on you, Nell.;;;
+18a184f0;;;\C[2]Nell:\C[0]<br>I'm glad you are with me.<br>I might need your help later.;;;
+4b0fe2d7;;;\C[2]Lenny:\C[0]<br>You won't succeed.;;;
+3ea0a58c;;;\C[1]Lenny:\C[0]<br>...I don't think you will succeed.;;;
+a686b1b3;;;\C[2]Nell:\C[0]<br>I'm not asking your permission.;;;
+a82e612d;;;\C[2]Nell:\C[0]<br>I need him and I'll do it even if it kills me.;;;
+e37fa653;;;\C[2]Nell:\C[0]<br>You know...;;;
+e603aa04;;;\C[2]Nell:\C[0]<br>I met Zack 5 years ago.<br>I still remember it as if it was yesterday.;;;
+289cb10d;;;\C[2]Nell:\C[0]<br>I was engulfed in fear and despair<br>because everything around me was terrible.;;;
+86536506;;;\C[2]Nell:\C[0]<br>Meat and bones used to weird me out.<br>The way people address things weirded me out.;;;
+bfd09745;;;\C[2]Nell:\C[0]<br>I felt like I didn't fit.<br>Like I shouldn't exist.;;;
+f15a448f;;;\C[2]Nell:\C[0]<br>Then I went outside to have one last walk<br>before killing myself.;;;
+9f926465;;;\C[2]Nell:\C[0]<br>He was right there.<br>Laying on the grass.;;;
+371592dc;;;\C[2]Nell:\C[0]<br>How the fuck is anyone supposed to lay down<br>on a bunch of cut down, bleeding out meat??;;;
+a55e595d;;;\C[2]Nell:\C[0]<br>That's pretty much how I see cut grass.<br>...So.;;;
+931af2b2;;;\C[2]Nell:\C[0]<br>Since I was going to die anyway,<br>I joined him and laid myself down, too.;;;
+c5a3499a;;;\C[2]Nell:\C[0]<br>And, like...;;;
+cfb8309b;;;\C[2]Nell:\C[0]<br>...It felt good.;;;
+e2ed7d27;;;\C[2]Nell:\C[0]<br>...Even though I was committing such a crime.;;;
+95d68397;;;\C[2]Nell:\C[0]<br>...Zack is teaching me how to live.<br>And his teaching isn't done yet.;;;
+bb6d4a1a;;;\C[2]Nell:\C[0]<br>I am still gettin' weirded out.;;;
+e995921f;;;\C[2]Nell:\C[0]<br>I am still gettin' afraid and hopeless.;;;
+c3412cb6;;;\C[2]Nell:\C[0]<br>...I need him.;;;
+1e1ee3bf;;;\C[2]Nell:\C[0]<br>...That's why...;;;
+500a7dd8;;;\C[2]Lenny:\C[0]<br>...That's why we became demons.;;;
+119499a9;;;\C[1]Lenny:\C[0]<br>...That's why you became a demon.;;;
+c3f75e6b;;;\C[2]Nell:\C[0]<br>...That's why I became a demon.;;;
+13323112;;;Nell's HP increased by 30 points permanently.;;;
+08f61a35;;;Nell learned "Mana cannon".;;;
+d6f00c03;;;Nell learned "OMEGA DEATH".;;;
+8dfe54a9;;;\C[2]Nell:\C[0]<br>I will revive Zack.<br>Just you wait.;;;
+ba6a3f1d;;;What's the point of having a balcony if<br>everything you see outside looks like shit?;;;
+87ce21e3;;;You feel like you already saw this same plant<br>a thousand times at this point.;;;

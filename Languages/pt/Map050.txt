@@ -1,131 +1,76 @@
-# Event: EV001
-# Event: lixeira
-# Event: lixeira
-# Event: paper
-f1940ed5	There is something written on this piece of paper.<br>It's written \C[3]"sOCKs"\C[0]. Whatever that means.	
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: EV008
-# Event: lixeira
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: EV013
-# Event: EV014
-# Event: EV015
-# Event: EV016
-# Event: porco
-fa67d1ad	\C[1]???:\C[0]<br>Hey there...	
-a4307c87	\C[1]Lenny:\C[0]<br>I'm sorry, but who are you?	
-056cc130	\C[1]Anitta:\C[0]<br>It's my brother, \C[3]Terry\C[0]!	
-cbe0d064	\C[1]Terry:\C[0]<br>You know...<br>If you two try to get out of this city, you will<br>end up dying because of her.	
-8142cf44	\C[1]Anitta:\C[0]<br>...	
-5dca0e09	\C[1]Lenny:\C[0]<br>Why are you saying this?	
-664b716d	\C[1]Terry:\C[0]<br>You shoudn't trust her. She's suicidal.<br>She's trying to put herself in danger.	
-5ed6dac5	\C[1]Terry:\C[0]<br>I mean, come on.<br>Make a business selling garbage nobody wants?	
-9c763254	\C[1]Terry:\C[0]<br>Bullshit.	
-395d799b	\C[1]Terry:\C[0]<br>I bet she even paid you to<br>escort her out of the city.	
-9d53f010	\C[1]Anitta:\C[0]<br>...Please stop.	
-b4537884	\C[1]Terry:\C[0]<br>They are already coming to get you, by the way.<br>\C[3]The vigilantes\C[0]. They will NOT let anyone leave.	
-bc4f3cc0	\C[1]Terry:\C[0]<br>If one of them is called \C[3]Heavy Loser\C[0],<br>don't even try.	
-f27f5077	\C[1]Terry:\C[0]<br>If you value your lives, don't go.	
-8cef4035	\C[1]???:\C[0]<br>Doesn't matter.	
-b8e1e1af	\C[1]???:\C[0]<br>I'm just here to say this.<br>If you try to get out of this city, you will die.	
-9f660bce	\C[1]???:\C[0]<br>They are already coming to get you, by the way.<br>\C[3]The vigilantes\C[0]. They will NOT let anyone leave.	
-e3ce371a	\C[1]???:\C[0]<br>If one of them is called \C[3]Heavy Loser\C[0],<br>don't even try.	
-399dad8d	\C[1]???:\C[0]<br>If you value your lives, don't go.	
-d915eabe	\C[1]Anitta:\C[0]<br>I...	
-4c37be5f	\C[1]Anitta:\C[0]<br>I lied, he's not my brother at all.	
-1e71f153	Don't worry	
-0c728d76	GTFO	
-be20861a	\C[1]Anitta:\C[0]<br>...Thank you.	
-8ac755f5	\C[1]Anitta:\C[0]<br>...Really?	
-4943d69d	\C[1]Anitta:\C[0]<br>...Okay.	
-db9e7b72	Anitta left.	
-# Event: EV019
-486c1657	This looks like an opening.<br>But this place is definitely suspicious.<br>Go inside anyway?	
-3b4168b6	No way	
-3c0d8c97	Why not	
-97f3b0e5	\C[1]???:\C[0]<br>...Who's there????????<br>This is my secret place!! Go away!!	
-c786ce2f	\C[2]Lenny:\C[0]<br>That voice...<br>...\C[3]Barry\C[0]? Is that you?	
-80d65a2a	\C[1]Lenny:\C[0]<br>...I recognize this voice!!<br>...\C[3]Barry\C[0]??? Is that you???	
-17bbbb17	\C[1]Joe:\C[0]<br>That's Barry??<br>I haven't seen him in a long time.	
-b9edf303	\C[1]Barry:\C[0]<br>...Lenny???<br>Go away. I turned into a monster.	
-c1d2b99b	\C[2]Lenny:\C[0]<br>What a coincidence.	
-a5d8d49b	\C[2]Lenny:\C[0]<br>But what's up with you, anyway?	
-08142980	\C[1]Lenny:\C[0]<br>What are you talking about??	
-ae7d1bcd	\C[1]Barry:\C[0]<br>Socks. Used socks.<br>Give me all of them.	
-7da7b9b5	\C[1]Barry:\C[0]<br>Next time you come back.<br>You better have some!!	
-28204b7b	\C[2]Lenny:\C[0]<br>This shit turns you on, doesn't it?	
-919ca750	\C[1]Lenny:\C[0]<br>But why do you need those anyway?	
-9f28ba59	\C[1]Barry:\C[0]<br>It's none of your business.<br>Now leave.	
-a6d64fe0	\C[1]Zack:\C[0]<br>...That was weird.	
-6329c2e0	\C[1]Beatrice:\C[0]<br>...What a weirdo.	
-be5edae4	\C[1]Abby:\C[0]<br>daddy	
-a7e2574d	\C[1]Abby:\C[0]<br>i can tell hes on the verge of<br>turning into one of them	
-ec6080ed	\C[1]Abby:\C[0]<br>...a monster.	
-d0fecc25	Go inside?	
-0e3f3c5f	\C[1]Barry:\C[0]<br>Socks. Used socks.<br>Do you have any more?	
-e6d22573	Yeah	
-f22e0cbd	No	
-0403f515	\C[1]Barry:\C[0]<br>I'll pay 40 bucks for it. Give it to me.	
-4daa7349	Yes	
-abd61a1c	You sold one pair of used socks for 40 bucks.<br>You have \C[3]\V[26] sock(s)\C[0] left.	
-38901319	You sold one pair of used socks for 40 bucks.<br>You have no socks left.	
-9b1e9c41	\C[1]Barry:\C[0]<br>You fucking bastard. I can smell it.<br>I can FEEL it. I NEED IT.	
-02eea213	\C[1]Barry:\C[0]<br>I will take it by force.<br>Prepare yourself, motherfucker!!!	
-485c5906	\C[1]Abby:\C[0]<br>daddy watch out hes turning<br>his faet is seald so show no mercy	
-38262f98	\C[1]Abby:\C[0]<br>hes turning<br>his faet is seald so show no mercy	
-bcaca080	\C[1]Barry:\C[0]<br>You liar. I can't smell them.<br>You don't have any.	
-ce99154f	\C[1]Barry:\C[0]<br>Come back when you have any.<br>I'll buy them from you.	
-1a3d3c76	\C[1]Barry:\C[0]<br>Oh yeah. I can't smell them.<br>You don't have any.	
-2fb03c44	You feel like you missed something important.	
-d2090c1d	Nope.	
-# Event: maso
-48020712	\C[1]Anchorboy:\C[0]<br>Yeah, I'm an anchorboy.	
-04178769	\C[1]Anchorboy:\C[0]<br>Yeah, I'm bad.	
-0a99e5b7	\C[1]Anchorboy:\C[0]<br>Yeah, I'm tough.	
-eb400b53	\C[1]Anchorboy:\C[0]<br>Yeah, I like to GET A LITTLE CRAZY.	
-# Event: EV021
-72cb617b	Stick found.	
-# Event: EV022
-# Event: EV023
-# Event: EV024
-# Event: noite
-# Event: scroll of light
-79482c7b	You found a scroll of light.	
-# Event: lixeira
-# Event: watermelons
-9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
-# Event: watermelons
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: Nell
-1e60e67a	There is nothing here.<br>Don't worry about it.	
-# Event: EV035
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: EV040
-# Event: EV041
-# Event: EV042
-# Event: EV043
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: EV049
-# Event: EV050
-# Event: EV051
-# Event: EV052
-# Event: EV053
-# Event: lixeira
-# Event: BUG
-3616fa6e	\C[1]???:\C[0]<br>Don't hide.	
-0a0b1953	\C[1]???:\C[0]<br>I'm friendly.	
-# Event: lixeira
+f1940ed5;;;There is something written on this piece of paper.<br>It's written \C[3]"sOCKs"\C[0]. Whatever that means.;;;
+fa67d1ad;;;\C[1]???:\C[0]<br>Hey there...;;;
+a4307c87;;;\C[1]Lenny:\C[0]<br>I'm sorry, but who are you?;;;
+056cc130;;;\C[1]Anitta:\C[0]<br>It's my brother, \C[3]Terry\C[0]!;;;
+cbe0d064;;;\C[1]Terry:\C[0]<br>You know...<br>If you two try to get out of this city, you will<br>end up dying because of her.;;;
+8142cf44;;;\C[1]Anitta:\C[0]<br>...;;;
+5dca0e09;;;\C[1]Lenny:\C[0]<br>Why are you saying this?;;;
+664b716d;;;\C[1]Terry:\C[0]<br>You shoudn't trust her. She's suicidal.<br>She's trying to put herself in danger.;;;
+5ed6dac5;;;\C[1]Terry:\C[0]<br>I mean, come on.<br>Make a business selling garbage nobody wants?;;;
+9c763254;;;\C[1]Terry:\C[0]<br>Bullshit.;;;
+395d799b;;;\C[1]Terry:\C[0]<br>I bet she even paid you to<br>escort her out of the city.;;;
+9d53f010;;;\C[1]Anitta:\C[0]<br>...Please stop.;;;
+b4537884;;;\C[1]Terry:\C[0]<br>They are already coming to get you, by the way.<br>\C[3]The vigilantes\C[0]. They will NOT let anyone leave.;;;
+bc4f3cc0;;;\C[1]Terry:\C[0]<br>If one of them is called \C[3]Heavy Loser\C[0],<br>don't even try.;;;
+f27f5077;;;\C[1]Terry:\C[0]<br>If you value your lives, don't go.;;;
+8cef4035;;;\C[1]???:\C[0]<br>Doesn't matter.;;;
+b8e1e1af;;;\C[1]???:\C[0]<br>I'm just here to say this.<br>If you try to get out of this city, you will die.;;;
+9f660bce;;;\C[1]???:\C[0]<br>They are already coming to get you, by the way.<br>\C[3]The vigilantes\C[0]. They will NOT let anyone leave.;;;
+e3ce371a;;;\C[1]???:\C[0]<br>If one of them is called \C[3]Heavy Loser\C[0],<br>don't even try.;;;
+399dad8d;;;\C[1]???:\C[0]<br>If you value your lives, don't go.;;;
+d915eabe;;;\C[1]Anitta:\C[0]<br>I...;;;
+4c37be5f;;;\C[1]Anitta:\C[0]<br>I lied, he's not my brother at all.;;;
+1e71f153;;;Don't worry;;;
+0c728d76;;;GTFO;;;
+be20861a;;;\C[1]Anitta:\C[0]<br>...Thank you.;;;
+8ac755f5;;;\C[1]Anitta:\C[0]<br>...Really?;;;
+4943d69d;;;\C[1]Anitta:\C[0]<br>...Okay.;;;
+db9e7b72;;;Anitta left.;;;
+486c1657;;;This looks like an opening.<br>But this place is definitely suspicious.<br>Go inside anyway?;;;
+3b4168b6;;;No way;;;
+3c0d8c97;;;Why not;;;
+97f3b0e5;;;\C[1]???:\C[0]<br>...Who's there????????<br>This is my secret place!! Go away!!;;;
+c786ce2f;;;\C[2]Lenny:\C[0]<br>That voice...<br>...\C[3]Barry\C[0]? Is that you?;;;
+80d65a2a;;;\C[1]Lenny:\C[0]<br>...I recognize this voice!!<br>...\C[3]Barry\C[0]??? Is that you???;;;
+17bbbb17;;;\C[1]Joe:\C[0]<br>That's Barry??<br>I haven't seen him in a long time.;;;
+b9edf303;;;\C[1]Barry:\C[0]<br>...Lenny???<br>Go away. I turned into a monster.;;;
+c1d2b99b;;;\C[2]Lenny:\C[0]<br>What a coincidence.;;;
+a5d8d49b;;;\C[2]Lenny:\C[0]<br>But what's up with you, anyway?;;;
+08142980;;;\C[1]Lenny:\C[0]<br>What are you talking about??;;;
+ae7d1bcd;;;\C[1]Barry:\C[0]<br>Socks. Used socks.<br>Give me all of them.;;;
+7da7b9b5;;;\C[1]Barry:\C[0]<br>Next time you come back.<br>You better have some!!;;;
+28204b7b;;;\C[2]Lenny:\C[0]<br>This shit turns you on, doesn't it?;;;
+919ca750;;;\C[1]Lenny:\C[0]<br>But why do you need those anyway?;;;
+9f28ba59;;;\C[1]Barry:\C[0]<br>It's none of your business.<br>Now leave.;;;
+a6d64fe0;;;\C[1]Zack:\C[0]<br>...That was weird.;;;
+6329c2e0;;;\C[1]Beatrice:\C[0]<br>...What a weirdo.;;;
+be5edae4;;;\C[1]Abby:\C[0]<br>daddy;;;
+a7e2574d;;;\C[1]Abby:\C[0]<br>i can tell hes on the verge of<br>turning into one of them;;;
+ec6080ed;;;\C[1]Abby:\C[0]<br>...a monster.;;;
+d0fecc25;;;Go inside?;;;
+0e3f3c5f;;;\C[1]Barry:\C[0]<br>Socks. Used socks.<br>Do you have any more?;;;
+e6d22573;;;Yeah;;;
+f22e0cbd;;;No;;;
+0403f515;;;\C[1]Barry:\C[0]<br>I'll pay 40 bucks for it. Give it to me.;;;
+4daa7349;;;Yes;;;
+abd61a1c;;;You sold one pair of used socks for 40 bucks.<br>You have \C[3]\V[26] sock(s)\C[0] left.;;;
+38901319;;;You sold one pair of used socks for 40 bucks.<br>You have no socks left.;;;
+9b1e9c41;;;\C[1]Barry:\C[0]<br>You fucking bastard. I can smell it.<br>I can FEEL it. I NEED IT.;;;
+02eea213;;;\C[1]Barry:\C[0]<br>I will take it by force.<br>Prepare yourself, motherfucker!!!;;;
+485c5906;;;\C[1]Abby:\C[0]<br>daddy watch out hes turning<br>his faet is seald so show no mercy;;;
+38262f98;;;\C[1]Abby:\C[0]<br>hes turning<br>his faet is seald so show no mercy;;;
+bcaca080;;;\C[1]Barry:\C[0]<br>You liar. I can't smell them.<br>You don't have any.;;;
+ce99154f;;;\C[1]Barry:\C[0]<br>Come back when you have any.<br>I'll buy them from you.;;;
+1a3d3c76;;;\C[1]Barry:\C[0]<br>Oh yeah. I can't smell them.<br>You don't have any.;;;
+2fb03c44;;;You feel like you missed something important.;;;
+d2090c1d;;;Nope.;;;
+48020712;;;\C[1]Anchorboy:\C[0]<br>Yeah, I'm an anchorboy.;;;
+04178769;;;\C[1]Anchorboy:\C[0]<br>Yeah, I'm bad.;;;
+0a99e5b7;;;\C[1]Anchorboy:\C[0]<br>Yeah, I'm tough.;;;
+eb400b53;;;\C[1]Anchorboy:\C[0]<br>Yeah, I like to GET A LITTLE CRAZY.;;;
+72cb617b;;;Stick found.;;;
+79482c7b;;;You found a scroll of light.;;;
+9e871026;;;\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.;;;
+1e60e67a;;;There is nothing here.<br>Don't worry about it.;;;
+3616fa6e;;;\C[1]???:\C[0]<br>Don't hide.;;;
+0a0b1953;;;\C[1]???:\C[0]<br>I'm friendly.;;;

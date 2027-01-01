@@ -1,180 +1,156 @@
-# Event: EV001
-# Event: EV002
-# Event: igreja
-458d65c5	\C[27]Dude I love this part.	
-6f62fe44	\C[27]...And you just RUINED it.	
-a35e9401	Keila joined your team.	
-59f46fe1	Keila learns "SOS".	
-a36cf859	Keila learns "Lovespread".	
-256ed035	Keila learns "SALVATION".	
-33f3d91e	Keila learns "RAISE THE DEAD".	
-d5a8decb	Keila is maxed out.<br>There is nothing else to learn.	
-f21d4bf5	Phillip joined your team.	
-7b4a1621	Phillip gained 10 maximum HP.	
-fc8e726d	Phillip learned "Eat".	
-aa96754e	Phillip is maxed out.	
-2cb73c1d	Maria joined your team.	
-b1a4460d	\C[2]Lenny:\C[0]<br>Abandoned, huh.	
-43327e3a	\C[1]Lenny:\C[0]<br>Hey, is this abandoned?	
-75af9013	\C[2]Lenny:\C[0]<br>Is this abandoned?	
-b7194cd4	\C[1]Joe:\C[0]<br>Looks rad.	
-3d8b4a71	\C[2]Lenny:\C[0]<br>Let's go.	
-d59f4b60	\C[1]Lenny:\C[0]<br>I want to check it out.	
-42a167a3	\C[2]Lenny:\C[0]<br>I want to look inside.	
-c0b6b3b6	\C[1]Lenny:\C[0]<br>I kinda want to check it out.	
-b58d31dc	\C[1]Beatrice:\C[0]<br>I want to see what's inside too.	
-0ef32c78	\C[1]Robin:\C[0]<br>I don't. Shut up.<br>What if there are GHOSTS there???	
-f81d323a	\C[1]Zack:\C[0]<br>DON'T.	
-be029090	\C[1]Zack:\C[0]<br>NONONONONONONONONO.	
-e1c59dd0	\C[1]Leorio:\C[0]<br>YES YES YES YES YES YES YES.	
-6eeede4c	\C[1]Sophie:\C[0]<br>LET'S GO.	
-93b167ea	\C[1]Sophie:\C[0]<br>...Please no.<br>There are better ways to die.	
-d0fecc25	Go inside?	
-0be3902e	Nope	
-a3358354	Yeah sure	
-9f70550d	Maybe it's better not to.	
-5d89bc33	You go inside.	
-be88077f	The door closes behind you.	
-7284b16e	\C[2]Lenny:\C[0]<br>Hello!!	
-099a338d	\C[1]Lenny:\C[0]<br>Hello!!	
-a2ee0138	\C[1]Suzan:\C[0]<br>Heh, this place manages to be worse<br>than mine.	
-99bb419c	\C[1]Suzan:\C[0]<br>But isn't this is a church?	
-adac64f3	\C[1]Robin:\C[0]<br>Bitch, then why don't you enter<br>and ask for forgiveness, so angels<br>don't punish you in the afterlife?	
-12397e94	\C[1]Suzan:\C[0]<br>Because I AM the punisher.	
-187daf45	\C[1]Robin:\C[0]<br>Oh yeah?<br>What about that time you--	
-c00cccd1	\C[1]Suzan:\C[0]<br>Do NOT mention \C[3]the funny thingy\C[0].	
-b437d1b0	\C[1]Robin:\C[0]<br>...I wasn't gonna.<br>Since I'm not a troglodyte like you,<br>and I have common sense.	
-02c3acfc	\C[1]Robin:\C[0]<br>But since you mentioned it.	
-5748c203	\C[1]Suzan:\C[0]<br>If you don't shut your mouth,<br>I will shut it myself with a strap-on.	
-1f67cf3d	\C[1]Robin:\C[0]<br>Good job evading \C[3]the funny thingy\C[0] while <br>still mentioning the strap-on shit.	
-7ee08d14	\C[1]Suzan:\C[0]<br>That guy is alright, nowadays.<br>Just needs a walking cane, that's it.	
-22b9aae7	\C[1]Robin:\C[0]<br>Motherfucker you DESTROYED him.<br>And still asked for the money.<br>What the fuck.	
-c50ae8bc	\C[1]Suzan:\C[0]<br>...Wouldn't you?	
-de8aea40	\C[1]Robin:\C[0]<br>I mean...	
-25425b19	\C[1]Suzan:\C[0]<br>Wouldn't you.	
-10e56090	\C[1]Joe:\C[0]<br>God, I wish I was the walking cane guy.	
-8f0f0cdd	You feel a very menacing<br>figure moving from far away.	
-b5b3ddaf	It's too dark.<br>You can't describe what it is.	
-9baa4789	It walks at a weird and unstable rhythm.	
-d197d966	It is slowly crawling in your direction.	
-ad0b1050	It's big. Very big.<br>You feel too scared to even move.	
-37b318e0	But even if you weren't scared, you feel like you<br>couldn't run away from it anyway.	
-3989306b	The thing is looking at you.<br>Waiting for something.	
-35ef048a	\C[2]Lenny:\C[0]<br>Just reveal yourself already.	
-cfd0db82	\C[1]Lenny:\C[0]<br>...Why are you taking this long?	
-ea9654e0	\C[1]Lenny:\C[0]<br>...I don't have all day.	
-e7dccb32	\C[1]Lenny:\C[0]<br>...Hello??	
-53c44f90	\C[1]???:\C[0]<br>WHO THE FUCK ARE YOU!!!??	
-9e18af79	\C[2]Lenny:\C[0]<br>Who the fuck are YOU??	
-d9d1d92a	\C[1]Maria:\C[0]<br>You are very rude, I like it!!<br>My name's \C[3]Maria\C[0]! The summoner!!	
-a4e8861e	\C[1]Maria:\C[0]<br>Do you have any scrolls?<br>You can use them to summon things!	
-d2e45c1b	\C[1]Lenny:\C[0]<br>And who are YOU??	
-725294d7	\C[2]Lenny:\C[0]<br>Um...Lenny.	
-fb986c78	\C[1]Maria:\C[0]<br>Well met!<br>My name's \C[3]Maria\C[0]! The summoner!!	
-462470bb	\C[2]Lenny:\C[0]<br>Good.	
-a1d5f1e5	\C[1]Lenny:\C[0]<br>Um... I... don't know??	
-000ca57a	\C[1]???:\C[0]<br>You don't know who you are??<br>That's so miserable, I like it!	
-390116ce	\C[1]Maria:\C[0]<br>I know who I am, though!<br>My name's \C[3]Maria\C[0]! The summoner!!	
-1ee46463	\C[1]Lenny:\C[0]<br>Um... I... A-Ah..	
-1e71c2d4	\C[1]Maria:\C[0]<br>You know what? Just leave for now.<br>I need to clean some crap!	
-151f575f	\C[1]Maria:\C[0]<br>BUT COME BACK WITH SCROLLS!!	
-92fc5eb2	\C[1]Zack:\C[0]<br>Okay. That was fucking awesome.	
-919d0539	\C[2]Lenny:\C[0]<br>This woman is interesting for sure.	
-e0f7511b	\C[1]Lenny:\C[0]<br>This woman is... weird.	
-c1f4af5a	\C[1]Ying:\C[0]<br>Are you okay, big brother?<br>You didn't even say your name.	
-8c1422c8	\C[1]Beatrice:\C[0]<br>Are you okay?<br>You didn't even say your name.	
-ceef5ae8	\C[1]Lenny:\C[0]<br>I just had no words to say.	
-e1b44edd	\C[1]Ying:\C[0]<br>Okay, if we go there again,<br>Let me take the lead.	
-d3136ff2	\C[1]Beatrice:\C[0]<br>Don't worry. Next time, I will make<br>the choices for you.	
-2193bbd0	\C[1]Ying:\C[0]<br>Hello!!	
-cd1ca8f9	\C[1]Beatrice:\C[0]<br>Hey!	
-f2c3e9e3	\C[1]Maria:\C[0]<br>So, what's gonna be, rude boy!?	
-06a57766	\C[1]Ying:\C[0]<br>Heya, weird lady!	
-2d63c8f2	\C[1]Maria:\C[0]<br>What will you do, cute panda!?	
-4964bc45	\C[1]Beatrice:\C[0]<br>Hello, weird lady.	
-8a826ddf	\C[1]Maria:\C[0]<br>What do you want, bitch!?	
-d099eaca	\C[1]Maria:\C[0]<br>So, what's it gonna be, nameless boy!?	
-51d996f1	What do you want to do?	
-60381a5e	Scroll of light	
-495b9024	Scroll of darkness	
-7b97a201	Just talk	
-ed94b74b	Nothing	
-54bff9c9	\C[1]Maria:\C[0]<br>...do you even have any scrolls, little boy?	
-c20d5e9a	Maria checks your body looking for any scrolls.<br>She didn't ask before doing so.<br>It feels weird.	
-474f8456	\C[1]Maria:\C[0]<br>YES!	
-a61518e4	\C[1]Maria:\C[0]<br>Y E S !!!	
-03bd4bd2	Maria consumes one scroll of light.<br>She eats it whole.	
-2fb03c44	You feel like you missed something important.	
-3b23f0a6	\C[1]Maria:\C[0]<br>Your little angel cat lady is very very dead,<br>but thanks for giving me her scroll anyway!	
-b2a4c75f	Nothing happened.<br>There is nothing else to learn.	
-521cc9f2	\C[1]???:\C[0]<br>Oh my, oh my!<br>Someone summoned me!	
-87789183	\C[1]Zack:\C[0]<br>What's this? She is not a demon?	
-2e75d87f	\C[2]Lenny:\C[0]<br>So I didn't summon a demon this time?	
-48824956	\C[1]Lenny:\C[0]<br>What's this? Is she not a demon?	
-4af58b88	\C[2]Lenny:\C[0]<br>...Not a demon, though?	
-5f9da5cf	\C[1]Keila:\C[0]<br>Me? A demon??? Hahah, you are so funny!<br>I am \C[3]Keila\C[0], an angel from the sky!!	
-a7a6ebed	\C[1]Keila:\C[0]<br>Well then, well then!<br>Who wants a miracle!?	
-6da55df6	\C[2]Lenny:\C[0]<br>So there are no demons without angels.<br>...Huh.	
-5a233d96	\C[1]Lenny:\C[0]<br>If demons actually exist,<br>it has to be the same for angels.	
-9906dfc5	\C[2]Lenny:\C[0]<br>If demons actually exist,<br>it has to be the same for angels.	
-9f4ad2b2	\C[1]Lenny:\C[0]<br>Huh. I forgot about this.<br>If demons actually exist,<br>it has to be the same for angels.	
-11573f43	\C[1]Maria:\C[0]<br>No, you don't have any.<br>Stop messing around.	
-6802333f	Maria consumes one scroll of darkness.<br>She eats it whole.	
-f0868a0a	\C[1]Maria:\C[0]<br>Your very scary almost invisible monster is<br>long gone, but thanks for the scroll anyway!	
-0d2d9282	Something doesn't feel right.	
-1db2be5e	You are being watched.<br>Not only by Maria, but also...<br>Also another entity.	
-43c52409	\C[1]???:\C[0]<br>...WHY...	
-c0cedc0f	This being is not physical.<br>It is everywhere in the room.<br>It is all around you.	
-6863ea0d	It embraces you.<br>There is nowhere to run.	
-a6b03767	\C[1]???:\C[0]<br>...WHY DID YOU SUMMON ME??	
-a2dfe713	\C[1]Maria:\C[0]<br>...What was that all about??<br>It was kinda fun to watch though.	
-6dec0f43	\C[1]Maria:\C[0]<br>No, you don't.<br>Stop messing around.	
-db52cde5	\C[1]Maria:\C[0]<br>Seems like both the creepy monster<br>and the angel are maxed out, huh.	
-16f06f74	\C[1]Maria:\C[0]<br>I guess I don't have<br>anything else to do here, then.	
-3bfae700	\C[1]Maria:\C[0]<br>Can I join you in your adventure or wathever?	
-4daa7349	Yes	
-f22e0cbd	No	
-dcab5958	\C[1]Maria:\C[0]<br>Well, that sucks.	
-4f1883f9	\C[1]Maria:\C[0]<br>Uuuuuhh... I got nothing to say.<br>Wait. Ass. I love ass.	
-720401f8	\C[1]Maria:\C[0]<br>Okay, whatever.	
-30c271a3	\C[1]Maria:\C[0]<br>Didn't you notice?<br>There is nothing left here.	
-# Event: EV004
-ddfc7545	Can't enter from this side of the door.<br>It's stuck.	
-# Event: EV005
-# Event: SOPH
-# Event: kanna
-4b3be4fb	\C[1]???:\C[0]<br>So... I've finally found you.	
-93c14963	\C[2]Lenny:\C[0]<br>Who the hell are you.	
-6cad6c6b	\C[1]Lenny:\C[0]<br>Uuhmmm hey there.<br>I'm sorry, but who are you?	
-7238e0ae	\C[1]Kanna:\C[0]<br>I am Kanna.<br>Your worst nightmare!	
-6bb7ac68	\C[1]Kanna:\C[0]<br>*Teleports behind you*	
-87d1d4a8	\C[1]Zack:\C[0]<br>...Did she actually say<br>*teleports behind you* out loud???	
-e22ee3d9	\C[1]Leorio:\C[0]<br>Yes!	
-c9fd6e14	\C[1]Matias:\C[0]<br>I have no words.	
-7fd2a6b9	\C[2]Lenny:\C[0]<br>...Did she ACTUALLY do this??	
-c57432b3	\C[1]Lenny:\C[0]<br>She didn't even teleport.	
-59e5dabe	\C[1]Kanna:\C[0]<br>You won't be so lucky next time, you hear!?<br>I am Kanna, your worst nightmare!!<br>Don't you forget.	
-c27adae1	Kanna managed to run away.<br>Mantises are faster than you thought.	
-# Event: EV008
-72cb617b	Stick found.	
-# Event: EV009
-# Event: EV010
-# Event: paper
-d7d3a9b7	There is something written on this piece of paper.<br>It's written \C[3]"4NG3L"\C[0]. Whatever that means.	
-# Event: EV012
-# Event: EV013
-# Event: EV014
-# Event: EV015
-# Event: EV016
-# Event: EV017
-# Event: noite
-# Event: SOPH
-# Event: porco
-6fd24327	\C[1]???:\C[0]<br>Whatever the rabbit is doing,<br>please let her keep at it.	
-708bd1da	\C[1]???:\C[0]<br>I'm reaching it.	
-# Event: SOPH
-# Event: lixeira
-# Event: paper
-ad6c65d5	There is something written on this piece of paper.<br>It's written \C[3]"suFFer"\C[0]. Whatever that means.	
-# Event: EV024
-de17a6dd	You found one empty bottle.	
+458d65c5;;;\C[27]Dude I love this part.;;;
+6f62fe44;;;\C[27]...And you just RUINED it.;;;
+a35e9401;;;Keila joined your team.;;;
+59f46fe1;;;Keila learns "SOS".;;;
+a36cf859;;;Keila learns "Lovespread".;;;
+256ed035;;;Keila learns "SALVATION".;;;
+33f3d91e;;;Keila learns "RAISE THE DEAD".;;;
+d5a8decb;;;Keila is maxed out.<br>There is nothing else to learn.;;;
+f21d4bf5;;;Phillip joined your team.;;;
+7b4a1621;;;Phillip gained 10 maximum HP.;;;
+fc8e726d;;;Phillip learned "Eat".;;;
+aa96754e;;;Phillip is maxed out.;;;
+2cb73c1d;;;Maria joined your team.;;;
+b1a4460d;;;\C[2]Lenny:\C[0]<br>Abandoned, huh.;;;
+43327e3a;;;\C[1]Lenny:\C[0]<br>Hey, is this abandoned?;;;
+75af9013;;;\C[2]Lenny:\C[0]<br>Is this abandoned?;;;
+b7194cd4;;;\C[1]Joe:\C[0]<br>Looks rad.;;;
+3d8b4a71;;;\C[2]Lenny:\C[0]<br>Let's go.;;;
+d59f4b60;;;\C[1]Lenny:\C[0]<br>I want to check it out.;;;
+42a167a3;;;\C[2]Lenny:\C[0]<br>I want to look inside.;;;
+c0b6b3b6;;;\C[1]Lenny:\C[0]<br>I kinda want to check it out.;;;
+b58d31dc;;;\C[1]Beatrice:\C[0]<br>I want to see what's inside too.;;;
+0ef32c78;;;\C[1]Robin:\C[0]<br>I don't. Shut up.<br>What if there are GHOSTS there???;;;
+f81d323a;;;\C[1]Zack:\C[0]<br>DON'T.;;;
+be029090;;;\C[1]Zack:\C[0]<br>NONONONONONONONONO.;;;
+e1c59dd0;;;\C[1]Leorio:\C[0]<br>YES YES YES YES YES YES YES.;;;
+6eeede4c;;;\C[1]Sophie:\C[0]<br>LET'S GO.;;;
+93b167ea;;;\C[1]Sophie:\C[0]<br>...Please no.<br>There are better ways to die.;;;
+d0fecc25;;;Go inside?;;;
+0be3902e;;;Nope;;;
+a3358354;;;Yeah sure;;;
+9f70550d;;;Maybe it's better not to.;;;
+5d89bc33;;;You go inside.;;;
+be88077f;;;The door closes behind you.;;;
+7284b16e;;;\C[2]Lenny:\C[0]<br>Hello!!;;;
+099a338d;;;\C[1]Lenny:\C[0]<br>Hello!!;;;
+a2ee0138;;;\C[1]Suzan:\C[0]<br>Heh, this place manages to be worse<br>than mine.;;;
+99bb419c;;;\C[1]Suzan:\C[0]<br>But isn't this is a church?;;;
+adac64f3;;;\C[1]Robin:\C[0]<br>Bitch, then why don't you enter<br>and ask for forgiveness, so angels<br>don't punish you in the afterlife?;;;
+12397e94;;;\C[1]Suzan:\C[0]<br>Because I AM the punisher.;;;
+187daf45;;;\C[1]Robin:\C[0]<br>Oh yeah?<br>What about that time you--;;;
+c00cccd1;;;\C[1]Suzan:\C[0]<br>Do NOT mention \C[3]the funny thingy\C[0].;;;
+b437d1b0;;;\C[1]Robin:\C[0]<br>...I wasn't gonna.<br>Since I'm not a troglodyte like you,<br>and I have common sense.;;;
+02c3acfc;;;\C[1]Robin:\C[0]<br>But since you mentioned it.;;;
+5748c203;;;\C[1]Suzan:\C[0]<br>If you don't shut your mouth,<br>I will shut it myself with a strap-on.;;;
+1f67cf3d;;;\C[1]Robin:\C[0]<br>Good job evading \C[3]the funny thingy\C[0] while <br>still mentioning the strap-on shit.;;;
+7ee08d14;;;\C[1]Suzan:\C[0]<br>That guy is alright, nowadays.<br>Just needs a walking cane, that's it.;;;
+22b9aae7;;;\C[1]Robin:\C[0]<br>Motherfucker you DESTROYED him.<br>And still asked for the money.<br>What the fuck.;;;
+c50ae8bc;;;\C[1]Suzan:\C[0]<br>...Wouldn't you?;;;
+de8aea40;;;\C[1]Robin:\C[0]<br>I mean...;;;
+25425b19;;;\C[1]Suzan:\C[0]<br>Wouldn't you.;;;
+10e56090;;;\C[1]Joe:\C[0]<br>God, I wish I was the walking cane guy.;;;
+8f0f0cdd;;;You feel a very menacing<br>figure moving from far away.;;;
+b5b3ddaf;;;It's too dark.<br>You can't describe what it is.;;;
+9baa4789;;;It walks at a weird and unstable rhythm.;;;
+d197d966;;;It is slowly crawling in your direction.;;;
+ad0b1050;;;It's big. Very big.<br>You feel too scared to even move.;;;
+37b318e0;;;But even if you weren't scared, you feel like you<br>couldn't run away from it anyway.;;;
+3989306b;;;The thing is looking at you.<br>Waiting for something.;;;
+35ef048a;;;\C[2]Lenny:\C[0]<br>Just reveal yourself already.;;;
+cfd0db82;;;\C[1]Lenny:\C[0]<br>...Why are you taking this long?;;;
+ea9654e0;;;\C[1]Lenny:\C[0]<br>...I don't have all day.;;;
+e7dccb32;;;\C[1]Lenny:\C[0]<br>...Hello??;;;
+53c44f90;;;\C[1]???:\C[0]<br>WHO THE FUCK ARE YOU!!!??;;;
+9e18af79;;;\C[2]Lenny:\C[0]<br>Who the fuck are YOU??;;;
+d9d1d92a;;;\C[1]Maria:\C[0]<br>You are very rude, I like it!!<br>My name's \C[3]Maria\C[0]! The summoner!!;;;
+a4e8861e;;;\C[1]Maria:\C[0]<br>Do you have any scrolls?<br>You can use them to summon things!;;;
+d2e45c1b;;;\C[1]Lenny:\C[0]<br>And who are YOU??;;;
+725294d7;;;\C[2]Lenny:\C[0]<br>Um...Lenny.;;;
+fb986c78;;;\C[1]Maria:\C[0]<br>Well met!<br>My name's \C[3]Maria\C[0]! The summoner!!;;;
+462470bb;;;\C[2]Lenny:\C[0]<br>Good.;;;
+a1d5f1e5;;;\C[1]Lenny:\C[0]<br>Um... I... don't know??;;;
+000ca57a;;;\C[1]???:\C[0]<br>You don't know who you are??<br>That's so miserable, I like it!;;;
+390116ce;;;\C[1]Maria:\C[0]<br>I know who I am, though!<br>My name's \C[3]Maria\C[0]! The summoner!!;;;
+1ee46463;;;\C[1]Lenny:\C[0]<br>Um... I... A-Ah..;;;
+1e71c2d4;;;\C[1]Maria:\C[0]<br>You know what? Just leave for now.<br>I need to clean some crap!;;;
+151f575f;;;\C[1]Maria:\C[0]<br>BUT COME BACK WITH SCROLLS!!;;;
+92fc5eb2;;;\C[1]Zack:\C[0]<br>Okay. That was fucking awesome.;;;
+919d0539;;;\C[2]Lenny:\C[0]<br>This woman is interesting for sure.;;;
+e0f7511b;;;\C[1]Lenny:\C[0]<br>This woman is... weird.;;;
+c1f4af5a;;;\C[1]Ying:\C[0]<br>Are you okay, big brother?<br>You didn't even say your name.;;;
+8c1422c8;;;\C[1]Beatrice:\C[0]<br>Are you okay?<br>You didn't even say your name.;;;
+ceef5ae8;;;\C[1]Lenny:\C[0]<br>I just had no words to say.;;;
+e1b44edd;;;\C[1]Ying:\C[0]<br>Okay, if we go there again,<br>Let me take the lead.;;;
+d3136ff2;;;\C[1]Beatrice:\C[0]<br>Don't worry. Next time, I will make<br>the choices for you.;;;
+2193bbd0;;;\C[1]Ying:\C[0]<br>Hello!!;;;
+cd1ca8f9;;;\C[1]Beatrice:\C[0]<br>Hey!;;;
+f2c3e9e3;;;\C[1]Maria:\C[0]<br>So, what's gonna be, rude boy!?;;;
+06a57766;;;\C[1]Ying:\C[0]<br>Heya, weird lady!;;;
+2d63c8f2;;;\C[1]Maria:\C[0]<br>What will you do, cute panda!?;;;
+4964bc45;;;\C[1]Beatrice:\C[0]<br>Hello, weird lady.;;;
+8a826ddf;;;\C[1]Maria:\C[0]<br>What do you want, bitch!?;;;
+d099eaca;;;\C[1]Maria:\C[0]<br>So, what's it gonna be, nameless boy!?;;;
+51d996f1;;;What do you want to do?;;;
+60381a5e;;;Scroll of light;;;
+495b9024;;;Scroll of darkness;;;
+7b97a201;;;Just talk;;;
+ed94b74b;;;Nothing;;;
+54bff9c9;;;\C[1]Maria:\C[0]<br>...do you even have any scrolls, little boy?;;;
+c20d5e9a;;;Maria checks your body looking for any scrolls.<br>She didn't ask before doing so.<br>It feels weird.;;;
+474f8456;;;\C[1]Maria:\C[0]<br>YES!;;;
+a61518e4;;;\C[1]Maria:\C[0]<br>Y E S !!!;;;
+03bd4bd2;;;Maria consumes one scroll of light.<br>She eats it whole.;;;
+2fb03c44;;;You feel like you missed something important.;;;
+3b23f0a6;;;\C[1]Maria:\C[0]<br>Your little angel cat lady is very very dead,<br>but thanks for giving me her scroll anyway!;;;
+b2a4c75f;;;Nothing happened.<br>There is nothing else to learn.;;;
+521cc9f2;;;\C[1]???:\C[0]<br>Oh my, oh my!<br>Someone summoned me!;;;
+87789183;;;\C[1]Zack:\C[0]<br>What's this? She is not a demon?;;;
+2e75d87f;;;\C[2]Lenny:\C[0]<br>So I didn't summon a demon this time?;;;
+48824956;;;\C[1]Lenny:\C[0]<br>What's this? Is she not a demon?;;;
+4af58b88;;;\C[2]Lenny:\C[0]<br>...Not a demon, though?;;;
+5f9da5cf;;;\C[1]Keila:\C[0]<br>Me? A demon??? Hahah, you are so funny!<br>I am \C[3]Keila\C[0], an angel from the sky!!;;;
+a7a6ebed;;;\C[1]Keila:\C[0]<br>Well then, well then!<br>Who wants a miracle!?;;;
+6da55df6;;;\C[2]Lenny:\C[0]<br>So there are no demons without angels.<br>...Huh.;;;
+5a233d96;;;\C[1]Lenny:\C[0]<br>If demons actually exist,<br>it has to be the same for angels.;;;
+9906dfc5;;;\C[2]Lenny:\C[0]<br>If demons actually exist,<br>it has to be the same for angels.;;;
+9f4ad2b2;;;\C[1]Lenny:\C[0]<br>Huh. I forgot about this.<br>If demons actually exist,<br>it has to be the same for angels.;;;
+11573f43;;;\C[1]Maria:\C[0]<br>No, you don't have any.<br>Stop messing around.;;;
+6802333f;;;Maria consumes one scroll of darkness.<br>She eats it whole.;;;
+f0868a0a;;;\C[1]Maria:\C[0]<br>Your very scary almost invisible monster is<br>long gone, but thanks for the scroll anyway!;;;
+0d2d9282;;;Something doesn't feel right.;;;
+1db2be5e;;;You are being watched.<br>Not only by Maria, but also...<br>Also another entity.;;;
+43c52409;;;\C[1]???:\C[0]<br>...WHY...;;;
+c0cedc0f;;;This being is not physical.<br>It is everywhere in the room.<br>It is all around you.;;;
+6863ea0d;;;It embraces you.<br>There is nowhere to run.;;;
+a6b03767;;;\C[1]???:\C[0]<br>...WHY DID YOU SUMMON ME??;;;
+a2dfe713;;;\C[1]Maria:\C[0]<br>...What was that all about??<br>It was kinda fun to watch though.;;;
+6dec0f43;;;\C[1]Maria:\C[0]<br>No, you don't.<br>Stop messing around.;;;
+db52cde5;;;\C[1]Maria:\C[0]<br>Seems like both the creepy monster<br>and the angel are maxed out, huh.;;;
+16f06f74;;;\C[1]Maria:\C[0]<br>I guess I don't have<br>anything else to do here, then.;;;
+3bfae700;;;\C[1]Maria:\C[0]<br>Can I join you in your adventure or wathever?;;;
+4daa7349;;;Yes;;;
+f22e0cbd;;;No;;;
+dcab5958;;;\C[1]Maria:\C[0]<br>Well, that sucks.;;;
+4f1883f9;;;\C[1]Maria:\C[0]<br>Uuuuuhh... I got nothing to say.<br>Wait. Ass. I love ass.;;;
+720401f8;;;\C[1]Maria:\C[0]<br>Okay, whatever.;;;
+30c271a3;;;\C[1]Maria:\C[0]<br>Didn't you notice?<br>There is nothing left here.;;;
+ddfc7545;;;Can't enter from this side of the door.<br>It's stuck.;;;
+4b3be4fb;;;\C[1]???:\C[0]<br>So... I've finally found you.;;;
+93c14963;;;\C[2]Lenny:\C[0]<br>Who the hell are you.;;;
+6cad6c6b;;;\C[1]Lenny:\C[0]<br>Uuhmmm hey there.<br>I'm sorry, but who are you?;;;
+7238e0ae;;;\C[1]Kanna:\C[0]<br>I am Kanna.<br>Your worst nightmare!;;;
+6bb7ac68;;;\C[1]Kanna:\C[0]<br>*Teleports behind you*;;;
+87d1d4a8;;;\C[1]Zack:\C[0]<br>...Did she actually say<br>*teleports behind you* out loud???;;;
+e22ee3d9;;;\C[1]Leorio:\C[0]<br>Yes!;;;
+c9fd6e14;;;\C[1]Matias:\C[0]<br>I have no words.;;;
+7fd2a6b9;;;\C[2]Lenny:\C[0]<br>...Did she ACTUALLY do this??;;;
+c57432b3;;;\C[1]Lenny:\C[0]<br>She didn't even teleport.;;;
+59e5dabe;;;\C[1]Kanna:\C[0]<br>You won't be so lucky next time, you hear!?<br>I am Kanna, your worst nightmare!!<br>Don't you forget.;;;
+c27adae1;;;Kanna managed to run away.<br>Mantises are faster than you thought.;;;
+72cb617b;;;Stick found.;;;
+d7d3a9b7;;;There is something written on this piece of paper.<br>It's written \C[3]"4NG3L"\C[0]. Whatever that means.;;;
+6fd24327;;;\C[1]???:\C[0]<br>Whatever the rabbit is doing,<br>please let her keep at it.;;;
+708bd1da;;;\C[1]???:\C[0]<br>I'm reaching it.;;;
+ad6c65d5;;;There is something written on this piece of paper.<br>It's written \C[3]"suFFer"\C[0]. Whatever that means.;;;
+de17a6dd;;;You found one empty bottle.;;;

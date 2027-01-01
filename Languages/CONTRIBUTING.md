@@ -1,9 +1,9 @@
 # Translating the game
 
-Each folder here is one language. Open any `.txt` file in a text editor or
-spreadsheet program. Each line has three parts, separated by Tabs:
+Each folder here is one language. Open any `.txt` file in a text editor. Each
+line has three parts, separated by `;;;`:
 
-    ID	English	Translation
+    ID;;;English;;;Translation
 
 - Write only in the third part. Leave the ID and the English as they are.
 - An empty translation shows the English in game.

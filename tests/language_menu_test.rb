@@ -9,9 +9,9 @@ class LanguageMenuTest < EventTestCase
     Dir.mkdir(Lang.dir)
     { 'en' => 'English', 'es' => 'Español' }.each do |code, name|
       Dir.mkdir(File.join(Lang.dir, code))
-      File.write(File.join(Lang.dir, code, 'info.txt'), "name\t#{name}\n", :encoding => 'UTF-8')
+      File.write(File.join(Lang.dir, code, 'info.txt'), "name;;;#{name}\n", :encoding => 'UTF-8')
       next if code == 'en'
-      File.write(File.join(Lang.dir, code, 'menus.txt'), "id\tYes\tSí\n", :encoding => 'UTF-8')
+      File.write(File.join(Lang.dir, code, 'menus.txt'), "id;;;Yes;;;Sí\n", :encoding => 'UTF-8')
     end
   end
 

@@ -1,46 +1,42 @@
-# Event: murhynok
-067442b4	\C[1]???:\C[0]<br>Are you looking for some...<br>Good stuff?	
-c4ecd32f	\C[1]???:\C[0]<br>25 sticks, now or never.	
-f22e0cbd	No	
-4daa7349	Yes	
-93416049	\C[1]???:\C[0]<br>Get lost.	
-766cb30a	You gave him 25 sticks.	
-cc679eb0	\C[1]???:\C[0]<br>Good.	
-deb8278b	\C[1]???:\C[0]<br>No refunds.	
-0b1d50c1	\C[1]???:\C[0]<br>You don't have enough sticks!!	
-e3d2dd3a	\C[1]???:\C[0]<br>I am not dealing with lame ass losers like you.	
-cd07bf15	\C[1]Robin:\C[0]<br>If this stick isn't more powerful than<br>a normal stick, I'll get really mad.	
-069ef840	\C[2]Lenny:\C[0]<br>This actually has more attack.<br>Exactly one point higher.	
-d1c85209	\C[1]Lenny:\C[0]<br>It has more attack than the normal one.<br>Exactly one point higher.	
-97907b8d	\C[1]Yui:\C[0]<br>Oh my god, that's a \C[3]golden stick\C[0].	
-d5390562	\C[2]Lenny:\C[0]<br>Is this a \C[3]golden stick\C[0]?	
-9d63eee4	\C[2]Lenny:\C[0]<br>Why.	
-6fda8b32	\C[1]Lenny:\C[0]<br>Is this a... \C[3]golden stick\C[0]??	
-dab39079	\C[1]Matias:\C[0]<br>Okay, what.	
-f662ba30	\C[1]Beatrice:\C[0]<br>Okay, why.	
-5ea9fef8	\C[1]Maria:\C[0]<br>What a waste of time!!<br>I love it.	
-e2e00600	\C[1]Yui:\C[0]<br>Seriously, that's a \C[3]golden stick\C[0].	
-d83ebcbe	\C[1]Zack:\C[0]<br>Do you think this has any use at all?<br>Aside from braggin' rights, of course.	
-a77a86b2	\C[1]Yui:\C[0]<br>Please equip me with the \C[3]golden stick\C[0].	
-e55c70b1	The suspicious dude disappeared.	
-# Event: EV002
-# Event: hazel
-c371ed83	\C[1]???:\C[0]<br>Yooooooo!!<br>Aren't you the famous \C[3]Demon Warrior\C[0]?	
-d104576a	\C[1]Zack:\C[0]<br>That's a very cool name,<br>so HAS to be me, right??	
-7d222ebf	\C[1]???:\C[0]<br>Not you, nerd. The yellow boy!	
-325a530d	\C[2]Lenny:\C[0]<br>Me?? Maybe.	
-29d53be1	\C[1]Lenny:\C[0]<br>Me?? No way.	
-a6407078	\C[1]???:\C[0]<br>Yo. I'm your biggest fan.<br>Keep beating up those cops!!	
-05493599	\C[1]???:\C[0]<br>\C[3]DEMON WARRIOR\C[0] I WILL SUCK YOUR DICK AND BALLS!!!!!!!!!	
-29e75008	\C[1]???:\C[0]<br>MY SKIN MOISTURIZER AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA	
-d96d9e5b	\C[1]???:\C[0]<br>MY SKIN MOISTURIZER YES	
-c37159d1	You gave her the skin moisturizer.	
-68416e36	\C[1]???:\C[0]<br>HERE!!!	
-3a0e7f27	You got a vintage VHS tape.	
-e1e69976	\C[1]???:\C[0]<br>PLEASE SEND IT TO THE \C[3]POLICE COMMANDER\C[0] !!!<br>SHE HAS A THING FOR OLD PORN TAPES !!!	
-c8b33f1f	\C[1]???:\C[0]<br>Keep it up, \C[3]Demon Warrior\C[0]!!	
-# Event: watermelons2
-7cdae6e6	\C[2]Lenny:\C[0]<br>This is just blood.	
-2447e1f7	\C[1]Lenny:\C[0]<br>...Watermelons.	
-63a47f9c	\C[2]Lenny:\C[0]<br>Watermelons, huh.	
-421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
+067442b4;;;\C[1]???:\C[0]<br>Are you looking for some...<br>Good stuff?;;;
+c4ecd32f;;;\C[1]???:\C[0]<br>25 sticks, now or never.;;;
+f22e0cbd;;;No;;;
+4daa7349;;;Yes;;;
+93416049;;;\C[1]???:\C[0]<br>Get lost.;;;
+766cb30a;;;You gave him 25 sticks.;;;
+cc679eb0;;;\C[1]???:\C[0]<br>Good.;;;
+deb8278b;;;\C[1]???:\C[0]<br>No refunds.;;;
+0b1d50c1;;;\C[1]???:\C[0]<br>You don't have enough sticks!!;;;
+e3d2dd3a;;;\C[1]???:\C[0]<br>I am not dealing with lame ass losers like you.;;;
+cd07bf15;;;\C[1]Robin:\C[0]<br>If this stick isn't more powerful than<br>a normal stick, I'll get really mad.;;;
+069ef840;;;\C[2]Lenny:\C[0]<br>This actually has more attack.<br>Exactly one point higher.;;;
+d1c85209;;;\C[1]Lenny:\C[0]<br>It has more attack than the normal one.<br>Exactly one point higher.;;;
+97907b8d;;;\C[1]Yui:\C[0]<br>Oh my god, that's a \C[3]golden stick\C[0].;;;
+d5390562;;;\C[2]Lenny:\C[0]<br>Is this a \C[3]golden stick\C[0]?;;;
+9d63eee4;;;\C[2]Lenny:\C[0]<br>Why.;;;
+6fda8b32;;;\C[1]Lenny:\C[0]<br>Is this a... \C[3]golden stick\C[0]??;;;
+dab39079;;;\C[1]Matias:\C[0]<br>Okay, what.;;;
+f662ba30;;;\C[1]Beatrice:\C[0]<br>Okay, why.;;;
+5ea9fef8;;;\C[1]Maria:\C[0]<br>What a waste of time!!<br>I love it.;;;
+e2e00600;;;\C[1]Yui:\C[0]<br>Seriously, that's a \C[3]golden stick\C[0].;;;
+d83ebcbe;;;\C[1]Zack:\C[0]<br>Do you think this has any use at all?<br>Aside from braggin' rights, of course.;;;
+a77a86b2;;;\C[1]Yui:\C[0]<br>Please equip me with the \C[3]golden stick\C[0].;;;
+e55c70b1;;;The suspicious dude disappeared.;;;
+c371ed83;;;\C[1]???:\C[0]<br>Yooooooo!!<br>Aren't you the famous \C[3]Demon Warrior\C[0]?;;;
+d104576a;;;\C[1]Zack:\C[0]<br>That's a very cool name,<br>so HAS to be me, right??;;;
+7d222ebf;;;\C[1]???:\C[0]<br>Not you, nerd. The yellow boy!;;;
+325a530d;;;\C[2]Lenny:\C[0]<br>Me?? Maybe.;;;
+29d53be1;;;\C[1]Lenny:\C[0]<br>Me?? No way.;;;
+a6407078;;;\C[1]???:\C[0]<br>Yo. I'm your biggest fan.<br>Keep beating up those cops!!;;;
+05493599;;;\C[1]???:\C[0]<br>\C[3]DEMON WARRIOR\C[0] I WILL SUCK YOUR DICK AND BALLS!!!!!!!!!;;;
+29e75008;;;\C[1]???:\C[0]<br>MY SKIN MOISTURIZER AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA;;;
+d96d9e5b;;;\C[1]???:\C[0]<br>MY SKIN MOISTURIZER YES;;;
+c37159d1;;;You gave her the skin moisturizer.;;;
+68416e36;;;\C[1]???:\C[0]<br>HERE!!!;;;
+3a0e7f27;;;You got a vintage VHS tape.;;;
+e1e69976;;;\C[1]???:\C[0]<br>PLEASE SEND IT TO THE \C[3]POLICE COMMANDER\C[0] !!!<br>SHE HAS A THING FOR OLD PORN TAPES !!!;;;
+c8b33f1f;;;\C[1]???:\C[0]<br>Keep it up, \C[3]Demon Warrior\C[0]!!;;;
+7cdae6e6;;;\C[2]Lenny:\C[0]<br>This is just blood.;;;
+2447e1f7;;;\C[1]Lenny:\C[0]<br>...Watermelons.;;;
+63a47f9c;;;\C[2]Lenny:\C[0]<br>Watermelons, huh.;;;
+421f8897;;;\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.;;;

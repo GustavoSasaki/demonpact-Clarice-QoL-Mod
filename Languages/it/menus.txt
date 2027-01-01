@@ -1,108 +1,108 @@
 # Vocab
-f7cec497	Buy	
-3bac7f43	Sell	
-51bac044	Cancel	
-b6b33c92	Possession	
-82cfd4d0	Current Exp	
-5199d8ee	To Next %s	
-f53da600	Where to save?	
-f72055d4	Where to load?	
-0c3c8f59	Slot	
-af796b4b	%s's team	
-3298a77b	%s stands in your way.	
-627a290f	%s got the upper hand!	
-e9f72f46	%s was surprised!	
-402ae329	%s is trying to escape!	
-820c8baa	Shit! didn't work.	
-d9ba7ae2	You survived.	
-37a2ff0c	You're all knocked out.	
-8b0525da	%s EXP received!	
-a3f52980	You found %s\G.	
-5592780f	%s found!	
-1db6ed31	%s is now %s %s!	
-c5aea0a1	%s learned!	
-0a776eab	%s uses %s!	
-7a09c9be	HOLY SHIT!!	
-803ea4e2	%s took %s damage!	
-957786a3	%s recovered %s %s!	
-cd6c09de	%s gained %s %s!	
-ec04b9e0	%s lost %s %s!	
-15c30592	%s was drained %s %s!	
-e40e9ad1	%s didn't feel anything.	
-428d6449	WRONG! %s didn't even hit.	
-b08a69a9	%s's %s was drained by %s!	
-e8c30fc4	%s didn't feel anything!!	
-8dddab52	%s evaded the attack!	
-67331e32	%s nullified the magic!	
-10e9570d	%s reflected the magic!	
-2e02c06b	%s counterattacked!	
-a760c871	%s protected %s!	
-99f7642f	%s's %s went up!	
-93c6ebaa	%s's %s went down!	
-e839aa59	%s's %s returned to normal.	
-efa9835e	But nothing happened to %s???	
-0c1085ae	error 404: eat shit.	
+f7cec497;;;Buy;;;
+3bac7f43;;;Sell;;;
+51bac044;;;Cancel;;;
+b6b33c92;;;Possession;;;
+82cfd4d0;;;Current Exp;;;
+5199d8ee;;;To Next %s;;;
+f53da600;;;Where to save?;;;
+f72055d4;;;Where to load?;;;
+0c3c8f59;;;Slot;;;
+af796b4b;;;%s's team;;;
+3298a77b;;;%s stands in your way.;;;
+627a290f;;;%s got the upper hand!;;;
+e9f72f46;;;%s was surprised!;;;
+402ae329;;;%s is trying to escape!;;;
+820c8baa;;;Shit! didn't work.;;;
+d9ba7ae2;;;You survived.;;;
+37a2ff0c;;;You're all knocked out.;;;
+8b0525da;;;%s EXP received!;;;
+a3f52980;;;You found %s\G.;;;
+5592780f;;;%s found!;;;
+1db6ed31;;;%s is now %s %s!;;;
+c5aea0a1;;;%s learned!;;;
+0a776eab;;;%s uses %s!;;;
+7a09c9be;;;HOLY SHIT!!;;;
+803ea4e2;;;%s took %s damage!;;;
+957786a3;;;%s recovered %s %s!;;;
+cd6c09de;;;%s gained %s %s!;;;
+ec04b9e0;;;%s lost %s %s!;;;
+15c30592;;;%s was drained %s %s!;;;
+e40e9ad1;;;%s didn't feel anything.;;;
+428d6449;;;WRONG! %s didn't even hit.;;;
+b08a69a9;;;%s's %s was drained by %s!;;;
+e8c30fc4;;;%s didn't feel anything!!;;;
+8dddab52;;;%s evaded the attack!;;;
+67331e32;;;%s nullified the magic!;;;
+10e9570d;;;%s reflected the magic!;;;
+2e02c06b;;;%s counterattacked!;;;
+a760c871;;;%s protected %s!;;;
+99f7642f;;;%s's %s went up!;;;
+93c6ebaa;;;%s's %s went down!;;;
+e839aa59;;;%s's %s returned to normal.;;;
+efa9835e;;;But nothing happened to %s???;;;
+0c1085ae;;;error 404: eat shit.;;;
 # Mod
-e8e99fb8	Original, harder story	
-ee1949fe	Upgrades G0R5's skills	
-5a8d3788	Easy mode: +50 HP for all	
-ad2abae1	Walk through walls	
-66b189bf	Save-chan joins	
-495b9024	Scroll of darkness	
-576dcca4	10 sticks	
-e82924c0	1 bullet	
-a69d23f1	10 used socks	
-8b380c22	Willow joins	
-1fe123b7	Terry joins	
-4b91ca83	Ingrid joins	
-b433c342	Young George joins	
-60381a5e	Scroll of light	
-72915782	Neo Soul Spear	
-e7f8bbab	Goiaba joins	
-6f2533b9	5000 bucks, cheater's licence	
-0cbe9493	3 defeat points	
-e00dcca1	The STOOPID DEBUG ITEM	
-94e16d72	1 victory point	
-446b158e	The Cross	
-fbe18f26	Golden stick	
-8aed4476	Abomination counter +20	
-f4b86e59	Clarice joins	
-d0ba1435	Most characters join	
-02e762c2	DON'T IGNORE ME	
-47c7543f	Julia	
-68b68e6f	Demonpact: Zack	
-d3155935	Sack boy	
-6e60c1bf	Corrupted	
-bd4fa3b1	It didn't matter in the end	
-c5a67461	Marionette	
-dcafae4d	See you again	
-934e9d29	One step left	
-5f0cb7ac	That's about it	
-bacaca54	Nah	
-8a175b48	Sure	
-15d7af76	Write down	
-ebe00642	\C[27]Do you know any... \C[3]secret code\C[27]?	
-5f954c15	\C[27]Nevermind.	
-3bce1520	\C[3]You can skip text already seen<br>by holding Esc or C.	
-7e9882bf	\C[27]Don't go near guava trees,<br>they will hit you.	
-2893098f	\C[27](Just a joke, the code recruits<br>most of the characters.)	
-73e6a328	\C[27]The naKAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?	
-4daa7349	Yes	
-f22e0cbd	No	
-e76a1a13	\C[27]Not possible: %s.	
-7ceea31b	Apply	
-4b1efc02	active	
-4593f318	new game only	
-efcb133d	Use the ticked codes.	
-240fa0be	Not discovered yet.	
-81ac9f4a	Locked: %s	
-a2ced8fc	clashes with %s	
-a15985ac	Clarice is in the party	
-a2ea6886	Save-chan is in the party	
-582f78da	you can walk through walls	
-32c4b942	Endings	
-3a68b032	Nothing has been said yet.	
-a546e167	\C[3]Book:\C[0]<br>You can also click to walk, and turn on<br>\C[3]Caps Lock\C[0] to always dash. On the map, press<br>\C[3]L\C[0] or middle click to read what was said.	
-b4e65d18	\C[3]Book:\C[0]<br>To see an enemy's status effects in a fight,<br>point your mouse at it. The number shows the<br>turns left.	
-be71db72	Press \C[3]T\C[0] and \C[3]P\C[0] together on the map<br>to teleport without opening the menu.	
-2dad13e3	Language	
+e8e99fb8;;;Original, harder story;;;
+ee1949fe;;;Upgrades G0R5's skills;;;
+5a8d3788;;;Easy mode: +50 HP for all;;;
+ad2abae1;;;Walk through walls;;;
+66b189bf;;;Save-chan joins;;;
+495b9024;;;Scroll of darkness;;;
+576dcca4;;;10 sticks;;;
+e82924c0;;;1 bullet;;;
+a69d23f1;;;10 used socks;;;
+8b380c22;;;Willow joins;;;
+1fe123b7;;;Terry joins;;;
+4b91ca83;;;Ingrid joins;;;
+b433c342;;;Young George joins;;;
+60381a5e;;;Scroll of light;;;
+72915782;;;Neo Soul Spear;;;
+e7f8bbab;;;Goiaba joins;;;
+6f2533b9;;;5000 bucks, cheater's licence;;;
+0cbe9493;;;3 defeat points;;;
+e00dcca1;;;The STOOPID DEBUG ITEM;;;
+94e16d72;;;1 victory point;;;
+446b158e;;;The Cross;;;
+fbe18f26;;;Golden stick;;;
+8aed4476;;;Abomination counter +20;;;
+f4b86e59;;;Clarice joins;;;
+d0ba1435;;;Most characters join;;;
+02e762c2;;;DON'T IGNORE ME;;;
+47c7543f;;;Julia;;;
+68b68e6f;;;Demonpact: Zack;;;
+d3155935;;;Sack boy;;;
+6e60c1bf;;;Corrupted;;;
+bd4fa3b1;;;It didn't matter in the end;;;
+c5a67461;;;Marionette;;;
+dcafae4d;;;See you again;;;
+934e9d29;;;One step left;;;
+5f0cb7ac;;;That's about it;;;
+bacaca54;;;Nah;;;
+8a175b48;;;Sure;;;
+15d7af76;;;Write down;;;
+ebe00642;;;\C[27]Do you know any... \C[3]secret code\C[27]?;;;
+5f954c15;;;\C[27]Nevermind.;;;
+3bce1520;;;\C[3]You can skip text already seen<br>by holding Esc or C.;;;
+7e9882bf;;;\C[27]Don't go near guava trees,<br>they will hit you.;;;
+2893098f;;;\C[27](Just a joke, the code recruits<br>most of the characters.);;;
+73e6a328;;;\C[27]The naKAMA secret code is from the QoL mod,<br>it is not from the base game.<br>Do you want to activate it?;;;
+4daa7349;;;Yes;;;
+f22e0cbd;;;No;;;
+e76a1a13;;;\C[27]Not possible: %s.;;;
+7ceea31b;;;Apply;;;
+4b1efc02;;;active;;;
+4593f318;;;new game only;;;
+efcb133d;;;Use the ticked codes.;;;
+240fa0be;;;Not discovered yet.;;;
+81ac9f4a;;;Locked: %s;;;
+a2ced8fc;;;clashes with %s;;;
+a15985ac;;;Clarice is in the party;;;
+a2ea6886;;;Save-chan is in the party;;;
+582f78da;;;you can walk through walls;;;
+32c4b942;;;Endings;;;
+3a68b032;;;Nothing has been said yet.;;;
+a546e167;;;\C[3]Book:\C[0]<br>You can also click to walk, and turn on<br>\C[3]Caps Lock\C[0] to always dash. On the map, press<br>\C[3]L\C[0] or middle click to read what was said.;;;
+b4e65d18;;;\C[3]Book:\C[0]<br>To see an enemy's status effects in a fight,<br>point your mouse at it. The number shows the<br>turns left.;;;
+be71db72;;;Press \C[3]T\C[0] and \C[3]P\C[0] together on the map<br>to teleport without opening the menu.;;;
+2dad13e3;;;Language;;;

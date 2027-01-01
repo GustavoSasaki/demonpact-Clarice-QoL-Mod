@@ -1,68 +1,52 @@
-# Event: EV001
-# Event: EV002
-# Event: Save
-50854b07	\C[2]Load-chan:\C[0]<br>I'm sorry.	
-2dc29d4d	Later	
-a1ef8907	Let's talk	
-6dd64267	\C[2]Load-chan:\C[0]<br>I've failed.<br>I was so sure that I could do it.	
-0bc4a475	\C[2]Load-chan:\C[0]<br>But it didn't matter in the end.<br>Nothing matters.	
-204ce6eb	\C[2]Load-chan:\C[0]<br>You can't defeat Richard.<br>He is that powerful.	
-bc0d169b	\C[2]Load-chan:\C[0]<br>Now, the other guy, \C[3]Erick\C[0]...<br>I don't even want to think about him.	
-2e94c94c	\C[2]Load-chan:\C[0]<br>I have no idea of how to fight against them.	
-b921a373	\C[2]Load-chan:\C[0]<br>Maybe you should just close the game.	
-651ac7d5	\C[2]Load-chan:\C[0]<br>Didn't matter in the end.<br>Nothing matters.	
-# Event: youg G
-53f257bd	\C[1]Young G:\C[0]<br>You know, sometimes it's better<br>to leave old things in the past.	
-dc1e3cbe	\C[1]Young G:\C[0]<br>You can only enjoy what's new after you do that.	
-# Event: EV005
-# Event: EV006
-2e26699e	Doesn't turn on.	
-# Event: EV007
-# Event: EV008
-# Event: EV009
-690bfaa0	Doesn't look so comfy.	
-# Event: EV010
-# Event: EV011
-# Event: TRASH
-9ac74c30	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I am just a neat little easter egg.<br>No serious dialog. I'm sorry.	
-b642c788	\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I can flex all my muscles if that makes you<br>feel better though.	
-# Event: EV013
-19c4e2c2	Nell and Zack are clearly chatting.<br>Do you wanna eavesdrop?	
-f22e0cbd	No	
-c9402c75	NO	
-f5ade33e	That's wrong	
-009326d6	...Yes	
-1cf46887	You chose to respect their privacy.	
-a8734c3f	You chose to do the right thing.	
-a14c984c	\C[1]Zack:\C[0]<br>...So.	
-8db1b8e1	\C[2]Nell:\C[0]<br>We are finally together.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
-541d96d8	\C[1]Zack:\C[0]<br>Nell.<br>What do you want from me?	
-b875dcd0	\C[2]Nell:\C[0]<br>I want YOU.<br>At my side.	
-05c89af3	\C[1]Zack:\C[0]<br>Why.	
-37a82b09	\C[2]Nell:\C[0]<br>I know you want me too.<br>Stop pretending.	
-cf8818dd	\C[2]Nell:\C[0]<br>You promised to show me<br>how how beautiful life can be.	
-5a0d9e85	\C[2]Nell:\C[0]<br>You can't do that if<br>you aren't at my side.	
-5bb613d5	\C[2]Nell:\C[0]<br>Didn't you know?<br>You saved my life.	
-09682791	\C[2]Nell:\C[0]<br>I owe you that.<br>That's why I'm yours.	
-4ed41c3b	\C[2]Nell:\C[0]<br>The world I knew before meeting<br>you felt incomplete.	
-43e9a8b5	\C[2]Nell:\C[0]<br>You are the missing piece.	
-6111a094	\C[2]Nell:\C[0]<br>You show me things I would never see.	
-6253388d	\C[2]Nell:\C[0]<br>You made my days... brighter.<br>More colorful.	
-8e1fad68	\C[2]Nell:\C[0]<br>I need you.	
-e759cc6a	You decide to stop.	
-e89ce173	Zack learned "Infuriate".	
-923ffdba	Zack learned "Bulk up".	
-c80232e0	Zack learned "Wholesome Hug" and "Lovespread".	
-4f146bbd	Zack's MP increased by 50 points permanently.	
-13323112	Nell's HP increased by 30 points permanently.	
-08f61a35	Nell learned "Mana cannon".	
-6234174d	Nell learned "RAISE THE DEAD".	
-d6f00c03	Nell learned "OMEGA DEATH".	
-# Event: youg G
-b7354cdf	\C[1]Ingrid:\C[0]<br>You know I'm supposed to be \C[3]very evil\C[0], right?<br>Why are you trying to talk with ME, of all people?	
-# Event: TRASH
-3a62da25	\C[1]Willow:\C[0]<br>By the way!<br>Goiaba says "thank you for giving me money".	
-1c567078	\C[27]True.	
-# Event: Terry
-e511ade4	\C[1]Terry:\C[0]<br>I guess some people rather have<br>a goth BF thand a goth GF.	
+50854b07;;;\C[2]Load-chan:\C[0]<br>I'm sorry.;;;
+2dc29d4d;;;Later;;;
+a1ef8907;;;Let's talk;;;
+6dd64267;;;\C[2]Load-chan:\C[0]<br>I've failed.<br>I was so sure that I could do it.;;;
+0bc4a475;;;\C[2]Load-chan:\C[0]<br>But it didn't matter in the end.<br>Nothing matters.;;;
+204ce6eb;;;\C[2]Load-chan:\C[0]<br>You can't defeat Richard.<br>He is that powerful.;;;
+bc0d169b;;;\C[2]Load-chan:\C[0]<br>Now, the other guy, \C[3]Erick\C[0]...<br>I don't even want to think about him.;;;
+2e94c94c;;;\C[2]Load-chan:\C[0]<br>I have no idea of how to fight against them.;;;
+b921a373;;;\C[2]Load-chan:\C[0]<br>Maybe you should just close the game.;;;
+651ac7d5;;;\C[2]Load-chan:\C[0]<br>Didn't matter in the end.<br>Nothing matters.;;;
+53f257bd;;;\C[1]Young G:\C[0]<br>You know, sometimes it's better<br>to leave old things in the past.;;;
+dc1e3cbe;;;\C[1]Young G:\C[0]<br>You can only enjoy what's new after you do that.;;;
+2e26699e;;;Doesn't turn on.;;;
+690bfaa0;;;Doesn't look so comfy.;;;
+9ac74c30;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I am just a neat little easter egg.<br>No serious dialog. I'm sorry.;;;
+b642c788;;;\C[1]THE LEGENDARY TRASH MAN:\C[0]<br>I can flex all my muscles if that makes you<br>feel better though.;;;
+19c4e2c2;;;Nell and Zack are clearly chatting.<br>Do you wanna eavesdrop?;;;
+f22e0cbd;;;No;;;
+c9402c75;;;NO;;;
+f5ade33e;;;That's wrong;;;
+009326d6;;;...Yes;;;
+1cf46887;;;You chose to respect their privacy.;;;
+a8734c3f;;;You chose to do the right thing.;;;
+a14c984c;;;\C[1]Zack:\C[0]<br>...So.;;;
+8db1b8e1;;;\C[2]Nell:\C[0]<br>We are finally together.;;;
+cfabefc4;;;\C[1]Zack:\C[0]<br>...;;;\C[1]Zack:\C[0]<br>...
+541d96d8;;;\C[1]Zack:\C[0]<br>Nell.<br>What do you want from me?;;;
+b875dcd0;;;\C[2]Nell:\C[0]<br>I want YOU.<br>At my side.;;;
+05c89af3;;;\C[1]Zack:\C[0]<br>Why.;;;
+37a82b09;;;\C[2]Nell:\C[0]<br>I know you want me too.<br>Stop pretending.;;;
+cf8818dd;;;\C[2]Nell:\C[0]<br>You promised to show me<br>how how beautiful life can be.;;;
+5a0d9e85;;;\C[2]Nell:\C[0]<br>You can't do that if<br>you aren't at my side.;;;
+5bb613d5;;;\C[2]Nell:\C[0]<br>Didn't you know?<br>You saved my life.;;;
+09682791;;;\C[2]Nell:\C[0]<br>I owe you that.<br>That's why I'm yours.;;;
+4ed41c3b;;;\C[2]Nell:\C[0]<br>The world I knew before meeting<br>you felt incomplete.;;;
+43e9a8b5;;;\C[2]Nell:\C[0]<br>You are the missing piece.;;;
+6111a094;;;\C[2]Nell:\C[0]<br>You show me things I would never see.;;;
+6253388d;;;\C[2]Nell:\C[0]<br>You made my days... brighter.<br>More colorful.;;;
+8e1fad68;;;\C[2]Nell:\C[0]<br>I need you.;;;
+e759cc6a;;;You decide to stop.;;;
+e89ce173;;;Zack learned "Infuriate".;;;
+923ffdba;;;Zack learned "Bulk up".;;;
+c80232e0;;;Zack learned "Wholesome Hug" and "Lovespread".;;;
+4f146bbd;;;Zack's MP increased by 50 points permanently.;;;
+13323112;;;Nell's HP increased by 30 points permanently.;;;
+08f61a35;;;Nell learned "Mana cannon".;;;
+6234174d;;;Nell learned "RAISE THE DEAD".;;;
+d6f00c03;;;Nell learned "OMEGA DEATH".;;;
+b7354cdf;;;\C[1]Ingrid:\C[0]<br>You know I'm supposed to be \C[3]very evil\C[0], right?<br>Why are you trying to talk with ME, of all people?;;;
+3a62da25;;;\C[1]Willow:\C[0]<br>By the way!<br>Goiaba says "thank you for giving me money".;;;
+1c567078;;;\C[27]True.;;;
+e511ade4;;;\C[1]Terry:\C[0]<br>I guess some people rather have<br>a goth BF thand a goth GF.;;;

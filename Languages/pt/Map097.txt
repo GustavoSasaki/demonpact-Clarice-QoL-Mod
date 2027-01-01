@@ -1,47 +1,32 @@
-# Event: EV001
-# Event: EV002
-# Event: EV003
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Yui
-51256804	\C[1]???:\C[0]<br>...yo.	
-ac4dd7db	\C[1]Lenny:\C[0]<br>Hey, Yui! how are you today?	
-4f3771ee	\C[1]Yui:\C[0]<br>...cute.<br>...I kinda like pumpkins.	
-92bcf5c7	\C[1]Zack:\C[0]<br>I dunno, man.<br>Pumpkins taste bad.	
-118bfc34	\C[1]Beatrice:\C[0]<br>But they look good.<br>That's a good trade off in my opinion.	
-80d57846	\C[1]Yui:\C[0]<br>...Anyway.<br>You know what's dumb?	
-86c59fd7	\C[1]Yui:\C[0]<br>...Walking.	
-2993b586	\C[1]Yui:\C[0]<br>...I'm glad I can fly, but...	
-251af8df	\C[1]Yui:\C[0]<br>...It's a pain in the butt anyway.	
-3528c44b	\C[1]Yui:\C[0]<br>...I wish I could just teleport.<br>...But I can't.	
-a95828e9	\C[1]Lenny:\C[0]<br>Yeah, I get you.<br>Maybe. Maybe not.<br>Mostly not, to be honest.	
-ac61bec3	\C[1]Yui:\C[0]<br>...	
-04bf39b7	\C[1]Yui:\C[0]<br>...Anyway, I just learned a spell.	
-eed1c250	\C[1]Yui:\C[0]<br>...You won't teleport.<br>...But you can walk faster.	
-ac7668c7	\C[1]Yui:\C[0]<br>...And you need 10 sticks to...	
-07b7cc62	\C[1]Yui:\C[0]<br>...Wait.	
-32a94680	\C[1]Lenny:\C[0]<br>What?	
-ae0a4236	\C[1]Yui:\C[0]<br>...I already picked up the sticks.<br>...I started last \C[3]Wednesday\C[0] and now<br>I have a crap ton of them...	
-c3499c79	\C[1]Zack:\C[0]<br>...But can you use 10 of these to make<br>us walk faster anyway? please?	
-98502f05	\C[1]Yui:\C[0]<br>NO.	
-503a07a5	\C[1]Yui:\C[0]<br>THEY ARE ALL MINE.	
-44d2e894	\C[1]Zack:\C[0]<br>FUCK.	
-eec3d311	\C[1]Beatrice:\C[0]<br>How old are you, cutie pie?	
-783c0d75	\C[1]Yui:\C[0]<br>...Twelve-and-a-half.	
-9bf9f1e0	\C[1]Beatrice:\C[0]<br>What if I give you candy instead?<br>You like candy, right?	
-068ed376	\C[1]Yui:\C[0]<br>I won't accept no candy from strangers.	
-ff9b4419	\C[1]Beatrice:\C[0]<br>Dammit.	
-049d13f1	\C[1]Lenny:\C[0]<br>I guess it's a lost cause, guys.	
-4fd990dd	\C[1]Zack:\C[0]<br>Are you telling me we have to walk...<br>*gulp* \C[3]N O R M A L L Y \C[0]? ?	
-d0707477	\C[1]Yui:\C[0]<br>...See you later guys.	
-d1f91dc3	\C[1]Yui:\C[0]<br>...I kinda like pumpkins.<br>...Pumpkins are cute.	
-# Event: lixeira
-# Event: noite
-# Event: Pumpkin
-# Event: EV018
-72cb617b	Stick found.	
-# Event: EV019
+51256804;;;\C[1]???:\C[0]<br>...yo.;;;
+ac4dd7db;;;\C[1]Lenny:\C[0]<br>Hey, Yui! how are you today?;;;
+4f3771ee;;;\C[1]Yui:\C[0]<br>...cute.<br>...I kinda like pumpkins.;;;
+92bcf5c7;;;\C[1]Zack:\C[0]<br>I dunno, man.<br>Pumpkins taste bad.;;;
+118bfc34;;;\C[1]Beatrice:\C[0]<br>But they look good.<br>That's a good trade off in my opinion.;;;
+80d57846;;;\C[1]Yui:\C[0]<br>...Anyway.<br>You know what's dumb?;;;
+86c59fd7;;;\C[1]Yui:\C[0]<br>...Walking.;;;
+2993b586;;;\C[1]Yui:\C[0]<br>...I'm glad I can fly, but...;;;
+251af8df;;;\C[1]Yui:\C[0]<br>...It's a pain in the butt anyway.;;;
+3528c44b;;;\C[1]Yui:\C[0]<br>...I wish I could just teleport.<br>...But I can't.;;;
+a95828e9;;;\C[1]Lenny:\C[0]<br>Yeah, I get you.<br>Maybe. Maybe not.<br>Mostly not, to be honest.;;;
+ac61bec3;;;\C[1]Yui:\C[0]<br>...;;;
+04bf39b7;;;\C[1]Yui:\C[0]<br>...Anyway, I just learned a spell.;;;
+eed1c250;;;\C[1]Yui:\C[0]<br>...You won't teleport.<br>...But you can walk faster.;;;
+ac7668c7;;;\C[1]Yui:\C[0]<br>...And you need 10 sticks to...;;;
+07b7cc62;;;\C[1]Yui:\C[0]<br>...Wait.;;;
+32a94680;;;\C[1]Lenny:\C[0]<br>What?;;;
+ae0a4236;;;\C[1]Yui:\C[0]<br>...I already picked up the sticks.<br>...I started last \C[3]Wednesday\C[0] and now<br>I have a crap ton of them...;;;
+c3499c79;;;\C[1]Zack:\C[0]<br>...But can you use 10 of these to make<br>us walk faster anyway? please?;;;
+98502f05;;;\C[1]Yui:\C[0]<br>NO.;;;
+503a07a5;;;\C[1]Yui:\C[0]<br>THEY ARE ALL MINE.;;;
+44d2e894;;;\C[1]Zack:\C[0]<br>FUCK.;;;
+eec3d311;;;\C[1]Beatrice:\C[0]<br>How old are you, cutie pie?;;;
+783c0d75;;;\C[1]Yui:\C[0]<br>...Twelve-and-a-half.;;;
+9bf9f1e0;;;\C[1]Beatrice:\C[0]<br>What if I give you candy instead?<br>You like candy, right?;;;
+068ed376;;;\C[1]Yui:\C[0]<br>I won't accept no candy from strangers.;;;
+ff9b4419;;;\C[1]Beatrice:\C[0]<br>Dammit.;;;
+049d13f1;;;\C[1]Lenny:\C[0]<br>I guess it's a lost cause, guys.;;;
+4fd990dd;;;\C[1]Zack:\C[0]<br>Are you telling me we have to walk...<br>*gulp* \C[3]N O R M A L L Y \C[0]? ?;;;
+d0707477;;;\C[1]Yui:\C[0]<br>...See you later guys.;;;
+d1f91dc3;;;\C[1]Yui:\C[0]<br>...I kinda like pumpkins.<br>...Pumpkins are cute.;;;
+72cb617b;;;Stick found.;;;

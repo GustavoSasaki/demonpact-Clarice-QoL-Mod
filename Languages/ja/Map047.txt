@@ -1,18 +1,14 @@
-# Event: Nell
-026b0825	\C[2]Nell:\C[0]<br>...	
-595599cf	\C[2]???:\C[0]<br>...	
-# Event: EV002
-# Event: Nell
-27f2a618	\C[1]Zack:\C[0]<br>HOLY SHIT PLEASE TAKE ME TO A 30 MINUTE<br>BALL BUSTING SESSION INSTEAD	
-fb4fe0db	\C[2]Lenny:\C[0]<br>What.	
-164aad2a	\C[1]Zack:\C[0]<br>Do not, and I repeat,<br>do NOT talk with her.	
-c968c105	\C[1]Zack:\C[0]<br>Just to clarify.<br>\C[3]DO NOT TALK WITH HER.\C[0]<br>I swear, Lenny.	
-cac9c012	\C[2]Lenny:\C[0]<br>Whatever.	
-b479fedd	\C[1]Zack:\C[0]<br>Let's just go away and<br>pretend this never happened.	
-32a94680	\C[1]Lenny:\C[0]<br>What?	
-1d551374	\C[1]Lenny:\C[0]<br>Why?	
-f7d3ce16	\C[2]Lenny:\C[0]<br>Why?	
-0f6e7b97	\C[1]Lenny:\C[0]<br>What? What happened?	
-d64615f5	\C[1]Lenny:\C[0]<br>What's her problem??	
-2fb03c44	You feel like you missed something important.	
-# Event: noite
+026b0825;;;\C[2]Nell:\C[0]<br>...;;;
+595599cf;;;\C[2]???:\C[0]<br>...;;;
+27f2a618;;;\C[1]Zack:\C[0]<br>HOLY SHIT PLEASE TAKE ME TO A 30 MINUTE<br>BALL BUSTING SESSION INSTEAD;;;
+fb4fe0db;;;\C[2]Lenny:\C[0]<br>What.;;;
+164aad2a;;;\C[1]Zack:\C[0]<br>Do not, and I repeat,<br>do NOT talk with her.;;;
+c968c105;;;\C[1]Zack:\C[0]<br>Just to clarify.<br>\C[3]DO NOT TALK WITH HER.\C[0]<br>I swear, Lenny.;;;
+cac9c012;;;\C[2]Lenny:\C[0]<br>Whatever.;;;
+b479fedd;;;\C[1]Zack:\C[0]<br>Let's just go away and<br>pretend this never happened.;;;
+32a94680;;;\C[1]Lenny:\C[0]<br>What?;;;
+1d551374;;;\C[1]Lenny:\C[0]<br>Why?;;;
+f7d3ce16;;;\C[2]Lenny:\C[0]<br>Why?;;;
+0f6e7b97;;;\C[1]Lenny:\C[0]<br>What? What happened?;;;
+d64615f5;;;\C[1]Lenny:\C[0]<br>What's her problem??;;;
+2fb03c44;;;You feel like you missed something important.;;;

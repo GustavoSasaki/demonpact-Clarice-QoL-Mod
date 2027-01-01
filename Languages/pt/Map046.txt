@@ -1,328 +1,284 @@
-# Event: EV001
-15e022d1	\C[2]???:\C[0]<br>The winner guy said \C[3]The Violatifier\C[0] is almost<br>ready. He is finishing it today.	
-c59afe1f	\C[2]???:\C[0]<br>Oh.<br>Seems like we have visitors.	
-5940b8ea	\C[2]???:\C[0]<br>...I guess Blaze didn't do a good job.<br>Who are these guys anyway?	
-3cb786a4	\C[2]???:\C[0]<br>They managed to summon Rachel, somehow.<br>But I didn't find her yet.	
-b99b61a4	\C[2]???:\C[0]<br>Even after... 50 years?<br>She is probably still the same.	
-9b399dbd	\C[2]???:\C[0]<br>Rachel, huh? It's been a while.	
-acc2b04e	\C[2]???:\C[0]<br>She gave them her shield,<br>for whatever reason.	
-be44a2bd	\C[2]???:\C[0]<br>What? Why? Is it one of those...<br>\C[3]knight-ish things\C[0] she always does?	
-e2618510	\C[2]???:\C[0]<br>...Can you get rid of them anyway, \C[3]Rick\C[0]?<br>Nothing should stop our plan.	
-d27e058d	\C[2]???:\C[0]<br>Even if they are just a bunch of nerds.	
-d560a881	\C[2]Rick:\C[0]<br>Sure. If \C[3]The Violatifier\C[0] is almost ready,<br>might as well just go ahead of me and activate it.	
-44704800	\C[2]Lenny:\C[0]<br>(...Are they still having their casual<br>talk even though I'm here?<br>THAT'S how insignificant I am?)	
-24c23fb3	\C[1]Lenny:\C[0]<br>(...Are they still having their casual<br>talk even though I'm here?<br>THAT'S how insignificant I am?)	
-88fa157f	\C[2]???:\C[0]<br>Yeah.<br>Take care.	
-ddb055a8	He disappeared into thin air.	
-a6c86f28	\C[2]Rick:\C[0]<br>Now, now.	
-7e4d901c	\C[2]Rick:\C[0]<br>Before I get rid of you...<br>What do you think you are doing?	
-7525bf44	\C[2]Save-chan:\C[0]<br>What.	
-4f9a71f9	\C[2]Save-chan:\C[0]<br>No way.	
-98bc6f6e	\C[2]Save-chan:\C[0]<br>What the fuck.	
-05fd8fd5	\C[2]Rick:\C[0]<br>Hm. Something's a bit off.	
-da211779	\C[2]Rick:\C[0]<br>Somebody here tried something funny.	
-3c0ea021	Stopping you	
-f1faa4e3	Doing the right thing	
-bb18597f	Adventure?	
-1f10a765	I honestly don't know	
-c99352ec	\C[2]Rick:\C[0]<br>Stopping us from what?<br>You don't know what you are doing.	
-a1071998	\C[2]Rick:\C[0]<br>Do you think beating up people is right?<br>Just like you did with Blaze a while ago?	
-f332256d	\C[2]Rick:\C[0]<br>Do you think being a hero justifies that?<br>You don't know what you are doing.	
-2d4f0387	\C[2]Rick:\C[0]<br>You think this is a game, don't you?	
-8f39966d	\C[2]Rick:\C[0]<br>...	
-ccf77c27	\C[2]Rick:\C[0]<br>'Course you don't.<br>At least you are admitting it.	
-419ee41b	\C[2]Rick:\C[0]<br>...Nevermind.	
-bffd4602	Save-chan loses 10 HP permanently.	
-b6ba50be	\C[2]Rick:\C[0]<br>Whoever you are, it didn't work.<br>A demon's powers can't affect other demons.<br>That's why I learned magic spells.	
-68dfb4cd	\C[2]Rick:\C[0]<br>You know what?<br>Since you think this is a game, let's play.	
-d082e3f2	\C[2]Rick:\C[0]<br>What have you done.	
-937f896d	\C[2]Rick:\C[0]<br>...Why are you taking so long, \C[3]Julia\C[0]?	
-5b1bc9ee	\C[2]\N[20]:\C[0]<br>...It's harder than I thought.	
-38d8aee7	\C[2]Rick:\C[0]<br>...Don't tell me you fell in love with a doll.	
-4aa9cb44	\C[2]\N[20]:\C[0]<br>...	
-aa3aa250	\C[2]Rick:\C[0]<br>...Unbelievable.	
-821c0fc7	\C[2]Rick:\C[0]<br>...Tell me, Zack.<br>Why did you leave Nell?	
-9b048f60	\C[1]Zack:\C[0]<br>...DON'T.	
-937db2a3	\C[2]Nell:\C[0]<br>...It's because I am a freak, isn't it?	
-9ebf4bdb	\C[1]Zack:\C[0]<br>What? Do you know her?	
-f1f3c29f	\C[2]Rick:\C[0]<br>Oh, I get it. I can read you.	
-61ee1c60	\C[1]Zack:\C[0]<br>...STOP IT.	
-ffcc3669	\C[1]Zack:\C[0]<br>...Don't!	
-0816386c	\C[2]Rick:\C[0]<br>It's because you are afraid of losing her.	
-e73020ff	\C[2]Rick:\C[0]<br>Just like you lost your hopes and dreams.	
-6ea7e59c	\C[2]Rick:\C[0]<br>Just like you lost your parents.	
-026b0825	\C[2]Nell:\C[0]<br>...	
-77aed7e3	\C[1]Zack:\C[0]<br>You do NOT know me.<br>Stop acting like you do!!	
-3c335c5a	\C[2]Rick:\C[0]<br>You know you can't live with her,<br>being the pathetic NEET you are.	
-01aa9899	\C[2]Rick:\C[0]<br>You know she deserves better than you.	
-6e1cfff9	\C[1]Beatrice:\C[0]<br>...	
-7d7c8a5b	\C[1]Ying:\C[0]<br>...	
-32aab264	\C[1]Matias:\C[0]<br>...	
-3326f918	\C[2]Nell:\C[0]<br>Wrong!<br>I like him just the way he is.	
-c6546ed8	\C[2]Rick:\C[0]<br>Shut your mouth. You are even more disgusting.<br>Hiding your fears behind your desires.	
-75d4d2ab	\C[2]Nell:\C[0]<br>I am going to kill you.	
-75161e77	\C[2]Rick:\C[0]<br>...Nell.<br>You disappoint us immensely.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
-31d13c3b	\C[2]Rick:\C[0]<br>Anyway...	
-9e5de754	\C[2]Rick:\C[0]<br>Tell me, Lenny.<br>Why did you steal your brother's clothes?	
-b6ff4486	\C[2]Lenny:\C[0]<br>...	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-df32f257	\C[1]Zack:\C[0]<br>...You have a brother???<br>What?? Since when??	
-d721dae7	\C[1]Ying:\C[0]<br>Tsc.	
-cf70268d	\C[2]Lenny:\C[0]<br>...It's Ying.	
-7ce40b4e	\C[1]Lenny:\C[0]<br>...It's Ying.	
-88bbb236	\C[1]Zack:\C[0]<br>...Ying is a DUDE?	
-9ef53926	\C[1]Matias:\C[0]<br>How did you not notice.	
-262d54aa	\C[1]Joe:\C[0]<br>Do you have ears?<br>His voice is kinda deep for a girl.	
-c9fd8377	\C[1]Bite:\C[0]<br>I thought everyone here already knew.	
-289dca69	\C[1]Keila:\C[0]<br>What if she is trans?<br>Can you guys please think about it?	
-d2411995	\C[1]Beatrice:\C[0]<br>Exactly, you fucking morons.	
-f170c5bc	\C[1]Beatrice:\C[0]<br>You fucking morons.<br>What if Ying is trans?	
-418ab853	\C[2]Lenny:\C[0]<br>Zack. Fuck you. And shut your mouth.	
-aad49368	\C[1]Lenny:\C[0]<br>...Zack. Shut the fuck up.	
-8cfa6920	\C[1]Ying:\C[0]<br>I'm NOT trans. Stop this.<br>I'm a boy. Always was.	
-52436ab0	\C[2]Lenny:\C[0]<br>You...<br>Really know how to read minds.	
-f3729e39	\C[1]Lenny:\C[0]<br>This guy...<br>He reads minds for real.	
-0b9d8c0a	\C[1]Beatrice:\C[0]<br>For real??	
-d0a088e5	\C[1]Zack:\C[0]<br>W H A T .	
-06ab2185	\C[1]Beatrice:\C[0]<br>...So you have a brother.	
-2264c41e	\C[1]Ying:\C[0]<br>I never said I was a girl.<br>In fact, I hate when people assume that.	
-98ad33e1	\C[1]Matias:\C[0]<br>Does anyone else have something crazy<br>to reveal? Like "Hey, I'm a demon"<br>or whatever.	
-ce18196e	\C[2]Lenny:\C[0]<br>Heh.	
-bda93be5	\C[2]Save-chan:\C[0]<br>...	
-4999e38d	\C[1]Joe:\C[0]<br>...	
-f0561b3e	\C[1]Beatrice:\C[0]<br>What a nice moment to reveal that.	
-503bf5bd	\C[1]Zack:\C[0]<br>(Aaaaaawwwww, come on...<br>I have your underwear on my head,<br>Like a goddamn idiot.)	
-f19e839c	\C[2]Rick:\C[0]<br>He knows you are using his underwear<br>like a goddamn idiot.	
-7a6f1cb8	\C[2]Rick:\C[0]<br>Ask right away, Ivan.	
-8160642c	\C[1]Ivan:\C[0]<br>...	
-f9f05416	\C[1]Ivan:\C[0]<br>Where's \C[3]Billy\C[0].	
-878f32e5	\C[2]Rick:\C[0]<br>Nowhere.	
-dc99cb89	\C[1]Ivan:\C[0]<br>...What?	
-451a6764	\C[2]Rick:\C[0]<br>Every single person we tested on is gone.<br>\C[3]THE VIOLATIFIER\C[0] absorbs everything.	
-365a4fef	\C[2]Rick:\C[0]<br>Leaving just a bloodpool where they stood.	
-5fc25ec1	\C[2]Rick:\C[0]<br>Splash.	
-bd60f650	\C[2]Rick:\C[0]<br>...Tell me.	
-4f9b203e	\C[2]Rick:\C[0]<br>Who do you like more, Lenny?<br>Zack or Beatrice?	
-5bd0406c	\C[1]Zack:\C[0]<br>...It's me... right?	
-cdee1c0c	\C[2]Lenny:\C[0]<br>What kind of question is that.	
-d9267458	\C[1]Lenny:\C[0]<br>What kind of question is that?	
-8f80e182	\C[1]Beatrice:\C[0]<br>Like that matters.	
-9c9634c9	\C[2]Rick:\C[0]<br>Tell me.<br>Zack or Beatrice?	
-79c19d1d	Why?	
-58511179	Zack	
-edd6d640	Beatrice	
-e96bcc2a	Zack's HP decreased by 10 permanently.	
-e54a04f3	Beatrice's HP decreased by 10 permanently.	
-a8709522	\C[2]Rick:\C[0]<br>You had your chance.	
-b68f4096	Bearice's HP decreased by 10 permanently.	
-7fa3e7fa	\C[2]Rick:\C[0]<br>So you don't care if I do that to Beatrice, right?	
-1e862f46	\C[2]Rick:\C[0]<br>So you don't care if I do that to Zack, right?	
-b9e907d4	\C[2]Rick:\C[0]<br>Who do you like more, Lenny?<br>Ying or Beatrice?	
-80fd117a	\C[1]Ying:\C[0]<br>...That's not good.	
-6ae41323	\C[2]Rick:\C[0]<br>Tell me.<br>Ying or Beatrice?	
-f8efdd49	Ying	
-e77aaeb8	Ying's HP decreased by 10 permanently.	
-c0116457	\C[2]Rick:\C[0]<br>So you don't care if I do that to Ying, right?	
-5e3da222	\C[2]Rick:\C[0]<br>I'm bored.	
-baf47822	Lenny loses 10 HP permanently.	
-0e10a08e	\C[2]Rick:\C[0]<br>Sorry, I just felt like it.	
-e6fa8ca7	\C[2]Rick:\C[0]<br>I wonder...<br>How much of those can you take before dying?	
-1a8cedd4	Anitta jumps in, taking it instead of Lenny.<br>Anitta loses 10 HP permanently.	
-6728513e	\C[2]Rick:\C[0]<br>She really jumped, huh.	
-39e7528c	\C[2]Rick:\C[0]<br>I know you want to die so badly.<br>But you know...<br>Your brother would hate it if you died.	
-55e97ebc	\C[2]Lenny:\C[0]<br>...You didn't have to take the<br>"meatshield" thing seriously.	
-40417343	\C[1]Lenny:\C[0]<br>...Were you really serious about the<br>"meatshield" thing?	
-8864a5d8	\C[1]Anitta:\C[0]<br>I will NOT puss out, motherfucker.<br>You better kill me before I kill you.	
-5ce0abd7	\C[1]Yui:\C[0]<br>I am... Scared.<br>I wanna go home...	
-8078426b	\C[2]Rick:\C[0]<br>Of course you are. You are just a twelve year old<br>kid pretending to know something.	
-701adf3a	\C[2]Rick:\C[0]<br>I don't even need to read your mind to know that.	
-ac61bec3	\C[1]Yui:\C[0]<br>...	
-ee3cdf57	\C[2]Rick:\C[0]<br>...I'm getting really bored.<br>Let's step this up this game.	
-91a3f0cd	Bite jumps in, taking it instead of Lenny.<br>Bite loses 10 HP permanently like a champ.	
-e6e0b943	\C[1]Bite:\C[0]<br>This guy is really pissing me off.	
-3acac484	\C[1]Suzan:\C[0]<br>Yeah. Maaaaybe we should step in.	
-22ef37f3	\C[1]Robin:\C[0]<br>As if. I ain't helping you on this one.<br>No way I'm risking to melt my brain.	
-f32010db	\C[1]Bite:\C[0]<br>I didn't expect you to, baby bird.	
-062d1a26	\C[1]Suzan:\C[0]<br>Me neither, bitch.<br>Just find a way to sell his organs<br>in the black market afterwards.	
-e71e7f2a	\C[1]Robin:\C[0]<br>Bite. I ain't helping you on this one.<br>No way I'm risking to melt my brain.	
-4418aff2	\C[1]Bite:\C[0]<br>I didn't expect you to, baby bird.<br>Stand behind me.	
-a871ddff	\C[2]Rick:\C[0]<br>Took you enough time to jump in, huh.	
-c691f0e3	\C[2]Rick:\C[0]<br>...Wait a second. I know you three.<br>You are the gang leaders, right?	
-4c75e1a1	\C[2]Rick:\C[0]<br>Tell me. What happened to the original leader?<br>You are pathetic without him.	
-b5911a05	\C[1]Beatrice:\C[0]<br>Original?	
-5a053b8f	\C[1]Suzan:\C[0]<br>George. He was an amazing man.	
-1d37b6e0	\C[1]Robin:\C[0]<br>He and the fishy boy broke things.<br>The cow interrogated people, and I<br>managed all the money we got.	
-1ae7f159	\C[1]Robin:\C[0]<br>We were unbeatable.	
-fd341465	\C[1]Bite:\C[0]<br>But then his girlfriend died in our <br>last heist, many years ago.	
-cff10dab	\C[1]Bite:\C[0]<br>So he quit.	
-8159b2e8	\C[1]Suzan:\C[0]<br>Without him, we divided ourselves.<br>We can't stand each other so much.	
-19f559dd	\C[2]Rick:\C[0]<br>So touching.<br>Anyway...	
-5755e72d	\C[2]Rick:\C[0]<br>Tell me, Lenny. Who do you like the most?<br>Bite, Suzan or Robin?	
-6e18242f	\C[2]Lenny:\C[0]<br>Why don't you just read my mind.	
-63bae342	\C[1]Lenny:\C[0]<br>What is that even supposed to mean?<br>Why won't you just read my mind?	
-180c3a11	\C[2]Rick:\C[0]<br>I want you to TELL us. So everyone can hear.<br>Just a little game. Come on. Bite, Suzan or Robin?	
-6afae997	Suzan	
-21d49620	Bite	
-b2d20f1c	Robin	
-7ba3c093	Don't choose	
-99cdefcf	Suzan loses 10 HP permanently like a champ.	
-31dcac52	\C[2]Rick:\C[0]<br>I knew you would hate pain.	
-deaba116	Bite loses 10 HP permanently like a champ again.	
-6d024e8f	\C[2]Rick:\C[0]<br>Can he really take that much?<br>Interesting.	
-508b6e9b	Robin loses 10 HP permanently like a champ.	
-7875936b	\C[2]Rick:\C[0]<br>She isn't as weak as she looks, huh.	
-8549d2e8	\C[2]Rick:\C[0]<br>...I'm guessing none?<br>...What a shame.	
-f1f18f7e	\C[2]Rick:\C[0]<br>Come on.<br>You are making this game harder for you.	
-433a36ed	\C[2]Lenny:\C[0]<br>Just why.	
-7964ed9c	\C[1]Lenny:\C[0]<br>Why are you doing that!?	
-5537523b	\C[2]Lenny:\C[0]<br>I can't see the catch in this game.<br>What's the point of all this?	
-3e12e7bc	\C[1]Lenny:\C[0]<br>Where's the catch to this game?	
-6a2431a9	\C[1]Matias:\C[0]<br>...Do you really think there's a catch?<br>Are you dumb?	
-6096d697	\C[1]Anitta:\C[0]<br>I can't believe you said that out loud.	
-e2ff88f5	\C[1]Maria:\C[0]<br>This situation is so miserable!<br>But I ain't liking it a lot.	
-8075082f	\C[1]Beatrice:\C[0]<br>What are you guys waiting for??<br>He's gonna kill us all at this rate!!	
-bf3905eb	\C[2]Nell:\C[0]<br>She's right.<br>Let's get 'em.	
-469d5e36	\C[1]Abby:\C[0]<br>my eye bnurns for this fuckers<br>DESCTRUTION	
-0fd2b361	Nobody can stand this anymore.<br>Everybody goes after him.	
-1c440cc6	\C[2]Rick:\C[0]<br>I think you don't understand.	
-ffcbf7bd	\C[2]Rick:\C[0]<br>They call you losers for a reason, you know.	
-cad73e18	\C[2]Rick:\C[0]<br>You cannot defeat me.	
-f74c9c25	\C[2]Rick:\C[0]<br>YOU CANNOT DEFEAT ME!!	
-f7bae74f	\C[2]Rick:\C[0]<br>I loved her.	
-0d2c75ee	\C[2]Rick:\C[0]<br>Okay. Enough games.	
-be6ccfb7	As his death rattle comes,<br>a big magic wave is cast.	
-24add3d6	Richard casts a powerful spell,<br>knocking out everyone.	
-f89b87de	\C[2]Rick:\C[0]<br>Time to do the job.	
-1967418a	\C[2]Rick:\C[0]<br>What if... I randomly choose.	
-9dc7e9e0	\C[2]Rick:\C[0]<br>Very fair, isn't it.	
-9007cef8	\C[2]Rick:\C[0]<br>...I don't feel so good.	
-60a5c736	\C[2]Rick:\C[0]<br>Since she wanted to die anyway, might as well.	
-5e007fad	Anitta is dead.	
-0c061a78	Zack is dead.	
-f9417465	Beatrice is dead.	
-ad8fd842	\C[2]Rick:\C[0]<br>...Wait a second. This witch.<br>Is she a summoner?? So rare nowadays.	
-3e0dcc27	\C[2]Rick:\C[0]<br>I thought all churches were burned down.<br>And every angel was sealed.<br>Something like that.	
-17942fc8	\C[2]Rick:\C[0]<br>...Oh, I get it.	
-adfe8bc6	\C[2]Rick:\C[0]<br>There is a monster too.<br>How did they manage to control him?	
-502018f3	\C[2]Rick:\C[0]<br>...Maybe I should take at least one of them.<br>Right?	
-1a3b75ef	Phillip	
-51021cbe	Keila	
-3c24c69d	Maria	
-b76721e5	Whatever	
-d79f939d	\C[2]Rick:\C[0]<br>...To be honest,<br>I think I'm doing a favor to this guy.	
-3c071678	\C[2]Rick:\C[0]<br>Well... Anyhow...	
-8c7e3741	Phillip is dead.	
-84092141	\C[2]Rick:\C[0]<br>Those have been even rarer than witches,<br>ever since the day god abandoned us.	
-7e97c3ca	Keila is dead.	
-91687ebc	\C[2]Rick:\C[0]<br>...Too bad we met in such a bad way.<br>Otherwise, she would have been a good demon.	
-4a31075a	Maria is dead.	
-790a3fd6	\C[2]Rick:\C[0]<br>...Yeah, kinda hard to decide.	
-1958e4ce	\C[2]Rick:\C[0]<br>...Maybe I should just...	
-1016bed3	\C[2]Rick:\C[0]<br>Choose one at random??<br>Heh heh heh, pretty fair, right?	
-796633ba	\C[2]Rick:\C[0]<br>...Wait a second. The gangster guys.<br>I can't let them interfere.	
-1167f242	\C[2]Rick:\C[0]<br>You know what, I should kill at least one of the<br>leaders. Maybe this will scare the others away.	
-c9696319	\C[2]Rick:\C[0]<br>Now... who should I?	
-b819663f	Doesn't matter	
-93677dcf	\C[2]Rick:\C[0]<br>...She is so hot, though. I feel kinda bad.	
-de626ecc	Suzan is dead.	
-16b572af	\C[2]Rick:\C[0]<br>...She is so cute, though. I feel kinda bad.	
-7de23501	Robin is dead.	
-823462ab	\C[2]Rick:\C[0]<br>...He is so cool, though. I feel kinda bad.	
-7d0af8ca	Bite is dead.	
-c3b196cb	Richard killed all of them.	
-b8c9b1af	\C[2]Rick:\C[0]<br>...I don't think this is enough.<br>I must do something that hurts for real.	
-ae29de5a	\C[2]Rick:\C[0]<br>How about...	
-9136776e	\C[2]Rick:\C[0]<br>...Like that matters.<br>Anyone will do, to be honest.	
-6668adc1	Ying is dead.	
-0b7821ac	\C[2]Rick:\C[0]<br>...I feel sick.	
-9a40a380	After a while...	
-43d85e36	\C[2]Lenny:\C[0]<br>...You can't leave me like this.	
-42fa0510	\C[1]Lenny:\C[0]<br>...Not like this.	
-12f2d206	Lenny won't "Procrastinate" anymore.	
-bd880b44	In a desperate attempt to revive his friends,<br>Lenny learns "RAISE THE DEAD".	
-7de56eaa	In a desperate attempt to revive his friend,<br>Lenny learns "RAISE THE DEAD".	
-523dc505	In a desperate attempt to revive his friends,<br>Lenny learns "SECOND CHANCE".	
-8534867a	In a desperate attempt to revive his friend,<br>Lenny learns "SECOND CHANCE".	
-16c84125	It doesn't work at all.	
-f6a6c8f7	\C[2]Nell:\C[0]<br>Let me try, too.	
-6234174d	Nell learned "RAISE THE DEAD".	
-ff5ba5bc	\C[2]Nell:\C[0]<br>I can't do anything about it either.<br>...got beaten too hard.	
-98cc1b36	\C[2]Nell:\C[0]<br>There must be a functional body to be revived.<br>...These pieces of meat are far from that.	
-f9865528	\C[2]Nell:\C[0]<br>I know this is not the right time, but...	
-d38b7363	\C[2]Nell:\C[0]<br>This is truly disgusting.	
-f6eb6600	Nell learned "Disgusting wave".	
-db43b247	They're gone.	
-a641647b	\C[1]Zack:\C[0]<br>...Here.<br>...You are looking terrible.	
-243a3512	\C[1]Zack:\C[0]<br>Let me help you out.	
-fc3ca72c	Zack learned "Cure" and "SOS".	
-ad6ce0ca	\C[1]Beatrice:\C[0]<br>...I have no words.	
-a5be7fc9	\C[1]Beatrice:\C[0]<br>...I won't even try to make you feel better.<br>This is the worst.	
-cd285d40	Beatrice learned "Disgusting wave".	
-a0d015bb	\C[1]Beatrice:\C[0]<br>...Where the fuck are my pills.	
-6f3c2ffc	Beatrice learned "Remedy" and "Pill shower".	
-fa58d6a0	\C[1]Joe:\C[0]<br>...I just hope this ends.	
-d1986b0d	Joe learned "Pray" and "Hope".	
-fd7994a2	\C[1]Bite:\C[0]<br>...I will be stronger.<br>...I have to be.	
-ff1441e3	Bite learned "Heavy Slam" and "Mega charge".	
-cdbaa2a2	\C[1]Keila:\C[0]<br>...I couldn't save anyone.	
-ffd25f1b	Keila learned "Void force" and "Void blast".	
-c10f67d5	\C[1]Leorio:\C[0]<br>I won't even try, buddy.	
-b9e52a5a	Leorio learned "Void force" and "Void blast".	
-d9de01ba	\C[2]\N[20]:\C[0]<br>I...	
-1c0bf985	\N[20]'s HP has increased by 20 permanently.	
-8bd8e500	Should Lenny give up being nice?	
-4daa7349	Yes	
-f22e0cbd	No	
-cf987296	Lenny picks the spiked bat on the floor.	
-751ba8d4	Lenny learns "War cry".	
-a55d66c8	Lenny learns "Happy vibes".	
-f188052f	\C[2]Load-chan:\C[0]<br>...I'm sorry.	
-0f8614bc	Your experience is about to \C[3]get harder\C[0] now.	
-ea6b6643	\C[3]Saving the game\C[0] right now is recommended.	
-# Event: ERICK
-# Event: RICK
-e6af1c8c	Here lies a winner.<br>19XX - 20XX<br>Rest in peace.	
-# Event: EV004
-ed595dd9	Here lies a loser.<br>19XX - 20XX<br>Rest in peace.	
-# Event: EV005
-# Event: EV006
-# Event: EV007
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: EV013
-# Event: EV014
-# Event: EV015
-# Event: EV016
-# Event: EV017
-# Event: EV018
-# Event: EV019
-# Event: paper
-fbeae52a	There is something written on this piece of paper.<br>It's written \C[3]"Bictry"\C[0] and \C[3]"fknLSE"\C[0].<br>Whatever that means.	
-# Event: EV021
-# Event: noite
-# Event: EV023
-# Event: EV024
-# Event: EV025
-# Event: EV026
-# Event: EV027
-# Event: EV028
-# Event: EV029
-# Event: EV030
-# Event: EV031
-# Event: EV032
-# Event: EV033
-# Event: EV034
-# Event: EV035
-# Event: EV036
-# Event: EV037
-# Event: EV038
-# Event: EV039
-# Event: EV040
-# Event: EV041
-# Event: EV042
-# Event: EV043
-# Event: EV044
+15e022d1;;;\C[2]???:\C[0]<br>The winner guy said \C[3]The Violatifier\C[0] is almost<br>ready. He is finishing it today.;;;
+c59afe1f;;;\C[2]???:\C[0]<br>Oh.<br>Seems like we have visitors.;;;
+5940b8ea;;;\C[2]???:\C[0]<br>...I guess Blaze didn't do a good job.<br>Who are these guys anyway?;;;
+3cb786a4;;;\C[2]???:\C[0]<br>They managed to summon Rachel, somehow.<br>But I didn't find her yet.;;;
+b99b61a4;;;\C[2]???:\C[0]<br>Even after... 50 years?<br>She is probably still the same.;;;
+9b399dbd;;;\C[2]???:\C[0]<br>Rachel, huh? It's been a while.;;;
+acc2b04e;;;\C[2]???:\C[0]<br>She gave them her shield,<br>for whatever reason.;;;
+be44a2bd;;;\C[2]???:\C[0]<br>What? Why? Is it one of those...<br>\C[3]knight-ish things\C[0] she always does?;;;
+e2618510;;;\C[2]???:\C[0]<br>...Can you get rid of them anyway, \C[3]Rick\C[0]?<br>Nothing should stop our plan.;;;
+d27e058d;;;\C[2]???:\C[0]<br>Even if they are just a bunch of nerds.;;;
+d560a881;;;\C[2]Rick:\C[0]<br>Sure. If \C[3]The Violatifier\C[0] is almost ready,<br>might as well just go ahead of me and activate it.;;;
+44704800;;;\C[2]Lenny:\C[0]<br>(...Are they still having their casual<br>talk even though I'm here?<br>THAT'S how insignificant I am?);;;
+24c23fb3;;;\C[1]Lenny:\C[0]<br>(...Are they still having their casual<br>talk even though I'm here?<br>THAT'S how insignificant I am?);;;
+88fa157f;;;\C[2]???:\C[0]<br>Yeah.<br>Take care.;;;
+ddb055a8;;;He disappeared into thin air.;;;
+a6c86f28;;;\C[2]Rick:\C[0]<br>Now, now.;;;
+7e4d901c;;;\C[2]Rick:\C[0]<br>Before I get rid of you...<br>What do you think you are doing?;;;
+7525bf44;;;\C[2]Save-chan:\C[0]<br>What.;;;
+4f9a71f9;;;\C[2]Save-chan:\C[0]<br>No way.;;;
+98bc6f6e;;;\C[2]Save-chan:\C[0]<br>What the fuck.;;;
+05fd8fd5;;;\C[2]Rick:\C[0]<br>Hm. Something's a bit off.;;;
+da211779;;;\C[2]Rick:\C[0]<br>Somebody here tried something funny.;;;
+3c0ea021;;;Stopping you;;;
+f1faa4e3;;;Doing the right thing;;;
+bb18597f;;;Adventure?;;;
+1f10a765;;;I honestly don't know;;;
+c99352ec;;;\C[2]Rick:\C[0]<br>Stopping us from what?<br>You don't know what you are doing.;;;
+a1071998;;;\C[2]Rick:\C[0]<br>Do you think beating up people is right?<br>Just like you did with Blaze a while ago?;;;
+f332256d;;;\C[2]Rick:\C[0]<br>Do you think being a hero justifies that?<br>You don't know what you are doing.;;;
+2d4f0387;;;\C[2]Rick:\C[0]<br>You think this is a game, don't you?;;;
+8f39966d;;;\C[2]Rick:\C[0]<br>...;;;
+ccf77c27;;;\C[2]Rick:\C[0]<br>'Course you don't.<br>At least you are admitting it.;;;
+419ee41b;;;\C[2]Rick:\C[0]<br>...Nevermind.;;;
+bffd4602;;;Save-chan loses 10 HP permanently.;;;
+b6ba50be;;;\C[2]Rick:\C[0]<br>Whoever you are, it didn't work.<br>A demon's powers can't affect other demons.<br>That's why I learned magic spells.;;;
+68dfb4cd;;;\C[2]Rick:\C[0]<br>You know what?<br>Since you think this is a game, let's play.;;;
+d082e3f2;;;\C[2]Rick:\C[0]<br>What have you done.;;;
+937f896d;;;\C[2]Rick:\C[0]<br>...Why are you taking so long, \C[3]Julia\C[0]?;;;
+5b1bc9ee;;;\C[2]\N[20]:\C[0]<br>...It's harder than I thought.;;;
+38d8aee7;;;\C[2]Rick:\C[0]<br>...Don't tell me you fell in love with a doll.;;;
+4aa9cb44;;;\C[2]\N[20]:\C[0]<br>...;;;
+aa3aa250;;;\C[2]Rick:\C[0]<br>...Unbelievable.;;;
+821c0fc7;;;\C[2]Rick:\C[0]<br>...Tell me, Zack.<br>Why did you leave Nell?;;;
+9b048f60;;;\C[1]Zack:\C[0]<br>...DON'T.;;;
+937db2a3;;;\C[2]Nell:\C[0]<br>...It's because I am a freak, isn't it?;;;
+9ebf4bdb;;;\C[1]Zack:\C[0]<br>What? Do you know her?;;;
+f1f3c29f;;;\C[2]Rick:\C[0]<br>Oh, I get it. I can read you.;;;
+61ee1c60;;;\C[1]Zack:\C[0]<br>...STOP IT.;;;
+ffcc3669;;;\C[1]Zack:\C[0]<br>...Don't!;;;
+0816386c;;;\C[2]Rick:\C[0]<br>It's because you are afraid of losing her.;;;
+e73020ff;;;\C[2]Rick:\C[0]<br>Just like you lost your hopes and dreams.;;;
+6ea7e59c;;;\C[2]Rick:\C[0]<br>Just like you lost your parents.;;;
+026b0825;;;\C[2]Nell:\C[0]<br>...;;;
+77aed7e3;;;\C[1]Zack:\C[0]<br>You do NOT know me.<br>Stop acting like you do!!;;;
+3c335c5a;;;\C[2]Rick:\C[0]<br>You know you can't live with her,<br>being the pathetic NEET you are.;;;
+01aa9899;;;\C[2]Rick:\C[0]<br>You know she deserves better than you.;;;
+6e1cfff9;;;\C[1]Beatrice:\C[0]<br>...;;;
+7d7c8a5b;;;\C[1]Ying:\C[0]<br>...;;;
+32aab264;;;\C[1]Matias:\C[0]<br>...;;;
+3326f918;;;\C[2]Nell:\C[0]<br>Wrong!<br>I like him just the way he is.;;;
+c6546ed8;;;\C[2]Rick:\C[0]<br>Shut your mouth. You are even more disgusting.<br>Hiding your fears behind your desires.;;;
+75d4d2ab;;;\C[2]Nell:\C[0]<br>I am going to kill you.;;;
+75161e77;;;\C[2]Rick:\C[0]<br>...Nell.<br>You disappoint us immensely.;;;
+cfabefc4;;;\C[1]Zack:\C[0]<br>...;;;
+31d13c3b;;;\C[2]Rick:\C[0]<br>Anyway...;;;
+9e5de754;;;\C[2]Rick:\C[0]<br>Tell me, Lenny.<br>Why did you steal your brother's clothes?;;;
+b6ff4486;;;\C[2]Lenny:\C[0]<br>...;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+df32f257;;;\C[1]Zack:\C[0]<br>...You have a brother???<br>What?? Since when??;;;
+d721dae7;;;\C[1]Ying:\C[0]<br>Tsc.;;;
+cf70268d;;;\C[2]Lenny:\C[0]<br>...It's Ying.;;;
+7ce40b4e;;;\C[1]Lenny:\C[0]<br>...It's Ying.;;;
+88bbb236;;;\C[1]Zack:\C[0]<br>...Ying is a DUDE?;;;
+9ef53926;;;\C[1]Matias:\C[0]<br>How did you not notice.;;;
+262d54aa;;;\C[1]Joe:\C[0]<br>Do you have ears?<br>His voice is kinda deep for a girl.;;;
+c9fd8377;;;\C[1]Bite:\C[0]<br>I thought everyone here already knew.;;;
+289dca69;;;\C[1]Keila:\C[0]<br>What if she is trans?<br>Can you guys please think about it?;;;
+d2411995;;;\C[1]Beatrice:\C[0]<br>Exactly, you fucking morons.;;;
+f170c5bc;;;\C[1]Beatrice:\C[0]<br>You fucking morons.<br>What if Ying is trans?;;;
+418ab853;;;\C[2]Lenny:\C[0]<br>Zack. Fuck you. And shut your mouth.;;;
+aad49368;;;\C[1]Lenny:\C[0]<br>...Zack. Shut the fuck up.;;;
+8cfa6920;;;\C[1]Ying:\C[0]<br>I'm NOT trans. Stop this.<br>I'm a boy. Always was.;;;
+52436ab0;;;\C[2]Lenny:\C[0]<br>You...<br>Really know how to read minds.;;;
+f3729e39;;;\C[1]Lenny:\C[0]<br>This guy...<br>He reads minds for real.;;;
+0b9d8c0a;;;\C[1]Beatrice:\C[0]<br>For real??;;;
+d0a088e5;;;\C[1]Zack:\C[0]<br>W H A T .;;;
+06ab2185;;;\C[1]Beatrice:\C[0]<br>...So you have a brother.;;;
+2264c41e;;;\C[1]Ying:\C[0]<br>I never said I was a girl.<br>In fact, I hate when people assume that.;;;
+98ad33e1;;;\C[1]Matias:\C[0]<br>Does anyone else have something crazy<br>to reveal? Like "Hey, I'm a demon"<br>or whatever.;;;
+ce18196e;;;\C[2]Lenny:\C[0]<br>Heh.;;;
+bda93be5;;;\C[2]Save-chan:\C[0]<br>...;;;
+4999e38d;;;\C[1]Joe:\C[0]<br>...;;;
+f0561b3e;;;\C[1]Beatrice:\C[0]<br>What a nice moment to reveal that.;;;
+503bf5bd;;;\C[1]Zack:\C[0]<br>(Aaaaaawwwww, come on...<br>I have your underwear on my head,<br>Like a goddamn idiot.);;;
+f19e839c;;;\C[2]Rick:\C[0]<br>He knows you are using his underwear<br>like a goddamn idiot.;;;
+7a6f1cb8;;;\C[2]Rick:\C[0]<br>Ask right away, Ivan.;;;
+8160642c;;;\C[1]Ivan:\C[0]<br>...;;;
+f9f05416;;;\C[1]Ivan:\C[0]<br>Where's \C[3]Billy\C[0].;;;
+878f32e5;;;\C[2]Rick:\C[0]<br>Nowhere.;;;
+dc99cb89;;;\C[1]Ivan:\C[0]<br>...What?;;;
+451a6764;;;\C[2]Rick:\C[0]<br>Every single person we tested on is gone.<br>\C[3]THE VIOLATIFIER\C[0] absorbs everything.;;;
+365a4fef;;;\C[2]Rick:\C[0]<br>Leaving just a bloodpool where they stood.;;;
+5fc25ec1;;;\C[2]Rick:\C[0]<br>Splash.;;;
+bd60f650;;;\C[2]Rick:\C[0]<br>...Tell me.;;;
+4f9b203e;;;\C[2]Rick:\C[0]<br>Who do you like more, Lenny?<br>Zack or Beatrice?;;;
+5bd0406c;;;\C[1]Zack:\C[0]<br>...It's me... right?;;;
+cdee1c0c;;;\C[2]Lenny:\C[0]<br>What kind of question is that.;;;
+d9267458;;;\C[1]Lenny:\C[0]<br>What kind of question is that?;;;
+8f80e182;;;\C[1]Beatrice:\C[0]<br>Like that matters.;;;
+9c9634c9;;;\C[2]Rick:\C[0]<br>Tell me.<br>Zack or Beatrice?;;;
+79c19d1d;;;Why?;;;
+58511179;;;Zack;;;
+edd6d640;;;Beatrice;;;
+e96bcc2a;;;Zack's HP decreased by 10 permanently.;;;
+e54a04f3;;;Beatrice's HP decreased by 10 permanently.;;;
+a8709522;;;\C[2]Rick:\C[0]<br>You had your chance.;;;
+b68f4096;;;Bearice's HP decreased by 10 permanently.;;;
+7fa3e7fa;;;\C[2]Rick:\C[0]<br>So you don't care if I do that to Beatrice, right?;;;
+1e862f46;;;\C[2]Rick:\C[0]<br>So you don't care if I do that to Zack, right?;;;
+b9e907d4;;;\C[2]Rick:\C[0]<br>Who do you like more, Lenny?<br>Ying or Beatrice?;;;
+80fd117a;;;\C[1]Ying:\C[0]<br>...That's not good.;;;
+6ae41323;;;\C[2]Rick:\C[0]<br>Tell me.<br>Ying or Beatrice?;;;
+f8efdd49;;;Ying;;;
+e77aaeb8;;;Ying's HP decreased by 10 permanently.;;;
+c0116457;;;\C[2]Rick:\C[0]<br>So you don't care if I do that to Ying, right?;;;
+5e3da222;;;\C[2]Rick:\C[0]<br>I'm bored.;;;
+baf47822;;;Lenny loses 10 HP permanently.;;;
+0e10a08e;;;\C[2]Rick:\C[0]<br>Sorry, I just felt like it.;;;
+e6fa8ca7;;;\C[2]Rick:\C[0]<br>I wonder...<br>How much of those can you take before dying?;;;
+1a8cedd4;;;Anitta jumps in, taking it instead of Lenny.<br>Anitta loses 10 HP permanently.;;;
+6728513e;;;\C[2]Rick:\C[0]<br>She really jumped, huh.;;;
+39e7528c;;;\C[2]Rick:\C[0]<br>I know you want to die so badly.<br>But you know...<br>Your brother would hate it if you died.;;;
+55e97ebc;;;\C[2]Lenny:\C[0]<br>...You didn't have to take the<br>"meatshield" thing seriously.;;;
+40417343;;;\C[1]Lenny:\C[0]<br>...Were you really serious about the<br>"meatshield" thing?;;;
+8864a5d8;;;\C[1]Anitta:\C[0]<br>I will NOT puss out, motherfucker.<br>You better kill me before I kill you.;;;
+5ce0abd7;;;\C[1]Yui:\C[0]<br>I am... Scared.<br>I wanna go home...;;;
+8078426b;;;\C[2]Rick:\C[0]<br>Of course you are. You are just a twelve year old<br>kid pretending to know something.;;;
+701adf3a;;;\C[2]Rick:\C[0]<br>I don't even need to read your mind to know that.;;;
+ac61bec3;;;\C[1]Yui:\C[0]<br>...;;;
+ee3cdf57;;;\C[2]Rick:\C[0]<br>...I'm getting really bored.<br>Let's step this up this game.;;;
+91a3f0cd;;;Bite jumps in, taking it instead of Lenny.<br>Bite loses 10 HP permanently like a champ.;;;
+e6e0b943;;;\C[1]Bite:\C[0]<br>This guy is really pissing me off.;;;
+3acac484;;;\C[1]Suzan:\C[0]<br>Yeah. Maaaaybe we should step in.;;;
+22ef37f3;;;\C[1]Robin:\C[0]<br>As if. I ain't helping you on this one.<br>No way I'm risking to melt my brain.;;;
+f32010db;;;\C[1]Bite:\C[0]<br>I didn't expect you to, baby bird.;;;
+062d1a26;;;\C[1]Suzan:\C[0]<br>Me neither, bitch.<br>Just find a way to sell his organs<br>in the black market afterwards.;;;
+e71e7f2a;;;\C[1]Robin:\C[0]<br>Bite. I ain't helping you on this one.<br>No way I'm risking to melt my brain.;;;
+4418aff2;;;\C[1]Bite:\C[0]<br>I didn't expect you to, baby bird.<br>Stand behind me.;;;
+a871ddff;;;\C[2]Rick:\C[0]<br>Took you enough time to jump in, huh.;;;
+c691f0e3;;;\C[2]Rick:\C[0]<br>...Wait a second. I know you three.<br>You are the gang leaders, right?;;;
+4c75e1a1;;;\C[2]Rick:\C[0]<br>Tell me. What happened to the original leader?<br>You are pathetic without him.;;;
+b5911a05;;;\C[1]Beatrice:\C[0]<br>Original?;;;
+5a053b8f;;;\C[1]Suzan:\C[0]<br>George. He was an amazing man.;;;
+1d37b6e0;;;\C[1]Robin:\C[0]<br>He and the fishy boy broke things.<br>The cow interrogated people, and I<br>managed all the money we got.;;;
+1ae7f159;;;\C[1]Robin:\C[0]<br>We were unbeatable.;;;
+fd341465;;;\C[1]Bite:\C[0]<br>But then his girlfriend died in our <br>last heist, many years ago.;;;
+cff10dab;;;\C[1]Bite:\C[0]<br>So he quit.;;;
+8159b2e8;;;\C[1]Suzan:\C[0]<br>Without him, we divided ourselves.<br>We can't stand each other so much.;;;
+19f559dd;;;\C[2]Rick:\C[0]<br>So touching.<br>Anyway...;;;
+5755e72d;;;\C[2]Rick:\C[0]<br>Tell me, Lenny. Who do you like the most?<br>Bite, Suzan or Robin?;;;
+6e18242f;;;\C[2]Lenny:\C[0]<br>Why don't you just read my mind.;;;
+63bae342;;;\C[1]Lenny:\C[0]<br>What is that even supposed to mean?<br>Why won't you just read my mind?;;;
+180c3a11;;;\C[2]Rick:\C[0]<br>I want you to TELL us. So everyone can hear.<br>Just a little game. Come on. Bite, Suzan or Robin?;;;
+6afae997;;;Suzan;;;
+21d49620;;;Bite;;;
+b2d20f1c;;;Robin;;;
+7ba3c093;;;Don't choose;;;
+99cdefcf;;;Suzan loses 10 HP permanently like a champ.;;;
+31dcac52;;;\C[2]Rick:\C[0]<br>I knew you would hate pain.;;;
+deaba116;;;Bite loses 10 HP permanently like a champ again.;;;
+6d024e8f;;;\C[2]Rick:\C[0]<br>Can he really take that much?<br>Interesting.;;;
+508b6e9b;;;Robin loses 10 HP permanently like a champ.;;;
+7875936b;;;\C[2]Rick:\C[0]<br>She isn't as weak as she looks, huh.;;;
+8549d2e8;;;\C[2]Rick:\C[0]<br>...I'm guessing none?<br>...What a shame.;;;
+f1f18f7e;;;\C[2]Rick:\C[0]<br>Come on.<br>You are making this game harder for you.;;;
+433a36ed;;;\C[2]Lenny:\C[0]<br>Just why.;;;
+7964ed9c;;;\C[1]Lenny:\C[0]<br>Why are you doing that!?;;;
+5537523b;;;\C[2]Lenny:\C[0]<br>I can't see the catch in this game.<br>What's the point of all this?;;;
+3e12e7bc;;;\C[1]Lenny:\C[0]<br>Where's the catch to this game?;;;
+6a2431a9;;;\C[1]Matias:\C[0]<br>...Do you really think there's a catch?<br>Are you dumb?;;;
+6096d697;;;\C[1]Anitta:\C[0]<br>I can't believe you said that out loud.;;;
+e2ff88f5;;;\C[1]Maria:\C[0]<br>This situation is so miserable!<br>But I ain't liking it a lot.;;;
+8075082f;;;\C[1]Beatrice:\C[0]<br>What are you guys waiting for??<br>He's gonna kill us all at this rate!!;;;
+bf3905eb;;;\C[2]Nell:\C[0]<br>She's right.<br>Let's get 'em.;;;
+469d5e36;;;\C[1]Abby:\C[0]<br>my eye bnurns for this fuckers<br>DESCTRUTION;;;
+0fd2b361;;;Nobody can stand this anymore.<br>Everybody goes after him.;;;
+1c440cc6;;;\C[2]Rick:\C[0]<br>I think you don't understand.;;;
+ffcbf7bd;;;\C[2]Rick:\C[0]<br>They call you losers for a reason, you know.;;;
+cad73e18;;;\C[2]Rick:\C[0]<br>You cannot defeat me.;;;
+f74c9c25;;;\C[2]Rick:\C[0]<br>YOU CANNOT DEFEAT ME!!;;;
+f7bae74f;;;\C[2]Rick:\C[0]<br>I loved her.;;;
+0d2c75ee;;;\C[2]Rick:\C[0]<br>Okay. Enough games.;;;
+be6ccfb7;;;As his death rattle comes,<br>a big magic wave is cast.;;;
+24add3d6;;;Richard casts a powerful spell,<br>knocking out everyone.;;;
+f89b87de;;;\C[2]Rick:\C[0]<br>Time to do the job.;;;
+1967418a;;;\C[2]Rick:\C[0]<br>What if... I randomly choose.;;;
+9dc7e9e0;;;\C[2]Rick:\C[0]<br>Very fair, isn't it.;;;
+9007cef8;;;\C[2]Rick:\C[0]<br>...I don't feel so good.;;;
+60a5c736;;;\C[2]Rick:\C[0]<br>Since she wanted to die anyway, might as well.;;;
+5e007fad;;;Anitta is dead.;;;
+0c061a78;;;Zack is dead.;;;
+f9417465;;;Beatrice is dead.;;;
+ad8fd842;;;\C[2]Rick:\C[0]<br>...Wait a second. This witch.<br>Is she a summoner?? So rare nowadays.;;;
+3e0dcc27;;;\C[2]Rick:\C[0]<br>I thought all churches were burned down.<br>And every angel was sealed.<br>Something like that.;;;
+17942fc8;;;\C[2]Rick:\C[0]<br>...Oh, I get it.;;;
+adfe8bc6;;;\C[2]Rick:\C[0]<br>There is a monster too.<br>How did they manage to control him?;;;
+502018f3;;;\C[2]Rick:\C[0]<br>...Maybe I should take at least one of them.<br>Right?;;;
+1a3b75ef;;;Phillip;;;
+51021cbe;;;Keila;;;
+3c24c69d;;;Maria;;;
+b76721e5;;;Whatever;;;
+d79f939d;;;\C[2]Rick:\C[0]<br>...To be honest,<br>I think I'm doing a favor to this guy.;;;
+3c071678;;;\C[2]Rick:\C[0]<br>Well... Anyhow...;;;
+8c7e3741;;;Phillip is dead.;;;
+84092141;;;\C[2]Rick:\C[0]<br>Those have been even rarer than witches,<br>ever since the day god abandoned us.;;;
+7e97c3ca;;;Keila is dead.;;;
+91687ebc;;;\C[2]Rick:\C[0]<br>...Too bad we met in such a bad way.<br>Otherwise, she would have been a good demon.;;;
+4a31075a;;;Maria is dead.;;;
+790a3fd6;;;\C[2]Rick:\C[0]<br>...Yeah, kinda hard to decide.;;;
+1958e4ce;;;\C[2]Rick:\C[0]<br>...Maybe I should just...;;;
+1016bed3;;;\C[2]Rick:\C[0]<br>Choose one at random??<br>Heh heh heh, pretty fair, right?;;;
+796633ba;;;\C[2]Rick:\C[0]<br>...Wait a second. The gangster guys.<br>I can't let them interfere.;;;
+1167f242;;;\C[2]Rick:\C[0]<br>You know what, I should kill at least one of the<br>leaders. Maybe this will scare the others away.;;;
+c9696319;;;\C[2]Rick:\C[0]<br>Now... who should I?;;;
+b819663f;;;Doesn't matter;;;
+93677dcf;;;\C[2]Rick:\C[0]<br>...She is so hot, though. I feel kinda bad.;;;
+de626ecc;;;Suzan is dead.;;;
+16b572af;;;\C[2]Rick:\C[0]<br>...She is so cute, though. I feel kinda bad.;;;
+7de23501;;;Robin is dead.;;;
+823462ab;;;\C[2]Rick:\C[0]<br>...He is so cool, though. I feel kinda bad.;;;
+7d0af8ca;;;Bite is dead.;;;
+c3b196cb;;;Richard killed all of them.;;;
+b8c9b1af;;;\C[2]Rick:\C[0]<br>...I don't think this is enough.<br>I must do something that hurts for real.;;;
+ae29de5a;;;\C[2]Rick:\C[0]<br>How about...;;;
+9136776e;;;\C[2]Rick:\C[0]<br>...Like that matters.<br>Anyone will do, to be honest.;;;
+6668adc1;;;Ying is dead.;;;
+0b7821ac;;;\C[2]Rick:\C[0]<br>...I feel sick.;;;
+9a40a380;;;After a while...;;;
+43d85e36;;;\C[2]Lenny:\C[0]<br>...You can't leave me like this.;;;
+42fa0510;;;\C[1]Lenny:\C[0]<br>...Not like this.;;;
+12f2d206;;;Lenny won't "Procrastinate" anymore.;;;
+bd880b44;;;In a desperate attempt to revive his friends,<br>Lenny learns "RAISE THE DEAD".;;;
+7de56eaa;;;In a desperate attempt to revive his friend,<br>Lenny learns "RAISE THE DEAD".;;;
+523dc505;;;In a desperate attempt to revive his friends,<br>Lenny learns "SECOND CHANCE".;;;
+8534867a;;;In a desperate attempt to revive his friend,<br>Lenny learns "SECOND CHANCE".;;;
+16c84125;;;It doesn't work at all.;;;
+f6a6c8f7;;;\C[2]Nell:\C[0]<br>Let me try, too.;;;
+6234174d;;;Nell learned "RAISE THE DEAD".;;;
+ff5ba5bc;;;\C[2]Nell:\C[0]<br>I can't do anything about it either.<br>...got beaten too hard.;;;
+98cc1b36;;;\C[2]Nell:\C[0]<br>There must be a functional body to be revived.<br>...These pieces of meat are far from that.;;;
+f9865528;;;\C[2]Nell:\C[0]<br>I know this is not the right time, but...;;;
+d38b7363;;;\C[2]Nell:\C[0]<br>This is truly disgusting.;;;
+f6eb6600;;;Nell learned "Disgusting wave".;;;
+db43b247;;;They're gone.;;;
+a641647b;;;\C[1]Zack:\C[0]<br>...Here.<br>...You are looking terrible.;;;
+243a3512;;;\C[1]Zack:\C[0]<br>Let me help you out.;;;
+fc3ca72c;;;Zack learned "Cure" and "SOS".;;;
+ad6ce0ca;;;\C[1]Beatrice:\C[0]<br>...I have no words.;;;
+a5be7fc9;;;\C[1]Beatrice:\C[0]<br>...I won't even try to make you feel better.<br>This is the worst.;;;
+cd285d40;;;Beatrice learned "Disgusting wave".;;;
+a0d015bb;;;\C[1]Beatrice:\C[0]<br>...Where the fuck are my pills.;;;
+6f3c2ffc;;;Beatrice learned "Remedy" and "Pill shower".;;;
+fa58d6a0;;;\C[1]Joe:\C[0]<br>...I just hope this ends.;;;
+d1986b0d;;;Joe learned "Pray" and "Hope".;;;
+fd7994a2;;;\C[1]Bite:\C[0]<br>...I will be stronger.<br>...I have to be.;;;
+ff1441e3;;;Bite learned "Heavy Slam" and "Mega charge".;;;
+cdbaa2a2;;;\C[1]Keila:\C[0]<br>...I couldn't save anyone.;;;
+ffd25f1b;;;Keila learned "Void force" and "Void blast".;;;
+c10f67d5;;;\C[1]Leorio:\C[0]<br>I won't even try, buddy.;;;
+b9e52a5a;;;Leorio learned "Void force" and "Void blast".;;;
+d9de01ba;;;\C[2]\N[20]:\C[0]<br>I...;;;
+1c0bf985;;;\N[20]'s HP has increased by 20 permanently.;;;
+8bd8e500;;;Should Lenny give up being nice?;;;
+4daa7349;;;Yes;;;
+f22e0cbd;;;No;;;
+cf987296;;;Lenny picks the spiked bat on the floor.;;;
+751ba8d4;;;Lenny learns "War cry".;;;
+a55d66c8;;;Lenny learns "Happy vibes".;;;
+f188052f;;;\C[2]Load-chan:\C[0]<br>...I'm sorry.;;;
+0f8614bc;;;Your experience is about to \C[3]get harder\C[0] now.;;;
+ea6b6643;;;\C[3]Saving the game\C[0] right now is recommended.;;;
+e6af1c8c;;;Here lies a winner.<br>19XX - 20XX<br>Rest in peace.;;;
+ed595dd9;;;Here lies a loser.<br>19XX - 20XX<br>Rest in peace.;;;
+fbeae52a;;;There is something written on this piece of paper.<br>It's written \C[3]"Bictry"\C[0] and \C[3]"fknLSE"\C[0].<br>Whatever that means.;;;

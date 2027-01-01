@@ -1,16 +1,7 @@
-# Event: lixeira
-# Event: lixeira
-# Event: EV003
-# Event: EV004
-# Event: EV005
-1cd2f18e	You feel an ominous presence around here.	
-# Event: nipha
-b4d23866	She is gone.	
-ed595dd9	Here lies a loser.<br>19XX - 20XX<br>Rest in peace.	
-# Event: nipha
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: hmmm
-6b765a48	Seems like this was moved recently.	
+1cd2f18e;;;You feel an ominous presence around here.;;;
+b4d23866;;;She is gone.;;;
+ed595dd9;;;Here lies a loser.<br>19XX - 20XX<br>Rest in peace.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+6b765a48;;;Seems like this was moved recently.;;;

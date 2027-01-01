@@ -11,7 +11,7 @@ class LangTest < Minitest::Test
          ["One\ntwo", "Uno\ndos"], ['Untouched', ''], ['Nerd', 'Empollón'], ['Zack', 'NO']
     pack 'es', 'Map001.txt', ['Hello.', 'Hola.']
     pack 'es', 'Map002.txt', ['Hello.', 'Buenas.']
-    File.write(File.join(Lang.dir, 'es', 'info.txt'), "# c\nname\tEspañol\nfont\t\n", :encoding => 'UTF-8')
+    File.write(File.join(Lang.dir, 'es', 'info.txt'), "# c\nname;;;Español\nfont;;;\n", :encoding => 'UTF-8')
     Lang.use('es')
   end
 
@@ -25,7 +25,7 @@ class LangTest < Minitest::Test
     folder = File.join(Lang.dir, code)
     Dir.mkdir(folder) unless File.directory?(folder)
     lines = entries.map do |english, translated|
-      ['%08x' % Zlib.crc32(english), english.gsub("\n", '<br>'), translated.gsub("\n", '<br>')].join("\t")
+      ['%08x' % Zlib.crc32(english), english.gsub("\n", '<br>'), translated.gsub("\n", '<br>')].join(";;;")
     end
     File.write(File.join(folder, file), "\uFEFF# comment\r\n" + lines.join("\r\n"), :encoding => 'UTF-8')
   end
@@ -54,7 +54,7 @@ class LangTest < Minitest::Test
   end
 
   def info(code, name)
-    File.write(File.join(Lang.dir, code, 'info.txt'), "name\t#{name}\n", :encoding => 'UTF-8')
+    File.write(File.join(Lang.dir, code, 'info.txt'), "name;;;#{name}\n", :encoding => 'UTF-8')
   end
 
   def test_a_language_without_any_translation_is_not_offered
@@ -70,6 +70,12 @@ class LangTest < Minitest::Test
     pack 'fr', 'database.txt', ['Bite', '']
     info 'fr', 'Français'
     assert_equal [], Lang.available
+  end
+
+  def test_a_text_may_end_in_a_semicolon
+    pack 'es', 'x.txt', ['Wink ;', 'Guiño ;']
+    Lang.use('es')
+    assert_equal 'Guiño ;', Lang.t('Wink ;')
   end
 
   def test_database_words_are_translated_but_not_character_names

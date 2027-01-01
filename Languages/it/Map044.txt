@@ -1,23 +1,12 @@
-# Event: EV001
-a5949bc1	He's dead.	
-# Event: EV002
-f5e4965d	Broken pieces.	
-# Event: EV003
-# Event: EV004
-# Event: EV005
-# Event: EV006
-# Event: livro
-466ac648	You found a book called "Book 2".	
-2a33154c	\C[1]Zack:\C[0]<br>"Book 2". Really??	
-08268e53	\C[2]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>will be easier to organize them.	
-d5b2b27d	\C[1]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>will be easier to organize them.	
-a8820385	\C[2]Lenny:\C[0]<br>Thaaat's a lame name.<br>But I guess it's easier to organize.	
-591b0fe1	\C[1]Lenny:\C[0]<br>Thaaat's a lame name.	
-d56d9888	\C[1]Lenny:\C[0]<br>Once you get all of them, though...<br>I guess will be easier to organize them.	
-# Event: EV008
-19abb96d	All the food left is rotten.	
-# Event: noite
-# Event: livro random
-7b205dbc	"Why Nietzsche Is Fucking Wrong"	
-# Event: livro random
-7f56ef93	"Nihilism Isn't True"	
+a5949bc1;;;He's dead.;;;
+f5e4965d;;;Broken pieces.;;;
+466ac648;;;You found a book called "Book 2".;;;
+2a33154c;;;\C[1]Zack:\C[0]<br>"Book 2". Really??;;;
+08268e53;;;\C[2]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>will be easier to organize them.;;;
+d5b2b27d;;;\C[1]Lenny:\C[0]<br>Shhh. Once you get all of them,<br>will be easier to organize them.;;;
+a8820385;;;\C[2]Lenny:\C[0]<br>Thaaat's a lame name.<br>But I guess it's easier to organize.;;;
+591b0fe1;;;\C[1]Lenny:\C[0]<br>Thaaat's a lame name.;;;
+d56d9888;;;\C[1]Lenny:\C[0]<br>Once you get all of them, though...<br>I guess will be easier to organize them.;;;
+19abb96d;;;All the food left is rotten.;;;
+7b205dbc;;;"Why Nietzsche Is Fucking Wrong";;;
+7f56ef93;;;"Nihilism Isn't True";;;

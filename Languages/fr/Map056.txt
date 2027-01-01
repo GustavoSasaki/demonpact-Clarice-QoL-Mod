@@ -1,21 +1,16 @@
-# Event: paper
-a0386511	There is something written on this piece of paper.<br>It's written \C[3]"BLOOD"\C[0]. Whatever that means.	
-# Event: EV002
-27dd4c76	\C[1]???:\C[0]<br>Eet mee.	
-f22e0cbd	No	
-81bdd47e	Hell no	
-200b798b	Yikes	
-f38e20c8	Okay	
-68fcc323	\C[1]???:\C[0]<br>Den mee eet u.	
-76ccf705	\C[1]???:\C[0]<br>So eet me pleas.	
-14a0e55f	\C[1]???:\C[0]<br>Good convo yees.	
-5688bd81	\C[1]Bob:\C[0]<br>Mee Bob da meet blob.	
-f8ebd058	The meat blob forces itself into your party.	
-12f5cffe	\C[27]Shut the fuck up, okay?<br>This scene is funny as fuck<br>and I'm NOT CHANGING IT!!!	
-# Event: EV003
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: EV005
-91bc0d1d	You feel like you are missing something.	
+a0386511;;;There is something written on this piece of paper.<br>It's written \C[3]"BLOOD"\C[0]. Whatever that means.;;;
+27dd4c76;;;\C[1]???:\C[0]<br>Eet mee.;;;
+f22e0cbd;;;No;;;
+81bdd47e;;;Hell no;;;
+200b798b;;;Yikes;;;
+f38e20c8;;;Okay;;;
+68fcc323;;;\C[1]???:\C[0]<br>Den mee eet u.;;;
+76ccf705;;;\C[1]???:\C[0]<br>So eet me pleas.;;;
+14a0e55f;;;\C[1]???:\C[0]<br>Good convo yees.;;;
+5688bd81;;;\C[1]Bob:\C[0]<br>Mee Bob da meet blob.;;;
+f8ebd058;;;The meat blob forces itself into your party.;;;
+12f5cffe;;;\C[27]Shut the fuck up, okay?<br>This scene is funny as fuck<br>and I'm NOT CHANGING IT!!!;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+91bc0d1d;;;You feel like you are missing something.;;;

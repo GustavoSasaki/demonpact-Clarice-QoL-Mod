@@ -1,84 +1,62 @@
-# Event: Nell
-31c9f9b8	Okay, maybe not.	
-# Event: navia
-11d98486	\C[27]You know something I hate?<br>When games don't explain you shit.	
-ebbc9252	\C[27]That's why Navia exists.	
-24c0f6d9	\C[1]Navia:\C[0]<br>You are looking terrible.	
-82723bc1	\C[1]Navia:\C[0]<br>I am \C[3]Navia, The Scanner\C[0].<br>If you need any information, you can ask me.	
-2af3c615	\C[1]Navia:\C[0]<br>Oh. It's you.	
-eecdf0a7	\C[1]Navia:\C[0]<br>Yo, what's up. I am \C[3]Navia, The Scanner\C[0].<br>If you need any information, you can ask me.	
-3cfd0f2b	\C[1]Lenny:\C[0]<br>Oh, this mechanical arm! Aren't you<br>from Duster's gang?	
-c6ded94e	\C[1]Navia:\C[0]<br>Oh yeah. I do not fight, though.<br>Because Duster is already the \C[3]Left Arm\C[0], heh.	
-3b3a6a21	\C[1]Navia:\C[0]<br>So I would rather stay on the street, spamming<br>information on people's faces!	
-a80cb2c3	\C[1]Navia:\C[0]<br>So, again, if you need any information,<br>You can ask me.	
-400f6e1d	\C[1]Navia:\C[0]<br>You are looking terrible.<br>Just like you should.	
-f296da11	\C[1]Navia:\C[0]<br>Do you wanna know some crap?	
-4daa7349	Yes	
-46a8c032	Boring	
-a49ffbc8	\C[1]Navia:\C[0]<br>There we go.	
-6dd61469	\C[1]Navia:\C[0]<br>You \C[3]won \V[2] \C[0]battle(s). You \C[3]lost \V[3] \C[0]battle(s).<br>You \C[3]encountered \V[15] \C[0]abomination(s).	
-f7f10e90	\C[1]Navia:\C[0]<br>You bought \C[3]Bebis\C[0] \V[24] time(s).<br>You used the \C[3]DRINK\C[0] skill \V[25] time(s).	
-8140b577	\C[1]Navia:\C[0]<br>You disgustingly violated\C[3] \V[1] trash can(s)\C[0].<br>And you used the skill \C[3]Recycle \V[19] time(s)\C[0].	
-9e4ad594	\C[1]Navia:\C[0]<br>You \C[3]defeated \V[6] monk(s)\C[0] and \C[3]\V[11] mage(s)\C[0].	
-8e1d3180	\C[1]Navia:\C[0]<br>Necromancer Progress: \C[3]\V[8]\C[0] / 5.<br>Schoolgirl Progress: \C[3]\V[9]\C[0] / 4.	
-a7bbb713	\C[1]Navia:\C[0]<br>Angel Progress: \C[3]\V[78]\C[0] / 5.<br>Monster Progress: \C[3]\V[79]\C[0] / 6.<br>Candelabrum woman:\C[3] YES\C[0].	
-da63b9cb	\C[1]Navia:\C[0]<br>Angel Progress: \C[3]\V[78]\C[0] / 5.<br>Monster Progress: \C[3]\V[79]\C[0] / 6.<br>Candelabrum woman:\C[3] NO\C[0].	
-6ecfbccc	\C[1]Navia:\C[0]<br>The lamest fetchquest ever: \C[3]\V[34]\C[0] / 12.<br>You\C[3] ARE INDEED\C[0] owned by "THE ORGANIZATION".	
-7ce6d41a	\C[1]Navia:\C[0]<br>The lamest fetchquest ever: \C[3]\V[34]\C[0] / 12.<br>You\C[3] ARE NOT\C[0] owned by "THE ORGANIZATION".	
-a6874886	\C[1]Navia:\C[0]<br>You \C[3]Cheated \V[14] \C[0]time(s).<br>Someone somewhere doesn't like what you did.<br>I hope they get you.	
-dff2a8ae	\C[1]Navia:\C[0]<br>You \C[3]Cheated \V[14] \C[0]time(s). Be careful.<br>Someone somewhere doesn't like what you did.	
-94b2d9d4	\C[1]Navia:\C[0]<br>You \C[3]Cheated \V[14] \C[0]time(s).	
-c39c2a3f	\C[1]Navia:\C[0]<br>And wow.<br>Golias is done for.	
-8fe23ef3	\C[1]Navia:\C[0]<br>Why am I even helping you.	
-e527d270	\C[1]Navia:\C[0]<br>Don't forget to check again after a while.<br>You may find something interesting.	
-# Event: EV003
-72cb617b	Stick found.	
-# Event: EV004
-# Event: noite
-# Event: SOPH
-# Event: monk
-8ec5f481	\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.<br>As a reward, I want to show you the path<br>to the "concentration" skill.	
-a1ad729a	\C[1]Monk:\C[0]<br>When using this skill, you will build the patience<br>of a monk from the mountains, so that's pretty cool.	
-5189f38b	\C[1]Monk:\C[0]<br>This also gives you 30TP, which means<br>this skill is COMPLETELY broken.	
-1678ce80	\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.	
-f38e20c8	Okay	
-032a96aa	Nevermind	
-8ce9ca44	You got the "Concentrate" skill, and also<br>one item as a proof.	
-e3cb0a45	Lenny can use this skill now!	
-832cc42f	Zack can use this skill now!	
-90a5df2b	George can use this skill now!	
-60d6fd32	Beatrice can use this skill now!	
-b0229d91	Matias can use this skill now!	
-4437eed6	Yui can use this skill now!	
-bc5f20fc	Nell can use this skill now!	
-621ff4d2	Bite can use this skill now!	
-5d706e91	Ivan can use this skill now!	
-9882a685	Bob can use this skill now!	
-ba47fadc	\N[20] can use this skill now!	
-e2ec9288	But nobody in your team<br>can use this skill right now.	
-961d3441	By the way.<br>If you add a character,<br>they might also have this skill.	
-7165b112	\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.	
-2aed330d	\C[1]Monk:\C[0]<br>You can come back anytime if you want to<br>practice your new skills.	
-f29cac11	\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.	
-1a55857e	\C[1]Monk:\C[0]<br>You have a lot to learn, kid.	
-ebf8d015	\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?	
-3c0d8c97	Why not	
-ac00d002	I won't	
-18187d21	\C[1]Monk:\C[0]<br>I will always be here.	
-7ce0fe94	\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.	
-# Event: EV009
-# Event: EV010
-# Event: lixeira
-# Event: SOPH
-# Event: EV014
-# Event: EV015
-# Event: SOPH
-# Event: watermelons
-9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
-# Event: watermelons
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: bloqueio
-# Event: bloqueio
-# Event: bloqueio
+31c9f9b8;;;Okay, maybe not.;;;
+11d98486;;;\C[27]You know something I hate?<br>When games don't explain you shit.;;;
+ebbc9252;;;\C[27]That's why Navia exists.;;;
+24c0f6d9;;;\C[1]Navia:\C[0]<br>You are looking terrible.;;;
+82723bc1;;;\C[1]Navia:\C[0]<br>I am \C[3]Navia, The Scanner\C[0].<br>If you need any information, you can ask me.;;;
+2af3c615;;;\C[1]Navia:\C[0]<br>Oh. It's you.;;;
+eecdf0a7;;;\C[1]Navia:\C[0]<br>Yo, what's up. I am \C[3]Navia, The Scanner\C[0].<br>If you need any information, you can ask me.;;;
+3cfd0f2b;;;\C[1]Lenny:\C[0]<br>Oh, this mechanical arm! Aren't you<br>from Duster's gang?;;;
+c6ded94e;;;\C[1]Navia:\C[0]<br>Oh yeah. I do not fight, though.<br>Because Duster is already the \C[3]Left Arm\C[0], heh.;;;
+3b3a6a21;;;\C[1]Navia:\C[0]<br>So I would rather stay on the street, spamming<br>information on people's faces!;;;
+a80cb2c3;;;\C[1]Navia:\C[0]<br>So, again, if you need any information,<br>You can ask me.;;;
+400f6e1d;;;\C[1]Navia:\C[0]<br>You are looking terrible.<br>Just like you should.;;;
+f296da11;;;\C[1]Navia:\C[0]<br>Do you wanna know some crap?;;;
+4daa7349;;;Yes;;;
+46a8c032;;;Boring;;;
+a49ffbc8;;;\C[1]Navia:\C[0]<br>There we go.;;;
+6dd61469;;;\C[1]Navia:\C[0]<br>You \C[3]won \V[2] \C[0]battle(s). You \C[3]lost \V[3] \C[0]battle(s).<br>You \C[3]encountered \V[15] \C[0]abomination(s).;;;
+f7f10e90;;;\C[1]Navia:\C[0]<br>You bought \C[3]Bebis\C[0] \V[24] time(s).<br>You used the \C[3]DRINK\C[0] skill \V[25] time(s).;;;
+8140b577;;;\C[1]Navia:\C[0]<br>You disgustingly violated\C[3] \V[1] trash can(s)\C[0].<br>And you used the skill \C[3]Recycle \V[19] time(s)\C[0].;;;
+9e4ad594;;;\C[1]Navia:\C[0]<br>You \C[3]defeated \V[6] monk(s)\C[0] and \C[3]\V[11] mage(s)\C[0].;;;
+8e1d3180;;;\C[1]Navia:\C[0]<br>Necromancer Progress: \C[3]\V[8]\C[0] / 5.<br>Schoolgirl Progress: \C[3]\V[9]\C[0] / 4.;;;
+a7bbb713;;;\C[1]Navia:\C[0]<br>Angel Progress: \C[3]\V[78]\C[0] / 5.<br>Monster Progress: \C[3]\V[79]\C[0] / 6.<br>Candelabrum woman:\C[3] YES\C[0].;;;
+da63b9cb;;;\C[1]Navia:\C[0]<br>Angel Progress: \C[3]\V[78]\C[0] / 5.<br>Monster Progress: \C[3]\V[79]\C[0] / 6.<br>Candelabrum woman:\C[3] NO\C[0].;;;
+6ecfbccc;;;\C[1]Navia:\C[0]<br>The lamest fetchquest ever: \C[3]\V[34]\C[0] / 12.<br>You\C[3] ARE INDEED\C[0] owned by "THE ORGANIZATION".;;;
+7ce6d41a;;;\C[1]Navia:\C[0]<br>The lamest fetchquest ever: \C[3]\V[34]\C[0] / 12.<br>You\C[3] ARE NOT\C[0] owned by "THE ORGANIZATION".;;;
+a6874886;;;\C[1]Navia:\C[0]<br>You \C[3]Cheated \V[14] \C[0]time(s).<br>Someone somewhere doesn't like what you did.<br>I hope they get you.;;;
+dff2a8ae;;;\C[1]Navia:\C[0]<br>You \C[3]Cheated \V[14] \C[0]time(s). Be careful.<br>Someone somewhere doesn't like what you did.;;;
+94b2d9d4;;;\C[1]Navia:\C[0]<br>You \C[3]Cheated \V[14] \C[0]time(s).;;;
+c39c2a3f;;;\C[1]Navia:\C[0]<br>And wow.<br>Golias is done for.;;;
+8fe23ef3;;;\C[1]Navia:\C[0]<br>Why am I even helping you.;;;
+e527d270;;;\C[1]Navia:\C[0]<br>Don't forget to check again after a while.<br>You may find something interesting.;;;
+72cb617b;;;Stick found.;;;
+8ec5f481;;;\C[1]Monk:\C[0]<br>Congratulations for finding this secret place.<br>As a reward, I want to show you the path<br>to the "concentration" skill.;;;
+a1ad729a;;;\C[1]Monk:\C[0]<br>When using this skill, you will build the patience<br>of a monk from the mountains, so that's pretty cool.;;;
+5189f38b;;;\C[1]Monk:\C[0]<br>This also gives you 30TP, which means<br>this skill is COMPLETELY broken.;;;
+1678ce80;;;\C[1]Monk:\C[0]<br>I can't give this for free, though.<br>You have to earn it by winning a battle<br>against me.;;;
+f38e20c8;;;Okay;;;
+032a96aa;;;Nevermind;;;
+8ce9ca44;;;You got the "Concentrate" skill, and also<br>one item as a proof.;;;
+e3cb0a45;;;Lenny can use this skill now!;;;
+832cc42f;;;Zack can use this skill now!;;;
+90a5df2b;;;George can use this skill now!;;;
+60d6fd32;;;Beatrice can use this skill now!;;;
+b0229d91;;;Matias can use this skill now!;;;
+4437eed6;;;Yui can use this skill now!;;;
+bc5f20fc;;;Nell can use this skill now!;;;
+621ff4d2;;;Bite can use this skill now!;;;
+5d706e91;;;Ivan can use this skill now!;;;
+9882a685;;;Bob can use this skill now!;;;
+ba47fadc;;;\N[20] can use this skill now!;;;
+e2ec9288;;;But nobody in your team<br>can use this skill right now.;;;
+961d3441;;;By the way.<br>If you add a character,<br>they might also have this skill.;;;
+7165b112;;;\C[1]Monk:\C[0]<br>Don't forget to use this for the greater good,<br>little kid.;;;
+2aed330d;;;\C[1]Monk:\C[0]<br>You can come back anytime if you want to<br>practice your new skills.;;;
+f29cac11;;;\C[1]Monk:\C[0]<br>You have a lot to learn before you beat me.;;;
+1a55857e;;;\C[1]Monk:\C[0]<br>You have a lot to learn, kid.;;;
+ebf8d015;;;\C[1]Monk:\C[0]<br>Wanna practice a bit, kid?;;;
+3c0d8c97;;;Why not;;;
+ac00d002;;;I won't;;;
+18187d21;;;\C[1]Monk:\C[0]<br>I will always be here.;;;
+7ce0fe94;;;\C[1]Monk:\C[0]<br>You can come back anytime if you wanna<br>practice your new skills.;;;
+9e871026;;;\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.;;;

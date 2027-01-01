@@ -1,157 +1,94 @@
-# Event: noite
-# Event: evento ruan
-2689e16e	\C[1]???:\C[0]<br>Hello there.<br>Sorry to interrupt you, but...	
-b9eb5bab	\C[1]Ruan:\C[0]<br>I am \C[3]Ruan\C[0], a detective trying to solve the<br>\C[3]watermelon incident\C[0].	
-20fdea2f	\C[1]Abby:\C[0]<br>daddy i heard about this guy before<br>hes crazy	
-3ba36338	\C[1]Abby:\C[0]<br>i heard about this guy before<br>hes crazy	
-07231a17	\C[1]Lenny:\C[0]<br>But hes a cop!<br>We should trust cops... right?	
-40ee6347	\C[1]Ruan:\C[0]<br>I need to ask you some questions.<br>I hope you don't mind.	
-1532ba1b	The cops are down but they will survive.	
-8a175b48	Sure	
-2d3aab99	Sorry but no	
-b224e301	\C[1]Ruan:\C[0]<br>So, can you tell me if you have any relation<br>to the weird thing happening these days?	
-b7e56e41	\C[1]Lenny:\C[0]<br>What is this "weird thing"<br>you are talking about?	
-894966b2	\C[1]Ruan:\C[0]<br>Please answer "yes" or "no".	
-4daa7349	Yes	
-f22e0cbd	No	
-ceca72cd	\C[1]Ruan:\C[0]<br>You know what this means, right?<br>Policemen, get them.	
-4068e409	\C[1]Ruan:\C[0]<br>So you admit you have some relation,<br>but you can't talk about it. Is that correct?	
-afab33c3	\C[1]Lenny:\C[0]<br>This is smelling fishy.	
-35fb320e	\C[1]Ruan:\C[0]<br>Please don't make this even more complicated.<br>That demon is creating a lot of trouble. Can you<br>at least tell me their name?	
-670f2646	Rachel	
-6c0cefc8	Hugh Mungus	
-71e049ac	\C[1]Ruan:\C[0]<br>So you admit there is indeed a demon<br>messing around. You just won't give their name.	
-608cd4aa	\C[1]Ruan:\C[0]<br>Anyway, that's all I wanted to know.<br>Policemen, get them.	
-a96190de	\C[1]Ruan:\C[0]<br>So you admit there is indeed a demon<br>messing around.	
-2abb1147	\C[1]Policemen:\C[0]<br>Nobody move!!	
-b9873857	\C[1]Ruan:\C[0]<br>OH, what's this? Beating down cops?<br>You will be completely busted for this.	
-3b63c652	\C[1]Lenny:\C[0]<br>Sorry, but I was trying to, you know,<br>defend myself.	
-291ea173	\C[1]Zack:\C[0]<br>These assholes actually tried to kill us.	
-bdae0727	\C[1]Ruan:\C[0]<br>I will get you next time, though.<br>Until then.	
-def14667	\C[1]Lenny:\C[0]<br>He didn't even give me a chance<br>to say anything.	
-f67cc27a	\C[1]Zack:\C[0]<br>"Yes or no" my ass. Fuck that guy.	
-0ec2c871	\C[1]Lenny:\C[0]<br>Language, Zack.	
-3d1941d5	\C[1]Ying:\C[0]<br>"Please answer yes or no"??<br>That was just... ugly.	
-5212ec9a	\C[1]Ying:\C[0]<br>That guy is playing dirty just to get<br>an arrest.	
-6e883e45	\C[1]Matias:\C[0]<br>He said we will meet him again, though.<br>Maybe we will get a chance to fix this.	
-dd0c1c88	\C[1]Matias:\C[0]<br>...Probably not, to be honest.	
-9f3fee7e	\C[1]Joe:\C[0]<br>I hope to never see him ever again.	
-# Event: evento ruan
-# Event: evento ruan
-# Event: evento ruan
-# Event: EV006
-# Event: EV007
-# Event: Ruan
-# Event: cone
-# Event: cone
-# Event: porco
-34396ddd	\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.	
-# Event: porco
-# Event: EV013
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: EV018
-# Event: EV019
-# Event: EV020
-# Event: EV021
-# Event: EV022
-# Event: EV023
-# Event: EV024
-# Event: evento ruan
-# Event: EV026
-# Event: EV027
-# Event: EV028
-# Event: EV029
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: SOPH
-# Event: SOPH
-# Event: SOPH
-# Event: lixeira
-# Event: SOPH
-# Event: EV038
-8d545024	I hope this is just paint.	
-# Event: EV039
-# Event: EV040
-7e694fb8	Someone did a very bad job painting the streets.	
-# Event: SOPH
-# Event: evento ruan
-3a19f0ac	\C[1]Ruan:\C[0]<br>So... how is your little trip going?	
-168376c4	\C[2]Save-chan:\C[0]<br>"Very good until you showed up", I'm guessing?	
-7636ed92	\C[1]Lenny:\C[0]<br>Was good, until you showed up.	
-1aa87ff3	\C[2]Save-chan:\C[0]<br>Heh.	
-01f24d49	Duster is down but he will survive.	
-6fb10621	Ruan managed to run away.<br>Squirrels are faster than you thought.	
-b2a3f131	Ruan dropped something.<br>You found Sewer Key B.	
-6d28764b	\C[1]Ruan:\C[0]<br>I have some more questions, if you don't mind.<br>Can you cooperate with me on this case?	
-81bdd47e	Hell no	
-dd3762c3	\C[1]Ruan:\C[0]<br>Heh, just as expected. Policemen!	
-8d20ff5e	\C[1]Ruan:\C[0]<br>Yeah, we can't trust cops nowadays.<br>That's why...	
-316427eb	\C[1]Lenny:\C[0]<br>Duster? What are you doing here?	
-6beb0258	\C[1]Duster:\C[0]<br>It's me, \C[3]Duster\C[0]. The card master.	
-19757f61	\C[1]Duster:\C[0]<br>They told me you are with the demons.<br>Whatever your plan is, I can't let you succeed.	
-ab075753	\C[1]Duster:\C[0]<br>I heard demons are somewhere in \C[3]Aquarium City\C[0].<br>Don't you dare to go there!	
-8ed8d85f	\C[1]Zack:\C[0]<br>Thanks for the info, we actually didn't<br>know where they are.	
-83f01651	\C[1]Lenny:\C[0]<br>Thanks for the info, we actually didn't<br>know where to go until you told us!!	
-ec97f82a	\C[1]Duster:\C[0]<br>Even if you are stronger, I have to win!<br>I trust in the heart of the cards!!!	
-0d694ca2	\C[1]Duster:\C[0]<br>Oh, and I have a bionic arm,<br>maybe that helps too.	
-8285583c	\C[1]Duster:\C[0]<br>...Good game.	
-b38b1363	\C[1]Ruan:\C[0]<br>Huh. Maybe next time.	
-71d2b41a	\C[1]Lenny:\C[0]<br>There will be no next time,<br>you bastard!!	
-c35166c5	\C[1]Lenny:\C[0]<br>So I am the bad guy, huh.	
-e0af064f	\C[1]Keila:\C[0]<br>I wish we didn't confront<br>each other like this.	
-8a5bec63	<br>\C[3]Objective:\C[0]<br>Go to Aquarium City!	
-# Event: Ruan
-# Event: duster
-# Event: EV045
-# Event: bloqueio
-# Event: bloqueio
-# Event: watermelons2
-421f8897	\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.	
-# Event: evento ruan
-# Event: evento ruan
-# Event: evento ruan
-# Event: evento ruan
-# Event: Save Chan
-718a4ff8	\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.	
-6ca9073a	\C[2]Load-chan:\C[0]<br>Because now...	
-df357ad3	There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.	
-# Event: EV055
-# Event: sign
-18fb394a	Welcome to \C[3]Straight Down City\C[0]!!<br>North: \C[3]Crossroads\C[0].	
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: SOPH
-# Event: SOPH
-# Event: bloodsplat
-# Event: bloodsplat
-# Event: nadie
-5f010ed1	\C[1]???:\C[0]<br>So are you beating up the cops now?<br>Cool.	
-adac45c2	\C[2]Lenny:\C[0]<br>Hey, \C[3]Nadie\C[0]. Still searching for vinyls?	
-af75bacd	\C[1]Nadie:\C[0]<br>Yeah, I'm still on the hunt.	
-b1f6aeee	\C[1]Lenny:\C[0]<br>Hey \C[3]Nadie\C[0]! Still searching for vein...<br>von... anal...???	
-1a70a71a	\C[1]Nadie:\C[0]<br>Vinyl. And yes.	
-d5b3dcca	\C[1]Zack:\C[0]<br>I never thought Lenny would<br>say the \C[3]A-word\C[0] in his entire life.	
-310b0a49	\C[1]Matias:\C[0]<br>Does the cat always behave like that?	
-17e38fb7	\C[2]Lenny:\C[0]<br>Unfortunately.	
-aa846220	\C[1]Lenny:\C[0]<br>Yes. You get used to it.	
-d1589e92	\C[1]Nadie:\C[0]<br>Dummies.	
-0ffd0b5d	\C[1]Nadie:\C[0]<br>I hope I find some vinyls that I can<br>do some really sick beats with.	
-7a6edaa0	\C[1]Nadie:\C[0]<br>By the way.<br>Do NOT trust \C[3]THE ORGANIZATION\C[0], Lenny boy.	
-8518ad29	\C[1]Nadie:\C[0]<br>...oh no.	
-a1074646	You gave her the beak polish.	
-be64f82d	\C[1]Nadie:\C[0]<br>...	
-e17e5cb6	\C[1]Nadie:\C[0]<br>You don't need to say anything, \C[3]Demon boy\C[0].<br>I already knew what was going to happen.	
-15832520	\C[1]Nadie:\C[0]<br>...But not like this.	
-8479085b	\C[1]Nadie:\C[0]<br>I loved her so much.	
-8746a3f1	\C[1]Nadie:\C[0]<br>By the way, heres your reward for all this trouble.	
-7efa49b3	She gives you 1 dollar.<br>Fuck yeah.	
-b8a793d4	\C[1]Nadie:\C[0]<br>Take it.<br>That's all I can do.	
-63e7e210	\C[1]Nadie:\C[0]<br>Wait. I also found the sick beats, though.<br>Maybe you want that too.	
-c731a1ea	She gives you the legendary sick beats.	
-30829d82	\C[1]Nadie:\C[0]<br>That's it.<br>I won't ask you to give this to anyone.<br>It's yours.	
-44df4fbd	\C[1]Nadie:\C[0]<br>Thank you.	
+2689e16e;;;\C[1]???:\C[0]<br>Hello there.<br>Sorry to interrupt you, but...;;;
+b9eb5bab;;;\C[1]Ruan:\C[0]<br>I am \C[3]Ruan\C[0], a detective trying to solve the<br>\C[3]watermelon incident\C[0].;;;
+20fdea2f;;;\C[1]Abby:\C[0]<br>daddy i heard about this guy before<br>hes crazy;;;
+3ba36338;;;\C[1]Abby:\C[0]<br>i heard about this guy before<br>hes crazy;;;
+07231a17;;;\C[1]Lenny:\C[0]<br>But hes a cop!<br>We should trust cops... right?;;;
+40ee6347;;;\C[1]Ruan:\C[0]<br>I need to ask you some questions.<br>I hope you don't mind.;;;
+1532ba1b;;;The cops are down but they will survive.;;;
+8a175b48;;;Sure;;;
+2d3aab99;;;Sorry but no;;;
+b224e301;;;\C[1]Ruan:\C[0]<br>So, can you tell me if you have any relation<br>to the weird thing happening these days?;;;
+b7e56e41;;;\C[1]Lenny:\C[0]<br>What is this "weird thing"<br>you are talking about?;;;
+894966b2;;;\C[1]Ruan:\C[0]<br>Please answer "yes" or "no".;;;
+4daa7349;;;Yes;;;
+f22e0cbd;;;No;;;
+ceca72cd;;;\C[1]Ruan:\C[0]<br>You know what this means, right?<br>Policemen, get them.;;;
+4068e409;;;\C[1]Ruan:\C[0]<br>So you admit you have some relation,<br>but you can't talk about it. Is that correct?;;;
+afab33c3;;;\C[1]Lenny:\C[0]<br>This is smelling fishy.;;;
+35fb320e;;;\C[1]Ruan:\C[0]<br>Please don't make this even more complicated.<br>That demon is creating a lot of trouble. Can you<br>at least tell me their name?;;;
+670f2646;;;Rachel;;;
+6c0cefc8;;;Hugh Mungus;;;
+71e049ac;;;\C[1]Ruan:\C[0]<br>So you admit there is indeed a demon<br>messing around. You just won't give their name.;;;
+608cd4aa;;;\C[1]Ruan:\C[0]<br>Anyway, that's all I wanted to know.<br>Policemen, get them.;;;
+a96190de;;;\C[1]Ruan:\C[0]<br>So you admit there is indeed a demon<br>messing around.;;;
+2abb1147;;;\C[1]Policemen:\C[0]<br>Nobody move!!;;;
+b9873857;;;\C[1]Ruan:\C[0]<br>OH, what's this? Beating down cops?<br>You will be completely busted for this.;;;
+3b63c652;;;\C[1]Lenny:\C[0]<br>Sorry, but I was trying to, you know,<br>defend myself.;;;
+291ea173;;;\C[1]Zack:\C[0]<br>These assholes actually tried to kill us.;;;
+bdae0727;;;\C[1]Ruan:\C[0]<br>I will get you next time, though.<br>Until then.;;;
+def14667;;;\C[1]Lenny:\C[0]<br>He didn't even give me a chance<br>to say anything.;;;
+f67cc27a;;;\C[1]Zack:\C[0]<br>"Yes or no" my ass. Fuck that guy.;;;
+0ec2c871;;;\C[1]Lenny:\C[0]<br>Language, Zack.;;;
+3d1941d5;;;\C[1]Ying:\C[0]<br>"Please answer yes or no"??<br>That was just... ugly.;;;
+5212ec9a;;;\C[1]Ying:\C[0]<br>That guy is playing dirty just to get<br>an arrest.;;;
+6e883e45;;;\C[1]Matias:\C[0]<br>He said we will meet him again, though.<br>Maybe we will get a chance to fix this.;;;
+dd0c1c88;;;\C[1]Matias:\C[0]<br>...Probably not, to be honest.;;;
+9f3fee7e;;;\C[1]Joe:\C[0]<br>I hope to never see him ever again.;;;
+34396ddd;;;\C[1]Policeman:\C[0]<br>Please don't touch anything<br>and follow the law.;;;
+8d545024;;;I hope this is just paint.;;;
+7e694fb8;;;Someone did a very bad job painting the streets.;;;
+3a19f0ac;;;\C[1]Ruan:\C[0]<br>So... how is your little trip going?;;;
+168376c4;;;\C[2]Save-chan:\C[0]<br>"Very good until you showed up", I'm guessing?;;;
+7636ed92;;;\C[1]Lenny:\C[0]<br>Was good, until you showed up.;;;
+1aa87ff3;;;\C[2]Save-chan:\C[0]<br>Heh.;;;
+01f24d49;;;Duster is down but he will survive.;;;
+6fb10621;;;Ruan managed to run away.<br>Squirrels are faster than you thought.;;;
+b2a3f131;;;Ruan dropped something.<br>You found Sewer Key B.;;;
+6d28764b;;;\C[1]Ruan:\C[0]<br>I have some more questions, if you don't mind.<br>Can you cooperate with me on this case?;;;
+81bdd47e;;;Hell no;;;
+dd3762c3;;;\C[1]Ruan:\C[0]<br>Heh, just as expected. Policemen!;;;
+8d20ff5e;;;\C[1]Ruan:\C[0]<br>Yeah, we can't trust cops nowadays.<br>That's why...;;;
+316427eb;;;\C[1]Lenny:\C[0]<br>Duster? What are you doing here?;;;
+6beb0258;;;\C[1]Duster:\C[0]<br>It's me, \C[3]Duster\C[0]. The card master.;;;
+19757f61;;;\C[1]Duster:\C[0]<br>They told me you are with the demons.<br>Whatever your plan is, I can't let you succeed.;;;
+ab075753;;;\C[1]Duster:\C[0]<br>I heard demons are somewhere in \C[3]Aquarium City\C[0].<br>Don't you dare to go there!;;;
+8ed8d85f;;;\C[1]Zack:\C[0]<br>Thanks for the info, we actually didn't<br>know where they are.;;;
+83f01651;;;\C[1]Lenny:\C[0]<br>Thanks for the info, we actually didn't<br>know where to go until you told us!!;;;
+ec97f82a;;;\C[1]Duster:\C[0]<br>Even if you are stronger, I have to win!<br>I trust in the heart of the cards!!!;;;
+0d694ca2;;;\C[1]Duster:\C[0]<br>Oh, and I have a bionic arm,<br>maybe that helps too.;;;
+8285583c;;;\C[1]Duster:\C[0]<br>...Good game.;;;
+b38b1363;;;\C[1]Ruan:\C[0]<br>Huh. Maybe next time.;;;
+71d2b41a;;;\C[1]Lenny:\C[0]<br>There will be no next time,<br>you bastard!!;;;
+c35166c5;;;\C[1]Lenny:\C[0]<br>So I am the bad guy, huh.;;;
+e0af064f;;;\C[1]Keila:\C[0]<br>I wish we didn't confront<br>each other like this.;;;
+8a5bec63;;;<br>\C[3]Objective:\C[0]<br>Go to Aquarium City!;;;
+421f8897;;;\C[1]Lenny:\C[0]<br>Watermelons, huh?<br>Nobody really cares about this case.;;;
+718a4ff8;;;\C[2]Load-chan:\C[0]<br>I hope you \C[3]SAVED\C[0]. I also hope you are the type of<br>person that doesn't use multiple \C[3]SAVE\C[0] slots.;;;
+6ca9073a;;;\C[2]Load-chan:\C[0]<br>Because now...;;;
+df357ad3;;;There is something written on this piece of paper.<br>It's written \C[3]"fl0ppy"\C[0]. Whatever that means.;;;
+18fb394a;;;Welcome to \C[3]Straight Down City\C[0]!!<br>North: \C[3]Crossroads\C[0].;;;
+5f010ed1;;;\C[1]???:\C[0]<br>So are you beating up the cops now?<br>Cool.;;;
+adac45c2;;;\C[2]Lenny:\C[0]<br>Hey, \C[3]Nadie\C[0]. Still searching for vinyls?;;;
+af75bacd;;;\C[1]Nadie:\C[0]<br>Yeah, I'm still on the hunt.;;;
+b1f6aeee;;;\C[1]Lenny:\C[0]<br>Hey \C[3]Nadie\C[0]! Still searching for vein...<br>von... anal...???;;;
+1a70a71a;;;\C[1]Nadie:\C[0]<br>Vinyl. And yes.;;;
+d5b3dcca;;;\C[1]Zack:\C[0]<br>I never thought Lenny would<br>say the \C[3]A-word\C[0] in his entire life.;;;
+310b0a49;;;\C[1]Matias:\C[0]<br>Does the cat always behave like that?;;;
+17e38fb7;;;\C[2]Lenny:\C[0]<br>Unfortunately.;;;
+aa846220;;;\C[1]Lenny:\C[0]<br>Yes. You get used to it.;;;
+d1589e92;;;\C[1]Nadie:\C[0]<br>Dummies.;;;
+0ffd0b5d;;;\C[1]Nadie:\C[0]<br>I hope I find some vinyls that I can<br>do some really sick beats with.;;;
+7a6edaa0;;;\C[1]Nadie:\C[0]<br>By the way.<br>Do NOT trust \C[3]THE ORGANIZATION\C[0], Lenny boy.;;;
+8518ad29;;;\C[1]Nadie:\C[0]<br>...oh no.;;;
+a1074646;;;You gave her the beak polish.;;;
+be64f82d;;;\C[1]Nadie:\C[0]<br>...;;;
+e17e5cb6;;;\C[1]Nadie:\C[0]<br>You don't need to say anything, \C[3]Demon boy\C[0].<br>I already knew what was going to happen.;;;
+15832520;;;\C[1]Nadie:\C[0]<br>...But not like this.;;;
+8479085b;;;\C[1]Nadie:\C[0]<br>I loved her so much.;;;
+8746a3f1;;;\C[1]Nadie:\C[0]<br>By the way, heres your reward for all this trouble.;;;
+7efa49b3;;;She gives you 1 dollar.<br>Fuck yeah.;;;
+b8a793d4;;;\C[1]Nadie:\C[0]<br>Take it.<br>That's all I can do.;;;
+63e7e210;;;\C[1]Nadie:\C[0]<br>Wait. I also found the sick beats, though.<br>Maybe you want that too.;;;
+c731a1ea;;;She gives you the legendary sick beats.;;;
+30829d82;;;\C[1]Nadie:\C[0]<br>That's it.<br>I won't ask you to give this to anyone.<br>It's yours.;;;
+44df4fbd;;;\C[1]Nadie:\C[0]<br>Thank you.;;;

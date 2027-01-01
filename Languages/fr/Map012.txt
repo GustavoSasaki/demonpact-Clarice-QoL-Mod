@@ -1,91 +1,71 @@
-# Event: EV001
-# Event: EV002
-# Event: EV003
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: cone
-# Event: cone
-# Event: cone
-# Event: Yui
-b4bdee64	\C[27]Okay guys, are you ready?	
-9a039e9b	You walk faster now.	
-27c33c41	Yui joined your team.	
-2292fcc9	\C[27]This character.	
-9fab1948	\C[27]This character is literally me.	
-0ea9721e	\C[27]Adorable and cute.<br>But also annoying.	
-19c8b5b0	\C[1]???:\C[0]<br>...Lenny. You look terrible.	
-b6ff4486	\C[2]Lenny:\C[0]<br>...	
-e5651f02	\C[1]Lenny:\C[0]<br>...	
-64bf98d5	\C[1]???:\C[0]<br>Anyway...	
-69682ee4	\C[1]???:\C[0]<br>...Yo.	
-ce6a3adb	\C[2]Lenny:\C[0]<br>What's up, \C[3]Yui\C[0].	
-2906c873	\C[1]Yui:\C[0]<br>...Just sad.	
-ee9b6dbb	\C[2]Lenny:\C[0]<br>What a surprise.	
-5256392e	\C[1]Zack:\C[0]<br>...Is she always like that?	
-25d026be	\C[2]Lenny:\C[0]<br>Always.	
-689b66cc	\C[1]Lenny:\C[0]<br>Hey, \C[3]Yui\C[0]! how are you today?	
-64105afc	\C[1]Yui:\C[0]<br>...Sad.	
-e9f26166	\C[1]Lenny:\C[0]<br>What a surprise, huh?	
-f3345d93	\C[1]Lenny:\C[0]<br>Yeah.	
-9be0556e	\C[1]Yui:\C[0]<br>...But I didn't give up just yet.<br>I hope it will get better.	
-0bab278b	\C[1]Yui:\C[0]<br>...Someday.	
-e646a86a	\C[1]Joe:\C[0]<br>Deep.	
-7596fa9e	\C[1]Matias:\C[0]<br>Deep.	
-640fd76a	\C[1]Yui:\C[0]<br>...You know what's bullshit?	
-86c59fd7	\C[1]Yui:\C[0]<br>...Walking.	
-2993b586	\C[1]Yui:\C[0]<br>...I'm glad I can fly, but...	
-251af8df	\C[1]Yui:\C[0]<br>...It's a pain in the butt anyway.	
-3528c44b	\C[1]Yui:\C[0]<br>...I wish I could just teleport.<br>...But I can't.	
-6830e165	\C[2]Rachel:\C[0]<br>Oh yeah, teleporting is the best.	
-59c81e46	\C[2]Lenny:\C[0]<br>Yeah, why walk or fly if<br>you can just teleport, huh.	
-a95828e9	\C[1]Lenny:\C[0]<br>Yeah, I get you.<br>Maybe. Maybe not.<br>Mostly not, to be honest.	
-ac61bec3	\C[1]Yui:\C[0]<br>...	
-04bf39b7	\C[1]Yui:\C[0]<br>...Anyway, I just learned a spell.	
-eed1c250	\C[1]Yui:\C[0]<br>...You won't teleport.<br>...But you can walk faster.	
-10de4c5f	\C[1]Yui:\C[0]<br>...And you need 10 sticks to do it.<br>...Do you wanna?	
-47d42af8	\C[2]Lenny:\C[0]<br>Can you really do that?	
-a153a58f	\C[1]Lenny:\C[0]<br>Oh, can you do that?	
-e7328d7b	\C[1]Yui:\C[0]<br>...Yes.<br>Give me 10 sticks and I'll make you \C[3]walk faster\C[0].	
-8e0d888b	Hell yeah	
-6181a3b3	I'm good	
-33fa8630	You gave her 10 sticks.	
-96be6396	\C[1]Yui:\C[0]<br>...Done.	
-d0c36dbe	\C[1]Yui:\C[0]<br>I can make some cool effects, but...	
-dab72a42	\C[1]Yui:\C[0]<br>...I'm too much sad to do them.<br>...You will notice when you walk.	
-0a8b0540	\C[1]Yui:\C[0]<br>...Take care.	
-74a66010	\C[2]Lenny:\C[0]<br>I don't feel anything different.	
-b66afbb8	\C[1]Yui:\C[0]<br>...I can make some cool effects, but...	
-47535b07	\C[1]Yui:\C[0]<br>...I'm much too sad to do them.<br>...You will notice when you walk.	
-23c6d2ab	\C[2]Lenny:\C[0]<br>Thanks.	
-f49e6ef8	\C[1]Yui:\C[0]<br>...Cool.	
-bdad6c9c	\C[1]Lenny:\C[0]<br>Already?<br>I don't feel anything different.	
-97f8669e	\C[1]Lenny:\C[0]<br>Nice!!<br>Thanks, Yui!!	
-517b63b3	\C[1]Yui:\C[0]<br>...You don't have enough sticks.	
-c9156f2a	\C[1]Yui:\C[0]<br>...Fine.	
-c7857374	\C[1]Yui:\C[0]<br>...Lenny. You look terrible.	
-49c80a27	\C[1]Yui:\C[0]<br>...yo.	
-08d4402e	\C[1]Yui:\C[0]<br>...fine.	
-da0f4c96	\C[1]Yui:\C[0]<br>...You look terrible.	
-22f923dd	\C[1]Yui:\C[0]<br>...Anyway.<br>...Do you need help?	
-254b7aeb	\C[1]Yui:\C[0]<br>...I am VERY weak, but I guess<br>I am better than nothing.	
-79d810ba	\C[1]Yui:\C[0]<br>...AND you need 10 sticks again.<br>...Sorry, I just really, really like sticks.	
-4daa7349	Yes	
-f22e0cbd	No	
-ba0491ed	\C[1]Yui:\C[0]<br>...Crap.	
-0ea7226b	\C[1]Yui:\C[0]<br>...You see, I really wanted those sticks.<br>Don't ask me why.	
-274718aa	There is something written on this piece of paper.<br>It's written \C[3]"cATCH"\C[0]. Whatever that means.	
-# Event: lixeira
-# Event: maso
-f52f44b2	\C[1]Anchorboy:\C[0]<br>...<br>WATCH OUT!!	
-e1a4049c	\C[1]Anchorboy:\C[0]<br>Wew, that was close.<br>One centimeter closer, you would've gotten<br>into my instant-one-punch-kill-zone.	
-# Event: noite
-# Event: SOPH
-# Event: SOPH
-# Event: watermelons
-9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
-# Event: watermelons
-# Event: EV019
-72cb617b	Stick found.	
-# Event: SOPH
+b4bdee64;;;\C[27]Okay guys, are you ready?;;;
+9a039e9b;;;You walk faster now.;;;
+27c33c41;;;Yui joined your team.;;;
+2292fcc9;;;\C[27]This character.;;;
+9fab1948;;;\C[27]This character is literally me.;;;
+0ea9721e;;;\C[27]Adorable and cute.<br>But also annoying.;;;
+19c8b5b0;;;\C[1]???:\C[0]<br>...Lenny. You look terrible.;;;
+b6ff4486;;;\C[2]Lenny:\C[0]<br>...;;;
+e5651f02;;;\C[1]Lenny:\C[0]<br>...;;;
+64bf98d5;;;\C[1]???:\C[0]<br>Anyway...;;;
+69682ee4;;;\C[1]???:\C[0]<br>...Yo.;;;
+ce6a3adb;;;\C[2]Lenny:\C[0]<br>What's up, \C[3]Yui\C[0].;;;
+2906c873;;;\C[1]Yui:\C[0]<br>...Just sad.;;;
+ee9b6dbb;;;\C[2]Lenny:\C[0]<br>What a surprise.;;;
+5256392e;;;\C[1]Zack:\C[0]<br>...Is she always like that?;;;
+25d026be;;;\C[2]Lenny:\C[0]<br>Always.;;;
+689b66cc;;;\C[1]Lenny:\C[0]<br>Hey, \C[3]Yui\C[0]! how are you today?;;;
+64105afc;;;\C[1]Yui:\C[0]<br>...Sad.;;;
+e9f26166;;;\C[1]Lenny:\C[0]<br>What a surprise, huh?;;;
+f3345d93;;;\C[1]Lenny:\C[0]<br>Yeah.;;;
+9be0556e;;;\C[1]Yui:\C[0]<br>...But I didn't give up just yet.<br>I hope it will get better.;;;
+0bab278b;;;\C[1]Yui:\C[0]<br>...Someday.;;;
+e646a86a;;;\C[1]Joe:\C[0]<br>Deep.;;;
+7596fa9e;;;\C[1]Matias:\C[0]<br>Deep.;;;
+640fd76a;;;\C[1]Yui:\C[0]<br>...You know what's bullshit?;;;
+86c59fd7;;;\C[1]Yui:\C[0]<br>...Walking.;;;
+2993b586;;;\C[1]Yui:\C[0]<br>...I'm glad I can fly, but...;;;
+251af8df;;;\C[1]Yui:\C[0]<br>...It's a pain in the butt anyway.;;;
+3528c44b;;;\C[1]Yui:\C[0]<br>...I wish I could just teleport.<br>...But I can't.;;;
+6830e165;;;\C[2]Rachel:\C[0]<br>Oh yeah, teleporting is the best.;;;
+59c81e46;;;\C[2]Lenny:\C[0]<br>Yeah, why walk or fly if<br>you can just teleport, huh.;;;
+a95828e9;;;\C[1]Lenny:\C[0]<br>Yeah, I get you.<br>Maybe. Maybe not.<br>Mostly not, to be honest.;;;
+ac61bec3;;;\C[1]Yui:\C[0]<br>...;;;
+04bf39b7;;;\C[1]Yui:\C[0]<br>...Anyway, I just learned a spell.;;;
+eed1c250;;;\C[1]Yui:\C[0]<br>...You won't teleport.<br>...But you can walk faster.;;;
+10de4c5f;;;\C[1]Yui:\C[0]<br>...And you need 10 sticks to do it.<br>...Do you wanna?;;;
+47d42af8;;;\C[2]Lenny:\C[0]<br>Can you really do that?;;;
+a153a58f;;;\C[1]Lenny:\C[0]<br>Oh, can you do that?;;;
+e7328d7b;;;\C[1]Yui:\C[0]<br>...Yes.<br>Give me 10 sticks and I'll make you \C[3]walk faster\C[0].;;;
+8e0d888b;;;Hell yeah;;;
+6181a3b3;;;I'm good;;;
+33fa8630;;;You gave her 10 sticks.;;;
+96be6396;;;\C[1]Yui:\C[0]<br>...Done.;;;
+d0c36dbe;;;\C[1]Yui:\C[0]<br>I can make some cool effects, but...;;;
+dab72a42;;;\C[1]Yui:\C[0]<br>...I'm too much sad to do them.<br>...You will notice when you walk.;;;
+0a8b0540;;;\C[1]Yui:\C[0]<br>...Take care.;;;
+74a66010;;;\C[2]Lenny:\C[0]<br>I don't feel anything different.;;;
+b66afbb8;;;\C[1]Yui:\C[0]<br>...I can make some cool effects, but...;;;
+47535b07;;;\C[1]Yui:\C[0]<br>...I'm much too sad to do them.<br>...You will notice when you walk.;;;
+23c6d2ab;;;\C[2]Lenny:\C[0]<br>Thanks.;;;
+f49e6ef8;;;\C[1]Yui:\C[0]<br>...Cool.;;;
+bdad6c9c;;;\C[1]Lenny:\C[0]<br>Already?<br>I don't feel anything different.;;;
+97f8669e;;;\C[1]Lenny:\C[0]<br>Nice!!<br>Thanks, Yui!!;;;
+517b63b3;;;\C[1]Yui:\C[0]<br>...You don't have enough sticks.;;;
+c9156f2a;;;\C[1]Yui:\C[0]<br>...Fine.;;;
+c7857374;;;\C[1]Yui:\C[0]<br>...Lenny. You look terrible.;;;
+49c80a27;;;\C[1]Yui:\C[0]<br>...yo.;;;
+08d4402e;;;\C[1]Yui:\C[0]<br>...fine.;;;
+da0f4c96;;;\C[1]Yui:\C[0]<br>...You look terrible.;;;
+22f923dd;;;\C[1]Yui:\C[0]<br>...Anyway.<br>...Do you need help?;;;
+254b7aeb;;;\C[1]Yui:\C[0]<br>...I am VERY weak, but I guess<br>I am better than nothing.;;;
+79d810ba;;;\C[1]Yui:\C[0]<br>...AND you need 10 sticks again.<br>...Sorry, I just really, really like sticks.;;;
+4daa7349;;;Yes;;;
+f22e0cbd;;;No;;;
+ba0491ed;;;\C[1]Yui:\C[0]<br>...Crap.;;;
+0ea7226b;;;\C[1]Yui:\C[0]<br>...You see, I really wanted those sticks.<br>Don't ask me why.;;;
+274718aa;;;There is something written on this piece of paper.<br>It's written \C[3]"cATCH"\C[0]. Whatever that means.;;;
+f52f44b2;;;\C[1]Anchorboy:\C[0]<br>...<br>WATCH OUT!!;;;
+e1a4049c;;;\C[1]Anchorboy:\C[0]<br>Wew, that was close.<br>One centimeter closer, you would've gotten<br>into my instant-one-punch-kill-zone.;;;
+9e871026;;;\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.;;;
+72cb617b;;;Stick found.;;;

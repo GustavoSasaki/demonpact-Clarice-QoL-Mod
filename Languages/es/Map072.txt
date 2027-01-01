@@ -1,32 +1,3 @@
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: drugEV
-# Event: EV025
-1e3d057f	adicionar	
-4ab84f2c	remover	
-888c0156	nada	
-# Event: EV026
-# Event: EV027
-# Event: EV028
-# Event: EV029
+1e3d057f;;;adicionar;;;
+4ab84f2c;;;remover;;;
+888c0156;;;nada;;;

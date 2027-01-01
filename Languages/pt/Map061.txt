@@ -1,59 +1,52 @@
-# Event: EV001
-# Event: EV002
-# Event: Suzan
-6c10b966	\C[1]Suzan:\C[0]<br>Too bad we don't have much time to chill.<br>Not like these fragile beds can endure me anyway.	
-2dc29d4d	Later	
-a1ef8907	Let's talk	
-31e61501	\C[1]Suzan:\C[0]<br>So what's the deal with the black cat boy?	
-a27c666a	\C[1]Suzan:\C[0]<br>He wants to get a girlfriend so badly,<br>but I can clearly see... that there's<br>a reason other than just loneliness.	
-2f0e849b	\C[2]Lenny:\C[0]<br>Nell is overwhelming him.	
-ffccd0e0	\C[2]Lenny:\C[0]<br>Nell needs a reason to leave him other<br>than "I hate you, leave me alone."	
-81b846f6	\C[1]Lenny:\C[0]<br>Nell is clearly too much for him.<br>Maybe he is getting overwhelmed.	
-d399e085	\C[1]Lenny:\C[0]<br>He hates Nell...<br>but he needs a better reason.<br>That's what I think.	
-011d05da	\C[1]Suzan:\C[0]<br>I wonder if I can help with that.	
-a28e7095	Suzan learns "Cheer" and "Pressure".	
-6cbfecea	\C[1]Suzan:\C[0]<br>Anyway...	
-03a80f39	\C[1]Suzan:\C[0]<br>Where are we going now?<br>We are chilling for now, but this is probably<br>the first and last time.	
-f53093c1	\C[1]Suzan:\C[0]<br>...We are going to a rampage.	
-b14b791e	\C[1]Suzan:\C[0]<br>...I wish Bite was here.<br>He could do some work.	
-9ab83b71	\C[1]Suzan:\C[0]<br>...Robin wouldn't do much, but...<br>God, I miss her.	
-eebda59e	\C[1]Suzan:\C[0]<br>...I wish George was here too.<br>He would do a better job than me, honestly.	
-d6398cd5	\C[1]Suzan:\C[0]<br>I am prepared for the worst, baby.	
-9cb273cf	Suzan gained 5 agility points permanently.	
-# Event: Robin
-30891066	\C[1]Robin:\C[0]<br>You know, this place is not what I imagined.<br>I don't feel like being a winner anymore.	
-4c74dcef	\C[1]Robin:\C[0]<br>So yeah. This place sucks.	
-5cbe3f81	\C[1]Robin:\C[0]<br>You still did your job, though.<br>And I'll keep my promise.	
-19eeb5f0	Robin gave you 1000 greens.	
-cc5c1169	\C[1]Robin:\C[0]<br>It's not like I have things to waste money on.<br>This shit is meaningless, so have fun with it.	
-2d787020	\C[1]Robin:\C[0]<br>I mean, if you have a bunch of it,<br>and just show other people how successful you are...	
-935a007e	\C[1]Robin:\C[0]<br>I guess that can hurt them!?	
-24ff1481	Robin learned "QUAD 9"	
-f7acc39f	\C[1]Robin:\C[0]<br>...	
-26e77aad	\C[1]Robin:\C[0]<br>...You know, this is hard.	
-e4a68f55	\C[1]Robin:\C[0]<br>...I thought I would have fun,<br>finally leaving my town and making friends.	
-51c08cc8	\C[1]Robin:\C[0]<br>...But then everything went to shit.	
-962901b3	\C[1]Robin:\C[0]<br>...I miss Bite, you know.	
-2b64e813	\C[1]Robin:\C[0]<br>...I miss Suzan a lot.	
-a0bdfc50	\C[1]Robin:\C[0]<br>...I don't know what to do.<br>...I don't know how to fight,<br>and making money is useless.	
-28478d46	\C[1]Robin:\C[0]<br>The fuck am I supposed to do.<br>My hands are tied. I mean, wings.	
-2bb1fe2f	\C[1]Robin:\C[0]<br>...Shit.	
-5569840a	\C[1]Robin:\C[0]<br>...I wish George was here.<br>He would know what to do.<br>He was the best.	
-# Event: Bite
-4b590bde	\C[1]Bite:\C[0]<br>It's been fun to beat people up.	
-87b7b7d6	\C[1]Bite:\C[0]<br>I don't really know if I<br>have anything to talk about.	
-669d2359	\C[1]Bite:\C[0]<br>Except that the evil guys are doing the evil.	
-7fe74021	\C[1]Bite:\C[0]<br>And I may not be a good guy,<br>but I still disagree with them.	
-eb0e1e37	\C[1]Bite:\C[0]<br>Whatever they want to do, the<br>end doesn't justify the means.	
-d755cced	\C[1]Bite:\C[0]<br>And...	
-60ae56f7	\C[1]Bite:\C[0]<br>...I actually miss Robin a ton.	
-155a323c	\C[1]Bite:\C[0]<br>...Suzan was actually a pretty<br>nice person to be with.	
-abbc17ac	\C[1]Bite:\C[0]<br>...I won't forgive them.	
-09e34405	Bite's attack increased by 5 points permanently.	
-71e5c9fd	\C[1]Bite:\C[0]<br>I wish George was here.<br>He would beat the shit out of them.	
-ed5e7e1c	\C[1]Bite:\C[0]<br>It's been fun to beat people up.<br>But do you think this is REALLY the only answer?	
-# Event: George
-03f3fbbd	\C[1]George:\C[0]<br>You know we can't stay here much longer, right?	
-5f00e52a	\C[1]George:\C[0]<br>Lead me to them.<br>I'll do my job.	
-# Event: paper
-e82cf9b3	There is something written on this piece of paper.<br>It's written \C[3]"HVmtl"\C[0]. Whatever that means.	
+6c10b966;;;\C[1]Suzan:\C[0]<br>Too bad we don't have much time to chill.<br>Not like these fragile beds can endure me anyway.;;;
+2dc29d4d;;;Later;;;
+a1ef8907;;;Let's talk;;;
+31e61501;;;\C[1]Suzan:\C[0]<br>So what's the deal with the black cat boy?;;;
+a27c666a;;;\C[1]Suzan:\C[0]<br>He wants to get a girlfriend so badly,<br>but I can clearly see... that there's<br>a reason other than just loneliness.;;;
+2f0e849b;;;\C[2]Lenny:\C[0]<br>Nell is overwhelming him.;;;
+ffccd0e0;;;\C[2]Lenny:\C[0]<br>Nell needs a reason to leave him other<br>than "I hate you, leave me alone.";;;
+81b846f6;;;\C[1]Lenny:\C[0]<br>Nell is clearly too much for him.<br>Maybe he is getting overwhelmed.;;;
+d399e085;;;\C[1]Lenny:\C[0]<br>He hates Nell...<br>but he needs a better reason.<br>That's what I think.;;;
+011d05da;;;\C[1]Suzan:\C[0]<br>I wonder if I can help with that.;;;
+a28e7095;;;Suzan learns "Cheer" and "Pressure".;;;
+6cbfecea;;;\C[1]Suzan:\C[0]<br>Anyway...;;;
+03a80f39;;;\C[1]Suzan:\C[0]<br>Where are we going now?<br>We are chilling for now, but this is probably<br>the first and last time.;;;
+f53093c1;;;\C[1]Suzan:\C[0]<br>...We are going to a rampage.;;;
+b14b791e;;;\C[1]Suzan:\C[0]<br>...I wish Bite was here.<br>He could do some work.;;;
+9ab83b71;;;\C[1]Suzan:\C[0]<br>...Robin wouldn't do much, but...<br>God, I miss her.;;;
+eebda59e;;;\C[1]Suzan:\C[0]<br>...I wish George was here too.<br>He would do a better job than me, honestly.;;;
+d6398cd5;;;\C[1]Suzan:\C[0]<br>I am prepared for the worst, baby.;;;
+9cb273cf;;;Suzan gained 5 agility points permanently.;;;
+30891066;;;\C[1]Robin:\C[0]<br>You know, this place is not what I imagined.<br>I don't feel like being a winner anymore.;;;
+4c74dcef;;;\C[1]Robin:\C[0]<br>So yeah. This place sucks.;;;
+5cbe3f81;;;\C[1]Robin:\C[0]<br>You still did your job, though.<br>And I'll keep my promise.;;;
+19eeb5f0;;;Robin gave you 1000 greens.;;;
+cc5c1169;;;\C[1]Robin:\C[0]<br>It's not like I have things to waste money on.<br>This shit is meaningless, so have fun with it.;;;
+2d787020;;;\C[1]Robin:\C[0]<br>I mean, if you have a bunch of it,<br>and just show other people how successful you are...;;;
+935a007e;;;\C[1]Robin:\C[0]<br>I guess that can hurt them!?;;;
+24ff1481;;;Robin learned "QUAD 9";;;
+f7acc39f;;;\C[1]Robin:\C[0]<br>...;;;
+26e77aad;;;\C[1]Robin:\C[0]<br>...You know, this is hard.;;;
+e4a68f55;;;\C[1]Robin:\C[0]<br>...I thought I would have fun,<br>finally leaving my town and making friends.;;;
+51c08cc8;;;\C[1]Robin:\C[0]<br>...But then everything went to shit.;;;
+962901b3;;;\C[1]Robin:\C[0]<br>...I miss Bite, you know.;;;
+2b64e813;;;\C[1]Robin:\C[0]<br>...I miss Suzan a lot.;;;
+a0bdfc50;;;\C[1]Robin:\C[0]<br>...I don't know what to do.<br>...I don't know how to fight,<br>and making money is useless.;;;
+28478d46;;;\C[1]Robin:\C[0]<br>The fuck am I supposed to do.<br>My hands are tied. I mean, wings.;;;
+2bb1fe2f;;;\C[1]Robin:\C[0]<br>...Shit.;;;
+5569840a;;;\C[1]Robin:\C[0]<br>...I wish George was here.<br>He would know what to do.<br>He was the best.;;;
+4b590bde;;;\C[1]Bite:\C[0]<br>It's been fun to beat people up.;;;
+87b7b7d6;;;\C[1]Bite:\C[0]<br>I don't really know if I<br>have anything to talk about.;;;
+669d2359;;;\C[1]Bite:\C[0]<br>Except that the evil guys are doing the evil.;;;
+7fe74021;;;\C[1]Bite:\C[0]<br>And I may not be a good guy,<br>but I still disagree with them.;;;
+eb0e1e37;;;\C[1]Bite:\C[0]<br>Whatever they want to do, the<br>end doesn't justify the means.;;;
+d755cced;;;\C[1]Bite:\C[0]<br>And...;;;
+60ae56f7;;;\C[1]Bite:\C[0]<br>...I actually miss Robin a ton.;;;
+155a323c;;;\C[1]Bite:\C[0]<br>...Suzan was actually a pretty<br>nice person to be with.;;;
+abbc17ac;;;\C[1]Bite:\C[0]<br>...I won't forgive them.;;;
+09e34405;;;Bite's attack increased by 5 points permanently.;;;
+71e5c9fd;;;\C[1]Bite:\C[0]<br>I wish George was here.<br>He would beat the shit out of them.;;;
+ed5e7e1c;;;\C[1]Bite:\C[0]<br>It's been fun to beat people up.<br>But do you think this is REALLY the only answer?;;;
+03f3fbbd;;;\C[1]George:\C[0]<br>You know we can't stay here much longer, right?;;;
+5f00e52a;;;\C[1]George:\C[0]<br>Lead me to them.<br>I'll do my job.;;;
+e82cf9b3;;;There is something written on this piece of paper.<br>It's written \C[3]"HVmtl"\C[0]. Whatever that means.;;;

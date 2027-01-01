@@ -1,84 +1,33 @@
-# Event: EV001
-# Event: EV002
-# Event: EV003
-# Event: EV004
-# Event: EV005
-# Event: EV006
-# Event: EV007
-# Event: EV008
-# Event: EV009
-# Event: EV010
-# Event: EV011
-# Event: EV012
-# Event: EV014
-# Event: comm
-413bc4ea	\C[2]Commander:\C[0]<br>I am commanding the operation.<br>We are almost there.	
-06a1e5c6	\C[2]Commander:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.	
-9fd0c395	\C[2]???:\C[0]<br>I am commanding the operation.<br>We are almost there.	
-9a6a34b6	\C[2]???:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.	
-eb89ec30	\C[2]Commander:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.	
-b3d685a0	\C[2]Commander:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.	
-cfd14b21	\C[2]???:\C[0]<br>I am commanding the operation.	
-45efd54c	\C[2]???:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.	
-6d3d82df	\C[2]???:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.	
-# Event: EV016
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: evento losers
-58765307	\C[1]Nick:\C[0]<br>Hey, trashboy! Look what we got here this time!!<br>A freaking bear!! Scared yet?	
-16cadc01	\C[1]Lenny:\C[0]<br>Hey Ivan! How are things going?	
-df2ab959	\C[1]Ivan:\C[0]<br>Not well. These guys think I know how to fight<br>just because I am a big bear.	
-49f6db57	\C[2]Save-chan:\C[0]<br>Why even let you fight, to be honest.	
-ad35772a	\C[1]Ivan:\C[0]<br>You actually did it, huh.	
-40853ff1	\C[1]Ivan:\C[0]<br>Anyway, I am on my way.<br>Goodbye.	
-8abadb1e	Nick and David are down but they will survive.	
-efdd0620	\C[1]Ivan:\C[0]<br>They offered me honey as payment too.<br>Is this a joke?	
-9ab6b009	\C[1]Nick:\C[0]<br>Wait, you don't like honey??<br>What the hell dude.	
-1d54392f	\C[1]Zack:\C[0]<br>Well, crap.<br>I guess we have to fight you Ivan.	
-dc99cb89	\C[1]Ivan:\C[0]<br>...What?	
-ffffc1fb	\C[1]Lenny:\C[0]<br>No way, dude.<br>At least leave the bear alone.	
-14031930	\C[1]Zack:\C[0]<br>I can try, I guess.	
-5ede2c9a	\C[1]Ivan:\C[0]<br>Here's something for ya.<br>It's not much, but it might help you out.	
-33bea327	You received "Bear hands".<br>You can EQUIP it to whoever you want.	
-80a1b608	\C[1]Ivan:\C[0]<br>At least I don't have to deal with you guys<br>while I'm knocked out. Thanks.	
-11df62c6	Nick, David and Ivan are down but they will survive.	
-b1cff2df	\C[1]Ivan:\C[0]<br>...Now I am even more confused.<br>How the hell did you manage to lose?	
-eba96c14	\C[1]Zack:\C[0]<br>Dammit.	
-# Event: loser
-# Event: EV023
-# Event: loser
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: evento losers
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: Pumpkin
-# Event: bebis lady
-303bd7f0	A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.	
-3a9f1300	Very cool.	
-# Event: watermelons
-9e871026	\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.	
-# Event: watermelons
-# Event: watermelons
-# Event: sign
-09f99aba	\C[3]Sign:\C[0]<br>Don't go to the sewers!!<br>Big scary monsters are there!!	
-# Event: lixeira
-# Event: lixeira
-# Event: Pumpkin
-# Event: EV040
-# Event: EV042
-72cb617b	Stick found.	
-# Event: noite
-# Event: lixeira
-# Event: lixeira
-# Event: lixeira
-# Event: EV049
-# Event: lixeira
-# Event: lixeira
-# Event: EV052
-# Event: EV053
-# Event: lixeira
-# Event: EV055
+413bc4ea;;;\C[2]Commander:\C[0]<br>I am commanding the operation.<br>We are almost there.;;;
+06a1e5c6;;;\C[2]Commander:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.;;;
+9fd0c395;;;\C[2]???:\C[0]<br>I am commanding the operation.<br>We are almost there.;;;
+9a6a34b6;;;\C[2]???:\C[0]<br>If you don't want to be jailed,<br>don't disturb me.;;;
+eb89ec30;;;\C[2]Commander:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.;;;
+b3d685a0;;;\C[2]Commander:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.;;;
+cfd14b21;;;\C[2]???:\C[0]<br>I am commanding the operation.;;;
+45efd54c;;;\C[2]???:\C[0]<br>We finally managed to clean all this mess.<br>But the motherfuckers weren't caught yet.;;;
+6d3d82df;;;\C[2]???:\C[0]<br>Don't disturb me.<br>I am almost there, I can feel it.;;;
+58765307;;;\C[1]Nick:\C[0]<br>Hey, trashboy! Look what we got here this time!!<br>A freaking bear!! Scared yet?;;;
+16cadc01;;;\C[1]Lenny:\C[0]<br>Hey Ivan! How are things going?;;;
+df2ab959;;;\C[1]Ivan:\C[0]<br>Not well. These guys think I know how to fight<br>just because I am a big bear.;;;
+49f6db57;;;\C[2]Save-chan:\C[0]<br>Why even let you fight, to be honest.;;;
+ad35772a;;;\C[1]Ivan:\C[0]<br>You actually did it, huh.;;;
+40853ff1;;;\C[1]Ivan:\C[0]<br>Anyway, I am on my way.<br>Goodbye.;;;
+8abadb1e;;;Nick and David are down but they will survive.;;;
+efdd0620;;;\C[1]Ivan:\C[0]<br>They offered me honey as payment too.<br>Is this a joke?;;;
+9ab6b009;;;\C[1]Nick:\C[0]<br>Wait, you don't like honey??<br>What the hell dude.;;;
+1d54392f;;;\C[1]Zack:\C[0]<br>Well, crap.<br>I guess we have to fight you Ivan.;;;
+dc99cb89;;;\C[1]Ivan:\C[0]<br>...What?;;;
+ffffc1fb;;;\C[1]Lenny:\C[0]<br>No way, dude.<br>At least leave the bear alone.;;;
+14031930;;;\C[1]Zack:\C[0]<br>I can try, I guess.;;;
+5ede2c9a;;;\C[1]Ivan:\C[0]<br>Here's something for ya.<br>It's not much, but it might help you out.;;;
+33bea327;;;You received "Bear hands".<br>You can EQUIP it to whoever you want.;;;
+80a1b608;;;\C[1]Ivan:\C[0]<br>At least I don't have to deal with you guys<br>while I'm knocked out. Thanks.;;;
+11df62c6;;;Nick, David and Ivan are down but they will survive.;;;
+b1cff2df;;;\C[1]Ivan:\C[0]<br>...Now I am even more confused.<br>How the hell did you manage to lose?;;;
+eba96c14;;;\C[1]Zack:\C[0]<br>Dammit.;;;
+303bd7f0;;;A full sized model of the<br>magnificent \C[3]Bebis Lady\C[0] herself.;;;
+3a9f1300;;;Very cool.;;;
+9e871026;;;\C[1]Lenny:\C[0]<br>Better not to step on those. I don't<br>want to disturb the investigations.;;;
+09f99aba;;;\C[3]Sign:\C[0]<br>Don't go to the sewers!!<br>Big scary monsters are there!!;;;
+72cb617b;;;Stick found.;;;
