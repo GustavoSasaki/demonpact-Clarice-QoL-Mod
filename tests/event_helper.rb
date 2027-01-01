@@ -67,11 +67,21 @@ module GameData
 end
 
 FakeActor = Struct.new(:id, :name, :skills, :mhp) do
+  attr_reader :class_id, :equips, :graphic
+  def level; @level || 1; end
+  def change_level(level, _show); @level = level; end
+  def change_class(class_id); @class_id = class_id; end
+  def change_equip_by_id(slot, item); (@equips ||= {})[slot] = item; end
+  def set_graphic(*graphic); @graphic = graphic; end
   def learn_skill(id); skills << id; end
   def forget_skill(id); skills.delete(id); end
   def skill_learn?(skill); skills.include?(skill); end
   def add_param(_id, value); self.mhp += value; end
   def setup(_id); end
+end
+
+class Game_Player
+  def refresh; end
 end
 
 class FakeParty
@@ -431,6 +441,7 @@ class EventTestCase < Minitest::Test
     $data_weapons = Hash.new { |_h, id| "weapon#{id}" }
     $data_armors = Hash.new { |_h, id| "armor#{id}" }
     $data_actors = Hash.new(true)
+    $data_classes = Hash.new(true)
     $data_skills = Hash.new { |_h, id| id }
     $data_common_events = GameData.common_events
     SceneManager.typed, SceneManager.picks, SceneManager.opened = [], [], []

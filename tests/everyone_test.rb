@@ -30,6 +30,17 @@ class EveryoneTest < EventTestCase
     [17, 24, 27].each {|id| refute_includes $game_party.ids, id }
   end
 
+  def test_sophie_joins_happy_with_her_side_quest_done
+    type_it 'Yes'
+    sophie = $game_actors[28]
+    assert_equal 33, sophie.class_id, 'Sweet girl'
+    assert_equal 55, sophie.level, 'three stages of 18 levels'
+    assert_equal({ 1 => 66 }, sophie.equips)
+    assert_equal ['CustomActor2', 3, 'CustomActor4', 6], sophie.graphic
+    assert_equal 42, $game_variables[73], 'foxes recovered'
+    assert_equal 2, $game_variables[72], 'quest over'
+  end
+
   def test_no_changes_nothing
     type_it 'No'
     assert_equal [1], $game_party.ids

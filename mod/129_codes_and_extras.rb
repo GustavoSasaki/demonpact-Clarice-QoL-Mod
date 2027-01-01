@@ -225,7 +225,22 @@ module SecretCodes
     def everyone_commands
       joins = ACTORS.map {|id| RPG::EventCommand.new(129, 0, [id, 0, false]) }
       joins + [RPG::EventCommand.new(320, 0, [20, 'Julia']),
-               RPG::EventCommand.new(122, 0, [14, 14, 1, 0, 1])]
+               RPG::EventCommand.new(122, 0, [14, 14, 1, 0, 1])] +
+        happy_sophie_commands
+    end
+
+    # Sophie (28) would otherwise stay in her first, limping form. These are
+    # the stages of her side quest, as the game's event 68 applies them, and
+    # the two variables that mark the quest as over.
+    def happy_sophie_commands
+      level_up = [316, [0, 28, 0, 0, 18, false]]
+      [[318, [0, 28, 1, 63]], [321, [28, 31]], level_up,      # recovering
+       [319, [28, 1, 0]], [321, [28, 32]], level_up,          # feeling better
+       [319, [28, 1, 66]],                                    # sweet girl
+       [322, [28, 'CustomActor2', 3, 'CustomActor4', 6]],
+       [321, [28, 33]], [318, [0, 28, 1, 64]], level_up,
+       [122, [73, 73, 0, 0, 42]], [122, [72, 72, 0, 0, 2]]
+      ].map {|code, params| RPG::EventCommand.new(code, 0, params) }
     end
 
     def commands(code)
