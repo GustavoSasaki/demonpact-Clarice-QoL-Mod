@@ -202,9 +202,9 @@ module SecretCodes
   EVENT = 21
   # The mod's own code, which the game's event doesn't have.
   EVERYONE = 'naCAMA'
-  # Who the mod's code recruits: all but Nell (17), Save-chan (24) and
-  # Clarice (27). Actor 20 gets the name Julia on joining.
-  ACTORS = [*1..9, *11..16, *18..22, 25, 26, 28, *32..37]
+  # Who the mod's code recruits: all but Nell (17), Yui (18), Julia (20),
+  # Save-chan (24) and Clarice (27).
+  ACTORS = [*1..9, *11..16, 19, 21, 22, 25, 26, 28, *32..37]
 
   class << self
     def active?(code)
@@ -224,8 +224,7 @@ module SecretCodes
     # Adds the characters and counts one cheat, like the game's own codes.
     def everyone_commands
       joins = ACTORS.map {|id| RPG::EventCommand.new(129, 0, [id, 0, false]) }
-      joins + [RPG::EventCommand.new(320, 0, [20, 'Julia']),
-               RPG::EventCommand.new(122, 0, [14, 14, 1, 0, 1])] +
+      joins + [RPG::EventCommand.new(122, 0, [14, 14, 1, 0, 1])] +
         happy_sophie_commands
     end
 

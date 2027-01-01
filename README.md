@@ -94,7 +94,7 @@ person or object to use it.
 ### New secret code: naCAMA
 
 Type `naCAMA` on a new game to recruit most characters (all but Save-chan,
-Clarice and Nell). Sophie joins
+Clarice, Nell, Julia and Yui). Sophie joins
 already recovered, with her side quest done.
 
 ## Install
