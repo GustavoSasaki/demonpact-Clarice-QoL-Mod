@@ -22,10 +22,14 @@ writing them down manually. You can still type any code, now with your keyboard.
 
 #### Support to Keyboard for typing for secret codes  manually
 
+![The list of discovered secret codes](images/secret-codes.png)
+
 ### Languages
 
 Supports other languages, but none are included in the current version. See
 [Translating](#translating) to contribute a new translation.
+
+![A conversation translated into Spanish](images/spanish.png)
 
 ### Enemy status box
 
@@ -39,9 +43,13 @@ Hold **Esc** or **C** to skip already seem textthrough conversations without ski
 
 33 save slots instead of 16.
 
+![Save slots 30 to 33](images/save-slots.png)
+
 ### Bigger item stacks
 
 Up to 999 of each item.
+
+![113 pieces of trash in one stack](images/item-stacks.png)
 
 ### Conversation log
 
