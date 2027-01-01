@@ -2,7 +2,7 @@ require_relative 'event_helper'
 
 # naCAMA, the mod's own code: most characters join at the start of a game.
 class EveryoneTest < EventTestCase
-  EVERYONE = [*1..9, *11..16, 19, 21, 22, 25, 26, 28, *32..37]
+  EVERYONE = [*1..9, *11..16, 18, 19, 21, 22, 25, 26, 28, *32..37]
   WARNING = 'The naCAMA secret code is from the QoL mod'
   JOKE = "Don't go near guava trees,\nthey will hit you.\n" \
          "(just a joke, this makes most\ncharacters join)"
@@ -24,9 +24,9 @@ class EveryoneTest < EventTestCase
     assert said?(JOKE)
   end
 
-  def test_it_leaves_out_nell_yui_julia_save_chan_and_clarice
+  def test_it_leaves_out_nell_julia_save_chan_and_clarice
     type_it 'Yes'
-    [17, 18, 20, 24, 27].each {|id| refute_includes $game_party.ids, id }
+    [17, 20, 24, 27].each {|id| refute_includes $game_party.ids, id }
     refute_equal 'Julia', $game_actors[20].name
   end
 

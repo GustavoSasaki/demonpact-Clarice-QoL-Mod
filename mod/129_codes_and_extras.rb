@@ -202,9 +202,9 @@ module SecretCodes
   EVENT = 21
   # The mod's own code, which the game's event doesn't have.
   EVERYONE = 'naCAMA'
-  # Who the mod's code recruits: all but Nell (17), Yui (18), Julia (20),
+  # Who the mod's code recruits: all but Nell (17), Julia (20),
   # Save-chan (24) and Clarice (27).
-  ACTORS = [*1..9, *11..16, 19, 21, 22, 25, 26, 28, *32..37]
+  ACTORS = [*1..9, *11..16, 18, 19, 21, 22, 25, 26, 28, *32..37]
 
   class << self
     def active?(code)
