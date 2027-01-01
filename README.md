@@ -35,9 +35,17 @@ Supports other languages, but none are included in the current version. See
 
 In battle, hover over an enemy to see its states, buffs and debuffs.
 
+![An enemy's states shown in battle](images/enemy-status.png)
+
 ### Text skipping
 
 Hold **Esc** or **C** to skip already seem textthrough conversations without skipping choices. 
+
+### Conversation log
+
+Press **L** for conversation logs
+
+![The conversation log](images/conversation-log.png)
 
 ### More save slots
 
@@ -48,12 +56,6 @@ Hold **Esc** or **C** to skip already seem textthrough conversations without ski
 ### Bigger item stacks
 
 Up to 999 of each item.
-
-![113 pieces of trash in one stack](images/item-stacks.png)
-
-### Conversation log
-
-Press **L** for conversation logs
 
 ### Enemy HP
 **This section spoils the name of late characters**
