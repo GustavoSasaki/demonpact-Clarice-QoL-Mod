@@ -442,12 +442,13 @@ class Game_Interpreter
     @branch[@indent]
   end
 
-  # Empties the name box once a code has worked (the cheat count went up), and
+  # Empties the name box after a real code, whether it worked or was refused, and
   # leaves a wrong one there to be corrected.
   def secret_write_down
     count = $game_variables[14]
     secret_run(SecretCodes.write_down_commands)
-    $game_actors[10].name = '' if $game_variables[14] > count
+    known = SecretCodes::CODES.include?($game_actors[10].name)
+    $game_actors[10].name = '' if known || $game_variables[14] > count
   end
 
   def secret_use_list

@@ -22,6 +22,13 @@ class NameBoxTest < EventTestCase
     assert_equal ['', 'PENgim'], SceneManager.prefills
   end
 
+  def test_empty_after_a_code_that_is_refused_as_active
+    $game_system.active_codes['naKAMA'] = true
+    type 'naKAMA', 'zzzzzz'
+    open_menu 'Write down', 'Write down', 'Nah'
+    assert_equal ['', ''], SceneManager.prefills
+  end
+
   def test_empty_when_you_talk_to_the_bot_again
     type 'PENgim', 'PENgin'
     open_menu 'Write down', 'Nah'
