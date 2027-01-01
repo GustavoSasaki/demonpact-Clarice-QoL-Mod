@@ -6,7 +6,6 @@ class SkipTest < EventTestCase
     Fake.reset
     Fake.window = 0
     Input.update
-    SecretStore[:ending_done] = true
     @window = Window_Message.new
   end
 
@@ -41,10 +40,10 @@ class SkipTest < EventTestCase
     assert_equal 10, frames_to_advance
   end
 
-  def test_needs_an_ending_first
+  def test_no_ending_is_needed
     SecretStore[:ending_done] = false
     Fake.held = [:B]
-    assert_nil frames_to_advance
+    assert_equal 1, frames_to_advance
   end
 
   def test_does_not_skip_in_battle

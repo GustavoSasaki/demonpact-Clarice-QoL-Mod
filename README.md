@@ -28,8 +28,8 @@ In battle, hover over an enemy to see its states, buffs and debuffs.
 
 ### Text skipping
 
-After ending the game one time, hold **Esc** to skip through conversations without skipping choices. It
-stops at messages you have never seen. A new game after an ending says so in green.
+Hold **Esc** to skip through conversations without skipping choices. It
+stops at messages you have never seen. A new game says so in green.
 
 ### More save slots
 

@@ -366,11 +366,10 @@ class Game_Interpreter
     @index = finish
   end
 
-  # Skipping opens up with the first ending, so a new game after it says how.
-  # Switch 1 is on once the story has started.
+  # A new game says how to skip. Switch 1 is on once the story has started.
   def secret_skip_hint
-    return unless SecretStore[:ending_done] && !$game_switches[1]
-    secret_say("\\C[3]Now you can skip text already seen\nby pressing Esc.")
+    return if $game_switches[1]
+    secret_say("\\C[3]You can skip text already seen\nby pressing Esc.")
   end
 
   def secret_say(text)
@@ -536,7 +535,7 @@ module SeenMessages
   end
 end
 
-# After any ending, holding Esc runs through conversations as if Z were being
+# Holding Esc runs through conversations as if Z were being
 # mashed, but stops at a message never seen before. Choices and number or name
 # entry still wait, since they don't use these two methods.
 class Window_Message
@@ -552,7 +551,7 @@ class Window_Message
 
   # press? reads the keyboard only, so holding right click does nothing.
   def secret_skipping?
-    SecretStore[:ending_done] && !@secret_new && !$game_party.in_battle &&
+    !@secret_new && !$game_party.in_battle &&
       Input.press?(:B)
   end
 

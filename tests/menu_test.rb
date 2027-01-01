@@ -17,18 +17,12 @@ class MenuTest < EventTestCase
     assert_equal [['Nah', 'Sure', 'Write down']], $game_message.menus
   end
 
-  SKIP_HINT = 'Now you can skip text'
+  SKIP_HINT = 'You can skip text'
 
-  def test_a_new_game_after_an_ending_says_in_green_how_to_skip
-    SecretStore[:ending_done] = true
+  def test_a_new_game_says_in_green_how_to_skip
     open_menu 'Nah'
     assert said?(SKIP_HINT)
     assert said?('\\C[3]')
-  end
-
-  def test_nothing_about_skipping_before_the_first_ending
-    open_menu 'Nah'
-    refute said?(SKIP_HINT)
   end
 
   def test_nothing_about_skipping_once_the_game_is_under_way
