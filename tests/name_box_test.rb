@@ -23,8 +23,8 @@ class NameBoxTest < EventTestCase
   end
 
   def test_empty_after_a_code_that_is_refused_as_active
-    $game_system.active_codes['naCama'] = true
-    type 'naCama', 'zzzzzz'
+    $game_system.active_codes['naCAMA'] = true
+    type 'naCAMA', 'zzzzzz'
     open_menu 'Write down', 'Write down', 'Nah'
     assert_equal ['', ''], SceneManager.prefills
   end
