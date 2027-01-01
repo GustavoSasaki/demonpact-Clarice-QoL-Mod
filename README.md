@@ -208,7 +208,7 @@ folder.
 
 ### Sending your work
 
-Open a pull request with your files.
+Open a pull request with your files. GitHub checks their format for you.
 
 #### Checking your work (optional)
 

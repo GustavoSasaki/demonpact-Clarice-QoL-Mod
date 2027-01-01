@@ -1,0 +1,17 @@
+name: Check translations
+
+on:
+  pull_request:
+    paths:
+      - 'Languages/**'
+      - 'tools/lang/**'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ruby tools/lang/check.rb
