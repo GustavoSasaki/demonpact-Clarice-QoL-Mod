@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demonpact translator</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 15px/1.45 system-ui, sans-serif; max-width: 1000px; margin: 0 auto; padding: 16px; }
+  code { background: #8882; padding: 0 4px; border-radius: 3px; }
+  table { border-collapse: collapse; }
+  td, th { border: 1px solid #8886; padding: 4px 8px; text-align: left; vertical-align: top; }
+  .bar { position: sticky; top: 0; background: Canvas; padding: 8px 0; border-bottom: 1px solid #8886; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 8px 0; border-bottom: 1px solid #8883; }
+  .english { white-space: pre-wrap; overflow-wrap: anywhere; }
+  textarea { width: 100%; box-sizing: border-box; font: inherit; }
+  .warn { color: #d33; grid-column: 2; }
+  .swatch { display: inline-block; min-width: 7.5em; padding: 0 6px; border-radius: 3px; background: #123; font-weight: bold; }
+  h3 { margin: 20px 0 0; }
+  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } .warn { grid-column: 1; } }
+</style>
+</head>
+<body>
+<h1>Demonpact translator</h1>
+<p>Open a <code>.txt</code> file from a language folder, write the translations, then press
+<b>Save file</b> and put the downloaded file back in that folder. Nothing is sent anywhere.</p>
+
+<details open>
+<summary><b>What the codes mean</b> (copy them into your translation)</summary>
+<table>
+<tr><th>Code</th><th>What it does</th></tr>
+<tr><td><code>\C[0]</code></td><td><span class="swatch" style="color:#ffffff">White</span> Normal text. It closes a coloured part</td></tr>
+<tr><td><code>\C[1]</code></td><td><span class="swatch" style="color:#0066ff">Blue</span> Speakers' names</td></tr>
+<tr><td><code>\C[2]</code></td><td><span class="swatch" style="color:#ff00ff">Pink</span> Speakers' names</td></tr>
+<tr><td><code>\C[3]</code></td><td><span class="swatch" style="color:#00e060">Green</span> Important words: things to read, items, SAVE</td></tr>
+<tr><td><code>\C[6]</code></td><td><span class="swatch" style="color:#ffffa0">Light yellow</span> Some lines of speech</td></tr>
+<tr><td><code>\C[10]</code></td><td><span class="swatch" style="color:#ff3810">Red</span> Names of the "Blood" speakers</td></tr>
+<tr><td><code>\C[13]</code></td><td><span class="swatch" style="color:#a098ff">Lavender</span> Names of the queens</td></tr>
+<tr><td><code>\C[21]</code></td><td><span class="swatch" style="color:#f0c040">Gold</span> Some lines of speech</td></tr>
+<tr><td><code>\C[27]</code></td><td><span class="swatch" style="color:#adadde">Grey blue</span> The secret code machine</td></tr>
+<tr><td><code>\N[1]</code></td><td>The game writes the name of character number 1. <code>\N[20]</code> is character 20.</td></tr>
+<tr><td><code>\V[14]</code></td><td>The game writes a number it has stored, here number 14.</td></tr>
+<tr><td><code>\G</code></td><td>The money sign ($).</td></tr>
+<tr><td><code>%s</code></td><td>The game puts a name or number here. With two or more, keep them in the same order.</td></tr>
+<tr><td><code>\^</code></td><td>The message closes by itself, without waiting for a key.</td></tr>
+</table>
+<p>Keep character names and secret code words as they are. Lines wrap by themselves in the game.</p>
+</details>
+
+<div class="bar">
+  <input type="file" id="open" accept=".txt">
+  <label><input type="checkbox" id="todo"> Only untranslated</label>
+  <label><input type="checkbox" id="bad"> Only with problems</label>
+  <button id="names" disabled title="Puts the speaker's name in every empty translation">Add speaker names</button>
+  <button id="prev">Previous</button><span id="page"></span><button id="next">Next</button>
+  <button id="save" disabled>Save file</button>
+  <span id="status">No file open.</span>
+</div>
+<div id="rows"></div>
+
+<script id="logic">
+// The file: comment lines are kept as they are; the others are ID;;;English;;;Translation.
+function parse(text) {
+  const end = text.includes('\r\n') ? '\r\n' : '\n';
+  const rows = text.replace(/^\uFEFF/, '').split(/\r?\n/).map(line => {
+    // The last three of a run, so that a text may end in a semicolon.
+    const parts = line.split(/;;;(?!;)/);
+    if (line === '' || line.startsWith('#') || parts.length !== 3) return { line };
+    return { id: parts[0], english: parts[1], translation: parts[2] };
+  });
+  return { end, rows };
+}
+
+function save(file) {
+  return file.rows.map(r => 'id' in r ? [r.id, r.english, done(r) ? r.translation : ''].join(';;;') : r.line).join(file.end);
+}
+
+function setTranslation(row, typed) {
+  row.translation = typed.replace(/\r?\n/g, '<br>').replace(/\t/g, ' ');
+}
+
+// A coloured name ending in a colon, at the start of a line: \C[2]Commander:\C[0]
+const SPEAKER = /^\\[Cc]\[\d+\](?:\\[Nn]\[\d+\]|[^\\])*?:\\[Cc]\[0\]/;
+
+// The English's speakers, each ready for its words to be typed after it.
+function names(english) {
+  const lines = english.split('<br>');
+  return lines.map((line, i) => {
+    const tag = (line.match(SPEAKER) || [])[0];
+    if (!tag) return '';
+    if (line.length > tag.length) return tag + ' ';
+    return i < lines.length - 1 ? tag + '<br>' : tag;
+  }).join('');
+}
+
+function addNames(file) {
+  for (const r of file.rows) if (r.translation === '') r.translation = names(r.english);
+}
+
+// Names alone are not a translation: in game they would replace the whole message.
+function done(row) {
+  const added = names(row.english);
+  return row.translation !== '' && !(row.translation === added && row.english.trim() !== added.trim());
+}
+
+// What the check tool would reject.
+function problems(english, translation) {
+  if (translation === '') return [];
+  const found = [];
+  const code = /\\[A-Za-z]+(?:\[\d+\])?|\\[.|!><^{}$]|%s/g;
+  const have = (translation.match(code) || []).map(c => c.toUpperCase());
+  const lost = (english.match(code) || []).filter(c => {
+    const at = have.indexOf(c.toUpperCase());
+    if (at >= 0) have.splice(at, 1);
+    return at < 0;
+  });
+  if (lost.length) found.push('Keep ' + lost.join(' '));
+  if (translation.includes(';;;') || translation.startsWith(';')) found.push('Do not use ;;; or start with ;');
+  return found;
+}
+</script>
+<script>
+const $ = id => document.getElementById(id);
+const SIZE = 100;
+let file = null, name = '', page = 0, unsaved = false;
+
+// Text from a file is only ever set as text, never as HTML.
+function make(tag, text, cls) {
+  const el = document.createElement(tag);
+  if (text !== undefined) el.textContent = text;
+  if (cls) el.className = cls;
+  return el;
+}
+
+// Nothing to warn about until more than the names is there.
+function warnings(row) {
+  return done(row) ? problems(row.english, row.translation) : [];
+}
+
+function shown() {
+  let heading = null;
+  const list = [];
+  for (const r of file.rows) {
+    if (!('id' in r)) { if (r.line.startsWith('#')) heading = r.line.slice(1).trim(); continue; }
+    if ($('todo').checked && done(r)) continue;
+    if ($('bad').checked && !warnings(r).length) continue;
+    list.push({ row: r, heading });
+    heading = null;
+  }
+  return list;
+}
+
+function status() {
+  const all = file.rows.filter(r => 'id' in r);
+  const count = all.filter(done).length;
+  const bad = all.filter(r => warnings(r).length).length;
+  $('status').textContent = `${count} of ${all.length} translated, ${bad} with problems` + (unsaved ? ' (not saved)' : '');
+}
+
+function draw() {
+  const list = shown();
+  const pages = Math.max(1, Math.ceil(list.length / SIZE));
+  page = Math.min(Math.max(page, 0), pages - 1);
+  $('page').textContent = `Page ${page + 1} of ${pages}`;
+  $('rows').replaceChildren();
+  for (const { row, heading } of list.slice(page * SIZE, (page + 1) * SIZE)) {
+    if (heading) $('rows').append(make('h3', heading));
+    const div = make('div', undefined, 'row');
+    const box = make('textarea');
+    box.value = row.translation.split('<br>').join('\n');
+    box.rows = Math.max(2, row.english.split('<br>').length);
+    const warn = make('div', warnings(row).join('. '), 'warn');
+    box.oninput = () => {
+      setTranslation(row, box.value);
+      warn.textContent = warnings(row).join('. ');
+      unsaved = true;
+      status();
+    };
+    div.append(make('div', row.english.split('<br>').join('\n'), 'english'), box, warn);
+    $('rows').append(div);
+  }
+  status();
+}
+
+$('open').onchange = async () => {
+  const chosen = $('open').files[0];
+  if (!chosen || (unsaved && !confirm('Open another file and lose the changes you have not saved?'))) return;
+  file = parse(await chosen.text());
+  name = chosen.name;
+  page = 0;
+  unsaved = false;
+  $('save').disabled = false;
+  $('names').disabled = false;
+  draw();
+};
+for (const id of ['todo', 'bad']) $(id).onchange = () => { page = 0; if (file) draw(); };
+$('prev').onclick = () => { page--; if (file) draw(); };
+$('next').onclick = () => { page++; if (file) draw(); };
+$('names').onclick = () => { addNames(file); draw(); };
+$('save').onclick = () => {
+  const link = make('a');
+  link.href = URL.createObjectURL(new Blob([save(file)], { type: 'text/plain;charset=utf-8' }));
+  link.download = name;
+  link.click();
+  URL.revokeObjectURL(link.href);
+  unsaved = false;
+  status();
+};
+window.onbeforeunload = e => { if (unsaved) e.preventDefault(); };
+</script>
+</body>
+</html>
