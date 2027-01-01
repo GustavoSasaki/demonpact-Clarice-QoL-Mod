@@ -204,8 +204,8 @@ module SecretCodes
   # The mod's own code, which the game's event doesn't have.
   EVERYONE = 'naCAMA'
   # Who the mod's code recruits: all but Nell (17), Julia (20),
-  # Save-chan (24) and Clarice (27).
-  ACTORS = [*1..9, *11..16, 18, 19, 21, 22, 25, 26, 28, *32..37]
+  # Save-chan (24), Clarice (27) and Ivan (33), who can soft lock the game.
+  ACTORS = [*1..9, *11..16, 18, 19, 21, 22, 25, 26, 28, 32, *34..37]
 
   class << self
     def active?(code)
