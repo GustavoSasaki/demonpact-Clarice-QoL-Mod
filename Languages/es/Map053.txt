@@ -29,7 +29,7 @@ c95bcddf	\C[2]Lenny:\C[0]<br>Do you have any books about Demons?
 e75a41e1	\C[1]Lenny:\C[0]<br>Are there any books about demons?	
 60799af3	\C[1]???:\C[0]<br>I don't work here, nobody does. It's abandoned.	
 111ead82	\C[2]Nell:\C[0]<br>Yes, this place looks more<br>abandoned than my pussy.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
+cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
 8474323c	\C[1]???:\C[0]<br>I usually just come here to be alone and depressed,<br>but I can try and help you if you want.	
 0def1d59	\C[1]Emma:\C[0]<br>By the way, I'm \C[3]Emma\C[0], nice to meet you.	
 6c918049	You introduce yourself.	

@@ -1,14 +1,14 @@
 # Troops: Losers
-9567852e	\C[1]Lenny:\C[0]<br>What if we just... talk??	
-fb9a7e02	\C[1]Zack:\C[0]<br>NO.	
-98912db4	\C[2]Rachel:\C[0]<br>Don't even try.	
-95ab955f	\C[2]Save-chan:\C[0]<br>Let's have some fun.	
-1e1d14c2	\C[1]Nick and David:\C[0]<br>Let's go!!	
+9567852e	\C[1]Lenny:\C[0]<br>What if we just... talk??	\C[1]Lenny:\C[0]<br>¿Y si solo... hablamos??
+fb9a7e02	\C[1]Zack:\C[0]<br>NO.	\C[1]Zack:\C[0]<br>NO.
+98912db4	\C[2]Rachel:\C[0]<br>Don't even try.	\C[2]Rachel:\C[0]<br>Ni lo intentes.
+95ab955f	\C[2]Save-chan:\C[0]<br>Let's have some fun.	\C[2]Save-chan:\C[0]<br>Vamos a divertirnos un poco.
+1e1d14c2	\C[1]Nick and David:\C[0]<br>Let's go!!	\C[1]Nick y David:\C[0]<br>¡¡Vamos!!
 # Troops: Rachel 1
-30722a7d	\C[2]Rachel:\C[0]<br>En garde.	
-45272a9c	\C[1]Zack:\C[0]<br>Let's go!!	
-a07b9e07	\C[2]Rachel:\C[0]<br>You know? You guys aren't as bad as I<br>thought. But you aren't any good either.	
-fdbde2f9	\C[2]Rachel:\C[0]<br>Let's finish this.	
+30722a7d	\C[2]Rachel:\C[0]<br>En garde.	\C[2]Rachel:\C[0]<br>En guardia.
+45272a9c	\C[1]Zack:\C[0]<br>Let's go!!	\C[1]Zack:\C[0]<br>¡¡Vamos!!
+a07b9e07	\C[2]Rachel:\C[0]<br>You know? You guys aren't as bad as I<br>thought. But you aren't any good either.	\C[2]Rachel:\C[0]<br>¿Saben? No son tan malos como pensaba.<br>Pero tampoco son buenos.
+fdbde2f9	\C[2]Rachel:\C[0]<br>Let's finish this.	\C[2]Rachel:\C[0]<br>Terminemos con esto.
 # Troops: Monk 1
 # Troops: Heavy loser
 e0ab6b5a	\C[1]Heavy Loser:\C[0]<br>Just don't say I didn't warn you.	

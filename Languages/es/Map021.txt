@@ -28,7 +28,7 @@ f8625ca8	\C[1]Suzan:\C[0]<br>GUYS!! IN POSITION!!
 0a6070dc	\C[1]Suzan:\C[0]<br>Okay, you are pretty good.<br>I'm impressed.	
 18c15e8b	\C[1]Zack:\C[0]<br>I know, right?<br>Now can you please be my girlfrie--	
 5956d6bd	\C[1]Suzan:\C[0]<br>Your mom? You silly, I'm already<br>your mom. Want some milk?	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
+cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
 70b5fb24	\C[1]Suzan:\C[0]<br>I got you, didn't I?<br>No, I won't be your girlfriend.	
 56448207	\C[1]Suzan:\C[0]<br>I already have all these masochists<br>to take care of and have fun with.	
 0434c521	\C[1]Suzan:\C[0]<br>That's it, then. I am kinda happy with<br>the help you gave me. Don't you want<br>anything so we are even?	

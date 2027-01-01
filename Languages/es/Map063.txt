@@ -36,7 +36,7 @@ f5ade33e	That's wrong
 a8734c3f	You chose to do the right thing.	
 a14c984c	\C[1]Zack:\C[0]<br>...So.	
 8db1b8e1	\C[2]Nell:\C[0]<br>We are finally together.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
+cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
 541d96d8	\C[1]Zack:\C[0]<br>Nell.<br>What do you want from me?	
 b875dcd0	\C[2]Nell:\C[0]<br>I want YOU.<br>At my side.	
 05c89af3	\C[1]Zack:\C[0]<br>Why.	

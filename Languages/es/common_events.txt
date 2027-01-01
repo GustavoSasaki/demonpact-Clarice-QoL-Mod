@@ -553,7 +553,7 @@ fb03cafa	\C[1]Matias:\C[0]<br>(I was so certain everybody already<br>had a minds
 3b30bf13	\C[1]Lenny:\C[0]<br>...Shut up.	
 05af8bb4	\C[1]Lenny:\C[0]<br>...What the fuck are you talking about.	
 4b0e8c21	\C[1]Zack:\C[0]<br>Told you.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
+cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
 99b99bc9	\C[2]Nell:\C[0]<br>Dear Lenny.	
 1a3c7145	\C[2]Nell:\C[0]<br>I am not saying all this just<br>for the sake of being scary.	
 bd4da7c9	\C[2]Nell:\C[0]<br>All those things legitmately mess me up.<br>And what hurts me the most is that there is no way<br>to fix anything.	
@@ -896,7 +896,7 @@ e671e7bb	\C[27]Also go to fucking sleep.<br>It's been like 3 days and you are st
 08aa029a	\C[2]\N[20]:\C[0]<br>You are afraid again, aren't you?	
 062ecfdc	\C[2]\N[20]:\C[0]<br>Afraid of people judging you.<br>Because I look young.	
 bd08dd71	\C[2]\N[20]:\C[0]<br>Then why did you create me?	
-8e1b8290	Some time later...	
+8e1b8290	Some time later...	Un rato después...
 ab6e7691	...What was that all about?	
 3c471247	Maybe this is not the time to use it.	
 # CommonEvents: 

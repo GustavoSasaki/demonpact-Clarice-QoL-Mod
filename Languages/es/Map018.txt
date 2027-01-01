@@ -21,7 +21,7 @@ a31f7bfd	\C[1]Lenny:\C[0]<br>W-Well, you see...
 f6f38809	\C[1]Yui:\C[0]<br>...If I die, I swear to god.<br>I will haunt you, Lenny.	
 69a1111f	\C[1]Anitta:\C[0]<br>Let's go.	
 712fe22b	\C[1]Keila:\C[0]<br>Can we play video games instead?	
-fb9a7e02	\C[1]Zack:\C[0]<br>NO.	
+fb9a7e02	\C[1]Zack:\C[0]<br>NO.	\C[1]Zack:\C[0]<br>NO.
 26eb6c0f	\C[1]Suzan:\C[0]<br>NO.	
 b5735e82	\C[1]Anitta:\C[0]<br>NO.	
 7da8724b	\C[1]Joe:\C[0]<br>NO.	

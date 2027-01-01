@@ -184,7 +184,7 @@ f7dc84af	\C[1]???:\C[0]<br>They are giving a \C[3]reward\C[0] to capture you.<br
 7cf41f13	\C[1]Ingrid:\C[0]<br>I am \C[3]Ingrid\C[0], a bounty hunter.	
 6d79b494	\C[1]Ingrid:\C[0]<br>Remember that.	
 26a3f0a2	She escaped.<br>Penguins are faster than you thought.	
-8e1b8290	Some time later...	
+8e1b8290	Some time later...	Un rato después...
 8e261cfb	\C[1]Lenny:\C[0]<br>...What happened?	
 00e6506c	\C[1]Zack:\C[0]<br>That girl shot you.	
 0fdc89d8	\C[1]Ying:\C[0]<br>You had a bullet inside your left arm.<br>I removed it.	

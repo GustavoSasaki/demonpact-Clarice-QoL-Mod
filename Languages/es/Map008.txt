@@ -4,54 +4,54 @@ de17a6dd	You found one empty bottle.
 # Event: EV003
 1edb1c97	The city is clean now.<br>Nothing is blocking your way anymore.	
 # Event: evento losers
-e7ce37f0	\C[2]Save-chan\C[0]<br>I think you already got the idea.	
-863fa185	Lenny learns "Support".	
-348a4ace	Lenny learns "Healing words".	
-627d110a	\C[1]Nick:\C[0]<br>...Why are you so goddamn persistent??	
-0b3f1af6	\C[1]???:\C[0]<br>Hey, dickface! Where do you think you are going??	
-13b65967	\C[1]Lenny:\C[0]<br>Good morning, \C[3]Nick\C[0]! We are going out<br>of the city today. To visit a friend!	
-ce809e7c	\C[1]Lenny:\C[0]<br>I also see \C[3]David\C[0] back there! You<br>two are always together, huh?	
-515e3dcd	\C[1]Nick:\C[0]<br>Are you implying something?	
-42b9b73d	\C[1]Zack:\C[0]<br>He said you two are GAY.	
-7315a376	\C[1]Lenny:\C[0]<br>I did NOT say that.	
-feb950bf	\C[1]Nick:\C[0]<br>Maybe you didn't notice yet,<br>but SOMEBODY is dressing up like a girl.	
-83171ce7	\C[1]Nick:\C[0]<br>And that's NOT ME.<br>Dumbass. Now, moving on...	
-94f122c9	\C[1]Nick:\C[0]<br>Fuck you.<br>Anyway, moving on...	
-180458ef	\C[1]Nick:\C[0]<br>Today is \C[3]Wednesday\C[0].<br>Losers cannot leave \C[3]Nerd City\C[0] today, remember?	
-0d14ea55	\C[1]Lenny:\C[0]<br>\C[3]Wednesday\C[0]?? Oh snap.<br>Why did it have to be today???	
-29246f64	\C[1]Zack:\C[0]<br>But why are \C[3]Wednesdays\C[0] so import--	
-f7f30233	\C[1]Lenny:\C[0]<br>Today is roleplaying day!!<br>I wanna stay home and play<br>some RPG's with my friends.	
-5019108b	\C[2]Rachel:\C[0]<br>So you are breaking our deal.<br>Can I devour your soul now?	
-7d24f54a	\C[1]Lenny:\C[0]<br>Nevermind. No roleplaying today.	
-d3e60588	\C[1]Nick:\C[0]<br>How did she do that??	
-802e998f	\C[1]Zack:\C[0]<br>...Magic???	
-345a5045	\C[1]Nick:\C[0]<br>...Of course.	
-76d955fa	\C[1]Nick:\C[0]<br>Look, long story short, you shall not pass.	
-8ed87c44	\C[2]Rachel:\C[0]<br>(Leaving the city can't be that bad,<br>right?)	
-24a74acf	\C[2]Rachel:\C[0]<br>(I just want to see what changed<br>after 50 years.)	
-0aff1884	\C[2]Rachel:\C[0]<br>Just kick their asses.	
-be77b6f7	\C[1]Nick:\C[0]<br>Okay. You win.<br>Wow. Congratulations.	
-3af04674	\C[1]Nick:\C[0]<br>But before we go, we have something to say.	
-5d877d38	\C[1]Nick:\C[0]<br>We don't forgive. We don't forget.<br>We are nerds, but we are everywhere.	
-0bac6cb6	\C[1]Nick:\C[0]<br>You guys are NOT the heroes here.<br>You are a bunch of nerds just like us.	
-038f1177	\C[1]Nick:\C[0]<br>You don't even have any baseball bats.<br>Everybody knows main characters have them.	
-765ae3bb	\C[1]Nick:\C[0]<br>You will regret this.<br>Don't forget it.	
-a843d15f	\C[1]Nick:\C[0]<br>Let's go, David.	
-a4631721	\C[1]Zack:\C[0]<br>...Hey, dude.<br>Let me ask you somethin'.	
-561e5aea	\C[2]Save-chan\C[0]<br>No you can't.	
-00207ce7	\C[1]Lenny:\C[0]<br>Just say it.	
-39f04a1e	\C[1]Zack:\C[0]<br>Why are you so passive??<br>Healing is USELESS.	
-98a4e467	\C[1]Zack:\C[0]<br>If the enemy keeps hitting us,<br>they will win eventually.	
-e206634c	\C[1]Zack:\C[0]<br>Why don't you smash them before they smash you?	
-ecf4f132	\C[1]Lenny:\C[0]<br>...I can't even imagine myself hurting another<br>person.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
-cec08284	\C[1]Zack:\C[0]<br>Just have in mind that someday, you will have to <br>\C[3]kill or die\C[0].	
-7767ff55	Agree	
-2be9426b	Disagree	
-f28210a1	\C[1]Lenny:\C[0]<br>...Maybe you're right.	
-f10da874	\C[1]Lenny:\C[0]<br>I'll leave that to you.<br>I'm sorry.	
-75c5da17	\C[1]Nick:\C[0]<br>Eat shit! Now go back to your house.	
-eba96c14	\C[1]Zack:\C[0]<br>Dammit.	
+e7ce37f0	\C[2]Save-chan\C[0]<br>I think you already got the idea.	\C[2]Save-chan\C[0]<br>Creo que ya pillaste la idea.
+863fa185	Lenny learns "Support".	Lenny aprende "Apoyo".
+348a4ace	Lenny learns "Healing words".	Lenny aprende "Palabras curativas".
+627d110a	\C[1]Nick:\C[0]<br>...Why are you so goddamn persistent??	\C[1]Nick:\C[0]<br>...¿Por qué carajo eres tan insistente??
+0b3f1af6	\C[1]???:\C[0]<br>Hey, dickface! Where do you think you are going??	\C[1]???:\C[0]<br>¡Eh, cara de verga! ¿A dónde crees que vas??
+13b65967	\C[1]Lenny:\C[0]<br>Good morning, \C[3]Nick\C[0]! We are going out<br>of the city today. To visit a friend!	\C[1]Lenny:\C[0]<br>¡Buenos días, \C[3]Nick\C[0]! Hoy vamos a salir de la ciudad. ¡A visitar a un amigo!
+ce809e7c	\C[1]Lenny:\C[0]<br>I also see \C[3]David\C[0] back there! You<br>two are always together, huh?	\C[1]Lenny:\C[0]<br>¡También veo a \C[3]David\C[0] ahí atrás! Ustedes dos siempre andan juntos, ¿eh?
+515e3dcd	\C[1]Nick:\C[0]<br>Are you implying something?	\C[1]Nick:\C[0]<br>¿Estás insinuando algo?
+42b9b73d	\C[1]Zack:\C[0]<br>He said you two are GAY.	\C[1]Zack:\C[0]<br>Dijo que ustedes dos son GAIS.
+7315a376	\C[1]Lenny:\C[0]<br>I did NOT say that.	\C[1]Lenny:\C[0]<br>Yo NO dije eso.
+feb950bf	\C[1]Nick:\C[0]<br>Maybe you didn't notice yet,<br>but SOMEBODY is dressing up like a girl.	\C[1]Nick:\C[0]<br>Quizá todavía no te diste cuenta, pero ALGUIEN anda vistiéndose de chica.
+83171ce7	\C[1]Nick:\C[0]<br>And that's NOT ME.<br>Dumbass. Now, moving on...	\C[1]Nick:\C[0]<br>Y ese NO SOY YO.<br>Imbécil. Ahora, sigamos...
+94f122c9	\C[1]Nick:\C[0]<br>Fuck you.<br>Anyway, moving on...	\C[1]Nick:\C[0]<br>Vete a la mierda.<br>En fin, sigamos...
+180458ef	\C[1]Nick:\C[0]<br>Today is \C[3]Wednesday\C[0].<br>Losers cannot leave \C[3]Nerd City\C[0] today, remember?	\C[1]Nick:\C[0]<br>Hoy es \C[3]miércoles\C[0].<br>Los perdedores no pueden salir de \C[3]Ciudad Nerd\C[0] hoy, ¿recuerdas?
+0d14ea55	\C[1]Lenny:\C[0]<br>\C[3]Wednesday\C[0]?? Oh snap.<br>Why did it have to be today???	\C[1]Lenny:\C[0]<br>¿¿\C[3]Miércoles\C[0]?? Ay, no.<br>¿Por qué tenía que ser hoy???
+29246f64	\C[1]Zack:\C[0]<br>But why are \C[3]Wednesdays\C[0] so import--	\C[1]Zack:\C[0]<br>Pero ¿por qué los \C[3]miércoles\C[0] son tan import--
+f7f30233	\C[1]Lenny:\C[0]<br>Today is roleplaying day!!<br>I wanna stay home and play<br>some RPG's with my friends.	\C[1]Lenny:\C[0]<br>¡¡Hoy es día de rol!!<br>Quiero quedarme en casa y jugar unos RPG con mis amigos.
+5019108b	\C[2]Rachel:\C[0]<br>So you are breaking our deal.<br>Can I devour your soul now?	\C[2]Rachel:\C[0]<br>Así que estás rompiendo nuestro trato.<br>¿Ya puedo devorar tu alma?
+7d24f54a	\C[1]Lenny:\C[0]<br>Nevermind. No roleplaying today.	\C[1]Lenny:\C[0]<br>Olvídalo. Hoy no hay rol.
+d3e60588	\C[1]Nick:\C[0]<br>How did she do that??	\C[1]Nick:\C[0]<br>¿¿Cómo hizo eso??
+802e998f	\C[1]Zack:\C[0]<br>...Magic???	\C[1]Zack:\C[0]<br>...¿¿¿Magia???
+345a5045	\C[1]Nick:\C[0]<br>...Of course.	\C[1]Nick:\C[0]<br>...Claro.
+76d955fa	\C[1]Nick:\C[0]<br>Look, long story short, you shall not pass.	\C[1]Nick:\C[0]<br>Mira, resumiendo: no pasarás.
+8ed87c44	\C[2]Rachel:\C[0]<br>(Leaving the city can't be that bad,<br>right?)	\C[2]Rachel:\C[0]<br>(Salir de la ciudad no puede ser tan malo, ¿no?)
+24a74acf	\C[2]Rachel:\C[0]<br>(I just want to see what changed<br>after 50 years.)	\C[2]Rachel:\C[0]<br>(Solo quiero ver qué cambió después de 50 años.)
+0aff1884	\C[2]Rachel:\C[0]<br>Just kick their asses.	\C[2]Rachel:\C[0]<br>Patéenles el trasero y ya.
+be77b6f7	\C[1]Nick:\C[0]<br>Okay. You win.<br>Wow. Congratulations.	\C[1]Nick:\C[0]<br>Vale. Ganaron.<br>Guau. Felicidades.
+3af04674	\C[1]Nick:\C[0]<br>But before we go, we have something to say.	\C[1]Nick:\C[0]<br>Pero antes de irnos, tenemos algo que decir.
+5d877d38	\C[1]Nick:\C[0]<br>We don't forgive. We don't forget.<br>We are nerds, but we are everywhere.	\C[1]Nick:\C[0]<br>No perdonamos. No olvidamos.<br>Somos nerds, pero estamos en todas partes.
+0bac6cb6	\C[1]Nick:\C[0]<br>You guys are NOT the heroes here.<br>You are a bunch of nerds just like us.	\C[1]Nick:\C[0]<br>Ustedes NO son los héroes aquí.<br>Son un montón de nerds igual que nosotros.
+038f1177	\C[1]Nick:\C[0]<br>You don't even have any baseball bats.<br>Everybody knows main characters have them.	\C[1]Nick:\C[0]<br>Ni siquiera tienen bates de béisbol.<br>Todo el mundo sabe que los protagonistas tienen.
+765ae3bb	\C[1]Nick:\C[0]<br>You will regret this.<br>Don't forget it.	\C[1]Nick:\C[0]<br>Se van a arrepentir.<br>No lo olviden.
+a843d15f	\C[1]Nick:\C[0]<br>Let's go, David.	\C[1]Nick:\C[0]<br>Vámonos, David.
+a4631721	\C[1]Zack:\C[0]<br>...Hey, dude.<br>Let me ask you somethin'.	\C[1]Zack:\C[0]<br>...Oye, viejo.<br>Déjame preguntarte algo.
+561e5aea	\C[2]Save-chan\C[0]<br>No you can't.	\C[2]Save-chan\C[0]<br>No, no puedes.
+00207ce7	\C[1]Lenny:\C[0]<br>Just say it.	\C[1]Lenny:\C[0]<br>Dilo y ya.
+39f04a1e	\C[1]Zack:\C[0]<br>Why are you so passive??<br>Healing is USELESS.	\C[1]Zack:\C[0]<br>¿¿Por qué eres tan pasivo??<br>Curar es INÚTIL.
+98a4e467	\C[1]Zack:\C[0]<br>If the enemy keeps hitting us,<br>they will win eventually.	\C[1]Zack:\C[0]<br>Si el enemigo nos sigue pegando, al final va a ganar.
+e206634c	\C[1]Zack:\C[0]<br>Why don't you smash them before they smash you?	\C[1]Zack:\C[0]<br>¿Por qué no los aplastas antes de que ellos te aplasten a ti?
+ecf4f132	\C[1]Lenny:\C[0]<br>...I can't even imagine myself hurting another<br>person.	\C[1]Lenny:\C[0]<br>...Ni siquiera puedo imaginarme haciéndole daño a otra persona.
+cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
+cec08284	\C[1]Zack:\C[0]<br>Just have in mind that someday, you will have to <br>\C[3]kill or die\C[0].	\C[1]Zack:\C[0]<br>Solo ten presente que algún día tendrás que \C[3]matar o morir\C[0].
+7767ff55	Agree	De acuerdo
+2be9426b	Disagree	En desacuerdo
+f28210a1	\C[1]Lenny:\C[0]<br>...Maybe you're right.	\C[1]Lenny:\C[0]<br>...Quizá tengas razón.
+f10da874	\C[1]Lenny:\C[0]<br>I'll leave that to you.<br>I'm sorry.	\C[1]Lenny:\C[0]<br>Eso te lo dejo a ti.<br>Lo siento.
+75c5da17	\C[1]Nick:\C[0]<br>Eat shit! Now go back to your house.	\C[1]Nick:\C[0]<br>¡Come mierda! Ahora vuélvete a tu casa.
+eba96c14	\C[1]Zack:\C[0]<br>Dammit.	\C[1]Zack:\C[0]<br>Maldita sea.
 # Event: EV005
 # Event: EV006
 72cb617b	Stick found.	

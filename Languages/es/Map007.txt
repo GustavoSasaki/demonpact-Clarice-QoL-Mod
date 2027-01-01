@@ -19,111 +19,111 @@ b2333927	\C[1]Lenny:\C[0]<br>Besides, I have a quest to fulfill!!
 # Event: Lenny
 # Event: Rachel
 # Event: EV010
-1f9e436d	\C[1]???:\C[0]<br>Dude. You know.<br>I like you and all...	
-1762703a	\C[1]???:\C[0]<br>But \C[3]Zack\C[0], did you really have to make a demonic<br>pentagram in the middle of my room??	
-3e171577	\C[1]Zack:\C[0]<br>What the fuck, bro.<br>Trust me for once.	
-8e195442	\C[1]Zack:\C[0]<br>After I summon \C[3]The Devil\C[0], he will<br>do anything I want, including cleaning.	
-83ed6cb9	\C[1]Zack:\C[0]<br>Also, think about it.<br>What if \C[3]The Devil\C[0] is a girl??	
+1f9e436d	\C[1]???:\C[0]<br>Dude. You know.<br>I like you and all...	\C[1]???:\C[0]<br>Oye. Ya sabes.<br>Me caes bien y todo eso...
+1762703a	\C[1]???:\C[0]<br>But \C[3]Zack\C[0], did you really have to make a demonic<br>pentagram in the middle of my room??	\C[1]???:\C[0]<br>Pero, \C[3]Zack\C[0], ¿de verdad tenías que hacer un pentagrama demoníaco en medio de mi cuarto??
+3e171577	\C[1]Zack:\C[0]<br>What the fuck, bro.<br>Trust me for once.	\C[1]Zack:\C[0]<br>¿Qué carajo, hermano?<br>Confía en mí por una vez.
+8e195442	\C[1]Zack:\C[0]<br>After I summon \C[3]The Devil\C[0], he will<br>do anything I want, including cleaning.	\C[1]Zack:\C[0]<br>Cuando invoque al \C[3]Diablo\C[0], hará todo lo que yo quiera, incluso limpiar.
+83ed6cb9	\C[1]Zack:\C[0]<br>Also, think about it.<br>What if \C[3]The Devil\C[0] is a girl??	\C[1]Zack:\C[0]<br>Además, piénsalo.<br>¿¿Y si el \C[3]Diablo\C[0] es una chica??
 e76ccdfe	\C[1]Zack:\C[0]<br>Just like this specific hentai I read once.<br>Trust me.	
-a9f26963	\C[1]???:\C[0]<br>Yeah, right. That won't happen, ever.<br>Please clean everything afterwards.	
-e8e72a62	\C[1]Zack:\C[0]<br>Shut up, \C[3]Lenny\C[0]. When I finish this...<br>I will dominate the FUCKING world!!	
-55d59628	\C[1]Lenny:\C[0]<br>Language.	
-8e1b8290	Some time later...	
-9f2d33dd	\C[1]Zack:\C[0]<br>Dude.<br>This is not working.	
-c2ad9749	\C[1]Lenny:\C[0]<br>Oh, really? No crap.	
-03a8696d	\C[1]Zack:\C[0]<br>You meant to say no SHIT, right?	
-dbae446b	\C[1]Lenny:\C[0]<br>Come on, you know I don't swear.	
-df4d427a	\C[1]Lenny:\C[0]<br>As I said.<br>I dont swear.<br>ever.	
-d088b55a	\C[1]Zack:\C[0]<br>It worked! For the first time in my<br>life, something works!!	
-1477fc0c	\C[1]Zack:\C[0]<br>Except...<br>This doesn't look like a demon at all.	
-c5e5754e	\C[13]???:\C[0]<br>Hihi haha.<br>Who dares to summon \C[3]Willow, the Candy Queen\C[0]??	
-6b058e57	\C[13]Willow, the Candy Queen:\C[0]<br>Hihi haha!!<br>As your punishment, \C[3]Willow, the Candy Queen\C[0] shall<br>curse your land, and bring curse all the living!!	
-79fe821d	\C[13]Willow, the Candy Queen:\C[0]<br>F O R E V E R ! ! !	
-7f03516d	\C[1]Zack:\C[0]<br>So i don't get to summon a demongirl?<br>I hate \C[3]Saturdays\C[0].	
-dfd60741	\C[1]Zack:\C[0]<br>That's right.<br>Today is \C[3]Saturday\C[0].	
-efc6be9d	\C[1]Lenny:\C[0]<br>Didn't you mean \C[3]Wednesday\C[0]?	
-f696c097	\C[1]Zack:\C[0]<br>Nope. That's correct.<br>Today is \C[3]Saturday\C[0].	
-19f6289a	\C[1]Zack:\C[0]<br>NOT \C[3]Wednesday\C[0].	
-764f23f7	\C[1]Zack:\C[0]<br>Did you pay attention, Lenny?<br>Let me say that again.	
-4a91ffba	\C[1]Zack:\C[0]<br>Today is \C[3]Satur\C[0]--	
-b293d435	\C[1]Lenny:\C[0]<br>Oh my fucking god I get it Zack holy shit<br>I'm gonna kill you and revive you to kill<br>you again fucking hell zack shut the fuck up.	
-51cd96a9	\C[1]Zack:\C[0]<br>I love you too.	
-11bafd0d	\C[1]Zack:\C[0]<br>Oh no!! Because of the curse,<br>everything looks better!!	
-96126fa9	\C[1]Lenny:\C[0]<br>NO WAY!!!	
-cb9a308a	\C[1]Zack:\C[0]<br>Let's go, Lenny. There is only one<br>person that can save our asses.	
-10c08d19	\C[1]Lenny:\C[0]<br>...Who?	
-5e4fb711	\C[1]Zack:\C[0]<br>Your \C[3]depressed artist dude\C[0] friend!<br>Trust me, I have a plan.	
-413302c2	\C[1]Lenny:\C[0]<br>She is a girl, not a dude.	
-d5acfc04	\C[1]Zack:\C[0]<br>Aaaw, come ooon.<br>Girls don't draw the shit your friend<br>draws.	
-1d6ae205	\C[1]Lenny:\C[0]<br>What is that supposed to mean...?	
-b4cff51b	<br>\C[3]Objective:\C[0]<br>Find another soul to be taken instead of yours.	
-a967755b	\C[27]You see...<br>The point of the story doesn't come even<br>close to "getting your soul back" in the<br>end. But we gotta start somewhere.	
-f5aa3999	\C[1]Lenny:\C[0]<br>Holy fucking shitting balls.	
-a4ae4688	\C[2]???:\C[0]<br>Hmm, it's been 50 years since the last time<br>I was summoned, huh?	
-9a069bd5	\C[2]???:\C[0]<br>I am \C[3]Rachel\C[0], a demon.<br>Thanks for summoning me back.	
-cbcedccb	\C[2]Rachel:\C[0]<br>As a token of my gratitude, you<br>can make any wish, little boy.	
-2d5b0f51	\C[1]Zack:\C[0]<br>Hmmmm, just one?	
-4d224b0a	\C[2]Rachel:\C[0]<br>Yes, but I shall take your soul right after.	
-ae572ea7	\C[1]Lenny:\C[0]<br>This is a prank, right?<br>You almost got me!	
-4fdc862d	\C[1]Zack:\C[0]<br>(This is my chance to redeem myself<br>and change the rest of my life!!)	
-7b5fcb7d	\C[1]Zack:\C[0]<br>(The ultimate wish!!)	
-5beb7368	\C[1]Zack:\C[0]<br>...C-can you be my girlfriend??	
-5a5ab519	\C[2]Rachel:\C[0]<br>...!	
-d7ec4aa9	\C[2]Rachel:\C[0]<br>(These two look fun.<br>I wanna play with them for a while.)	
-05ec0592	\C[2]Rachel:\C[0]<br>...Oh, so that's your wish??<br>Why don't you wish to be immortal or something?	
-7d1ff715	\C[1]Zack:\C[0]<br>B-But this is love at first sight!!	
-b5579404	\C[2]Rachel:\C[0]<br>...I already love someone else.<br>I'm sorry, but I can't be your girlfriend.	
-8cdf1288	\C[1]Zack:\C[0]<br>(...Of course this happened.)	
-53f2df28	\C[2]Rachel:\C[0]<br>You made your wish anyway, though.<br>Now it's my turn to eat your soul!	
-86520070	\C[1]Zack:\C[0]<br>(...Shit.)	
-32a198cf	\C[1]Lenny:\C[0]<br>(...Wait a second, is this REAL?)	
-acd99b14	\C[1]Zack:\C[0]<br>(I need to come up with a solution. Now.)	
-b6518aba	\C[2]Save-chan:\C[0]<br>Hello Rachel.	
-b65a7a5f	\C[27]Oh-oh.	
-4596bba9	\C[2]Save-chan:\C[0]<br>Just like I thought.<br>I am beyond this plane of existence.	
-ae1ae3b3	\C[2]Save-chan:\C[0]<br>I guess I can only talk with you,<br>dear player-kun.	
-011e77c3	\C[2]Save-chan:\C[0]<br>The only person that acknowledges my<br>existence is the player that killed me.	
-81d4b7cc	\C[2]Save-chan:\C[0]<br>Now isn't that lovely.	
-de6414e8	\C[27]I guess you are doomed, player-kun.	
-5b2f56e2	\C[2]Save-chan\C[0]<br>Well, since you already know what's up.<br>I'll do the choices for you.	
-916a905e	\C[2]Save-chan\C[0]<br>Here you clearly want to challenge Rachel.<br>If you win, she joins your team.	
-3c1097ba	\C[2]Save-chan\C[0]<br>By the way, if you lose, I'm killing you.<br>So yeah, here we go.	
-ef46df04	\C[2]Save-chan\C[0]<br>Yeah, yeah, you already should<br>know what she says at this point.	
-b6524001	\C[2]Save-chan\C[0]<br>Let's get moving.	
-3fc50b60	Rachel joined your team.	
-415a2c43	Find any excuse	
-104b861f	Fight for your soul	
-026370b7	\C[1]Zack:\C[0]<br>Here is the catch! I already gave my<br>soul to another person!	
-d12c4faa	\C[2]Rachel:\C[0]<br>...You didn't. I can see in your eyes.	
-9ae75117	\C[1]Lenny:\C[0]<br>Yeah, dude. I am pretty sure<br>your soul is still there.	
-02cc9772	\C[1]Zack:\C[0]<br>Shut up Lenny!!	
-553fd13c	\C[1]Zack:\C[0]<br>Uuuuuuhhh... What if...<br>If I get a soul from another person,<br>I will be free again, right?	
-c5aa3a6b	\C[2]Rachel:\C[0]<br>Hmmnmnm. Yes.	
-3d823765	\C[1]Zack:\C[0]<br>Uuuhh...<br>Let's fight against her, Lenny!!	
-b40eb39c	\C[1]Lenny:\C[0]<br>No way I'm fighting a demon.<br>Also, this was YOUR idea. We are<br>friends, but I don't wanna die.	
-a1a6e992	\C[1]Zack:\C[0]<br>Just shut the fuck up and help me out!!	
-cf4b9124	\C[2]Rachel:\C[0]<br>Hmmnmnm, to make this interesting...<br>I won't use 100% of my power.	
-5cd83b1c	\C[2]Rachel:\C[0]<br>Won't be nice if you die so fast.	
-5abc4e63	\C[1]Lenny:\C[0]<br>...What? We won?	
-d6347153	\C[1]Zack:\C[0]<br>HAHAHA!! Since you lost,<br>I want this deal to be cancelled!!	
-c61abf2a	\C[2]Rachel:\C[0]<br>...Do you really think that was my<br>true power?	
-445115b6	\C[1]Zack:\C[0]<br>Of course! Not even a DEMON can<br>stand against me!!	
-9d4450a6	\C[2]Rachel:\C[0]<br>Ha! You guys are funny. You've got my<br>sympathy. I have another offer.	
-73f74493	\C[2]Rachel:\C[0]<br>Give me a soul from another person<br>and it will be over.	
-b3f9dc14	\C[2]Rachel:\C[0]<br>I will join you until then.	
-22261eed	\C[2]Rachel:\C[0]<br>As expected, you are weak. That wasn't<br>even my final form.	
-0cce6cf4	\C[2]Rachel:\C[0]<br>There is nowhere to run, your<br>fate is sealed.	
-89090190	\C[1]Zack:\C[0]<br>Dude, she even talks like some anime villain.<br>We underestimated her.	
-377e2137	\C[1]Lenny:\C[0]<br>YOU underestimated her.<br>But wait! Can't we negotiate anything??	
-8fe511c1	\C[1]Lenny:\C[0]<br>Is there anything we can do to cancel<br>this contract?	
-af399ed4	\C[2]Rachel:\C[0]<br>Hmmmmmm...Let me think about it.	
-e3b8a9f7	\C[2]Rachel:\C[0]<br>As long as I go back with a soul,<br>it's fine. Doesn't matter who it belongs to.	
-8618e13f	\C[2]Rachel:\C[0]<br>Sure.	
-11e2d247	\C[2]Rachel:\C[0]<br>Hmmmmmm... Let me think about it.	
-84b1612e	\C[1]Lenny:\C[0]<br>By the way.<br>I want you to lead the way.	
-75ff0314	\C[1]Zack:\C[0]<br>WHAT.	
-f5e5f05f	\C[1]Lenny:\C[0]<br>It's YOUR fault.<br>But I'll be a good friend and help<br>you out, so don't worry about it.	
-66021813	\C[1]Zack:\C[0]<br>You know what?<br>I was born a leader anyway.<br>Let's go!	
+a9f26963	\C[1]???:\C[0]<br>Yeah, right. That won't happen, ever.<br>Please clean everything afterwards.	\C[1]???:\C[0]<br>Sí, claro. Eso no va a pasar nunca.<br>Por favor, limpia todo después.
+e8e72a62	\C[1]Zack:\C[0]<br>Shut up, \C[3]Lenny\C[0]. When I finish this...<br>I will dominate the FUCKING world!!	\C[1]Zack:\C[0]<br>Cállate, \C[3]Lenny\C[0]. Cuando termine esto...<br>¡¡Voy a dominar el PUTO mundo!!
+55d59628	\C[1]Lenny:\C[0]<br>Language.	\C[1]Lenny:\C[0]<br>Ese vocabulario.
+8e1b8290	Some time later...	Un rato después...
+9f2d33dd	\C[1]Zack:\C[0]<br>Dude.<br>This is not working.	\C[1]Zack:\C[0]<br>Viejo.<br>Esto no está funcionando.
+c2ad9749	\C[1]Lenny:\C[0]<br>Oh, really? No crap.	\C[1]Lenny:\C[0]<br>Ah, ¿en serio? No fastidies.
+03a8696d	\C[1]Zack:\C[0]<br>You meant to say no SHIT, right?	\C[1]Zack:\C[0]<br>Querías decir «no JODAS», ¿no?
+dbae446b	\C[1]Lenny:\C[0]<br>Come on, you know I don't swear.	\C[1]Lenny:\C[0]<br>Vamos, sabes que no digo groserías.
+df4d427a	\C[1]Lenny:\C[0]<br>As I said.<br>I dont swear.<br>ever.	\C[1]Lenny:\C[0]<br>Como te dije.<br>No digo groserías.<br>nunca.
+d088b55a	\C[1]Zack:\C[0]<br>It worked! For the first time in my<br>life, something works!!	\C[1]Zack:\C[0]<br>¡Funcionó! ¡¡Por primera vez en mi vida, algo funciona!!
+1477fc0c	\C[1]Zack:\C[0]<br>Except...<br>This doesn't look like a demon at all.	\C[1]Zack:\C[0]<br>Excepto que...<br>Esto no parece un demonio para nada.
+c5e5754e	\C[13]???:\C[0]<br>Hihi haha.<br>Who dares to summon \C[3]Willow, the Candy Queen\C[0]??	\C[13]???:\C[0]<br>Jiji jaja.<br>¿¿Quién se atreve a invocar a \C[3]Willow, la Reina de los Dulces\C[0]??
+6b058e57	\C[13]Willow, the Candy Queen:\C[0]<br>Hihi haha!!<br>As your punishment, \C[3]Willow, the Candy Queen\C[0] shall<br>curse your land, and bring curse all the living!!	\C[13]Willow, la Reina de los Dulces:\C[0]<br>¡¡Jiji jaja!!<br>Como castigo, \C[3]Willow, la Reina de los Dulces\C[0] maldecirá su tierra, ¡¡y traerá la maldición a todos los vivos!!
+79fe821d	\C[13]Willow, the Candy Queen:\C[0]<br>F O R E V E R ! ! !	\C[13]Willow, la Reina de los Dulces:\C[0]<br>¡ ¡ P A R A   S I E M P R E ! !
+7f03516d	\C[1]Zack:\C[0]<br>So i don't get to summon a demongirl?<br>I hate \C[3]Saturdays\C[0].	\C[1]Zack:\C[0]<br>¿Así que no me toca invocar a una chica demonio?<br>Odio los \C[3]sábados\C[0].
+dfd60741	\C[1]Zack:\C[0]<br>That's right.<br>Today is \C[3]Saturday\C[0].	\C[1]Zack:\C[0]<br>Así es.<br>Hoy es \C[3]sábado\C[0].
+efc6be9d	\C[1]Lenny:\C[0]<br>Didn't you mean \C[3]Wednesday\C[0]?	\C[1]Lenny:\C[0]<br>¿No querías decir \C[3]miércoles\C[0]?
+f696c097	\C[1]Zack:\C[0]<br>Nope. That's correct.<br>Today is \C[3]Saturday\C[0].	\C[1]Zack:\C[0]<br>No. Así está bien.<br>Hoy es \C[3]sábado\C[0].
+19f6289a	\C[1]Zack:\C[0]<br>NOT \C[3]Wednesday\C[0].	\C[1]Zack:\C[0]<br>NO \C[3]miércoles\C[0].
+764f23f7	\C[1]Zack:\C[0]<br>Did you pay attention, Lenny?<br>Let me say that again.	\C[1]Zack:\C[0]<br>¿Estabas prestando atención, Lenny?<br>Te lo repito.
+4a91ffba	\C[1]Zack:\C[0]<br>Today is \C[3]Satur\C[0]--	\C[1]Zack:\C[0]<br>Hoy es \C[3]sába\C[0]--
+b293d435	\C[1]Lenny:\C[0]<br>Oh my fucking god I get it Zack holy shit<br>I'm gonna kill you and revive you to kill<br>you again fucking hell zack shut the fuck up.	\C[1]Lenny:\C[0]<br>Dios santo, ya entendí, Zack, puta madre, te voy a matar y revivir para matarte otra vez, carajo, Zack, cierra la puta boca.
+51cd96a9	\C[1]Zack:\C[0]<br>I love you too.	\C[1]Zack:\C[0]<br>Yo también te quiero.
+11bafd0d	\C[1]Zack:\C[0]<br>Oh no!! Because of the curse,<br>everything looks better!!	\C[1]Zack:\C[0]<br>¡¡Ay, no!! Por la maldición, ¡¡todo se ve mejor!!
+96126fa9	\C[1]Lenny:\C[0]<br>NO WAY!!!	\C[1]Lenny:\C[0]<br>¡¡¡NO PUEDE SER!!!
+cb9a308a	\C[1]Zack:\C[0]<br>Let's go, Lenny. There is only one<br>person that can save our asses.	\C[1]Zack:\C[0]<br>Vamos, Lenny. Solo hay una persona que puede salvarnos el pellejo.
+10c08d19	\C[1]Lenny:\C[0]<br>...Who?	\C[1]Lenny:\C[0]<br>...¿Quién?
+5e4fb711	\C[1]Zack:\C[0]<br>Your \C[3]depressed artist dude\C[0] friend!<br>Trust me, I have a plan.	\C[1]Zack:\C[0]<br>¡Tu amigo, \C[3]el artista deprimido\C[0]!<br>Confía en mí, tengo un plan.
+413302c2	\C[1]Lenny:\C[0]<br>She is a girl, not a dude.	\C[1]Lenny:\C[0]<br>Es una chica, no un chico.
+d5acfc04	\C[1]Zack:\C[0]<br>Aaaw, come ooon.<br>Girls don't draw the shit your friend<br>draws.	\C[1]Zack:\C[0]<br>Ay, vaaamos.<br>Las chicas no dibujan las cosas que dibuja tu amiga.
+1d6ae205	\C[1]Lenny:\C[0]<br>What is that supposed to mean...?	\C[1]Lenny:\C[0]<br>¿Qué se supone que significa eso...?
+b4cff51b	<br>\C[3]Objective:\C[0]<br>Find another soul to be taken instead of yours.	<br>\C[3]Objetivo:\C[0]<br>Encuentra otra alma para que se la lleven en vez de la tuya.
+a967755b	\C[27]You see...<br>The point of the story doesn't come even<br>close to "getting your soul back" in the<br>end. But we gotta start somewhere.	\C[27]Verás...<br>El sentido de la historia no tiene nada que ver con «recuperar tu alma» al final. Pero por algo hay que empezar.
+f5aa3999	\C[1]Lenny:\C[0]<br>Holy fucking shitting balls.	\C[1]Lenny:\C[0]<br>Santa mierda y la puta madre.
+a4ae4688	\C[2]???:\C[0]<br>Hmm, it's been 50 years since the last time<br>I was summoned, huh?	\C[2]???:\C[0]<br>Mmm, han pasado 50 años desde la última vez que me invocaron, ¿eh?
+9a069bd5	\C[2]???:\C[0]<br>I am \C[3]Rachel\C[0], a demon.<br>Thanks for summoning me back.	\C[2]???:\C[0]<br>Soy \C[3]Rachel\C[0], un demonio.<br>Gracias por invocarme de nuevo.
+cbcedccb	\C[2]Rachel:\C[0]<br>As a token of my gratitude, you<br>can make any wish, little boy.	\C[2]Rachel:\C[0]<br>Como muestra de gratitud, puedes pedir cualquier deseo, niñito.
+2d5b0f51	\C[1]Zack:\C[0]<br>Hmmmm, just one?	\C[1]Zack:\C[0]<br>Mmmm, ¿solo uno?
+4d224b0a	\C[2]Rachel:\C[0]<br>Yes, but I shall take your soul right after.	\C[2]Rachel:\C[0]<br>Sí, pero justo después me llevaré tu alma.
+ae572ea7	\C[1]Lenny:\C[0]<br>This is a prank, right?<br>You almost got me!	\C[1]Lenny:\C[0]<br>Es una broma, ¿verdad?<br>¡Casi me la creo!
+4fdc862d	\C[1]Zack:\C[0]<br>(This is my chance to redeem myself<br>and change the rest of my life!!)	\C[1]Zack:\C[0]<br>(¡¡Esta es mi oportunidad de redimirme y cambiar el resto de mi vida!!)
+7b5fcb7d	\C[1]Zack:\C[0]<br>(The ultimate wish!!)	\C[1]Zack:\C[0]<br>(¡¡El deseo definitivo!!)
+5beb7368	\C[1]Zack:\C[0]<br>...C-can you be my girlfriend??	\C[1]Zack:\C[0]<br>...¿¿P-puedes ser mi novia??
+5a5ab519	\C[2]Rachel:\C[0]<br>...!	\C[2]Rachel:\C[0]<br>¡...!
+d7ec4aa9	\C[2]Rachel:\C[0]<br>(These two look fun.<br>I wanna play with them for a while.)	\C[2]Rachel:\C[0]<br>(Estos dos parecen divertidos.<br>Quiero jugar con ellos un rato.)
+05ec0592	\C[2]Rachel:\C[0]<br>...Oh, so that's your wish??<br>Why don't you wish to be immortal or something?	\C[2]Rachel:\C[0]<br>...Ah, ¿¿así que ese es tu deseo??<br>¿Por qué no pides ser inmortal o algo así?
+7d1ff715	\C[1]Zack:\C[0]<br>B-But this is love at first sight!!	\C[1]Zack:\C[0]<br>¡¡P-pero es amor a primera vista!!
+b5579404	\C[2]Rachel:\C[0]<br>...I already love someone else.<br>I'm sorry, but I can't be your girlfriend.	\C[2]Rachel:\C[0]<br>...Ya amo a otra persona.<br>Lo siento, pero no puedo ser tu novia.
+8cdf1288	\C[1]Zack:\C[0]<br>(...Of course this happened.)	\C[1]Zack:\C[0]<br>(...Claro que tenía que pasar esto.)
+53f2df28	\C[2]Rachel:\C[0]<br>You made your wish anyway, though.<br>Now it's my turn to eat your soul!	\C[2]Rachel:\C[0]<br>Pero igual pediste tu deseo.<br>¡Ahora me toca comerme tu alma!
+86520070	\C[1]Zack:\C[0]<br>(...Shit.)	\C[1]Zack:\C[0]<br>(...Mierda.)
+32a198cf	\C[1]Lenny:\C[0]<br>(...Wait a second, is this REAL?)	\C[1]Lenny:\C[0]<br>(...Un momento, ¿esto es DE VERDAD?)
+acd99b14	\C[1]Zack:\C[0]<br>(I need to come up with a solution. Now.)	\C[1]Zack:\C[0]<br>(Necesito que se me ocurra una solución. Ya.)
+b6518aba	\C[2]Save-chan:\C[0]<br>Hello Rachel.	\C[2]Save-chan:\C[0]<br>Hola, Rachel.
+b65a7a5f	\C[27]Oh-oh.	\C[27]Oh, oh.
+4596bba9	\C[2]Save-chan:\C[0]<br>Just like I thought.<br>I am beyond this plane of existence.	\C[2]Save-chan:\C[0]<br>Justo como pensaba.<br>Estoy más allá de este plano de existencia.
+ae1ae3b3	\C[2]Save-chan:\C[0]<br>I guess I can only talk with you,<br>dear player-kun.	\C[2]Save-chan:\C[0]<br>Supongo que solo puedo hablar contigo, querido player-kun.
+011e77c3	\C[2]Save-chan:\C[0]<br>The only person that acknowledges my<br>existence is the player that killed me.	\C[2]Save-chan:\C[0]<br>La única persona que reconoce mi existencia es el jugador que me mató.
+81d4b7cc	\C[2]Save-chan:\C[0]<br>Now isn't that lovely.	\C[2]Save-chan:\C[0]<br>Qué bonito, ¿no?
+de6414e8	\C[27]I guess you are doomed, player-kun.	\C[27]Supongo que estás perdido, player-kun.
+5b2f56e2	\C[2]Save-chan\C[0]<br>Well, since you already know what's up.<br>I'll do the choices for you.	\C[2]Save-chan\C[0]<br>Bueno, como ya sabes de qué va la cosa,<br>yo elegiré por ti.
+916a905e	\C[2]Save-chan\C[0]<br>Here you clearly want to challenge Rachel.<br>If you win, she joins your team.	\C[2]Save-chan\C[0]<br>Aquí está claro que quieres desafiar a Rachel.<br>Si ganas, se une a tu equipo.
+3c1097ba	\C[2]Save-chan\C[0]<br>By the way, if you lose, I'm killing you.<br>So yeah, here we go.	\C[2]Save-chan\C[0]<br>Por cierto, si pierdes, te mato.<br>Así que, allá vamos.
+ef46df04	\C[2]Save-chan\C[0]<br>Yeah, yeah, you already should<br>know what she says at this point.	\C[2]Save-chan\C[0]<br>Sí, sí, a estas alturas ya deberías saber lo que dice.
+b6524001	\C[2]Save-chan\C[0]<br>Let's get moving.	\C[2]Save-chan\C[0]<br>Pongámonos en marcha.
+3fc50b60	Rachel joined your team.	Rachel se unió a tu equipo.
+415a2c43	Find any excuse	Buscar una excusa
+104b861f	Fight for your soul	Luchar por tu alma
+026370b7	\C[1]Zack:\C[0]<br>Here is the catch! I already gave my<br>soul to another person!	\C[1]Zack:\C[0]<br>¡Aquí está el truco! ¡Ya le di mi alma a otra persona!
+d12c4faa	\C[2]Rachel:\C[0]<br>...You didn't. I can see in your eyes.	\C[2]Rachel:\C[0]<br>...No lo hiciste. Lo veo en tus ojos.
+9ae75117	\C[1]Lenny:\C[0]<br>Yeah, dude. I am pretty sure<br>your soul is still there.	\C[1]Lenny:\C[0]<br>Sí, viejo. Estoy bastante seguro de que tu alma sigue ahí.
+02cc9772	\C[1]Zack:\C[0]<br>Shut up Lenny!!	\C[1]Zack:\C[0]<br>¡¡Cállate, Lenny!!
+553fd13c	\C[1]Zack:\C[0]<br>Uuuuuuhhh... What if...<br>If I get a soul from another person,<br>I will be free again, right?	\C[1]Zack:\C[0]<br>Eeeeeh... ¿Y si...<br>si consigo el alma de otra persona, vuelvo a ser libre?
+c5aa3a6b	\C[2]Rachel:\C[0]<br>Hmmnmnm. Yes.	\C[2]Rachel:\C[0]<br>Mmmnmm. Sí.
+3d823765	\C[1]Zack:\C[0]<br>Uuuhh...<br>Let's fight against her, Lenny!!	\C[1]Zack:\C[0]<br>Eeeh...<br>¡¡Peleemos contra ella, Lenny!!
+b40eb39c	\C[1]Lenny:\C[0]<br>No way I'm fighting a demon.<br>Also, this was YOUR idea. We are<br>friends, but I don't wanna die.	\C[1]Lenny:\C[0]<br>Ni loco peleo contra un demonio.<br>Además, fue TU idea. Somos amigos, pero no quiero morir.
+a1a6e992	\C[1]Zack:\C[0]<br>Just shut the fuck up and help me out!!	\C[1]Zack:\C[0]<br>¡¡Cierra la puta boca y ayúdame!!
+cf4b9124	\C[2]Rachel:\C[0]<br>Hmmnmnm, to make this interesting...<br>I won't use 100% of my power.	\C[2]Rachel:\C[0]<br>Mmmnmm, para que sea interesante...<br>No usaré el 100% de mi poder.
+5cd83b1c	\C[2]Rachel:\C[0]<br>Won't be nice if you die so fast.	\C[2]Rachel:\C[0]<br>No tendría gracia que murieran tan rápido.
+5abc4e63	\C[1]Lenny:\C[0]<br>...What? We won?	\C[1]Lenny:\C[0]<br>...¿Qué? ¿Ganamos?
+d6347153	\C[1]Zack:\C[0]<br>HAHAHA!! Since you lost,<br>I want this deal to be cancelled!!	\C[1]Zack:\C[0]<br>¡¡JAJAJA!! Como perdiste, ¡¡quiero que se cancele el trato!!
+c61abf2a	\C[2]Rachel:\C[0]<br>...Do you really think that was my<br>true power?	\C[2]Rachel:\C[0]<br>...¿De verdad crees que ese era todo mi poder?
+445115b6	\C[1]Zack:\C[0]<br>Of course! Not even a DEMON can<br>stand against me!!	\C[1]Zack:\C[0]<br>¡Claro! ¡¡Ni un DEMONIO puede conmigo!!
+9d4450a6	\C[2]Rachel:\C[0]<br>Ha! You guys are funny. You've got my<br>sympathy. I have another offer.	\C[2]Rachel:\C[0]<br>¡Ja! Son graciosos. Me caen bien.<br>Tengo otra oferta.
+73f74493	\C[2]Rachel:\C[0]<br>Give me a soul from another person<br>and it will be over.	\C[2]Rachel:\C[0]<br>Denme el alma de otra persona y se acabó el asunto.
+b3f9dc14	\C[2]Rachel:\C[0]<br>I will join you until then.	\C[2]Rachel:\C[0]<br>Hasta entonces, iré con ustedes.
+22261eed	\C[2]Rachel:\C[0]<br>As expected, you are weak. That wasn't<br>even my final form.	\C[2]Rachel:\C[0]<br>Como esperaba, eres débil. Esa ni siquiera era mi forma final.
+0cce6cf4	\C[2]Rachel:\C[0]<br>There is nowhere to run, your<br>fate is sealed.	\C[2]Rachel:\C[0]<br>No tienes adónde huir, tu destino está sellado.
+89090190	\C[1]Zack:\C[0]<br>Dude, she even talks like some anime villain.<br>We underestimated her.	\C[1]Zack:\C[0]<br>Viejo, hasta habla como villana de anime.<br>La subestimamos.
+377e2137	\C[1]Lenny:\C[0]<br>YOU underestimated her.<br>But wait! Can't we negotiate anything??	\C[1]Lenny:\C[0]<br>TÚ la subestimaste.<br>¡Pero espera! ¿No podemos negociar algo??
+8fe511c1	\C[1]Lenny:\C[0]<br>Is there anything we can do to cancel<br>this contract?	\C[1]Lenny:\C[0]<br>¿Hay algo que podamos hacer para cancelar este contrato?
+af399ed4	\C[2]Rachel:\C[0]<br>Hmmmmmm...Let me think about it.	\C[2]Rachel:\C[0]<br>Mmmmmm... Déjame pensarlo.
+e3b8a9f7	\C[2]Rachel:\C[0]<br>As long as I go back with a soul,<br>it's fine. Doesn't matter who it belongs to.	\C[2]Rachel:\C[0]<br>Mientras vuelva con un alma, está bien. No importa de quién sea.
+8618e13f	\C[2]Rachel:\C[0]<br>Sure.	\C[2]Rachel:\C[0]<br>Claro.
+11e2d247	\C[2]Rachel:\C[0]<br>Hmmmmmm... Let me think about it.	\C[2]Rachel:\C[0]<br>Mmmmmm... Déjame pensarlo.
+84b1612e	\C[1]Lenny:\C[0]<br>By the way.<br>I want you to lead the way.	\C[1]Lenny:\C[0]<br>Por cierto.<br>Quiero que tú vayas al frente.
+75ff0314	\C[1]Zack:\C[0]<br>WHAT.	\C[1]Zack:\C[0]<br>QUÉ.
+f5e5f05f	\C[1]Lenny:\C[0]<br>It's YOUR fault.<br>But I'll be a good friend and help<br>you out, so don't worry about it.	\C[1]Lenny:\C[0]<br>Es TU culpa.<br>Pero seré un buen amigo y te ayudaré, así que no te preocupes.
+66021813	\C[1]Zack:\C[0]<br>You know what?<br>I was born a leader anyway.<br>Let's go!	\C[1]Zack:\C[0]<br>¿Sabes qué?<br>Igual nací para ser líder.<br>¡Vamos!
 # Event: EV011
 2ae40d53	Contact list found.	
 73bbcebf	\C[1]Zack:\C[0]<br>How do you even use this??	

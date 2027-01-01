@@ -32,7 +32,7 @@ ef7cf97c	\C[2]Rachel:\C[0]<br>...What's up.
 52695717	\C[1]Beatrice:\C[0]<br>Oh yeah, that's right.<br>Demons are worse.	
 53d54e28	\C[1]Zack:\C[0]<br>...I know they were criminals, but...<br>Did you really have to kill them all?	
 d9eb25e1	\C[2]Rachel:\C[0]<br>I didn't kill them all.<br>I forgot the guy outside.	
-cfabefc4	\C[1]Zack:\C[0]<br>...	
+cfabefc4	\C[1]Zack:\C[0]<br>...	\C[1]Zack:\C[0]<br>...
 0705ba4f	\C[1]Ivan:\C[0]<br>I have one question for you, Rachel.	
 bacffab9	\C[1]Ivan:\C[0]<br>Do you know anything about<br>this little bear kid, named \C[3]Billy\C[0]?	
 9b8c1ce2	\C[1]Ivan:\C[0]<br>Disappeared in the \C[3]watermelon incident\C[0].	

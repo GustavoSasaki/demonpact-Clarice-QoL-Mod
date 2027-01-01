@@ -1218,59 +1218,59 @@ caf44719	Skeptical
 c4607b44	 is doubting everything.	
 7d3e114b	blanked out	
 # System
-aac53e41	Low	
-f8eca6f1	Fire	
-f302c2ee	Ice	
-adc59c6c	Thunder	
-8ae459e4	Earth	
-b3395b77	Sacred	
-bb4e12c5	Dark	
-51374b6b	High	
+aac53e41	Low	Bajo
+f8eca6f1	Fire	Fuego
+f302c2ee	Ice	Hielo
+adc59c6c	Thunder	Trueno
+8ae459e4	Earth	Tierra
+b3395b77	Sacred	Sagrado
+bb4e12c5	Dark	Oscuridad
+51374b6b	High	Alto
 5c6f0423	SUZAN	
-b9d3716e	disgust killer	
-cbc0e14d	neo spark	
+b9d3716e	disgust killer	mata asco
+cbc0e14d	neo spark	neochispa
 0a9f9ddf	A S S	
-06ac4d99	Sad Killer	
-7c7cfdea	pants	
-e06b6b52	Fight	
-c8c7c62a	Magic	
-83d6067f	Special	
-c6b1f95d	Ultimate	
-b4d5006d	dumb	
+06ac4d99	Sad Killer	Mata Penas
+7c7cfdea	pants	pantalones
+e06b6b52	Fight	Luchar
+c8c7c62a	Magic	Magia
+83d6067f	Special	Especial
+c6b1f95d	Ultimate	Definitivo
+b4d5006d	dumb	tonto
 06f603fb	lenny	
-a43cf967	not lenny	
-ecf25692	MaxHP	
-9185a2d7	MaxMP	
-b1c03ead	ATK	
-9a63a3eb	DEF	
-02672c28	MAT	
-8ca9a925	MDF	
-3e211e13	AGI	
-a0039cbf	LUK	
-6e9fa2d0	Weapon	
-07c159a2	Head	
-7b9aa48c	Body	
-48a7251a	Trinket	
-b5e9ddaa	Confront	
-8fcecb7e	Wimp out	
-a6c93307	Junk	
-d29d1346	Skills	
-33b2ecb4	Equip	
-7cac602a	Status	
-c2b1a31c	Formation	
-f55495e0	Save	
-e39878ab	Quit	
-9db3827d	Weapons	
-d7310a72	Equips	
-4850af43	Important	
-c6888ac4	Auto	
-6f2c1806	Remove	
-5eb87a8b	Start	
-85344b23	Load	
-13fc0f23	Title screen	
-032a96aa	Nevermind	
-997d5652	Age	
-12128606	HP	
-6f657243	MP	
-f465db5b	TP	
+a43cf967	not lenny	no lenny
+ecf25692	MaxHP	HP máx
+9185a2d7	MaxMP	MP máx
+b1c03ead	ATK	ATQ
+9a63a3eb	DEF	DEF
+02672c28	MAT	ATM
+8ca9a925	MDF	DFM
+3e211e13	AGI	AGI
+a0039cbf	LUK	SUE
+6e9fa2d0	Weapon	Arma
+07c159a2	Head	Cabeza
+7b9aa48c	Body	Cuerpo
+48a7251a	Trinket	Amuleto
+b5e9ddaa	Confront	Enfrentar
+8fcecb7e	Wimp out	Huir
+a6c93307	Junk	Cosas
+d29d1346	Skills	Habilidades
+33b2ecb4	Equip	Equipar
+7cac602a	Status	Estado
+c2b1a31c	Formation	Formación
+f55495e0	Save	Guardar
+e39878ab	Quit	Salir
+9db3827d	Weapons	Armas
+d7310a72	Equips	Equipo
+4850af43	Important	Importante
+c6888ac4	Auto	Auto
+6f2c1806	Remove	Quitar
+5eb87a8b	Start	Empezar
+85344b23	Load	Cargar
+13fc0f23	Title screen	Menú principal
+032a96aa	Nevermind	Olvídalo
+997d5652	Age	Edad
+12128606	HP	HP
+6f657243	MP	MP
+f465db5b	TP	TP
 ee010b5c	$	

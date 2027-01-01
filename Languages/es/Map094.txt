@@ -45,7 +45,7 @@ ffffc1fb	\C[1]Lenny:\C[0]<br>No way, dude.<br>At least leave the bear alone.
 80a1b608	\C[1]Ivan:\C[0]<br>At least I don't have to deal with you guys<br>while I'm knocked out. Thanks.	
 11df62c6	Nick, David and Ivan are down but they will survive.	
 b1cff2df	\C[1]Ivan:\C[0]<br>...Now I am even more confused.<br>How the hell did you manage to lose?	
-eba96c14	\C[1]Zack:\C[0]<br>Dammit.	
+eba96c14	\C[1]Zack:\C[0]<br>Dammit.	\C[1]Zack:\C[0]<br>Maldita sea.
 # Event: loser
 # Event: EV023
 # Event: loser
