@@ -428,10 +428,13 @@ class Game_Interpreter
     @index = finish
   end
 
-  # A new game says how to skip. Switch 1 is on once the story has started.
+  # A new game says how to skip, the first five times. Switch 1 is on once the
+  # story has started.
   def secret_skip_hint
-    return if $game_switches[1]
-    secret_say("\\C[3]You can skip text already seen\nby pressing Esc.")
+    shown = SecretStore[:skip_hints].to_i
+    return if $game_switches[1] || shown >= 5
+    SecretStore[:skip_hints] = shown + 1
+    secret_say("\\C[3]You can skip text already seen\nby holding Esc or C.")
   end
 
   def secret_say(text)
@@ -613,8 +616,7 @@ class Window_Message
 
   # press? reads the keyboard only, so holding right click does nothing.
   def secret_skipping?
-    !@secret_new && !$game_party.in_battle &&
-      Input.press?(:B)
+    !@secret_new && (Input.press?(:B) || SecretKeyboard.c_held?)
   end
 
   def update_show_fast
@@ -652,6 +654,11 @@ class SecretKeyboard
 
   class << self
     attr_writer :lights
+
+    # The C key, which the game gives no button of its own.
+    def c_held?
+      WINDOW.call != 0 && ASYNC.call(0x43) & 0x8000 != 0
+    end
 
     def caps_lock?
       files = Dir.glob(@lights || LIGHTS)

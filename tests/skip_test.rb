@@ -34,6 +34,30 @@ class SkipTest < EventTestCase
     assert_equal :done, fiber.resume
   end
 
+  def hold_the_c_key
+    Fake.window = 1
+    Fake.keys = { 0x43 => true }
+  end
+
+  def test_holding_c_skips_like_esc
+    hold_the_c_key
+    assert_equal 1, frames_to_advance
+    @window.update_show_fast
+    assert @window.show_fast
+  end
+
+  def test_c_stops_at_a_message_never_seen_before
+    hold_the_c_key
+    show 'Something new'
+    assert_nil frames_to_advance
+  end
+
+  def test_c_pressed_in_another_program_does_nothing
+    hold_the_c_key
+    Fake.window = 0
+    assert_nil frames_to_advance
+  end
+
   def test_without_esc_the_page_waits_for_a_press
     assert_nil frames_to_advance
     Fake.triggers = [:C]
@@ -46,10 +70,10 @@ class SkipTest < EventTestCase
     assert_equal 1, frames_to_advance
   end
 
-  def test_does_not_skip_in_battle
+  def test_seen_messages_are_skipped_in_battle_too
     $game_party = Struct.new(:in_battle).new(true)
     Fake.held = [:B]
-    assert_nil frames_to_advance
+    assert_equal 1, frames_to_advance
   end
 
   def test_holding_the_right_mouse_button_does_not_skip

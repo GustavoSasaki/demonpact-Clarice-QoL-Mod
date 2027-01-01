@@ -83,7 +83,7 @@ bacaca54	Nah	Nah
 15d7af76	Write down	Anotar
 ebe00642	\C[27]Do you know any... \C[3]secret code\C[27]?	\C[27]¿Conoces algún... \C[3]código secreto\C[27]?
 5f954c15	\C[27]Nevermind.	\C[27]Olvídalo.
-f99f886c	\C[3]You can skip text already seen<br>by pressing Esc.	\C[3]Puedes saltar el texto que ya viste<br>presionando Esc.
+3bce1520	\C[3]You can skip text already seen<br>by holding Esc or C.	\C[3]Puedes saltar el texto que ya viste<br>manteniendo Esc o C.
 7e9882bf	\C[27]Don't go near guava trees,<br>they will hit you.	\C[27]No te acerques a los guayabos,<br>te van a pegar.
 4191a91e	\C[27]This is a secret mode from the mod,<br>it is not in the base game.<br>Do you want to activate it?	\C[27]Este es un modo secreto del mod,<br>no está en el juego original.<br>¿Quieres activarlo?
 4daa7349	Yes	Sí

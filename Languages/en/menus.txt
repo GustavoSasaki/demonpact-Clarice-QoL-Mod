@@ -83,7 +83,7 @@ bacaca54	Nah
 15d7af76	Write down	
 ebe00642	\C[27]Do you know any... \C[3]secret code\C[27]?	
 5f954c15	\C[27]Nevermind.	
-f99f886c	\C[3]You can skip text already seen<br>by pressing Esc.	
+3bce1520	\C[3]You can skip text already seen<br>by holding Esc or C.	
 7e9882bf	\C[27]Don't go near guava trees,<br>they will hit you.	
 4191a91e	\C[27]This is a secret mode from the mod,<br>it is not in the base game.<br>Do you want to activate it?	
 4daa7349	Yes	

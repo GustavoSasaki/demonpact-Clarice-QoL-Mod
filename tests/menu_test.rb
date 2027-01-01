@@ -25,6 +25,16 @@ class MenuTest < EventTestCase
     assert said?('\\C[3]')
   end
 
+  def test_the_skip_hint_stops_after_five_times
+    shown = (1..7).map do
+      new_game
+      SecretStore.reload
+      open_menu 'Nah'
+      said?(SKIP_HINT)
+    end
+    assert_equal [true] * 5 + [false] * 2, shown
+  end
+
   def test_nothing_about_skipping_once_the_game_is_under_way
     SecretStore[:ending_done] = true
     $game_switches[1] = true
