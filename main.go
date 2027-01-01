@@ -2,10 +2,11 @@
 package main
 
 import (
+	"demonpact-mod-patcher/Languages"
 	"demonpact-mod-patcher/installer"
 	"demonpact-mod-patcher/mod"
 )
 
 func main() {
-	installer.Main(mod.Scripts())
+	installer.Main(mod.Scripts(), languages.Packs)
 }

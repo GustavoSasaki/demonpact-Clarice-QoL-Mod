@@ -5,6 +5,7 @@ import (
 	"bufio"
 	"fmt"
 	"io"
+	"io/fs"
 	"os"
 	"path/filepath"
 	"strings"
@@ -24,7 +25,7 @@ func findGame(candidates []string) (string, error) {
 		"(Steam: right click the game, Manage, Browse local files) and run it again", archiveName)
 }
 
-func run(args []string, in io.Reader, out io.Writer, here []string, mod map[int][]byte, want version) int {
+func run(args []string, in io.Reader, out io.Writer, here []string, mod map[int][]byte, packs fs.FS, want version) int {
 	command, menu := "", len(args) == 0
 	for i := 0; i < len(args); i++ {
 		switch {
@@ -54,9 +55,13 @@ func run(args []string, in io.Reader, out io.Writer, here []string, mod map[int]
 	}
 	dir, err := findGame(here)
 	if err == nil && command == "install" {
-		err = install(dir, mod, want)
+		if err = install(dir, mod, want); err == nil {
+			err = installPacks(dir, packs)
+		}
 	} else if err == nil {
-		err = uninstall(dir, want)
+		if err = uninstall(dir, want); err == nil {
+			err = removePacks(dir, packs)
+		}
 	}
 	if err != nil {
 		fmt.Fprintf(out, "\nCould not %s: %v.\n(game folder: %s)\n", command, err, strings.Join(here, " or "))
@@ -67,7 +72,7 @@ func run(args []string, in io.Reader, out io.Writer, here []string, mod map[int]
 }
 
 // Main runs the installer for the given scripts, keyed by script slot.
-func Main(mod map[int][]byte) {
+func Main(mod map[int][]byte, packs fs.FS) {
 	var here []string
 	if program, err := os.Executable(); err == nil {
 		here = append(here, filepath.Dir(program))
@@ -75,5 +80,5 @@ func Main(mod map[int][]byte) {
 	if working, err := os.Getwd(); err == nil {
 		here = append(here, working)
 	}
-	os.Exit(run(os.Args[1:], os.Stdin, os.Stdout, here, mod, knownVersion))
+	os.Exit(run(os.Args[1:], os.Stdin, os.Stdout, here, mod, packs, knownVersion))
 }

@@ -65,6 +65,21 @@ class ExtractTest < Minitest::Test
     assert_includes lines('menus.txt'), entry('You found %s\\G.')
   end
 
+  def test_the_mods_own_words_are_listed_with_the_menus
+    extract
+    assert_includes lines('menus.txt'), entry('Write down')
+  end
+
+  # An ID only matches if the listed text is exactly what the mod shows.
+  def test_the_listed_words_are_still_in_the_mod
+    source = %w[121_languages 129_codes_and_extras].map do |name|
+      File.read(File.expand_path("../mod/#{name}.rb", __dir__), :encoding => 'UTF-8')
+    end.join.gsub('\\\\', '\\')
+    LangExtract.mod_strings.each do |text|
+      text.split("\n").each { |piece| assert_includes source, piece }
+    end
+  end
+
   def test_running_again_keeps_translations_and_comments_are_not_needed
     extract
     path = File.join(@out, 'es', 'Map001.txt')

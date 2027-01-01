@@ -27,6 +27,15 @@ game, so it asks before doing anything.
 
 #### Support to Keyboard for typing for secret codes  manually
 
+### Languages
+
+Pick a language under **Language** on the title screen. The packs for English,
+French, Italian, German, Spanish, Japanese and Portuguese are in
+[`Languages/`](Languages/); text not yet translated shows in English.
+A language appears in the menu once it has at least one translated line. To help
+translate or to add a language, see
+[the translator guide](Languages/CONTRIBUTING.md).
+
 ### Enemy status box
 
 In battle, hover over an enemy to see its states, buffs and debuffs.
@@ -102,6 +111,9 @@ chmod +x demonpact-mod-linux
 You can also run it from anywhere with
 `demonpact-mod install --game "path/to/game"`.
 
+It also puts a `Languages` folder in the game folder. Updating replaces the
+shipped language files, so keep a copy of any you edited.
+
 The installer keeps your original game as `Game.rgss3a.before-mod`. It changes
 nothing if your game version differs from the one the mod was made for, or if
 another mod uses the same script slots. Run it again to update the mod.
@@ -136,6 +148,7 @@ go build -o demonpact-mod-windows.exe .
 
 | Path | What it holds |
 |---|---|
+| `mod/121_languages.rb` | Translation and the Language menu |
 | `mod/128_mouse.rb` | Mouse support, the enemy box and item stacks |
 | `mod/129_codes_and_extras.rb` | Secret codes, endings, teleport and save slots |
 | `mod/130_walk.rb` | Click to walk and Caps Lock dash |

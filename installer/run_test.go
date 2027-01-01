@@ -9,7 +9,7 @@ import (
 
 func runWith(args []string, typed, here string, v version) (string, int) {
 	var out strings.Builder
-	code := run(args, strings.NewReader(typed), &out, []string{here}, testMod, v)
+	code := run(args, strings.NewReader(typed), &out, []string{here}, testMod, testPacks, v)
 	return out.String(), code
 }
 

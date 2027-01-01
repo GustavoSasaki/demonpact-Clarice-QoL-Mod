@@ -4,6 +4,8 @@ package mod
 import _ "embed"
 
 var (
+	//go:embed 121_languages.rb
+	translations []byte
 	//go:embed 128_mouse.rb
 	mouse []byte
 	//go:embed 129_codes_and_extras.rb
@@ -14,5 +16,5 @@ var (
 
 // Scripts returns each script by the slot it fills.
 func Scripts() map[int][]byte {
-	return map[int][]byte{128: mouse, 129: codes, 130: walk}
+	return map[int][]byte{121: translations, 128: mouse, 129: codes, 130: walk}
 }

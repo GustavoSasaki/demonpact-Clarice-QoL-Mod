@@ -168,7 +168,7 @@ class Game_Interpreter
   def secret_type_everyone
     $game_switches[94] = true
     reason = SecretCodes.locked_reason(SecretCodes::EVERYONE)
-    return secret_say("\\C[27]Not possible: #{reason}.") if reason
+    return secret_say(Lang.t("\\C[27]Not possible: %s.") % reason) if reason
     secret_everyone
   end
 
@@ -347,14 +347,14 @@ module SecretCodes
 
     def clash_reason(code)
       if code == 'gH0STT' && ticked?(EVERYONE) && !active?(EVERYONE)
-        return "clashes with #{EVERYONE}"
+        return Lang.t('clashes with %s') % EVERYONE
       end
       party = $game_party.members.map {|actor| actor.id }
       return 'Clarice is in the party' if code != 'ENGAGE' && party.include?(27)
       return 'Save-chan is in the party' if code != 'fl0ppy' && party.include?(24)
       return 'you can walk through walls' if code != 'gH0STT' && $game_switches[62]
       other = CLASHING.find {|c| c != code && ticked?(c) && !active?(c) }
-      other && "clashes with #{other}"
+      other && Lang.t('clashes with %s') % other
     end
   end
 end
@@ -515,9 +515,9 @@ class Window_SecretCodes < Window_Selectable
     code = code_at(index)
     return @help_window.set_text('Use the ticked codes.') if apply_row?(index)
     return @help_window.set_text('Not discovered yet.') unless code
-    lines = [SecretCodes.description(code)]
+    lines = [Lang.t(SecretCodes.description(code))]
     reason = SecretCodes.locked_reason(code)
-    lines << "Locked: #{reason}" if reason
+    lines << Lang.t('Locked: %s') % Lang.t(reason) if reason
     @help_window.set_text(lines.join("\n"))
   end
 end
@@ -828,7 +828,7 @@ module Endings
       NAMES.keys.map do |n|
         done = finished.include?(n)
         next unless done || SecretStore[:blood_done]
-        "##{n}  #{done ? NAMES[n] : '??????'}"
+        "##{n}  #{done ? Lang.t(NAMES[n]) : '??????'}"
       end.compact
     end
   end

@@ -1,0 +1,63 @@
+# Words the mod itself shows, one a line, line breaks written as <br>.
+Original, harder story
+Upgrades G0R5's skills
+Easy mode: +50 HP for all
+Walk through walls
+Save-chan joins
+Scroll of darkness
+10 sticks
+1 bullet
+10 used socks
+Willow joins
+Terry joins
+Ingrid joins
+Young George joins
+Scroll of light
+Neo Soul Spear
+Goiaba joins
+5000 bucks, cheater's licence
+3 defeat points
+The STOOPID DEBUG ITEM
+1 victory point
+The Cross
+Golden stick
+Abomination counter +20
+Clarice joins
+Every character joins
+DON'T IGNORE ME
+Julia
+Demonpact: Zack
+Sack boy
+Corrupted
+It didn't matter in the end
+Marionette
+See you again
+One step left
+That's about it
+Nah
+Sure
+Write down
+\C[27]Do you know any... \C[3]secret code\C[27]?
+\C[27]Nevermind.
+\C[3]You can skip text already seen<br>by pressing Esc.
+\C[27]Don't go near guava trees,<br>they will hit you.
+\C[27]This is a secret mode from the mod,<br>it is not in the base game.<br>Do you want to activate it?
+Yes
+No
+\C[27]Not possible: %s.
+Apply
+active
+new game only
+Use the ticked codes.
+Not discovered yet.
+Locked: %s
+clashes with %s
+Clarice is in the party
+Save-chan is in the party
+you can walk through walls
+Endings
+Nothing has been said yet.
+\C[3]Book:\C[0]<br>You can also click to walk, and turn on<br>\C[3]Caps Lock\C[0] to always dash. On the map, press<br>\C[3]L\C[0] or middle click to read what was said.
+\C[3]Book:\C[0]<br>To see an enemy's status effects in a fight,<br>point your mouse at it. The number shows the<br>turns left.
+Press \C[3]T\C[0] and \C[3]P\C[0] together on the map<br>to teleport without opening the menu.
+Language

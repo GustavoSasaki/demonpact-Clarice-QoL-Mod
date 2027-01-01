@@ -42,3 +42,66 @@ a760c871	%s protected %s!
 e839aa59	%s's %s returned to normal.	
 efa9835e	But nothing happened to %s???	
 0c1085ae	error 404: eat shit.	
+# Mod
+e8e99fb8	Original, harder story	
+ee1949fe	Upgrades G0R5's skills	
+5a8d3788	Easy mode: +50 HP for all	
+ad2abae1	Walk through walls	
+66b189bf	Save-chan joins	
+495b9024	Scroll of darkness	
+576dcca4	10 sticks	
+e82924c0	1 bullet	
+a69d23f1	10 used socks	
+8b380c22	Willow joins	
+1fe123b7	Terry joins	
+4b91ca83	Ingrid joins	
+b433c342	Young George joins	
+60381a5e	Scroll of light	
+72915782	Neo Soul Spear	
+e7f8bbab	Goiaba joins	
+6f2533b9	5000 bucks, cheater's licence	
+0cbe9493	3 defeat points	
+e00dcca1	The STOOPID DEBUG ITEM	
+94e16d72	1 victory point	
+446b158e	The Cross	
+fbe18f26	Golden stick	
+8aed4476	Abomination counter +20	
+f4b86e59	Clarice joins	
+2855a219	Every character joins	
+02e762c2	DON'T IGNORE ME	
+47c7543f	Julia	
+68b68e6f	Demonpact: Zack	
+d3155935	Sack boy	
+6e60c1bf	Corrupted	
+bd4fa3b1	It didn't matter in the end	
+c5a67461	Marionette	
+dcafae4d	See you again	
+934e9d29	One step left	
+5f0cb7ac	That's about it	
+bacaca54	Nah	
+8a175b48	Sure	
+15d7af76	Write down	
+ebe00642	\C[27]Do you know any... \C[3]secret code\C[27]?	
+5f954c15	\C[27]Nevermind.	
+f99f886c	\C[3]You can skip text already seen<br>by pressing Esc.	
+7e9882bf	\C[27]Don't go near guava trees,<br>they will hit you.	
+4191a91e	\C[27]This is a secret mode from the mod,<br>it is not in the base game.<br>Do you want to activate it?	
+4daa7349	Yes	
+f22e0cbd	No	
+e76a1a13	\C[27]Not possible: %s.	
+7ceea31b	Apply	
+4b1efc02	active	
+4593f318	new game only	
+efcb133d	Use the ticked codes.	
+240fa0be	Not discovered yet.	
+81ac9f4a	Locked: %s	
+a2ced8fc	clashes with %s	
+a15985ac	Clarice is in the party	
+a2ea6886	Save-chan is in the party	
+582f78da	you can walk through walls	
+32c4b942	Endings	
+3a68b032	Nothing has been said yet.	
+a546e167	\C[3]Book:\C[0]<br>You can also click to walk, and turn on<br>\C[3]Caps Lock\C[0] to always dash. On the map, press<br>\C[3]L\C[0] or middle click to read what was said.	
+b4e65d18	\C[3]Book:\C[0]<br>To see an enemy's status effects in a fight,<br>point your mouse at it. The number shows the<br>turns left.	
+be71db72	Press \C[3]T\C[0] and \C[3]P\C[0] together on the map<br>to teleport without opening the menu.	
+2dad13e3	Language	

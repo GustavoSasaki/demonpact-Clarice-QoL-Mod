@@ -44,8 +44,12 @@ module LangExtract
         (get(troop, :pages) || []).flat_map { |page| texts(get(page, :list)) }
       end
       files['database.txt'] = database(data)
-      files['menus.txt'] = vocab(scripts)
+      files['menus.txt'] = vocab(scripts) + ['Mod'] + mod_strings.map { |t| [t] }
       files
+    end
+
+    def mod_strings
+      Pack.entries(File.join(__dir__, 'mod_strings.txt')).map { |line| Pack.unescape(line[0]) }
     end
 
     private

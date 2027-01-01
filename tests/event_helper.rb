@@ -117,15 +117,17 @@ class Game_Message
   def choice?; false; end
 end
 
+class Window_Base
+  # Like the engine, which turns backslashes into escape characters.
+  def convert_escape_characters(text); text.to_s.tr('\\', "\e"); end
+end
+
 # The two parts of the message window that wait on the player.
-class Window_Message
+class Window_Message < Window_Base
   attr_accessor :pause
   attr_reader :show_fast
 
   def process_all_text; end
-
-  # Like the engine, which turns backslashes into escape characters.
-  def convert_escape_characters(text); text.tr('\\', "\e"); end
 
   def input_pause; raise 'the mod should replace this'; end
   def update_show_fast; @show_fast = true if Input.trigger?(:C); end
@@ -167,6 +169,11 @@ end
 
 # The title menu builds its own list, as Window_Command does.
 class Window_TitleCommand
+  attr_accessor :x, :y, :width
+
+  # The engine's height: one 24px row a command, and 12px padding.
+  def height; @list.size * 24 + 24; end
+
   def initialize
     @list = []
     make_command_list
@@ -364,6 +371,28 @@ class Game_Interpreter
   end
 end
 
+# The parts of the engine that translations pass through.
+module RPG
+  class BaseItem
+    attr_accessor :name, :description
+    def initialize(name = '', description = ''); @name, @description = name, description; end
+  end
+  class Actor < BaseItem; attr_accessor :nickname; end
+  class Skill < BaseItem; attr_accessor :message1, :message2; end
+  class State < BaseItem; attr_accessor :message1, :message2, :message3, :message4; end
+end
+
+class Window_ScrollText < Window_Base; end
+class Game_Actor < Game_Battler; attr_accessor :nickname; end
+
+module Vocab
+  ShopBuy = 'Buy'
+end
+
+# The mod's scripts, in the game's order. The tests run in English.
+load File.expand_path('../mod/121_languages.rb', __dir__)
+Lang.use(nil)
+
 # The other mod scripts, in the order the game loads them.
 %w[129_codes_and_extras 130_walk].each do |name|
   file = File.expand_path("../mod/#{name}.rb", __dir__)
@@ -376,6 +405,7 @@ class EventTestCase < Minitest::Test
   def setup
     @dir = Dir.mktmpdir
     SecretStore.path = File.join(@dir, 'codes')
+    Lang.dir = File.join(@dir, 'no languages')
     SeenMessages.path = File.join(@dir, 'seen')
     SeenMessages.reload
     SecretStore.reload
