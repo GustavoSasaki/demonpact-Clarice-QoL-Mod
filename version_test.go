@@ -17,7 +17,7 @@ func TestTheWindowsProgramDescribesItself(t *testing.T) {
 	for _, text := range []string{
 		"ProductName", "Demonpact: Clarice QoL mod",
 		"FileDescription", "Installer for the Demonpact: Clarice QoL mod",
-		"ProductVersion", "1.3.0.0",
+		"ProductVersion", "1.4.0.0",
 	} {
 		var wide []byte
 		for _, unit := range utf16.Encode([]rune(text)) {
