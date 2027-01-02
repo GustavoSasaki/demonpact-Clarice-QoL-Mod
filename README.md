@@ -100,6 +100,11 @@ if you had bought Yui's spell.
 
 ## Install
 
+**Windows SmartScreen may warn you that the installer is a virus, even though it is not.**
+If you are worried, you can ask an AI to check the code in this repository, then
+download the repository and [compile the program yourself](#compile). It is a
+really simple process, just one command.
+
 1. Close the game.
 2. Download `demonpact-mod-windows.exe` or `demonpact-mod-linux` from the
    Releases page, or [compile it](#compile).
