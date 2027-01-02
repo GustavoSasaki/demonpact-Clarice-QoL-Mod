@@ -150,6 +150,17 @@ Windows (PowerShell):
 go build -o demonpact-mod-windows.exe .
 ```
 
+### Releases
+
+The installers on the Releases page can be built by GitHub from this public
+source. Pushing a version tag such as `v1.3` builds them and drafts a release
+with `SHA256SUMS.txt`. To check a download from such a release, compare its
+SHA-256 with that file, or run:
+
+```sh
+gh attestation verify demonpact-mod-windows.exe --repo GustavoSasaki/demonpact-Clarice-QoL-Mod
+```
+
 ## Translating
 
 Each folder in `Languages/` is one language. The easiest way to translate is to

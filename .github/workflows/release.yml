@@ -1,0 +1,46 @@
+name: Release
+
+# Pushing a tag such as v1.3 builds the installers and drafts a release.
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - name: Check the tag matches the version in winres.json
+        if: github.ref_type == 'tag'
+        run: |
+          grep -qF "\"ProductVersion\": \"${GITHUB_REF_NAME#v}." winres/winres.json
+      - name: Test and build
+        run: ./build.sh
+      - name: Zip and checksum
+        working-directory: dist
+        run: |
+          zip demonpact-mod-windows.exe.zip demonpact-mod-windows.exe
+          zip demonpact-mod-linux.zip demonpact-mod-linux
+          sha256sum demonpact-mod-* > SHA256SUMS.txt
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: dist/demonpact-mod-*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installers
+          path: dist/
+      - name: Draft the release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --draft --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
