@@ -234,6 +234,7 @@ correctly and to see how much is translated:
 | `mod/129_codes_and_extras.rb` | Secret codes, endings, teleport and save slots |
 | `mod/130_walk.rb` | Click to walk and Caps Lock dash |
 | `main.go` | Starts the installer |
+| `winres/winres.json` | The name and version Windows shows for the installer. After changing it, run `go run github.com/tc-hib/go-winres@v0.3.3 make --arch amd64` and commit the `.syso` file |
 | `installer/` | The installer, which puts those scripts into `Game.rgss3a`, and its tests |
 | `tests/` | Ruby tests for the mod |
 | `Languages/` | One folder per language, for translating the game |

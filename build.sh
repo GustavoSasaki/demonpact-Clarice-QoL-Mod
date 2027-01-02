@@ -8,6 +8,6 @@ for target in windows/amd64 linux/amd64; do
 	suffix=
 	[ "$os" = windows ] && suffix=.exe
 	CGO_ENABLED=0 GOOS=$os GOARCH=${target#*/} \
-		go build -trimpath -ldflags="-s -w" -o "dist/demonpact-mod-$os$suffix" .
+		go build -trimpath -o "dist/demonpact-mod-$os$suffix" .
 done
 ls -l dist
